@@ -1,9 +1,8 @@
 /**
- * Mejora progresiva para /cooperacion (valebod/ProfeVale)
- * - Navegación adaptable con Popover API + ResizeObserver
- * - Modal nativo <dialog> para reproducir videos de YouTube y clips MP4 de robótica
- * - Contacto institucional ensamblado en cliente (evita rastreo de bots en HTML estático)
- * - Impresión del dossier con desplegables expandidos
+ * Mejora progresiva para /cooperacion (Valeria Bodnar)
+ * - Navegación adaptable de árbol único (Popover API + ResizeObserver)
+ * - Reproductor modal nativo (<dialog>) para documentales YouTube y videos MP4 de robótica
+ * - Impresión expandida a PDF y contacto institucional protegido contra scrapers
  */
 
 if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
@@ -89,77 +88,79 @@ if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
 
 (function initVideoModal() {
   const modal = document.getElementById("video-modal");
+  const stage = document.getElementById("video-modal-stage");
   const titleEl = document.getElementById("video-modal-title");
-  const stageEl = document.getElementById("video-modal-stage");
   const metaEl = document.getElementById("video-modal-meta");
-  const extLinkEl = document.getElementById("video-modal-link");
+  const linkEl = document.getElementById("video-modal-link");
   const closeBtn = document.getElementById("video-modal-close");
 
-  if (!modal || !titleEl || !stageEl || !metaEl || !extLinkEl || !closeBtn) return;
+  if (!modal || !stage || !titleEl || !metaEl || !linkEl) return;
 
   function openMedia(trigger) {
-    const title = trigger.dataset.title || "Video";
-    const meta = trigger.dataset.meta || "";
-    const ytId = trigger.dataset.yt;
-    const mp4Src = trigger.dataset.mp4;
+    const yt = trigger.dataset.yt;
+    const mp4 = trigger.dataset.mp4;
     const poster = trigger.dataset.poster || "";
     const isVertical = trigger.dataset.vertical === "true";
+    const title = trigger.dataset.title || "Video";
+    const meta = trigger.dataset.meta || "";
 
     modal.classList.toggle("is-vertical", isVertical);
     titleEl.textContent = title;
     metaEl.textContent = meta;
-    stageEl.innerHTML = "";
+    stage.replaceChildren();
 
-    if (ytId) {
+    if (yt) {
       const iframe = document.createElement("iframe");
-      iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(ytId)}?autoplay=1&rel=0&playsinline=1`;
+      iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(yt)}?autoplay=1&rel=0&playsinline=1`;
       iframe.title = title;
       iframe.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
       iframe.allowFullscreen = true;
-      stageEl.appendChild(iframe);
+      stage.appendChild(iframe);
 
-      extLinkEl.href = `https://youtu.be/${encodeURIComponent(ytId)}`;
-      extLinkEl.textContent = "Abrir en YouTube";
-      extLinkEl.hidden = false;
-    } else if (mp4Src) {
+      linkEl.href = `https://youtu.be/${encodeURIComponent(yt)}`;
+      linkEl.textContent = "Abrir en YouTube";
+      linkEl.hidden = false;
+    } else if (mp4) {
       const video = document.createElement("video");
-      video.src = mp4Src;
-      if (poster) video.poster = poster;
       video.controls = true;
-      video.autoplay = true;
       video.playsInline = true;
-      stageEl.appendChild(video);
+      video.preload = "metadata";
+      if (poster) video.poster = poster;
+      const source = document.createElement("source");
+      source.src = mp4;
+      source.type = "video/mp4";
+      video.appendChild(source);
+      stage.appendChild(video);
 
-      extLinkEl.href = mp4Src;
-      extLinkEl.textContent = "Abrir video directo";
-      extLinkEl.hidden = false;
+      linkEl.href = mp4;
+      linkEl.textContent = "Abrir video en pestaña nueva";
+      linkEl.hidden = false;
     }
 
     if (typeof modal.showModal === "function") {
       modal.showModal();
     } else {
-      modal.setAttribute("open", "");
+      window.open(linkEl.href, "_blank", "noopener,noreferrer");
     }
   }
 
-  document.querySelectorAll(".video-trigger").forEach((btn) => {
-    btn.addEventListener("click", () => openMedia(btn));
+  document.addEventListener("click", (event) => {
+    const trigger = event.target.closest(".video-trigger");
+    if (!trigger) return;
+    openMedia(trigger);
   });
 
-  closeBtn.addEventListener("click", () => {
-    if (typeof modal.close === "function") modal.close();
-    else modal.removeAttribute("open");
-  });
+  if (closeBtn) {
+    closeBtn.addEventListener("click", () => modal.close());
+  }
 
-  // Fallback para navegadores sin closedby="any"
+  // Fallback para navegadores sin closedby="any" (clic en backdrop)
   modal.addEventListener("click", (event) => {
-    if (event.target === modal && typeof modal.close === "function") {
-      modal.close();
-    }
+    if (event.target === modal) modal.close();
   });
 
   modal.addEventListener("close", () => {
-    stageEl.innerHTML = "";
+    stage.replaceChildren();
   });
 })();
 
@@ -190,20 +191,11 @@ if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
     });
   }
 
-  // Ensamblado en cliente para evitar exposición directa del correo a bots rastreadores
   if (emailBtn && statusRegion) {
-    emailBtn.addEventListener("click", async () => {
-      const user = emailBtn.dataset.u || "info";
-      const domain = emailBtn.dataset.d || "profevale.com.ar";
-      const address = `${user}@${domain}`;
-      const subject = encodeURIComponent("Consulta Consultoría Senior — Valeria Bodnar");
-
-      try {
-        await navigator.clipboard.writeText(address);
-        statusRegion.textContent = `Correo institucional copiado: ${address} (abriendo cliente de correo...)`;
-      } catch {
-        statusRegion.textContent = `Correo institucional: ${address}`;
-      }
+    emailBtn.addEventListener("click", () => {
+      const address = `${emailBtn.dataset.u}@${emailBtn.dataset.d}`;
+      const subject = encodeURIComponent("Consulta Roster UNICEF Uruguay — Valeria Bodnar");
+      statusRegion.textContent = `Canal institucional: ${address}`;
       window.location.href = `mailto:${address}?subject=${subject}`;
     });
   }
