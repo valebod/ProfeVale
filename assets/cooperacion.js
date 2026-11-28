@@ -1,13 +1,14 @@
 /**
- * Mejora progresiva para /cooperacion (profevale.com.ar)
+ * Mejora progresiva para /cooperacion (valebod/ProfeVale)
  * - Navegación adaptable con Popover API + ResizeObserver
- * - Polyfill condicional para Popover solo cuando falta soporte nativo
- * - Impresión del dossier expandiendo evidencias y copia accesible de correo
+ * - Modal nativo <dialog> para reproducir videos de YouTube y clips MP4 de robótica
+ * - Contacto institucional ensamblado en cliente (evita rastreo de bots en HTML estático)
+ * - Impresión del dossier con desplegables expandidos
  */
 
 if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
   import("https://unpkg.com/@oddbird/popover-polyfill@latest/dist/popover.min.js").catch(() => {
-    // Degradación controlada si no hay conexión
+    // Degradación controlada sin conexión
   });
 }
 
@@ -86,9 +87,85 @@ if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
   syncNavLayout();
 })();
 
+(function initVideoModal() {
+  const modal = document.getElementById("video-modal");
+  const titleEl = document.getElementById("video-modal-title");
+  const stageEl = document.getElementById("video-modal-stage");
+  const metaEl = document.getElementById("video-modal-meta");
+  const extLinkEl = document.getElementById("video-modal-link");
+  const closeBtn = document.getElementById("video-modal-close");
+
+  if (!modal || !titleEl || !stageEl || !metaEl || !extLinkEl || !closeBtn) return;
+
+  function openMedia(trigger) {
+    const title = trigger.dataset.title || "Video";
+    const meta = trigger.dataset.meta || "";
+    const ytId = trigger.dataset.yt;
+    const mp4Src = trigger.dataset.mp4;
+    const poster = trigger.dataset.poster || "";
+    const isVertical = trigger.dataset.vertical === "true";
+
+    modal.classList.toggle("is-vertical", isVertical);
+    titleEl.textContent = title;
+    metaEl.textContent = meta;
+    stageEl.innerHTML = "";
+
+    if (ytId) {
+      const iframe = document.createElement("iframe");
+      iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(ytId)}?autoplay=1&rel=0&playsinline=1`;
+      iframe.title = title;
+      iframe.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      iframe.allowFullscreen = true;
+      stageEl.appendChild(iframe);
+
+      extLinkEl.href = `https://youtu.be/${encodeURIComponent(ytId)}`;
+      extLinkEl.textContent = "Abrir en YouTube";
+      extLinkEl.hidden = false;
+    } else if (mp4Src) {
+      const video = document.createElement("video");
+      video.src = mp4Src;
+      if (poster) video.poster = poster;
+      video.controls = true;
+      video.autoplay = true;
+      video.playsInline = true;
+      stageEl.appendChild(video);
+
+      extLinkEl.href = mp4Src;
+      extLinkEl.textContent = "Abrir video directo";
+      extLinkEl.hidden = false;
+    }
+
+    if (typeof modal.showModal === "function") {
+      modal.showModal();
+    } else {
+      modal.setAttribute("open", "");
+    }
+  }
+
+  document.querySelectorAll(".video-trigger").forEach((btn) => {
+    btn.addEventListener("click", () => openMedia(btn));
+  });
+
+  closeBtn.addEventListener("click", () => {
+    if (typeof modal.close === "function") modal.close();
+    else modal.removeAttribute("open");
+  });
+
+  // Fallback para navegadores sin closedby="any"
+  modal.addEventListener("click", (event) => {
+    if (event.target === modal && typeof modal.close === "function") {
+      modal.close();
+    }
+  });
+
+  modal.addEventListener("close", () => {
+    stageEl.innerHTML = "";
+  });
+})();
+
 (function initDossierActions() {
   const printBtn = document.getElementById("btn-print-dossier");
-  const copyBtn = document.getElementById("btn-copy-email");
+  const emailBtn = document.getElementById("btn-institutional-email");
   const statusRegion = document.getElementById("action-status");
 
   if (printBtn) {
@@ -113,15 +190,21 @@ if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
     });
   }
 
-  if (copyBtn && statusRegion) {
-    copyBtn.addEventListener("click", async () => {
-      const email = copyBtn.dataset.email || "valebodnar@gmail.com";
+  // Ensamblado en cliente para evitar exposición directa del correo a bots rastreadores
+  if (emailBtn && statusRegion) {
+    emailBtn.addEventListener("click", async () => {
+      const user = emailBtn.dataset.u || "info";
+      const domain = emailBtn.dataset.d || "profevale.com.ar";
+      const address = `${user}@${domain}`;
+      const subject = encodeURIComponent("Consulta Consultoría Senior — Valeria Bodnar");
+
       try {
-        await navigator.clipboard.writeText(email);
-        statusRegion.textContent = `Correo copiado al portapapeles: ${email}`;
+        await navigator.clipboard.writeText(address);
+        statusRegion.textContent = `Correo institucional copiado: ${address} (abriendo cliente de correo...)`;
       } catch {
-        statusRegion.textContent = `Correo de contacto: ${email}`;
+        statusRegion.textContent = `Correo institucional: ${address}`;
       }
+      window.location.href = `mailto:${address}?subject=${subject}`;
     });
   }
 })();
