@@ -1,0 +1,17 @@
+{
+  "name": "profevale-newsroom-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Motor editorial automatizado y transmedia de ética en IA para profevale.com.ar (listo para Cloudflare Pages).",
+  "scripts": {
+    "curate": "node scripts/curate.mjs",
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs",
+    "export:transmedia": "node scripts/export-transmedia.mjs",
+    "publish": "node scripts/validate.mjs && node scripts/build.mjs && node scripts/export-transmedia.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

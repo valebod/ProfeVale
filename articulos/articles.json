@@ -1,0 +1,73 @@
+{
+  "generated_at": "2026-11-29T19:42:06.173Z",
+  "site": "https://profevale.com.ar/articulos/",
+  "count": 3,
+  "articles": [
+    {
+      "title": "La brecha de confianza en la IA: por qué quienes la diseñan festejan mientras la escuela y la calle dudan",
+      "slug": "brecha-confianza-ia-trabajo-escuela-stanford-2026",
+      "url": "https://profevale.com.ar/articulos/brecha-confianza-ia-trabajo-escuela-stanford-2026/",
+      "date": "2026-11-29",
+      "category": "sesgos-y-derechos",
+      "tags": [
+        "confianza",
+        "educación",
+        "trabajo",
+        "transparencia",
+        "Stanford HAI"
+      ],
+      "read_time": "3 min",
+      "summary": "El AI Index Report 2026 de Stanford HAI muestra una distancia de 50 puntos entre el optimismo de los especialistas y la cautela de la ciudadanía, mientras el 80 % de los estudiantes ya usa IA sin reglas claras en las escuelas.",
+      "source_org": "Stanford HAI",
+      "source_url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+      "source_doi": "10.48550/arXiv.2606.15708",
+      "image": "https://profevale.com.ar/articulos/img/brecha-confianza-stanford-2026.jpg",
+      "has_widget": true,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Infancias y chatbots: por qué la UNESCO propone esperar hasta los 13 años para usar IA de forma independiente",
+      "slug": "infancias-y-chatbots-por-que-unesco-propone-esperar-hasta-los-13",
+      "url": "https://profevale.com.ar/articulos/infancias-y-chatbots-por-que-unesco-propone-esperar-hasta-los-13/",
+      "date": "2026-11-27",
+      "category": "infancias-y-educacion",
+      "tags": [
+        "infancias",
+        "UNESCO",
+        "escuela",
+        "privacidad",
+        "seguridad digital"
+      ],
+      "read_time": "3 min",
+      "summary": "La guía oficial de la UNESCO para la IA generativa en educación recomienda una edad mínima de 13 años para interactuar sin supervisión con chatbots y pide proteger la privacidad, la empatía y el rol insustituible del docente.",
+      "source_org": "UNESCO Digital Ethics & AI Guidelines",
+      "source_url": "https://unesdoc.unesco.org/ark:/48223/pf0000386693",
+      "source_doi": "10.54675/EWZM9535",
+      "image": "https://profevale.com.ar/articulos/img/infancias-unesco-13-anos.jpg",
+      "has_widget": true,
+      "nano_banana_style": "soft-claymation"
+    },
+    {
+      "title": "Cuando el jefe es un algoritmo: qué revela AlgorithmWatch sobre la vigilancia en el trabajo y la dignidad humana",
+      "slug": "cuando-el-jefe-es-un-algoritmo-vigilancia-y-dignidad-del-trabajo",
+      "url": "https://profevale.com.ar/articulos/cuando-el-jefe-es-un-algoritmo-vigilancia-y-dignidad-del-trabajo/",
+      "date": "2026-11-24",
+      "category": "trabajo-y-dignidad",
+      "tags": [
+        "trabajo",
+        "vigilancia",
+        "dignidad humana",
+        "AlgorithmWatch",
+        "Rerum Novarum"
+      ],
+      "read_time": "3 min",
+      "summary": "Una investigación de AlgorithmWatch en cuatro países europeos muestra cómo el control algorítmico saltó de las apps de reparto a oficinas, comercios y fábricas. Qué implica esto para la salud laboral y la dignidad de quien trabaja.",
+      "source_org": "AlgorithmWatch",
+      "source_url": "https://algorithmwatch.org/en/study-data-practices-surveillance-work/",
+      "source_doi": "watchdog:algorithmwatch-surveillance-work-2023",
+      "image": "https://profevale.com.ar/articulos/img/jefe-algoritmo-dignidad-trabajo.jpg",
+      "has_widget": true,
+      "nano_banana_style": "soft-claymation"
+    }
+  ]
+}

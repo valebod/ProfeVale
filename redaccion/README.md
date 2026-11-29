@@ -1,0 +1,72 @@
+# Motor de Redacción Automatizada · ProfeVale.IA
+
+Sistema modular de curaduría, validación estricta de fuentes, publicación estática (Cloudflare Pages) y exportación transmedia (ElevenLabs + Social Reels + Google Docs) para **`profevale.com.ar/notas/`**.
+
+## Arquitectura modular
+
+```text
+ProfeVale/
+├── _headers                                # Seguridad y caché para Cloudflare Pages
+├── sitemap.xml                             # Actualizado automáticamente en cada build
+├── .github/workflows/newsroom-pipeline.yml # Curaduría programada (lunes y jueves) + CI build
+├── notas/                                  # Salida estática lista para Cloudflare Pages
+│   ├── index.html                          # Portada de Redacción con buscador y filtros
+│   ├── feed.xml                            # RSS 2.0
+│   ├── articles.json                       # Manifiesto JSON (integrable con ValeBot / RAG)
+│   ├── assets/redaccion.css & .js          # Estilos WCAG AA/AAA + interactividad progresiva
+│   ├── img/                                # Ilustraciones (Nano Banana Pro · 35mm / claymation)
+│   └── <slug>/index.html                   # Páginas individuales con JSON-LD y Kit Transmedia
+└── redaccion/
+    ├── config/newsroom.config.json         # Lista blanca de 7 fuentes, categorías y guardrails
+    ├── content/articulos/*.md              # Artículos fuente en Markdown + YAML + bloques transmedia
+    ├── lib/
+    │   ├── markdown.mjs                    # Parser YAML, extractor de secciones y Markdown->HTML seguro
+    │   ├── sources.mjs                     # Verificador estricto de dominios y DOI / arXiv / Watchdog
+    │   └── widgets.mjs                     # Widgets interactivos (Chart.js + tabla accesible / matrices)
+    ├── scripts/
+    │   ├── curate.mjs                      # Ingesta RSS/Atom/Crossref SOLO desde las 7 fuentes validadas
+    │   ├── validate.mjs                    # Gatekeeper editorial (bloquea publicación ante fallas)
+    │   ├── build.mjs                       # Generador estático cero dependencias npm
+    │   └── export-transmedia.mjs           # Exporta guiones ElevenLabs + Reels a Markdown para Google Docs
+    ├── queue/                              # Salida de curaduría (candidates.json + editorial-brief.md)
+    └── exports/                            # Paquete transmedia listo para Google Docs
+```
+
+## Flujo de trabajo
+
+1. **Curar fuentes verificadas (solo lista blanca):**
+   ```bash
+   node redaccion/scripts/curate.mjs
+   ```
+   Genera `redaccion/queue/candidates.json` y `redaccion/queue/editorial-brief.md`.
+
+2. **Validar reglas editoriales y de fuentes:**
+   ```bash
+   node redaccion/scripts/validate.mjs
+   ```
+   Rechaza automáticamente cualquier artículo que:
+   - Enlace a un dominio fuera de las 7 fuentes validadas (AlgorithmWatch, Ada Lovelace Institute, UNESCO, arXiv, ACM FAccT, Stanford HAI, AI Ethics Lab).
+   - Carezca de DOI válido, arXiv ID o identificador verificado de observatorio.
+   - Supere 450 palabras en el desglose sin dividirse en `### Parte 1` y `### Parte 2`.
+   - Omita las dos leyendas de transparencia obligatorias o el paquete transmedia.
+   - Contenga frases sensacionalistas o clickbait.
+
+3. **Compilar el sitio estático para Cloudflare Pages:**
+   ```bash
+   node redaccion/scripts/build.mjs
+   ```
+
+4. **Exportar guiones transmedia (ElevenLabs + Social Reel) para Google Docs:**
+   ```bash
+   node redaccion/scripts/export-transmedia.mjs
+   ```
+   Luego se sincroniza con Google Docs usando:
+   ```bash
+   gdocs mutate import-md redaccion/exports/transmedia-pack-gdocs.md --title "ProfeVale.IA · Guiones Transmedia (Ética e IA)"
+   ```
+
+## Despliegue en Cloudflare Pages
+
+- **Build command:** `node redaccion/scripts/validate.mjs && node redaccion/scripts/build.mjs`
+- **Build output directory:** `.` (raíz del repositorio `ProfeVale`)
+- **Node version:** `20` o `22` (cero `npm install` necesario).

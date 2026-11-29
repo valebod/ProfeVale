@@ -1,0 +1,48 @@
+name: ProfeVale Newsroom Curation & Build
+
+on:
+  schedule:
+    # Todos los días a las 06:00 hora de Argentina/Uruguay (09:00 UTC)
+    - cron: "0 9 * * *"
+  push:
+    branches: ["main"]
+    paths:
+      - "redaccion/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  validate-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Curate whitelisted sources (scheduled or manual runs)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: node redaccion/scripts/curate.mjs
+
+      - name: Validate strict whitelist, structure, word count and transparency badges
+        run: node redaccion/scripts/validate.mjs
+
+      - name: Build static newsroom pages for Cloudflare Pages
+        run: node redaccion/scripts/build.mjs
+
+      - name: Export Transmedia Pack (ElevenLabs + Social Reels)
+        run: node redaccion/scripts/export-transmedia.mjs
+
+      - name: Commit curated queue and compiled pages (scheduled runs)
+        if: github.event_name == 'schedule'
+        run: |
+          git config user.name "profevale-newsroom-bot"
+          git config user.email "profevalebod@gmail.com"
+          git add redaccion/queue articulos sitemap.xml _redirects redaccion/exports
+          git diff --staged --quiet || git commit -m "chore(articulos-ia): actualiza curaduría y compilación editorial"
+          git push

@@ -1,0 +1,8 @@
+# Cloudflare Pages redirects for profevale.com.ar
+# Compatibilidad permanente si alguien tenía enlaces viejos a /notas
+/notas /articulos/ 301
+/notas/* /articulos/:splat 301
+
+# Artículos archivados (gestionados automáticamente por redaccion/scripts/archive.mjs)
+# ARCHIVED_START
+# ARCHIVED_END

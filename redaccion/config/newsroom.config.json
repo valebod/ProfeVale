@@ -1,0 +1,177 @@
+{
+  "site": {
+    "name": "ProfeVale.IA · Artículos IA",
+    "shortName": "Artículos IA",
+    "baseUrl": "https://profevale.com.ar",
+    "sectionPath": "/articulos",
+    "language": "es-AR",
+    "author": {
+      "name": "Valeria Alejandra Bodnar",
+      "displayName": "Profe Vale (Vale Bodnar)",
+      "role": "Analista de sistemas, licenciada en Informática Educativa y productora audiovisual",
+      "email": "profevalebod@gmail.com",
+      "instagram": "https://www.instagram.com/profevale.ia/",
+      "youtube": "https://www.youtube.com/channel/UC18zBuJiGGoRhRqn-49vBqg"
+    }
+  },
+  "googleWorkspace": {
+    "controlSheetId": "1dLTZ6wG-t4zp0vmBfq5vUarreFBdj7e6AldhEjur6kw",
+    "controlSheetUrl": "https://docs.google.com/spreadsheets/d/1dLTZ6wG-t4zp0vmBfq5vUarreFBdj7e6AldhEjur6kw/edit",
+    "transmediaDocId": "1v6Up0aI-9LcyqdOSrN4zstQf2lqO4hZVVrljho0SX_k",
+    "transmediaDocUrl": "https://docs.google.com/document/d/1v6Up0aI-9LcyqdOSrN4zstQf2lqO4hZVVrljho0SX_k/edit",
+    "timezone": "America/Argentina/Buenos_Aires",
+    "publishWindow": {
+      "startHour": 8,
+      "endHour": 20,
+      "maxPerDay": 5
+    }
+  },
+  "editorialRules": {
+    "targetAudience": "Adultos mayores de 40 años, docentes y ciudadanos sin formación técnica",
+    "maxBreakdownWordsSinglePart": 450,
+    "recommendedReadTimeMin": 2,
+    "recommendedReadTimeMax": 4,
+    "requiredTransparencyBadges": [
+      "Nota elaborada con asistencia de Inteligencia Artificial.",
+      "Imagen ilustrativa generada con Nano Banana Pro en Antigravity."
+    ],
+    "allowedVisualStyles": [
+      "soft-claymation",
+      "editorial-35mm"
+    ],
+    "blockedClickbaitPatterns": [
+      "no vas a creer",
+      "te dejará sin palabras",
+      "el fin de la humanidad",
+      "destruirá todos los empleos",
+      "revolución imparable",
+      "100% gratis",
+      "secreto que las empresas ocultan",
+      "apocalipsis"
+    ],
+    "categories": [
+      {
+        "id": "sesgos-y-derechos",
+        "label": "Sesgos y Derechos Digitales",
+        "accent": "azul"
+      },
+      {
+        "id": "trabajo-y-dignidad",
+        "label": "Trabajo y Dignidad Humana",
+        "accent": "naranja"
+      },
+      {
+        "id": "infancias-y-educacion",
+        "label": "Infancias y Educación",
+        "accent": "verde"
+      },
+      {
+        "id": "vigilancia-y-privacidad",
+        "label": "Vigilancia y Privacidad",
+        "accent": "celeste"
+      },
+      {
+        "id": "filosofia-y-sociedad",
+        "label": "Humanismo y Sociedad",
+        "accent": "azul"
+      }
+    ]
+  },
+  "whitelistedSources": [
+    {
+      "id": "algorithmwatch",
+      "name": "AlgorithmWatch",
+      "type": "research-watchdog",
+      "domains": ["algorithmwatch.org", "www.algorithmwatch.org"],
+      "feeds": [
+        {
+          "url": "https://algorithmwatch.org/en/feed/",
+          "format": "rss"
+        }
+      ],
+      "themes": ["sesgos-y-derechos", "trabajo-y-dignidad", "vigilancia-y-privacidad"]
+    },
+    {
+      "id": "ada-lovelace-institute",
+      "name": "Ada Lovelace Institute",
+      "type": "research-watchdog",
+      "domains": ["adalovelaceinstitute.org", "www.adalovelaceinstitute.org"],
+      "feeds": [
+        {
+          "url": "https://www.adalovelaceinstitute.org/feed/",
+          "format": "rss"
+        }
+      ],
+      "themes": ["sesgos-y-derechos", "vigilancia-y-privacidad", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "unesco",
+      "name": "UNESCO Digital Ethics & AI Guidelines",
+      "type": "intergovernmental-guideline",
+      "domains": ["unesco.org", "www.unesco.org", "unesdoc.unesco.org"],
+      "feeds": [
+        {
+          "url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics",
+          "format": "html-index"
+        }
+      ],
+      "themes": ["infancias-y-educacion", "sesgos-y-derechos", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "arxiv",
+      "name": "arXiv (cs.CY & cs.AI)",
+      "type": "peer-reviewed-preprint",
+      "domains": ["arxiv.org", "www.arxiv.org"],
+      "feeds": [
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=cat:cs.CY+AND+(ethics+OR+fairness+OR+children+OR+labor+OR+surveillance)&sortBy=submittedDate&sortOrder=descending&max_results=12",
+          "format": "atom"
+        },
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=cat:cs.AI+AND+(ethics+OR+education+OR+dignity+OR+accountability)&sortBy=submittedDate&sortOrder=descending&max_results=8",
+          "format": "atom"
+        }
+      ],
+      "themes": ["sesgos-y-derechos", "trabajo-y-dignidad", "infancias-y-educacion", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "acm-facct",
+      "name": "ACM FAccT Conference Papers",
+      "type": "peer-reviewed-conference",
+      "domains": ["facctconference.org", "www.facctconference.org", "dl.acm.org"],
+      "feeds": [
+        {
+          "url": "https://api.crossref.org/works?query=ACM+FAccT+fairness+accountability+transparency&filter=prefix:10.1145&sort=published&order=desc&rows=10",
+          "format": "crossref-json"
+        }
+      ],
+      "themes": ["sesgos-y-derechos", "vigilancia-y-privacidad", "trabajo-y-dignidad"]
+    },
+    {
+      "id": "stanford-hai",
+      "name": "Stanford HAI",
+      "type": "academic-institute",
+      "domains": ["hai.stanford.edu"],
+      "feeds": [
+        {
+          "url": "https://hai.stanford.edu/news/rss.xml",
+          "format": "rss"
+        }
+      ],
+      "themes": ["sesgos-y-derechos", "trabajo-y-dignidad", "infancias-y-educacion", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "ai-ethics-lab",
+      "name": "AI Ethics Lab",
+      "type": "research-watchdog",
+      "domains": ["aiethicslab.com", "www.aiethicslab.com"],
+      "feeds": [
+        {
+          "url": "https://aiethicslab.com/feed/",
+          "format": "rss"
+        }
+      ],
+      "themes": ["filosofia-y-sociedad", "sesgos-y-derechos"]
+    }
+  ]
+}
