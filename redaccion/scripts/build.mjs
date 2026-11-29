@@ -169,9 +169,19 @@ function renderArticlePage(item, allItems, config) {
 
   const widgetHtml = item.widgetData ? renderInteractiveWidget(item.widgetData, fm.slug) : "";
 
-  const doiChipHtml = item.sourceIdentifier.href
-    ? `<a class="meta-doi" href="${escapeHtml(item.sourceIdentifier.href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.sourceIdentifier.label)}</a>`
-    : `<span class="meta-doi">${escapeHtml(item.sourceIdentifier.label)}</span>`;
+  // Evitar duplicación: las dos leyendas obligatorias se muestran como badges una sola vez;
+  // aquí dejamos únicamente la cita bibliográfica y enlaces directos a la fuente original.
+  const citationOnlyMd = (item.sections.transparency.content || "")
+    .split(/\r?\n/)
+    .filter((line) => {
+      const clean = line.replace(/[*_`>-]/g, "").trim();
+      return (
+        clean !== "Nota elaborada con asistencia de Inteligencia Artificial." &&
+        clean !== "Imagen ilustrativa generada con Nano Banana Pro en Antigravity."
+      );
+    })
+    .join("\n")
+    .trim();
 
   const tagsHtml = (fm.tags || [])
     .map((t) => `<li class="tag-chip">#${escapeHtml(t)}</li>`)
@@ -243,10 +253,6 @@ function renderArticlePage(item, allItems, config) {
 
         <div class="article-meta-top">
           <span class="cat-badge cat-badge--${escapeHtml(cat.accent)}">${escapeHtml(cat.label)}</span>
-          <span class="source-pill">
-            <svg class="icon-xs" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>
-            Fuente verificada: ${escapeHtml(item.matchedSource.name)}
-          </span>
           <time datetime="${escapeHtml(fm.date)}">${escapeHtml(formatDateEsAr(fm.date))}</time>
           <span class="read-time">Lectura: ${escapeHtml(fm.read_time)}</span>
         </div>
@@ -257,22 +263,11 @@ function renderArticlePage(item, allItems, config) {
         <div class="article-toolbar">
           <div class="author-byline">
             <span>Por <strong>Profe Vale (Vale Bodnar)</strong></span>
-            ${doiChipHtml}
           </div>
 
-          <div class="reader-tools" role="group" aria-label="Herramientas de lectura y producción">
+          <div class="reader-tools" role="group" aria-label="Herramientas de lectura">
             <button type="button" class="tool-btn" data-font-scale="toggle" aria-pressed="false">
               <span aria-hidden="true">A+</span> Letra cómoda
-            </button>
-            <button
-              type="button"
-              class="tool-btn tool-btn--warm"
-              command="show-modal"
-              commandfor="transmedia-dialog"
-              data-open-dialog="transmedia-dialog"
-            >
-              <svg class="icon-xs" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
-              Kit Transmedia (Podcast + Reel)
             </button>
           </div>
         </div>
@@ -286,9 +281,6 @@ function renderArticlePage(item, allItems, config) {
             fetchpriority="high"
             decoding="async"
           >
-          <figcaption>
-            Imagen ilustrativa generada con Nano Banana Pro en Antigravity (estilo: ${fm.nano_banana_style === "soft-claymation" ? "plastilina artesanal / soft claymation" : "fotorrealismo editorial 35 mm"}).
-          </figcaption>
         </figure>
       </header>
 
@@ -321,7 +313,7 @@ function renderArticlePage(item, allItems, config) {
             <span class="t-badge">Imagen ilustrativa generada con Nano Banana Pro en Antigravity.</span>
           </div>
           <div class="transparency-citation">
-            ${renderMarkdown(item.sections.transparency.content)}
+            ${renderMarkdown(citationOnlyMd)}
           </div>
           <p class="source-direct-cta">
             <a class="btn-outline" href="${escapeHtml(fm.source_url)}" target="_blank" rel="noopener noreferrer">
@@ -348,53 +340,6 @@ function renderArticlePage(item, allItems, config) {
         : ""
     }
   </main>
-
-  <dialog id="transmedia-dialog" class="transmedia-dialog" closedby="any" aria-labelledby="transmedia-dialog-title">
-    <div class="dialog-header">
-      <div>
-        <span class="dialog-kicker">Paquete Transmedia · Listo para producir</span>
-        <h1 id="transmedia-dialog-title">${escapeHtml(fm.title)}</h1>
-      </div>
-      <form method="dialog">
-        <button class="dialog-close" value="close" autofocus aria-label="Cerrar kit transmedia">
-          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
-          <span>Cerrar</span>
-        </button>
-      </form>
-    </div>
-
-    <div class="dialog-body">
-      <details class="script-accordion" name="transmedia-kit" open>
-        <summary>1. Guion de Podcast / Voz para ElevenLabs (2 minutos)</summary>
-        <div class="script-content">
-          <div class="script-actions">
-            <button type="button" class="copy-btn" data-copy-target="script-elevenlabs">Copiar guion ElevenLabs</button>
-          </div>
-          <div id="script-elevenlabs" class="script-prose">${renderMarkdown(item.sections.elevenlabs.content)}</div>
-        </div>
-      </details>
-
-      <details class="script-accordion" name="transmedia-kit">
-        <summary>2. Guion de Social Reel (45 segundos · IG / FB / Shorts)</summary>
-        <div class="script-content">
-          <div class="script-actions">
-            <button type="button" class="copy-btn" data-copy-target="script-reel">Copiar guion de Reel</button>
-          </div>
-          <div id="script-reel" class="script-prose">${renderMarkdown(item.sections.reel.content)}</div>
-        </div>
-      </details>
-
-      <details class="script-accordion" name="transmedia-kit">
-        <summary>3. Prompt visual para Nano Banana Pro (${escapeHtml(fm.nano_banana_style)})</summary>
-        <div class="script-content">
-          <div class="script-actions">
-            <button type="button" class="copy-btn" data-copy-target="script-nano-prompt">Copiar prompt visual</button>
-          </div>
-          <pre id="script-nano-prompt" class="prompt-pre" role="region" aria-label="Prompt para Nano Banana Pro" tabindex="0"><code>${escapeHtml(fm.nano_banana_prompt)}</code></pre>
-        </div>
-      </details>
-    </div>
-  </dialog>
 
   <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
 
@@ -543,12 +488,12 @@ function renderIndexPage(sortedItems, config) {
       <div class="container charter-layout">
         <div class="charter-intro">
           <span class="kicker">Compromiso editorial y verificación estricta</span>
-          <h2 id="charter-heading">Solo publicamos a partir de 7 fuentes validadas</h2>
+          <h2 id="charter-heading">Solo publico a partir de fuentes validadas</h2>
           <p>
-            Nuestro motor editorial bloquea automáticamente cualquier borrador que no enlace a una investigación revisada por pares o a un observatorio reconocido. Cada nota incluye su cita completa, DOI o informe verificable, y un paquete transmedia para radio/podcast y redes.
+            Cada artículo parte exclusivamente de investigaciones revisadas por pares o de observatorios independientes reconocidos, e incluye al pie su cita completa y enlace directo al documento original.
           </p>
           <p class="charter-note">
-            <strong>Transparencia total:</strong> Todas las piezas se elaboran con asistencia de Inteligencia Artificial bajo curaduría humana de Profe Vale y llevan sus leyendas visibles al pie.
+            <strong>Transparencia total:</strong> Todas las piezas se elaboran con asistencia de Inteligencia Artificial bajo mi curaduría editorial y llevan sus leyendas visibles al pie.
           </p>
         </div>
 
