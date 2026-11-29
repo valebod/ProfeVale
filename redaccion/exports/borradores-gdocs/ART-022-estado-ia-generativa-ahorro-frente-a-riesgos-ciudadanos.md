@@ -9,7 +9,7 @@
 | **Tiempo de lectura** | 3 min |
 | **Fuente verificada** | [Foundation Models in the Public Sector](https://www.adalovelaceinstitute.org/evidence-review/foundation-models-public-sector/) |
 | **DOI / Identificador** | watchdog:adalovelace-foundation-models-public-sector-2023 |
-| **Estilo Nano Banana Pro** | soft-claymation |
+| **Estilo Nano Banana Pro** | editorial-35mm |
 
 **Resumen editorial:** La revisión de evidencia Foundation Models in the Public Sector del Ada Lovelace Institute advierte sobre el uso informal de IA generativa en organismos públicos y explica por qué el control humano y el derecho a reclamo nunca deben desaparecer.
 
@@ -142,5 +142,5 @@ Hola, soy Profe Vale. [pausa 0.6s] ¿Alguna vez te pasó de tener un problema re
 ## Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Handcrafted soft claymation stop-motion diorama of a warm, sunlit municipal public service desk. A friendly middle-aged clay civil servant in a deep blue cardigan leans forward attentively to assist an older clay citizen holding a paper folder across a wooden counter with a small ceramic plant and an ink stamp, while a compact computer monitor sits neatly off to the side as a secondary aid. Tactile plasticine textures, warm paper cream (#FAF7F2), deep ocean blue (#005388), warm orange (#EE6E0B), and olive green (#75A90F). No text, no numbers, no holograms.
+Editorial 35mm documentary photograph shot on Kodak Portra 400, soft natural daylight inside a calm neighborhood civic office. An older citizen in her 60s speaking face-to-face across a wooden desk with a helpful public servant holding paper folders, emphasizing warm human public service. Authentic film grain, shallow depth of field, warm neutral palette. No sci-fi graphics, no text.
 ```

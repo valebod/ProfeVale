@@ -13,10 +13,10 @@ source_doi: "10.54675/ZJTE2084"
 source_title: "AI competency framework for teachers"
 source_citation: "Miao, F., & Cukurova, M. (2024). AI competency framework for teachers. París: UNESCO. ISBN 978-92-3-100707-1. DOI: 10.54675/ZJTE2084."
 image: "img/que-necesita-saber-un-docente-sobre-ia-15-competencias-unesco.jpg"
-image_alt: "Ilustración artesanal en plastilina de una sala de maestros luminosa donde una docente y un docente revisan juntos un mapa colorido de cinco caminos sobre una mesa de madera, mientras una brújula de madera señala el centro y una notebook permanece abierta a un costado."
+image_alt: "Fotografía editorial en 35 mm de tres docentes adultos reunidos alrededor de una mesa de madera en una escuela luminosa, debatiendo con carpetas, cuadernos y una notebook abierta."
 has_widget: true
-nano_banana_style: "soft-claymation"
-nano_banana_prompt: "Handcrafted soft claymation stop-motion diorama of a warm, sunlit school teachers room. Two expressive clay teachers — a woman in deep ocean blue sweater and a man in olive green cardigan — stand beside a wooden table exploring a tactile three-dimensional map with five gentle winding paths and a handcrafted wooden compass in the center, while a small laptop rests calmly at the edge of the desk. Rich plasticine textures, cozy studio lighting, warm cream (#FAF7F2), deep blue (#005388), warm orange (#EE6E0B), olive green (#75A90F), sky blue (#23AEDD). No text, no numbers, no watermarks."
+nano_banana_style: "editorial-35mm"
+nano_banana_prompt: "Editorial 35mm documentary photograph shot on Kodak Portra 400, warm natural window light in a real Latin American school staff room. Three relatable teachers in their 40s and 50s seated around a wooden table with notebooks, pens, coffee cups, and a modest laptop, collaborating thoughtfully. Warm natural tones, shallow depth of field, authentic film grain. No glowing graphics, no text."
 ---
 
 ## [hook] Si mañana cambia la aplicación de moda, ¿qué le queda de verdad a un maestro?

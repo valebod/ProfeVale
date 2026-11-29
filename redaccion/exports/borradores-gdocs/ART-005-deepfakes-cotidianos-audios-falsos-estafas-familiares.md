@@ -9,7 +9,7 @@
 | **Tiempo de lectura** | 3 min |
 | **Fuente verificada** | [The Deepfakes We Missed: We Built Detectors for a Threat That Didn't Arrive](https://arxiv.org/abs/2605.12075) |
 | **DOI / Identificador** | arXiv:2605.12075 |
-| **Estilo Nano Banana Pro** | soft-claymation |
+| **Estilo Nano Banana Pro** | editorial-35mm |
 
 **Resumen editorial:** Un análisis de Shaina Raza (Vector Institute) advierte que la industria invirtió años en detectar videos falsos de políticos mientras los daños reales crecieron en audios clonados, fraudes emocionales e imágenes íntimas sin consentimiento.
 
@@ -138,5 +138,5 @@ Hola, soy Profe Vale. [pausa 0.6s] Alguna vez te pasó de revisar tres veces la 
 ## Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Handcrafted soft claymation stop-motion diorama split gently into two connected rooms. On the left, a large vintage studio television screen surrounded by exaggerated magnifying glasses and blue spotlights looking for spectacle; on the right, a cozy everyday home kitchen table where a modest smartphone emits warm orange sculpted sound waves while two thoughtful middle-aged clay adults look at it cautiously together. Soft cinematic studio lighting, rich plasticine textures, warm cream (#FAF7F2), deep cobalt blue (#005388), warm orange (#EE6E0B), and olive green (#75A90F). No text, no numbers, no watermarks.
+Editorial 35mm photograph shot on Kodak Portra 400, warm natural morning light in a real South American home kitchen. An older adult in their 60s wearing reading glasses holds a smartphone thoughtfully beside a ceramic mug and a handwritten notebook of family phone numbers on a wooden table. Authentic candid documentary realism, natural film grain, shallow depth of field. No sci-fi visuals, no holograms, no text.
 ```

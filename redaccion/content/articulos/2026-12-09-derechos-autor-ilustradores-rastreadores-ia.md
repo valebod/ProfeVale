@@ -13,10 +13,10 @@ source_doi: "arXiv:2411.15091"
 source_title: "Somesite I Used To Crawl: Awareness, Agency and Efficacy in Protecting Content Creators From AI Crawlers"
 source_citation: "Liu, E., Luo, E., Shan, S., Voelker, G. M., Zhao, B. Y., & Savage, S. (2024). Somesite I Used To Crawl: Awareness, Agency and Efficacy in Protecting Content Creators From AI Crawlers. arXiv:2411.15091 (aceptado en ACM IMC)."
 image: "img/derechos-autor-ilustradores-rastreadores-ia.jpg"
-image_alt: "Ilustración artesanal en plastilina de un taller cálido de dibujo: una ilustradora pinta con acuarelas sobre un tablero de madera rodeada de bocetos, mientras detrás del vidrio de la ventana se asoman pequeños bichitos metálicos con lupas intentando mirar los dibujos."
+image_alt: "Fotografía editorial en 35 mm de las manos de una ilustradora trabajando con acuarelas, pinceles y bocetos a lápiz sobre una mesa de madera bañada por luz natural de ventana."
 has_widget: true
-nano_banana_style: "soft-claymation"
-nano_banana_prompt: "Handcrafted soft claymation stop-motion diorama of a warm sunlit artist studio. A focused clay illustrator in an olive green apron paints botanical sketches with watercolor brushes at a wooden drafting table filled with sketchbooks, colored pencils, and hand-painted pages. Outside the glass window, two tiny harmless-looking clockwork metal beetles with magnifying glasses peek curiously toward the studio glass, separated by a small wooden latch. Rich plasticine textures, shallow depth of field, warm cream (#FAF7F2), deep ocean blue (#005388), warm orange (#EE6E0B), olive green (#75A90F). No text, no letters, no watermarks."
+nano_banana_style: "editorial-35mm"
+nano_banana_prompt: "Editorial 35mm photograph shot on Kodak Portra 400, warm afternoon sunlight in a real artist studio. Close-up documentary view of an illustrator in her 40s painting delicate watercolor sketches by hand on textured cotton paper, surrounded by wooden brushes, graphite pencils, and sketchbooks on a worn wooden table. Rich natural grain, shallow depth of field. No screens, no sci-fi elements, no text."
 ---
 
 ## [hook] Si colgaras tus dibujos en la vidriera de tu taller, ¿significaría que cualquiera puede copiarlos para revenderlos?

@@ -36,9 +36,15 @@
       "Imagen ilustrativa generada con Nano Banana Pro en Antigravity."
     ],
     "allowedVisualStyles": [
-      "soft-claymation",
-      "editorial-35mm"
+      "editorial-35mm",
+      "soft-claymation"
     ],
+    "visualDirection": {
+      "primaryStyle": "editorial-35mm",
+      "primaryRule": "Dar prioridad a fotografía editorial realista 35 mm (luz natural, personas y escenas cotidianas auténticas, sin clichés futuristas) en aproximadamente el 80 % de los artículos.",
+      "secondaryStyle": "soft-claymation",
+      "secondaryRule": "Reservar plastilina / soft-claymation únicamente para representar metáforas visuales o situaciones conceptuales originales que no existirían en una foto real."
+    },
     "blockedClickbaitPatterns": [
       "no vas a creer",
       "te dejará sin palabras",

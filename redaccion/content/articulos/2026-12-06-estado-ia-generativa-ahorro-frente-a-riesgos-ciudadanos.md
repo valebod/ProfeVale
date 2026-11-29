@@ -13,10 +13,10 @@ source_doi: "watchdog:adalovelace-foundation-models-public-sector-2023"
 source_title: "Foundation Models in the Public Sector"
 source_citation: "Davies, M., & Jones, E. (2023). Foundation Models in the Public Sector. Evidence Review. Londres: Ada Lovelace Institute."
 image: "img/estado-ia-generativa-ahorro-frente-a-riesgos-ciudadanos.jpg"
-image_alt: "Ilustración artesanal en plastilina de una oficina pública luminosa donde una empleada municipal sonriente atiende personalmente a un vecino mayor con una carpeta de trámites en un mostrador de madera, mientras una pequeña terminal digital queda en un segundo plano como herramienta de apoyo."
+image_alt: "Fotografía editorial en 35 mm de una vecina mayor conversando cara a cara con una empleada administrativa en una oficina pública luminosa con carpetas de papel y atención personalizada."
 has_widget: true
-nano_banana_style: "soft-claymation"
-nano_banana_prompt: "Handcrafted soft claymation stop-motion diorama of a warm, sunlit municipal public service desk. A friendly middle-aged clay civil servant in a deep blue cardigan leans forward attentively to assist an older clay citizen holding a paper folder across a wooden counter with a small ceramic plant and an ink stamp, while a compact computer monitor sits neatly off to the side as a secondary aid. Tactile plasticine textures, warm paper cream (#FAF7F2), deep ocean blue (#005388), warm orange (#EE6E0B), and olive green (#75A90F). No text, no numbers, no holograms."
+nano_banana_style: "editorial-35mm"
+nano_banana_prompt: "Editorial 35mm documentary photograph shot on Kodak Portra 400, soft natural daylight inside a calm neighborhood civic office. An older citizen in her 60s speaking face-to-face across a wooden desk with a helpful public servant holding paper folders, emphasizing warm human public service. Authentic film grain, shallow depth of field, warm neutral palette. No sci-fi graphics, no text."
 ---
 
 ## [hook] Cuando el trámite falla y del otro lado solo responde un robot muy educado

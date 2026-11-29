@@ -13,10 +13,10 @@ source_doi: "arXiv:2508.09438"
 source_title: "Fulfillment of the Work Games: Warehouse Workers' Experiences with Algorithmic Management"
 source_citation: "Cheon, E., & Erickson, I. (2025). Fulfillment of the Work Games: Warehouse Workers' Experiences with Algorithmic Management. Proceedings of the ACM on Human-Computer Interaction (CSCW) / arXiv preprint arXiv:2508.09438."
 image: "img/cuotas-automaticas-depositos-juego-laboral-algoritmico.jpg"
-image_alt: "Ilustración artesanal en plastilina de un depósito de logística cálido y ordenado donde dos trabajadores adultos hacen una pausa sentados junto a cajas de cartón tomando agua y conversando, mientras un escáner manual con lucecitas de colores descansa apoyado sobre un estante."
+image_alt: "Fotografía editorial en 35 mm de un trabajador de logística de unos cuarenta años haciendo una pausa reflexiva junto a estanterías de cajas de cartón en un depósito iluminado con luz natural."
 has_widget: true
-nano_banana_style: "soft-claymation"
-nano_banana_prompt: "Handcrafted soft claymation stop-motion diorama inside a warmly lit warehouse aisle. Two expressive middle-aged clay warehouse workers in vests sit peacefully on wooden crates during a well-earned break, sharing a thermos and smiling in conversation, while a chunky handheld barcode scanner with small glowing indicator bars rests quietly put down on a nearby cardboard box. Rich tactile plasticine textures, warm studio lighting, shallow depth of field, warm paper cream (#FAF7F2), deep ocean blue (#005388), muted orange (#EE6E0B), and olive green (#75A90F). No text, no numbers, no logos, no watermarks."
+nano_banana_style: "editorial-35mm"
+nano_banana_prompt: "Editorial 35mm documentary photograph shot on Kodak Portra 400 inside a real logistics warehouse with tall cardboard shelves and warm light streaming from high windows. A thoughtful warehouse worker in his 40s pausing beside a wooden pallet holding a handheld scanner at his side, human and dignified portrait. Natural film grain, shallow depth of field. No holograms, no text."
 ---
 
 ## [hook] ¿Qué sentís cuando un paquete llega al día siguiente a tu puerta y detrás hubo alguien corriendo contra un reloj que nunca se cansa?

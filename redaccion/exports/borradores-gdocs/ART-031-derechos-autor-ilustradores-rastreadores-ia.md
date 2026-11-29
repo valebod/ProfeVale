@@ -9,7 +9,7 @@
 | **Tiempo de lectura** | 3 min |
 | **Fuente verificada** | [Somesite I Used To Crawl: Awareness, Agency and Efficacy in Protecting Content Creators From AI Crawlers](https://arxiv.org/abs/2411.15091) |
 | **DOI / Identificador** | arXiv:2411.15091 |
-| **Estilo Nano Banana Pro** | soft-claymation |
+| **Estilo Nano Banana Pro** | editorial-35mm |
 
 **Resumen editorial:** Una investigación de la Universidad de California en San Diego y la Universidad de Chicago encuestó a 203 artistas profesionales y comprobó que, aunque la gran mayoría quiere proteger sus obras de los rastreadores de IA, las barreras técnicas y plataformas les quitan poder real.
 
@@ -140,5 +140,5 @@ Hola, soy Profe Vale. [pausa 0.6s] Pensá un segundo en la vidriera de un artesa
 ## Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Handcrafted soft claymation stop-motion diorama of a warm sunlit artist studio. A focused clay illustrator in an olive green apron paints botanical sketches with watercolor brushes at a wooden drafting table filled with sketchbooks, colored pencils, and hand-painted pages. Outside the glass window, two tiny harmless-looking clockwork metal beetles with magnifying glasses peek curiously toward the studio glass, separated by a small wooden latch. Rich plasticine textures, shallow depth of field, warm cream (#FAF7F2), deep ocean blue (#005388), warm orange (#EE6E0B), olive green (#75A90F). No text, no letters, no watermarks.
+Editorial 35mm photograph shot on Kodak Portra 400, warm afternoon sunlight in a real artist studio. Close-up documentary view of an illustrator in her 40s painting delicate watercolor sketches by hand on textured cotton paper, surrounded by wooden brushes, graphite pencils, and sketchbooks on a worn wooden table. Rich natural grain, shallow depth of field. No screens, no sci-fi elements, no text.
 ```

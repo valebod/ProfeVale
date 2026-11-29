@@ -13,10 +13,10 @@ source_doi: "10.54675/JKJB9835"
 source_title: "AI competency framework for students"
 source_citation: "Miao, F., Shiohira, K., & Lao, N. (2024). AI competency framework for students. París: UNESCO. ISBN 978-92-3-100709-5. DOI: 10.54675/JKJB9835."
 image: "img/que-deberia-ensenar-la-escuela-sobre-ia-12-competencias-estudiantes-unesco.jpg"
-image_alt: "Ilustración artesanal en plastilina de un aula escolar luminosa donde tres estudiantes adolescentes trabajan en equipo sobre una mesa grande armando un pequeño prototipo con engranajes de madera, tarjetas de preguntas y cuadernos, mientras una docente observa con cercanía."
+image_alt: "Fotografía editorial en 35 mm de una docente conversando con estudiantes secundarios alrededor de mesas de aula con libros de papel, cuadernos y una tableta compartida."
 has_widget: true
-nano_banana_style: "soft-claymation"
-nano_banana_prompt: "Handcrafted soft claymation stop-motion diorama of a bright, welcoming school classroom. Three diverse teenage clay students sit together around a large wooden table collaborating on a tactile model made of wooden gears, paper question cards, and colorful notebooks, while a warm clay teacher watches encouragingly nearby. Soft daylight through classroom windows, rich plasticine textures, warm cream (#FAF7F2), deep blue (#005388), warm orange (#EE6E0B), olive green (#75A90F), sky blue (#23AEDD). No text, no numbers, no watermarks."
+nano_banana_style: "editorial-35mm"
+nano_banana_prompt: "Editorial 35mm documentary photograph shot on Kodak Portra 400, bright natural afternoon sunlight in a real secondary school classroom. A warm teacher in her 40s guiding a small group of high-school students examining printed books, handwritten notes, and a shared tablet on wooden desks. Natural candid expressions, authentic film grain, shallow depth of field. No sci-fi elements, no text."
 ---
 
 ## [hook] ¿Alcanza con que los chicos sepan usar una app, o necesitamos que entiendan qué hace por detrás?

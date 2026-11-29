@@ -13,10 +13,10 @@ source_doi: "arXiv:2608.05115"
 source_title: "Robust and Efficient Motion Reasoning for Privacy-Aware Classroom Incident Recognition"
 source_citation: "Parmar, P., Lan, L., Yang, H., Yi, C., & Tay, C. P. (2026). Robust and Efficient Motion Reasoning for Privacy-Aware Classroom Incident Recognition. Institute of High Performance Computing, A*STAR, Singapore. arXiv:2608.05115."
 image: "img/seguridad-escolar-sin-vigilancia-facial.jpg"
-image_alt: "Ilustración artesanal en plastilina de un aula luminosa donde chicos dibujan en mesas compartidas con su maestra, mientras en una esquina alta un pequeño visor muestra únicamente líneas simples de movimiento geométrico sin ningún rostro reconocible."
+image_alt: "Fotografía editorial en 35 mm de un pasillo escolar soleado con mochilas, bancos de madera y una docente saludando con calidez a familias en la puerta del aula."
 has_widget: true
-nano_banana_style: "soft-claymation"
-nano_banana_prompt: "Handcrafted soft claymation stop-motion diorama of a warm, joyful elementary school classroom bathed in morning sunlight. Clay children draw with colored pencils around wooden desks while a friendly clay teacher in olive green kneels to help them. High on the wall, a small non-intrusive monitor displays only abstract minimal geometric stick-figure motion lines in soft sky blue—no faces, no biometric grids, symbolizing privacy-preserving safety. Rich plasticine textures, shallow depth of field, warm cream (#FAF7F2), deep ocean blue (#005388), warm orange (#EE6E0B), olive green (#75A90F). No text, no numbers, no watermarks."
+nano_banana_style: "editorial-35mm"
+nano_banana_prompt: "Editorial 35mm documentary photograph shot on Kodak Portra 400, warm morning sunlight streaming through tall windows into a welcoming neighborhood school hallway. Wooden benches, colorful student backpacks, and a smiling teacher greeting students naturally at a classroom doorway—capturing human trust and care without surveillance cameras. Authentic film grain, shallow depth of field. No text."
 ---
 
 ## [hook] Para saber si alguien se tropezó o se lastimó en el patio escolar, ¿hace falta fichar el rostro de cada chico?

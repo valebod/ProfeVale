@@ -13,10 +13,10 @@ source_doi: "watchdog:algorithmwatch-sustain-index"
 source_title: "SustAIn: The Sustainability Index for Artificial Intelligence"
 source_citation: "Rohde, F., Wagner, J., Meyer, A., Reinhard, P., Voss, M., Petschow, U., & Mollen, A. (2021–2023). SustAIn: The Sustainability Index for Artificial Intelligence (SCAIS Framework). Berlín: AlgorithmWatch, Institute for Ecological Economy Research (IÖW) y DAI-Labor (TU Berlin), con financiamiento del Ministerio Federal de Medio Ambiente de Alemania (BMUV)."
 image: "img/ia-y-crisis-climatica-que-mide-indice-sustain.jpg"
-image_alt: "Ilustración artesanal en plastilina de una balanza de madera y bronce sobre una mesa de cocina luminosa: en un platillo descansan una planta verde, una jarra de agua cristalina y herramientas manuales, y en el otro un pequeño servidor gris conectado por cables gruesos que una mano humana inspecciona con una lupa."
+image_alt: "Fotografía editorial en 35 mm al atardecer mostrando torres de tendido eléctrico atravesando un paisaje rural abierto con pastizales y cielo cálido."
 has_widget: true
-nano_banana_style: "soft-claymation"
-nano_banana_prompt: "Handcrafted soft claymation stop-motion diorama on a sunlit wooden kitchen table. An antique brass-and-wood balance scale sits at the center: on one pan rest a lush small potted green plant, a glass pitcher of clear water, and tiny handcrafted clay people holding hands; on the other pan sits a chunky matte-gray mini data server rack with thick cables being examined closely by a gentle sculpted clay human hand holding a wooden magnifying glass. Warm paper cream (#FAF7F2), deep ocean blue (#005388), muted orange (#EE6E0B), and olive green (#75A90F). Soft cinematic studio lighting, tactile clay fingerprints, shallow depth of field. No text, no numbers, no watermarks."
+nano_banana_style: "editorial-35mm"
+nano_banana_prompt: "Editorial 35mm landscape photograph shot on Kodak Portra 400 at golden hour. High-voltage power transmission lines stretching across a wide natural countryside landscape with soft grass, distant hills, and warm twilight clouds, evoking the real physical energy footprint behind digital infrastructure. Natural film grain, quiet documentary framing. No sci-fi effects, no text."
 ---
 
 ## [hook] Si te venden una heladera “ecológica” pero nunca te muestran cuánto gasta de luz, ¿le creerías?

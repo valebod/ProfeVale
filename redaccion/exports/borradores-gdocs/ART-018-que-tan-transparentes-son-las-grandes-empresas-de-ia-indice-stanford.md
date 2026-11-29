@@ -9,7 +9,7 @@
 | **Tiempo de lectura** | 3 min |
 | **Fuente verificada** | [The Foundation Model Transparency Index](https://arxiv.org/abs/2310.12941) |
 | **DOI / Identificador** | arXiv:2310.12941 |
-| **Estilo Nano Banana Pro** | soft-claymation |
+| **Estilo Nano Banana Pro** | editorial-35mm |
 
 **Resumen editorial:** El Foundation Model Transparency Index de Stanford, MIT y Princeton evaluó a 10 grandes desarrolladores de IA en 100 indicadores: el promedio fue apenas 37 sobre 100 y ninguna empresa informó con claridad sobre autores ni derechos de autor de sus datos.
 
@@ -156,5 +156,5 @@ Hola, soy Profe Vale. [pausa 0.6s] Imaginá ir a comer a un restaurante donde al
 ## Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Handcrafted soft claymation stop-motion diorama in a sunlit civic library room. An expressive middle-aged clay woman holds a warm brass pocket lantern shining gentle light onto a large frosted-glass architectural box resting on a wooden table, partially revealing neatly arranged books, tiny woven threads, and delicate gears inside while half the box remains foggy and opaque. Soft cinematic studio light, palette of warm paper cream (#FAF7F2), deep ocean blue (#005388), muted orange (#EE6E0B), and olive green (#75A90F). No text, no numbers, no logos, no watermarks.
+Editorial 35mm photograph shot on Kodak Portra 400, crisp natural window light on a warm wooden desk. Hands of an adult researcher in their 50s reviewing printed policy reports with handwritten margin notes, reading glasses, and a laptop beside a warm cup of tea. Calm investigative journalism mood, subtle film grain, shallow depth of field. No glowing screens, no text overlays.
 ```

@@ -9,7 +9,7 @@
 | **Tiempo de lectura** | 3 min |
 | **Fuente verificada** | [Fulfillment of the Work Games: Warehouse Workers' Experiences with Algorithmic Management](https://arxiv.org/abs/2508.09438) |
 | **DOI / Identificador** | arXiv:2508.09438 |
-| **Estilo Nano Banana Pro** | soft-claymation |
+| **Estilo Nano Banana Pro** | editorial-35mm |
 
 **Resumen editorial:** Tras dos años de investigación etnográfica sobre centros logísticos de Amazon, EunJeong Cheon e Ingrid Erickson muestran cómo los escáneres y cuotas automáticas convierten el esfuerzo físico en puntaje, y qué estrategias crean los trabajadores para cuidar su salud y autonomía.
 
@@ -137,5 +137,5 @@ Hola, soy Profe Vale. [pausa 0.6s] La próxima vez que compres algo por internet
 ## Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Handcrafted soft claymation stop-motion diorama inside a warmly lit warehouse aisle. Two expressive middle-aged clay warehouse workers in vests sit peacefully on wooden crates during a well-earned break, sharing a thermos and smiling in conversation, while a chunky handheld barcode scanner with small glowing indicator bars rests quietly put down on a nearby cardboard box. Rich tactile plasticine textures, warm studio lighting, shallow depth of field, warm paper cream (#FAF7F2), deep ocean blue (#005388), muted orange (#EE6E0B), and olive green (#75A90F). No text, no numbers, no logos, no watermarks.
+Editorial 35mm documentary photograph shot on Kodak Portra 400 inside a real logistics warehouse with tall cardboard shelves and warm light streaming from high windows. A thoughtful warehouse worker in his 40s pausing beside a wooden pallet holding a handheld scanner at his side, human and dignified portrait. Natural film grain, shallow depth of field. No holograms, no text.
 ```

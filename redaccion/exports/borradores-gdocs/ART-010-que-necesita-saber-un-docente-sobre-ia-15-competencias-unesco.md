@@ -9,7 +9,7 @@
 | **Tiempo de lectura** | 3 min |
 | **Fuente verificada** | [AI competency framework for teachers](https://unesdoc.unesco.org/ark:/48223/pf0000391104) |
 | **DOI / Identificador** | 10.54675/ZJTE2084 |
-| **Estilo Nano Banana Pro** | soft-claymation |
+| **Estilo Nano Banana Pro** | editorial-35mm |
 
 **Resumen editorial:** El Marco de Competencias en IA para Docentes de la UNESCO (2024) organiza 15 competencias en 5 dimensiones y 3 niveles de progreso: antes que dominar aplicaciones de moda, prioriza la mirada centrada en la persona y la ética.
 
@@ -149,5 +149,5 @@ Hola, soy Profe Vale. [pausa 0.6s] Si sos docente —o tenés un maestro querido
 ## Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Handcrafted soft claymation stop-motion diorama of a warm, sunlit school teachers room. Two expressive clay teachers — a woman in deep ocean blue sweater and a man in olive green cardigan — stand beside a wooden table exploring a tactile three-dimensional map with five gentle winding paths and a handcrafted wooden compass in the center, while a small laptop rests calmly at the edge of the desk. Rich plasticine textures, cozy studio lighting, warm cream (#FAF7F2), deep blue (#005388), warm orange (#EE6E0B), olive green (#75A90F), sky blue (#23AEDD). No text, no numbers, no watermarks.
+Editorial 35mm documentary photograph shot on Kodak Portra 400, warm natural window light in a real Latin American school staff room. Three relatable teachers in their 40s and 50s seated around a wooden table with notebooks, pens, coffee cups, and a modest laptop, collaborating thoughtfully. Warm natural tones, shallow depth of field, authentic film grain. No glowing graphics, no text.
 ```

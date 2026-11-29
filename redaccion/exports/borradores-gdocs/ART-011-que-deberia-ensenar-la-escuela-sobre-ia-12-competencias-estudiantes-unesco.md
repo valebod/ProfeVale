@@ -9,7 +9,7 @@
 | **Tiempo de lectura** | 3 min |
 | **Fuente verificada** | [AI competency framework for students](https://unesdoc.unesco.org/ark:/48223/pf0000391105) |
 | **DOI / Identificador** | 10.54675/JKJB9835 |
-| **Estilo Nano Banana Pro** | soft-claymation |
+| **Estilo Nano Banana Pro** | editorial-35mm |
 
 **Resumen editorial:** El Marco de Competencias en IA para Estudiantes de la UNESCO (2024) define 12 competencias en 4 áreas y 3 niveles —Comprender, Aplicar y Crear— para formar ciudadanos críticos y responsables, no usuarios en piloto automático.
 
@@ -148,5 +148,5 @@ Hola, soy Profe Vale. [pausa 0.6s] Muchas veces decimos que los chicos de hoy �
 ## Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Handcrafted soft claymation stop-motion diorama of a bright, welcoming school classroom. Three diverse teenage clay students sit together around a large wooden table collaborating on a tactile model made of wooden gears, paper question cards, and colorful notebooks, while a warm clay teacher watches encouragingly nearby. Soft daylight through classroom windows, rich plasticine textures, warm cream (#FAF7F2), deep blue (#005388), warm orange (#EE6E0B), olive green (#75A90F), sky blue (#23AEDD). No text, no numbers, no watermarks.
+Editorial 35mm documentary photograph shot on Kodak Portra 400, bright natural afternoon sunlight in a real secondary school classroom. A warm teacher in her 40s guiding a small group of high-school students examining printed books, handwritten notes, and a shared tablet on wooden desks. Natural candid expressions, authentic film grain, shallow depth of field. No sci-fi elements, no text.
 ```

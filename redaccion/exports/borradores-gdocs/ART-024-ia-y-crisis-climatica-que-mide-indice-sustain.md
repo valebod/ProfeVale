@@ -9,7 +9,7 @@
 | **Tiempo de lectura** | 3 min |
 | **Fuente verificada** | [SustAIn: The Sustainability Index for Artificial Intelligence](https://algorithmwatch.org/en/sustain/) |
 | **DOI / Identificador** | watchdog:algorithmwatch-sustain-index |
-| **Estilo Nano Banana Pro** | soft-claymation |
+| **Estilo Nano Banana Pro** | editorial-35mm |
 
 **Resumen editorial:** El proyecto SustAIn, impulsado por AlgorithmWatch junto al IÖW y la TU Berlin, propone 19 criterios y 67 indicadores para evaluar si un sistema de inteligencia artificial realmente cuida el ambiente, el trabajo humano y la justicia social.
 
@@ -142,5 +142,5 @@ Hola, soy Profe Vale. [pausa 0.6s] Cuando comprás una heladera o un lavarropas,
 ## Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Handcrafted soft claymation stop-motion diorama on a sunlit wooden kitchen table. An antique brass-and-wood balance scale sits at the center: on one pan rest a lush small potted green plant, a glass pitcher of clear water, and tiny handcrafted clay people holding hands; on the other pan sits a chunky matte-gray mini data server rack with thick cables being examined closely by a gentle sculpted clay human hand holding a wooden magnifying glass. Warm paper cream (#FAF7F2), deep ocean blue (#005388), muted orange (#EE6E0B), and olive green (#75A90F). Soft cinematic studio lighting, tactile clay fingerprints, shallow depth of field. No text, no numbers, no watermarks.
+Editorial 35mm landscape photograph shot on Kodak Portra 400 at golden hour. High-voltage power transmission lines stretching across a wide natural countryside landscape with soft grass, distant hills, and warm twilight clouds, evoking the real physical energy footprint behind digital infrastructure. Natural film grain, quiet documentary framing. No sci-fi effects, no text.
 ```

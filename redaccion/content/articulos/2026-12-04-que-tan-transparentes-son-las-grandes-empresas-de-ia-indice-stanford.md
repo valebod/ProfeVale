@@ -13,10 +13,10 @@ source_doi: "arXiv:2310.12941"
 source_title: "The Foundation Model Transparency Index"
 source_citation: "Bommasani, R., Klyman, K., Longpre, S., Kapoor, S., Maslej, N., Xiong, B., Zhang, D., & Liang, P. (2023). The Foundation Model Transparency Index. Stanford Center for Research on Foundation Models (CRFM) / Stanford HAI, MIT & Princeton. arXiv:2310.12941."
 image: "img/que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford.jpg"
-image_alt: "Ilustración artesanal en plastilina de una plaza luminosa donde una ciudadana adulta sostiene una pequeña linterna cálida iluminando el interior translúcido de una gran maqueta arquitectónica de cristal esmerilado, revelando carpetas, manos trabajadoras y engranajes ordenados."
+image_alt: "Fotografía editorial en 35 mm de una persona adulta en un escritorio luminoso revisando informes impresos con una lupa sencilla y anotaciones a mano junto a una computadora portátil."
 has_widget: true
-nano_banana_style: "soft-claymation"
-nano_banana_prompt: "Handcrafted soft claymation stop-motion diorama in a sunlit civic library room. An expressive middle-aged clay woman holds a warm brass pocket lantern shining gentle light onto a large frosted-glass architectural box resting on a wooden table, partially revealing neatly arranged books, tiny woven threads, and delicate gears inside while half the box remains foggy and opaque. Soft cinematic studio light, palette of warm paper cream (#FAF7F2), deep ocean blue (#005388), muted orange (#EE6E0B), and olive green (#75A90F). No text, no numbers, no logos, no watermarks."
+nano_banana_style: "editorial-35mm"
+nano_banana_prompt: "Editorial 35mm photograph shot on Kodak Portra 400, crisp natural window light on a warm wooden desk. Hands of an adult researcher in their 50s reviewing printed policy reports with handwritten margin notes, reading glasses, and a laptop beside a warm cup of tea. Calm investigative journalism mood, subtle film grain, shallow depth of field. No glowing screens, no text overlays."
 ---
 
 ## [hook] Ir a comer a un restaurante famoso y recibir un menú con más de la mitad de las páginas en blanco

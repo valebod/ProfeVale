@@ -94,7 +94,7 @@ function renderHeader({ assetPrefix, homeHref, currentPage }) {
         <li><a href="${assetPrefix}../index.html">ProfeVale.IA</a></li>
         <li><a href="${homeHref}"${currentPage === "index" ? ' aria-current="page"' : ""}>Artículos IA</a></li>
         <li><a href="${homeHref}#fuentes-verificadas">Fuentes verificadas</a></li>
-        <li><a href="${homeHref}feed.xml">RSS</a></li>
+        <li><a href="${assetPrefix}feed.xml">RSS</a></li>
       </ul>
     </nav>
   </div>
@@ -115,7 +115,7 @@ function renderFooter(config, homeHref, assetPrefix) {
         <li><a href="${assetPrefix}../index.html">Inicio ProfeVale.IA</a></li>
         <li><a href="${homeHref}">Portada de Artículos IA</a></li>
         <li><a href="${homeHref}#fuentes-verificadas">Carta de Fuentes Verificadas</a></li>
-        <li><a href="${homeHref}feed.xml">Suscribirse por RSS</a></li>
+        <li><a href="${assetPrefix}feed.xml">Suscribirse por RSS</a></li>
         <li><a href="mailto:${escapeHtml(config.site.author.email)}">Contacto editorial</a></li>
       </ul>
     </nav>
@@ -529,6 +529,7 @@ function renderRssFeed(sortedItems, config) {
     .join("\n");
 
   return `<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="feed.xsl"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>${escapeHtml(config.site.name)}</title>

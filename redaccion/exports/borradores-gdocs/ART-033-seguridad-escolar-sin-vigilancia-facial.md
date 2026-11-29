@@ -9,7 +9,7 @@
 | **Tiempo de lectura** | 3 min |
 | **Fuente verificada** | [Robust and Efficient Motion Reasoning for Privacy-Aware Classroom Incident Recognition](https://arxiv.org/abs/2608.05115) |
 | **DOI / Identificador** | arXiv:2608.05115 |
-| **Estilo Nano Banana Pro** | soft-claymation |
+| **Estilo Nano Banana Pro** | editorial-35mm |
 
 **Resumen editorial:** Un equipo de investigadores de A*STAR en Singapur diseñó un sistema liviano que detecta incidentes de seguridad en aulas analizando únicamente trayectorias de movimiento y posturas abstractas, sin grabar ni reconocer los rostros de los estudiantes.
 
@@ -142,5 +142,5 @@ Hola, soy Profe Vale. [pausa 0.6s] Te hago una pregunta que aparece cada vez má
 ## Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Handcrafted soft claymation stop-motion diorama of a warm, joyful elementary school classroom bathed in morning sunlight. Clay children draw with colored pencils around wooden desks while a friendly clay teacher in olive green kneels to help them. High on the wall, a small non-intrusive monitor displays only abstract minimal geometric stick-figure motion lines in soft sky blue—no faces, no biometric grids, symbolizing privacy-preserving safety. Rich plasticine textures, shallow depth of field, warm cream (#FAF7F2), deep ocean blue (#005388), warm orange (#EE6E0B), olive green (#75A90F). No text, no numbers, no watermarks.
+Editorial 35mm documentary photograph shot on Kodak Portra 400, warm morning sunlight streaming through tall windows into a welcoming neighborhood school hallway. Wooden benches, colorful student backpacks, and a smiling teacher greeting students naturally at a classroom doorway—capturing human trust and care without surveillance cameras. Authentic film grain, shallow depth of field. No text.
 ```
