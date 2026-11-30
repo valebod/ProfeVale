@@ -1,6 +1,6 @@
 ---
 article_id: "ART-034"
-status: "draft"
+status: "published"
 title: "IA en América Latina: ¿ya perdimos el tren o todavía podemos subirnos con criterio propio?"
 slug: "ia-en-america-latina-ya-perdimos-el-tren-o-podemos-subirnos"
 date: "2026-11-30"

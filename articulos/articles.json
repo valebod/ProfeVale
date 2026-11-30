@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T12:04:50.175Z",
+  "generated_at": "2026-11-30T14:02:55.774Z",
   "site": "https://profevale.com.ar/articulos/",
-  "count": 4,
+  "count": 5,
   "articles": [
     {
       "title": "Estafas con voces clonadas a adultos mayores: cómo armar un escudo familiar intergeneracional",
@@ -22,6 +22,28 @@
       "source_url": "https://arxiv.org/abs/2508.11579",
       "source_doi": "arXiv:2508.11579",
       "image": "https://profevale.com.ar/articulos/img/estafas-voces-clonadas-adultos-mayores-escudo-familiar.jpg",
+      "has_widget": true,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "IA en América Latina: ¿ya perdimos el tren o todavía podemos subirnos con criterio propio?",
+      "slug": "ia-en-america-latina-ya-perdimos-el-tren-o-podemos-subirnos",
+      "url": "https://profevale.com.ar/articulos/ia-en-america-latina-ya-perdimos-el-tren-o-podemos-subirnos/",
+      "date": "2026-11-30",
+      "category": "filosofia-y-sociedad",
+      "tags": [
+        "América Latina",
+        "países en desarrollo",
+        "educación",
+        "NBER",
+        "UNESCO"
+      ],
+      "read_time": "3 min",
+      "summary": "Un nuevo estudio del NBER y los diagnósticos de la UNESCO en América Latina muestran que la IA no achica brechas automáticamente, pero señalan siete decisiones concretas para que la región no quede mirando desde el andén.",
+      "source_org": "UNESCO Digital Ethics & AI Guidelines",
+      "source_url": "https://unesdoc.unesco.org/ark:/48223/pf0000385198",
+      "source_doi": "10.54678/YHAA4429",
+      "image": "https://profevale.com.ar/articulos/img/ia-en-america-latina-ya-perdimos-el-tren-o-podemos-subirnos.jpg",
       "has_widget": true,
       "nano_banana_style": "editorial-35mm"
     },

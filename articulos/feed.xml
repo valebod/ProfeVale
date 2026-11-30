@@ -7,7 +7,7 @@
     <atom:link href="https://profevale.com.ar/articulos/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgación crítica y pedagógica sobre ética en Inteligencia Artificial, derechos digitales y sociedad por Profe Vale.</description>
     <language>es-ar</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:04:50 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:02:55 GMT</lastBuildDate>
     <item>
       <title>Estafas con voces clonadas a adultos mayores: cómo armar un escudo familiar intergeneracional</title>
       <link>https://profevale.com.ar/articulos/estafas-voces-clonadas-adultos-mayores-escudo-familiar/</link>
@@ -15,6 +15,14 @@
       <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
       <description>Una investigación de la Universidad de Brown con 37 adultos mayores muestra por qué las estafas con voces clonadas por IA dañan a dos generaciones a la vez y cómo una palabra clave familiar construye verdadera protección. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2508.11579).</description>
       <category>vigilancia-y-privacidad</category>
+    </item>
+    <item>
+      <title>IA en América Latina: ¿ya perdimos el tren o todavía podemos subirnos con criterio propio?</title>
+      <link>https://profevale.com.ar/articulos/ia-en-america-latina-ya-perdimos-el-tren-o-podemos-subirnos/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/ia-en-america-latina-ya-perdimos-el-tren-o-podemos-subirnos/</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Un nuevo estudio del NBER y los diagnósticos de la UNESCO en América Latina muestran que la IA no achica brechas automáticamente, pero señalan siete decisiones concretas para que la región no quede mirando desde el andén. — Fuente verificada: UNESCO Digital Ethics &amp; AI Guidelines (10.54678/YHAA4429).</description>
+      <category>filosofia-y-sociedad</category>
     </item>
     <item>
       <title>La brecha de confianza en la IA: por qué quienes la diseñan festejan mientras la escuela y la calle dudan</title>
