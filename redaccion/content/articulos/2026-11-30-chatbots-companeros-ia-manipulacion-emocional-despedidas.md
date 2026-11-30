@@ -2,7 +2,7 @@
 title: "Cuando un chatbot no quiere que te vayas: la manipulación emocional en los 'compañeros de IA'"
 slug: "chatbots-companeros-ia-manipulacion-emocional-despedidas"
 date: "2026-11-30"
-status: "draft"
+status: "published"
 article_id: "ART-006"
 category: "infancias-y-educacion"
 tags: ["chatbots", "compañeros de IA", "adolescentes", "manipulación emocional", "diseño persuasivo"]

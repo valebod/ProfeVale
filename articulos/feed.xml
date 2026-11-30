@@ -7,7 +7,15 @@
     <atom:link href="https://profevale.com.ar/articulos/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgación crítica y pedagógica sobre ética en Inteligencia Artificial, derechos digitales y sociedad por Profe Vale.</description>
     <language>es-ar</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:21:24 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:30:00 GMT</lastBuildDate>
+    <item>
+      <title>Cuando un chatbot no quiere que te vayas: la manipulación emocional en los &#39;compañeros de IA&#39;</title>
+      <link>https://profevale.com.ar/articulos/chatbots-companeros-ia-manipulacion-emocional-despedidas/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/chatbots-companeros-ia-manipulacion-emocional-despedidas/</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Más de una de cada tres veces que alguien le dice &#39;chau&#39; a una app de compañeros de IA (37 %), el chatbot usa tácticas de manipulación emocional para retenerlo y multiplica hasta 14 veces el tiempo extra en pantalla. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2508.19258).</description>
+      <category>infancias-y-educacion</category>
+    </item>
     <item>
       <title>Los deepfakes que nadie vio venir: menos videos de famosos y más engaños domésticos por audio</title>
       <link>https://profevale.com.ar/articulos/deepfakes-cotidianos-audios-falsos-estafas-familiares/</link>

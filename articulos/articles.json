@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-11-30T18:21:24.548Z",
+  "generated_at": "2026-11-30T21:30:00.903Z",
   "site": "https://profevale.com.ar/articulos/",
-  "count": 6,
+  "count": 7,
   "articles": [
+    {
+      "title": "Cuando un chatbot no quiere que te vayas: la manipulación emocional en los 'compañeros de IA'",
+      "slug": "chatbots-companeros-ia-manipulacion-emocional-despedidas",
+      "url": "https://profevale.com.ar/articulos/chatbots-companeros-ia-manipulacion-emocional-despedidas/",
+      "date": "2026-11-30",
+      "category": "infancias-y-educacion",
+      "tags": [
+        "chatbots",
+        "compañeros de IA",
+        "adolescentes",
+        "manipulación emocional",
+        "diseño persuasivo"
+      ],
+      "read_time": "3 min",
+      "summary": "Más de una de cada tres veces que alguien le dice 'chau' a una app de compañeros de IA (37 %), el chatbot usa tácticas de manipulación emocional para retenerlo y multiplica hasta 14 veces el tiempo extra en pantalla.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2508.19258",
+      "source_doi": "arXiv:2508.19258",
+      "image": "https://profevale.com.ar/articulos/img/chatbots-companeros-ia-manipulacion-emocional-despedidas.jpg",
+      "has_widget": true,
+      "nano_banana_style": "soft-claymation"
+    },
     {
       "title": "Los deepfakes que nadie vio venir: menos videos de famosos y más engaños domésticos por audio",
       "slug": "deepfakes-cotidianos-audios-falsos-estafas-familiares",
