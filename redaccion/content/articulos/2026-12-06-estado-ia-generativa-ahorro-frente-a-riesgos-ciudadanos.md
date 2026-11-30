@@ -7,7 +7,7 @@ date: "2026-12-06"
 category: "sesgos-y-derechos"
 tags: ["sector público", "IA generativa", "trámites", "derechos ciudadanos", "Ada Lovelace Institute"]
 read_time: "3 min"
-summary: "La revisión de evidencia Foundation Models in the Public Sector del Ada Lovelace Institute advierte sobre el uso informal de IA generativa en organismos públicos y explica por qué el control humano y el derecho a reclamo nunca deben desaparecer."
+summary: "Mientras muchos organismos públicos ya prueban o usan de manera informal herramientas de IA generativa para ahorrar tiempo, crecen las alertas sobre errores, sesgos y la importancia de no borrar nunca el control humano ni el derecho a reclamo."
 source_url: "https://www.adalovelaceinstitute.org/evidence-review/foundation-models-public-sector/"
 source_doi: "watchdog:adalovelace-foundation-models-public-sector-2023"
 source_title: "Foundation Models in the Public Sector"
@@ -23,22 +23,22 @@ nano_banana_prompt: "Editorial 35mm documentary photograph shot on Kodak Portra 
 
 Seguro te pasó alguna vez: necesitás resolver una jubilación, una pensión, un subsidio o un error en una boleta, y al buscar ayuda caés en un chat automático que responde con frases impecables, pero que no entiende tu caso particular, repite instrucciones equivocadas y no te deja hablar con nadie. Ahora imaginá que esa misma lógica se extiende a los expedientes internos que deciden prestaciones, consultas legales o políticas públicas.
 
-Con presupuestos ajustados y listas de espera cada vez más largas, muchos gobiernos miran a los modelos fundacionales de inteligencia artificial generativa —como los grandes modelos de lenguaje— con la esperanza de ahorrar tiempo y plata. Sin embargo, una revisión de evidencia del **Ada Lovelace Institute** muestra que apurarse a instalar estas herramientas en el Estado sin reglas claras puede salir mucho más caro para los derechos de la ciudadanía.
+Con presupuestos ajustados y listas de espera cada vez más largas, muchos gobiernos miran a los modelos fundacionales de inteligencia artificial generativa —como los grandes modelos de lenguaje— con la esperanza de ahorrar tiempo y plata. Sin embargo, la evidencia acumulada en organismos públicos muestra que apurarse a instalar estas herramientas en el Estado sin reglas claras puede salir mucho más caro para los derechos de la ciudadanía.
 
-## [breakdown] Qué halló el Ada Lovelace Institute sobre la IA generativa en el sector público
+## [breakdown] Qué pasa cuando la IA generativa entra en el sector público
 
-En octubre de 2023, los investigadores **Matt Davies y Elliot Jones**, del **Ada Lovelace Institute**, publicaron la revisión de evidencia *Foundation Models in the Public Sector*. El informe analizó cómo estaban entrando los grandes modelos generativos en organismos nacionales y municipales, y detectó de inmediato una brecha llamativa: mientras los proyectos oficiales aprobados se limitaban casi siempre a pruebas piloto o prototipos pequeños, muchos empleados públicos ya estaban usando herramientas comerciales como ChatGPT de manera informal en su trabajo diario, muchas veces sin guías claras ni capacitación.
+Al observar cómo están entrando los grandes modelos generativos en organismos nacionales y municipales, aparece de inmediato una brecha llamativa: mientras los proyectos oficiales aprobados se limitan casi siempre a pruebas piloto o prototipos pequeños, muchos empleados públicos ya utilizan herramientas comerciales como ChatGPT de manera informal en su trabajo diario, muchas veces sin guías claras ni capacitación.
 
-Las tareas donde más se propone usar estos modelos son el análisis de documentos y contratos extensos, el apoyo a la redacción administrativa, la búsqueda en grandes bases de datos internas y la atención de consultas ciudadanas mediante chatbots. El problema, subrayan los autores, es el riesgo de caer en el **«solucionismo tecnológico»**: adoptar una IA generativa solo porque está de moda o promete eficiencia rápida, sin comprobar primero si una herramienta más simple —o reforzar equipos humanos— resolvería mejor el problema.
+Las tareas donde más se propone usar estos modelos son el análisis de documentos y contratos extensos, el apoyo a la redacción administrativa, la búsqueda en grandes bases de datos internas y la atención de consultas ciudadanas mediante chatbots. El problema de fondo es el riesgo de caer en el **«solucionismo tecnológico»**: adoptar una IA generativa solo porque está de moda o promete eficiencia rápida, sin comprobar primero si una herramienta más simple —o reforzar equipos humanos— resolvería mejor el problema.
 
-El informe detalla cinco riesgos críticos para el sector público:
+Cuando se analizan estas implementaciones aparecen riesgos críticos para el sector público:
 
 - **Errores e invenciones («alucinaciones»):** estos modelos pueden redactar información falsa con total seguridad, algo inaceptable cuando está en juego un derecho o una norma legal.
 - **Sesgos y discriminación:** pueden heredar y amplificar desigualdades presentes en los datos históricos de entrenamiento.
 - **Privacidad y dependencia comercial:** cargar datos sensibles de ciudadanos en plataformas privadas expone información confidencial y crea una fuerte dependencia respecto de unas pocas corporaciones tecnológicas.
 - **Pérdida de oficio (*deskilling*):** confiar demasiado en borradores automáticos puede debilitar la capacidad crítica, jurídica y de análisis de los propios equipos públicos.
 
-Frente a esto, el Ada Lovelace Institute propone un camino claro: evaluar siempre si hace falta usar IA antes de comprarla, exigir auditorías y debida diligencia a los proveedores, aplicar principios éticos de la vida pública —como transparencia, objetividad y rendición de cuentas—, capacitar al personal y consultar a la ciudadanía antes de desplegar sistemas que afecten servicios esenciales.
+Frente a este escenario, las recomendaciones de gobernanza pública marcan un camino claro: evaluar siempre si hace falta usar IA antes de comprarla, exigir auditorías y debida diligencia a los proveedores, aplicar principios éticos de la vida pública —como transparencia, objetividad y rendición de cuentas—, capacitar al personal y consultar a la ciudadanía antes de desplegar sistemas que afecten servicios esenciales.
 
 ## [widget] Semáforo ciudadano para la IA en el Estado
 
@@ -46,9 +46,9 @@ Frente a esto, el Ada Lovelace Institute propone un camino claro: evaluar siempr
 {
   "type": "interactive-matrix",
   "title": "Qué deberíamos exigir cuando un organismo público incorpora IA generativa",
-  "subtitle": "Recorré las tres etapas recomendadas en la revisión del Ada Lovelace Institute (2023).",
+  "subtitle": "Recorré tres etapas clave para cuidar los derechos ciudadanos cuando el Estado usa tecnología generativa.",
   "controlsLabel": "Elegí una etapa del servicio público",
-  "sourceNote": "Ada Lovelace Institute (Davies & Jones, 2023) · Foundation Models in the Public Sector",
+  "sourceNote": "Guía de gobernanza de IA en el sector público · Referencia completa al final",
   "items": [
     {
       "label": "Antes de contratar",
@@ -87,7 +87,7 @@ Frente a esto, el Ada Lovelace Institute propone un camino claro: evaluar siempr
       "tone": "verde",
       "status": "Principios de vida pública · Transparencia activa",
       "heading": "Un Estado abierto rinde cuentas y capacita a su gente",
-      "summary": "El informe destaca la importancia de involucrar a la sociedad civil, monitorear los sistemas en uso y formar a los empleados públicos para evitar la dependencia acrítica.",
+      "summary": "Involucrar a la sociedad civil, monitorear los sistemas en uso y formar a los empleados públicos evita la dependencia acrítica y fortalece la confianza.",
       "doList": [
         "Publicar qué sistemas de IA utiliza cada organismo y con qué límites.",
         "Brindar guías claras y formación continua a trabajadoras y trabajadores estatales."
@@ -119,9 +119,9 @@ La inteligencia artificial puede ayudar a ordenar archivos o aliviar papeleo rep
 
 Hola, soy Profe Vale. [pausa 0.6s] ¿Alguna vez te pasó de tener un problema real con un trámite, escribir a un chat automático y recibir respuestas súper prolijas que no resuelven nada, sin nadie humano del otro lado para escucharte? [pausa 0.7s] Bueno, esa escena cotidiana está en el centro de un debate enorme: cómo y cuándo debería usar el Estado modelos de inteligencia artificial generativa.
 
-[pausa 0.8s] En octubre de dos mil veintitrés, los investigadores Matt Davies (pronunciado "Mat Deivis") y Elliot Jones, del Instituto Ada Lovelace —pronunciado "Éida Lávleis"—, publicaron una revisión de evidencia llamada *Foundation Models in the Public Sector*. [pausa 0.7s] Descubrieron algo muy concreto: mientras los proyectos oficiales de gobierno eran apenas pruebas piloto, muchos empleados públicos ya usaban herramientas como ChatGPT de manera informal, sin reglas ni capacitación clara.
+[pausa 0.8s] Cuando se revisa qué está pasando de verdad en organismos públicos, aparece algo muy concreto: mientras los proyectos oficiales suelen ser apenas pruebas piloto, muchos empleados ya usan herramientas como ChatGPT de manera informal, sin reglas ni capacitación clara.
 
-[pausa 0.7s] El informe advierte sobre un peligro que llama «solucionismo tecnológico»: instalar inteligencia artificial porque está de moda o promete ahorrar presupuesto, sin comprobar si es la herramienta adecuada. [pausa 0.6s] Y señala riesgos muy serios: estos modelos pueden inventar datos con total seguridad, arrastrar sesgos discriminatorios, exponer información sensible de los ciudadanos en plataformas privadas y debilitar el criterio profesional de los equipos públicos.
+[pausa 0.7s] El gran peligro es caer en lo que se conoce como «solucionismo tecnológico»: instalar inteligencia artificial porque está de moda o promete ahorrar presupuesto, sin comprobar si es la herramienta adecuada. [pausa 0.6s] Y los riesgos son muy serios: estos modelos pueden inventar datos con total seguridad, arrastrar sesgos discriminatorios, exponer información sensible de los ciudadanos en plataformas privadas y debilitar el criterio profesional de los equipos públicos.
 
 [pausa 0.8s] Por eso la propuesta es sensata y democrática: evaluar primero si hace falta, auditar a los proveedores, capacitar al personal, consultar a la ciudadanía y mantener siempre una ventanilla humana con derecho real a reclamo. [pausa 0.6s] Porque ahorrar segundos nunca puede costarnos derechos. [pausa 0.6s] Podés leer la nota completa y el semáforo ciudadano en profevale punto com punto ar, barra artículos. [pausa 0.5s] Nos escuchamos muy pronto.
 
@@ -135,8 +135,8 @@ Hola, soy Profe Vale. [pausa 0.6s] ¿Alguna vez te pasó de tener un problema re
   - **32–45 s:** Vuelta a Profe Vale cerrando con mensaje claro y cercanía.
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **¿IA generativa en el Estado?**
-  - `6–18 s`: **Riesgos: errores, sesgos y pérdida de privacidad** *(Ada Lovelace Institute)*
+  - `6–18 s`: **Riesgos: errores, sesgos y pérdida de privacidad**
   - `19–32 s`: **Ahorrar tiempo nunca puede borrar la ventanilla humana**
   - `35–45 s`: **Más transparencia, menos moda · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "Si una inteligencia artificial se equivoca en un trámite estatal, ¿a quién le reclamás? Una revisión del Instituto Ada Lovelace analizó la llegada de modelos como ChatGPT al sector público y encendió una alerta muy clara. Mientras muchos gobiernos prometen ahorrar tiempo, estos sistemas todavía inventan información, arrastran sesgos, ponen en riesgo datos privados y pueden generar dependencia de grandes empresas. La solución no es rechazar toda innovación, sino exigir reglas claras: comprobar si realmente hace falta, auditar antes de comprar y no eliminar nunca la ventanilla humana ni el derecho a reclamo. Leé el informe explicado en profevale punto com punto ar."
+  "Si una inteligencia artificial se equivoca en un trámite estatal, ¿a quién le reclamás? La llegada de modelos como ChatGPT al sector público ya encendió una alerta muy clara. Mientras muchos gobiernos prometen ahorrar tiempo, estos sistemas todavía inventan información, arrastran sesgos, ponen en riesgo datos privados y pueden generar dependencia de grandes empresas. La solución no es rechazar toda innovación, sino exigir reglas claras: comprobar si realmente hace falta, auditar antes de comprar y no eliminar nunca la ventanilla humana ni el derecho a reclamo. Leé la nota completa en profevale punto com punto ar."

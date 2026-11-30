@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:03:17.600Z",
+  "generated_at": "2026-11-30T18:21:24.548Z",
   "site": "https://profevale.com.ar/articulos/",
   "count": 6,
   "articles": [
@@ -17,7 +17,7 @@
         "seguridad digital"
       ],
       "read_time": "3 min",
-      "summary": "Un análisis de Shaina Raza (Vector Institute) advierte que la industria invirtió años en detectar videos falsos de políticos mientras los daños reales crecieron en audios clonados, fraudes emocionales e imágenes íntimas sin consentimiento.",
+      "summary": "Durante años se buscó detectar videos falsos de políticos mientras los daños reales crecieron en audios clonados, fraudes emocionales e imágenes íntimas sin consentimiento.",
       "source_org": "arXiv (cs.CY & cs.AI)",
       "source_url": "https://arxiv.org/abs/2605.12075",
       "source_doi": "arXiv:2605.12075",
@@ -39,7 +39,7 @@
         "seguridad digital"
       ],
       "read_time": "3 min",
-      "summary": "Una investigación de la Universidad de Brown con 37 adultos mayores muestra por qué las estafas con voces clonadas por IA dañan a dos generaciones a la vez y cómo una palabra clave familiar construye verdadera protección.",
+      "summary": "Las estafas con voces clonadas por IA dañan a dos generaciones a la vez. Cómo funciona la victimización dual y por qué una palabra clave familiar construye verdadera protección.",
       "source_org": "arXiv (cs.CY & cs.AI)",
       "source_url": "https://arxiv.org/abs/2508.11579",
       "source_doi": "arXiv:2508.11579",
@@ -61,7 +61,7 @@
         "UNESCO"
       ],
       "read_time": "3 min",
-      "summary": "Un nuevo estudio del NBER y los diagnósticos de la UNESCO en América Latina muestran que la IA no achica brechas automáticamente, pero señalan siete decisiones concretas para que la región no quede mirando desde el andén.",
+      "summary": "La inteligencia artificial no achica brechas automáticamente en América Latina, pero siete decisiones concretas en educación, infraestructura e idioma propio permiten que la región no quede mirando desde el andén.",
       "source_org": "UNESCO Digital Ethics & AI Guidelines",
       "source_url": "https://unesdoc.unesco.org/ark:/48223/pf0000385198",
       "source_doi": "10.54678/YHAA4429",
@@ -83,7 +83,7 @@
         "Stanford HAI"
       ],
       "read_time": "3 min",
-      "summary": "El AI Index Report 2026 de Stanford HAI muestra una distancia de 50 puntos entre el optimismo de los especialistas y la cautela de la ciudadanía, mientras el 80 % de los estudiantes ya usa IA sin reglas claras en las escuelas.",
+      "summary": "Hay una distancia de 50 puntos entre el optimismo de quienes diseñan la IA y la cautela de la ciudadanía, mientras el 80 % de los estudiantes ya la usa sin reglas claras en las escuelas.",
       "source_org": "Stanford HAI",
       "source_url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
       "source_doi": "10.48550/arXiv.2606.15708",
@@ -92,7 +92,7 @@
       "nano_banana_style": "editorial-35mm"
     },
     {
-      "title": "Infancias y chatbots: por qué la UNESCO propone esperar hasta los 13 años para usar IA de forma independiente",
+      "title": "Infancias y chatbots: por qué se recomienda esperar hasta los 13 años para usar IA de forma independiente",
       "slug": "infancias-y-chatbots-por-que-unesco-propone-esperar-hasta-los-13",
       "url": "https://profevale.com.ar/articulos/infancias-y-chatbots-por-que-unesco-propone-esperar-hasta-los-13/",
       "date": "2026-11-27",
@@ -105,7 +105,7 @@
         "seguridad digital"
       ],
       "read_time": "3 min",
-      "summary": "La guía oficial de la UNESCO para la IA generativa en educación recomienda una edad mínima de 13 años para interactuar sin supervisión con chatbots y pide proteger la privacidad, la empatía y el rol insustituible del docente.",
+      "summary": "Por qué conviene esperar hasta los 13 años para que chicos y chicas interactúen sin supervisión con chatbots de IA y cómo proteger su privacidad, su empatía y el rol del docente.",
       "source_org": "UNESCO Digital Ethics & AI Guidelines",
       "source_url": "https://unesdoc.unesco.org/ark:/48223/pf0000386693",
       "source_doi": "10.54675/EWZM9535",
@@ -114,7 +114,7 @@
       "nano_banana_style": "soft-claymation"
     },
     {
-      "title": "Cuando el jefe es un algoritmo: qué revela AlgorithmWatch sobre la vigilancia en el trabajo y la dignidad humana",
+      "title": "Cuando el jefe es un algoritmo: la vigilancia silenciosa en el trabajo y la dignidad humana",
       "slug": "cuando-el-jefe-es-un-algoritmo-vigilancia-y-dignidad-del-trabajo",
       "url": "https://profevale.com.ar/articulos/cuando-el-jefe-es-un-algoritmo-vigilancia-y-dignidad-del-trabajo/",
       "date": "2026-11-24",
@@ -127,7 +127,7 @@
         "Rerum Novarum"
       ],
       "read_time": "3 min",
-      "summary": "Una investigación de AlgorithmWatch en cuatro países europeos muestra cómo el control algorítmico saltó de las apps de reparto a oficinas, comercios y fábricas. Qué implica esto para la salud laboral y la dignidad de quien trabaja.",
+      "summary": "El control algorítmico saltó de las apps de reparto a oficinas, comercios y fábricas. Qué implica esta vigilancia silenciosa para la salud laboral y la dignidad de quien trabaja.",
       "source_org": "AlgorithmWatch",
       "source_url": "https://algorithmwatch.org/en/study-data-practices-surveillance-work/",
       "source_doi": "watchdog:algorithmwatch-surveillance-work-2023",

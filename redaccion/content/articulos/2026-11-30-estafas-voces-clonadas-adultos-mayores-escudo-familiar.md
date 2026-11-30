@@ -7,7 +7,7 @@ article_id: "ART-004"
 category: "vigilancia-y-privacidad"
 tags: ["estafas", "voces clonadas", "adultos mayores", "familia", "seguridad digital"]
 read_time: "3 min"
-summary: "Una investigación de la Universidad de Brown con 37 adultos mayores muestra por qué las estafas con voces clonadas por IA dañan a dos generaciones a la vez y cómo una palabra clave familiar construye verdadera protección."
+summary: "Las estafas con voces clonadas por IA dañan a dos generaciones a la vez. Cómo funciona la victimización dual y por qué una palabra clave familiar construye verdadera protección."
 source_url: "https://arxiv.org/abs/2508.11579"
 source_doi: "arXiv:2508.11579"
 source_title: "Intergenerational Support for Deepfake Scams Targeting Older Adults"
@@ -25,15 +25,15 @@ Imaginá una tarde tranquila en casa. Suena el teléfono y del otro lado escuch�
 
 Durante años escuchamos el mismo consejo repetido como una fórmula mágica: “no confíes en nadie y cortá rápido”. Pero cuando la inteligencia artificial logra imitar el timbre y las pausas de un familiar con apenas unos segundos de audio sacados de un video en redes sociales, sospechar en soledad ya no alcanza. ¿Cómo nos cuidamos en familia sin vivir encerrados en el miedo?
 
-## [breakdown] Qué descubrió la investigación con adultos mayores, en palabras simples
+## [breakdown] Por qué desconfiar en soledad no alcanza ante las voces clonadas
 
-En el estudio *Intergenerational Support for Deepfake Scams Targeting Older Adults*, un equipo liderado por **Karina LaRubbio** y **Diana Freed** (Universidad de Brown, junto a estudiantes colaboradoras) realizó grupos focales con **37 adultos mayores** para escuchar cómo perciben y enfrentan las estafas de suplantación potenciadas con inteligencia artificial —las conocidas estafas del “falso nieto” llevadas al terreno de las voces y videos clonados.
+Cuando se escucha de cerca cómo enfrentan los adultos mayores las estafas del “falso nieto” potenciadas con voces y videos clonados —como ocurrió en grupos focales recientes con **37 personas mayores**—, aparece un fenómeno que cambia por completo la manera de mirar el problema: la **victimización dual**.
 
-El hallazgo más revelador del trabajo tiene un nombre muy claro: **victimización dual**. Cuando ocurre uno de estos engaños no hay una sola víctima, sino dos generaciones lastimadas al mismo tiempo. Por un lado, la persona mayor que sufre el susto, la angustia emocional y el riesgo de perder ahorros construidos durante toda una vida. Por el otro, el nieto, el hijo o la sobrina cuya voz o imagen pública fue robada sin permiso y convertida en herramienta para manipular a quien más quiere.
+En uno de estos engaños no hay una sola víctima, sino **dos generaciones lastimadas al mismo tiempo**. Por un lado, la persona mayor que sufre el susto, la angustia emocional y el riesgo de perder ahorros construidos durante toda una vida. Por el otro, el nieto, el hijo o la sobrina cuya voz o imagen pública fue robada sin permiso y convertida en herramienta para manipular a quien más quiere.
 
-Para entender por qué las defensas individuales fallan, pensá en una cerradura de barrio. Si solo le pedimos al abuelo que mire por la mirilla en medio de una emergencia inventada, la presión del momento le juega en contra. Lo que los investigadores observaron en las charlas es que los adultos mayores ya confían de manera natural en su red familiar —especialmente en familiares más jóvenes— para chequear mensajes raros y despejar dudas. El problema es que casi nunca armamos ese protocolo **antes** de que suene el llamado urgente.
+Para entender por qué las defensas individuales fallan, pensá en una cerradura de barrio. Si solo le pedimos al abuelo que mire por la mirilla en medio de una emergencia inventada, la presión del momento le juega en contra. En la vida cotidiana, los adultos mayores ya confían de manera natural en su red familiar —especialmente en familiares más jóvenes— para chequear mensajes raros y despejar dudas. El problema es que casi nunca armamos ese protocolo **antes** de que suene el llamado urgente.
 
-Por eso el estudio propone pasar de la desconfianza aislada a la **resiliencia intergeneracional**: acuerdos sencillos conversados en una sobremesa tranquila, como elegir una **palabra clave familiar** fuera de lo digital, adoptar el hábito automático de cortar y devolver la llamada al número agendado de siempre, y sumar educación sobre seguridad digital en las escuelas para que los más jóvenes también protejan su huella de voz y ayuden a cuidar a sus mayores.
+Por eso la salida más efectiva es pasar de la desconfianza aislada a la **resiliencia intergeneracional**: acuerdos sencillos conversados en una sobremesa tranquila, como elegir una **palabra clave familiar** fuera de lo digital, adoptar el hábito automático de cortar y devolver la llamada al número agendado de siempre, y sumar educación sobre seguridad digital en las escuelas para que los más jóvenes también protejan su huella de voz y ayuden a cuidar a sus mayores.
 
 ## [widget] Escudo familiar en tres momentos clave
 
@@ -41,7 +41,7 @@ Por eso el estudio propone pasar de la desconfianza aislada a la **resiliencia i
 {
   "type": "interactive-matrix",
   "title": "Cómo armar un protocolo familiar frente a estafas con voces clonadas",
-  "subtitle": "Recorré cada momento y llevate acuerdos simples inspirados en el estudio de LaRubbio et al. (2025) para conversar en la próxima reunión familiar.",
+  "subtitle": "Recorré cada momento y llevate acuerdos simples para conversar en la próxima reunión familiar.",
   "controlsLabel": "Elegí un momento del protocolo familiar",
   "sourceNote": "LaRubbio, Lanter, Lee, Ramesh & Freed (2025) · arXiv:2508.11579",
   "items": [
@@ -84,7 +84,7 @@ Por eso el estudio propone pasar de la desconfianza aislada a la **resiliencia i
       "tone": "verde",
       "status": "Cuidado mutuo · Sin culpas ni estigmas",
       "heading": "Cuidar a las dos generaciones y hablar sin vergüenza",
-      "summary": "El estudio recuerda que tanto quien recibe el llamado como quien sufre el robo de su voz son víctimas. Hablar abiertamente evita el aislamiento y previene nuevos engaños.",
+      "summary": "Tanto quien recibe el llamado como quien sufre el robo de su voz son víctimas. Hablar abiertamente evita el aislamiento y previene nuevos engaños.",
       "doList": [
         "Contar en el grupo familiar cualquier intento sospechoso apenas ocurre para alertar a todos.",
         "Acompañar con afecto y sin reproches si alguien estuvo cerca de caer o cayó en un engaño.",
@@ -110,7 +110,7 @@ Por eso la propuesta de un escudo intergeneracional tiene tanto sentido humano. 
 
 - **Nota elaborada con asistencia de Inteligencia Artificial.**
 - **Imagen ilustrativa generada con Nano Banana Pro en Antigravity.**
-- **Cita completa:** LaRubbio, K., Lanter, A., Lee, S., Ramesh, M., & Freed, D. (2025). *Intergenerational Support for Deepfake Scams Targeting Older Adults*. Universidad de Brown. Disponible en [arXiv:2508.11579](https://arxiv.org/abs/2508.11579).
+- **Fuente verificada:** LaRubbio, K., Lanter, A., Lee, S., Ramesh, M., & Freed, D. (2025). *Intergenerational Support for Deepfake Scams Targeting Older Adults*. Universidad de Brown. Disponible en [arXiv:2508.11579](https://arxiv.org/abs/2508.11579).
 
 ## [elevenlabs] Guion de Podcast / Voz para ElevenLabs (~2 minutos)
 
@@ -118,11 +118,9 @@ Por eso la propuesta de un escudo intergeneracional tiene tanto sentido humano. 
 
 Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero hablar con vos de un miedo muy real que aparece cada vez más en las charlas de familia: recibir un llamado donde escuchás la voz exacta de tu hijo o de tu nieto pidiendo ayuda urgente. [pausa 0.7s] Con la inteligencia artificial actual, clonar una voz a partir de pocos segundos de audio en redes sociales dejó de ser ciencia ficción.
 
-[pausa 0.8s] Un equipo de la Universidad de Brown, encabezado por Karina LaRubbio y Diana Freed, publicó el estudio *Intergenerational Support for Deepfake Scams Targeting Older Adults* —donde *deepfake* se pronuncia "dip-feik"— tras conversar en grupos focales con treinta y siete adultos mayores. [pausa 0.7s] Y encontraron una idea que cambia por completo cómo miramos este tema: la **victimización dual**.
+[pausa 0.8s] Cuando se analiza de cerca cómo golpean estos engaños, aparece una idea que cambia por completo cómo miramos el problema: la **victimización dual**. [pausa 0.6s] ¿Qué significa? Que en una estafa así no hay una sola víctima, sino dos generaciones dañadas al mismo tiempo. [pausa 0.5s] El adulto mayor, que atraviesa el susto y el riesgo de perder sus ahorros; y el nieto o la hija, cuya voz fue robada sin consentimiento para lastimar a quien quiere.
 
-[pausa 0.6s] ¿Qué significa? Que en una estafa así no hay una sola víctima, sino dos generaciones dañadas al mismo tiempo. [pausa 0.5s] El adulto mayor, que atraviesa el susto y el riesgo de perder sus ahorros; y el nieto o la hija, cuya voz fue robada sin consentimiento para lastimar a quien quiere.
-
-[pausa 0.8s] Por eso, pedirle a una persona mayor que desconfíe sola no funciona. [pausa 0.5s] Es como esperar a que se corte la luz para decidir dónde está la linterna. [pausa 0.7s] El estudio propone armar un escudo familiar intergeneracional en calma: elegir juntos una **palabra clave familiar** que nunca se publique en internet, pactar que ante cualquier urgencia con plata se corta y se llama al número agendado de siempre, y hablar sin vergüenza si llega un intento raro.
+[pausa 0.8s] Por eso, pedirle a una persona mayor que desconfíe sola no funciona. [pausa 0.5s] Es como esperar a que se corte la luz para decidir dónde está la linterna. [pausa 0.7s] Lo que sí protege de verdad es armar un escudo familiar intergeneracional en calma: elegir juntos una **palabra clave familiar** que nunca se publique en internet, pactar que ante cualquier urgencia con plata se corta y se llama al número agendado de siempre, y hablar sin vergüenza si llega un intento raro.
 
 [pausa 0.7s] El amor por nuestra familia no es una debilidad; cuando lo acompañamos con acuerdos claros, es nuestra mejor defensa. [pausa 0.6s] En profevale punto com punto ar, barra artículos, te dejé una guía interactiva para charlar este protocolo en la próxima sobremesa. [pausa 0.5s] Un abrazo grande y nos escuchamos pronto.
 
@@ -136,8 +134,8 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero hablar con vos de un miedo muy rea
   - **33–45 s:** Profe Vale mirando a cámara con gesto cálido, invitando a compartir el video en el grupo de WhatsApp familiar.
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **Estafas con voces clonadas: cómo frenarlas**
-  - `8–17 s`: **Un estudio con 37 adultos mayores muestra el poder del escudo familiar** *(arXiv:2508.11579)*
+  - `8–17 s`: **Un engaño que lastima a dos generaciones a la vez**
   - `18–32 s`: **1. Palabra clave · 2. Cortar y verificar · 3. Hablar sin culpa**
   - `35–45 s`: **Compartilo en el grupo familiar · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Y si te llama la voz exacta de tu nieto pidiendo plata urgente? Una sola regla familiar puede frenar el engaño. Un estudio de la Universidad de Brown con treinta y siete adultos mayores mostró que las estafas con voces clonadas dañan a dos generaciones a la vez: al mayor que sufre el susto y al joven al que le roban la voz. Desconfiar en soledad no alcanza. La solución se arma en una sobremesa tranquila: elijan una palabra clave familiar que no esté en redes, acuerden cortar y devolver el llamado al número agendado de siempre y cuenten enseguida cualquier intento sospechoso. Guardá este video y leé el protocolo completo en profevale punto com punto ar, barra artículos."
+  "¿Y si te llama la voz exacta de tu nieto pidiendo plata urgente? Una sola regla familiar puede frenar el engaño. Las estafas con voces clonadas dañan a dos generaciones a la vez: al mayor que sufre el susto y al joven al que le roban la voz. Desconfiar en soledad no alcanza. La solución se arma en una sobremesa tranquila: elijan una palabra clave familiar que no esté en redes, acuerden cortar y devolver el llamado al número agendado de siempre y cuenten enseguida cualquier intento sospechoso. Guardá este video y leé el protocolo completo en profevale punto com punto ar, barra artículos."

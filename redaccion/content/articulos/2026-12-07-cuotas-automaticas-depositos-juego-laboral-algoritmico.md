@@ -7,7 +7,7 @@ date: "2026-12-07"
 category: "trabajo-y-dignidad"
 tags: ["trabajo", "logística", "gestión algorítmica", "dignidad humana", "Rerum Novarum", "arXiv"]
 read_time: "3 min"
-summary: "Tras dos años de investigación etnográfica sobre centros logísticos de Amazon, EunJeong Cheon e Ingrid Erickson muestran cómo los escáneres y cuotas automáticas convierten el esfuerzo físico en puntaje, y qué estrategias crean los trabajadores para cuidar su salud y autonomía."
+summary: "En los grandes centros logísticos, escáneres portátiles y cuotas automáticas convierten el esfuerzo físico en puntaje segundo a segundo. Cómo viven esta presión los trabajadores y qué estrategias crean para cuidar su salud y autonomía."
 source_url: "https://arxiv.org/abs/2508.09438"
 source_doi: "arXiv:2508.09438"
 source_title: "Fulfillment of the Work Games: Warehouse Workers' Experiences with Algorithmic Management"
@@ -23,17 +23,17 @@ nano_banana_prompt: "Editorial 35mm documentary photograph shot on Kodak Portra 
 
 Cada vez que compramos algo por internet y la caja aparece al otro día en el timbre de casa, casi nunca vemos el trabajo humano que hizo posible ese envío. Detrás de ese clic hay depósitos inmensos donde personas reales caminan kilómetros, levantan peso y clasifican mercadería durante jornadas enteras. Ahora imaginá hacer todo ese esfuerzo físico mientras un escáner en tu mano mide segundo a segundo tu velocidad, calcula tu ritmo objetivo y avisa a un sistema central si bajaste la marcha unos minutos para tomar agua o estirar la espalda.
 
-Eso es lo que estudiaron las investigadoras **EunJeong Cheon** (Universidad de Syracuse) e **Ingrid Erickson** en su investigación académica *Fulfillment of the Work Games: Warehouse Workers' Experiences with Algorithmic Management* (`arXiv:2508.09438`, aceptado en *Proceedings of the ACM on Human-Computer Interaction*, CSCW). Su trabajo corre el foco de las aplicaciones de reparto en la calle para escuchar qué viven quienes trabajan puertas adentro de los grandes centros logísticos.
+Detrás de los grandes centros logísticos modernos ocurre una realidad silenciosa que rara vez vemos: la gestión algorítmica puertas adentro. Dos años de entrevistas y observación junto a trabajadores de depósitos de Amazon permitieron correr el foco de las aplicaciones de reparto en la calle para escuchar qué viven quienes sostienen el engranaje desde adentro.
 
 ## [breakdown] Qué revelan dos años escuchando a trabajadores de depósitos
 
-Durante **dos años de investigación etnográfica** —combinando entrevistas a trabajadores y observación de sus comunidades en línea—, Cheon y Erickson analizaron la vida cotidiana en los centros de distribución de **Amazon**. El estudio muestra que la gestión algorítmica no es solo una pantalla abstracta: es un entramado físico y digital formado por escáneres portátiles, aplicaciones internas como *A-to-Z* y métricas estrictas de productividad en tiempo real, como el tiempo entre escaneos y el ritmo esperado por tarea (*takt time*).
+A lo largo de **dos años de entrevistas con trabajadores y observación de sus comunidades en línea** en centros de distribución de **Amazon**, quedó claro que la gestión algorítmica no es una pantalla abstracta: es un entramado físico y digital formado por escáneres portátiles, aplicaciones internas como *A-to-Z* y métricas estrictas de productividad en tiempo real, como el tiempo entre escaneos y el ritmo esperado por tarea (*takt time*).
 
-El primer gran hallazgo del estudio es lo que las autoras llaman **cosificación cuantificada**: el sistema tiende a mirar al trabajador principalmente como un punto de datos en una planilla. Si el ritmo corporal varía por cansancio, por una caja mal ubicada o por el simple paso de las horas, el algoritmo no distingue el esfuerzo humano detrás del retraso; solo registra un desvío en el puntaje.
+El primer gran rasgo de este sistema es la **cosificación cuantificada**: la plataforma tiende a mirar al trabajador principalmente como un punto de datos en una planilla. Si el ritmo corporal varía por cansancio, por una caja mal ubicada o por el simple paso de las horas, el algoritmo no distingue el esfuerzo humano detrás del retraso; solo registra un desvío en el puntaje.
 
-Pensalo como una cinta de correr que nunca te pregunta si te duelen las rodillas, pero te califica según cuántos pasos diste por minuto. Frente a esa presión constante, las investigadoras descubrieron que los trabajadores no son piezas pasivas: recurren a lo que la sociología del trabajo denomina **“juegos laborales”** (*work games*). Inventan micro-estrategias cotidianas, pequeños atajos prácticos y modos propios de organizar las tareas para cumplir las cuotas del sistema, ganarse breves respiros físicos y sostener cierto margen de control sobre su propio cuerpo y su tiempo.
+Pensalo como una cinta de correr que nunca te pregunta si te duelen las rodillas, pero te califica según cuántos pasos diste por minuto. Frente a esa presión constante, los trabajadores no son piezas pasivas: recurren a lo que la sociología del trabajo denomina **“juegos laborales”** (*work games*). Inventan micro-estrategias cotidianas, pequeños atajos prácticos y modos propios de organizar las tareas para cumplir las cuotas del sistema, ganarse breves respiros físicos y sostener cierto margen de control sobre su propio cuerpo y su tiempo.
 
-Sin embargo, Cheon y Erickson subrayan una paradoja importante: aunque esos trucos ayudan a sobrellevar la jornada, también pueden terminar legitimando las reglas del tablero si nunca se discute el diseño de fondo. Por eso el paper propone que quienes diseñan tecnologías laborales y quienes definen normas de trabajo dejen de optimizar únicamente la velocidad de entrega y escuchen las condiciones físicas y humanas reales dentro del depósito.
+Sin embargo, aparece una paradoja importante: aunque esos trucos ayudan a sobrellevar la jornada, también pueden terminar legitimando las reglas del tablero si nunca se discute el diseño de fondo. Por eso urge que quienes diseñan tecnologías laborales y quienes definen normas de trabajo dejen de optimizar únicamente la velocidad de entrega y escuchen las condiciones físicas y humanas reales dentro del depósito.
 
 ## [widget] Del escáner constante al trabajo con medida humana
 
@@ -41,9 +41,9 @@ Sin embargo, Cheon y Erickson subrayan una paradoja importante: aunque esos truc
 {
   "type": "interactive-matrix",
   "title": "Cómo funciona la gestión algorítmica en un depósito y qué aprenden sus trabajadores",
-  "subtitle": "Explorá los tres ejes del estudio de Cheon y Erickson (arXiv:2508.09438) para entender el detrás de escena de la logística.",
-  "controlsLabel": "Seleccioná una dimensión del estudio",
-  "sourceNote": "Cheon & Erickson (2025) · Fulfillment of the Work Games (arXiv:2508.09438 · ACM CSCW)",
+  "subtitle": "Explorá tres claves cotidianas de la gestión algorítmica para entender el detrás de escena de la logística.",
+  "controlsLabel": "Seleccioná una dimensión",
+  "sourceNote": "Evidencia etnográfica en centros logísticos (2025) · Ver referencia completa abajo",
   "items": [
     {
       "label": "Medición segundo a segundo",
@@ -80,7 +80,7 @@ Sin embargo, Cheon y Erickson subrayan una paradoja importante: aunque esos truc
       "tone": "verde",
       "status": "Propuesta de fondo · Tecnología al servicio de la persona",
       "heading": "La eficiencia logística no puede pagarse con la salud de quien prepara el envío",
-      "summary": "Las autoras plantean la necesidad de mirar las fuerzas económicas detrás del software laboral y diseñar herramientas que protejan el bienestar y la autonomía.",
+      "summary": "Repensar el software laboral implica mirar las fuerzas económicas detrás de las métricas y diseñar herramientas que protejan el bienestar y la autonomía.",
       "doList": [
         "Impulsar normas claras de transparencia sobre métricas y evaluación en depósitos y fábricas.",
         "Valorar como consumidores tiempos de entrega razonables que no exijan ritmos inhumanos."
@@ -112,13 +112,13 @@ En ese mismo horizonte humanista, la mirada que inspira *Magnifica Humanitas* no
 
 Hola, soy Profe Vale. [pausa 0.6s] La próxima vez que compres algo por internet y llegue rápido a tu puerta, pensá un segundo en lo que ocurre puertas adentro del depósito donde se armó ese paquete.
 
-[pausa 0.8s] Dos investigadoras, EunJeong Cheon (pronunciado "Un-Yong Chon") e Ingrid Erickson (pronunciado "Íngrid Érikson"), pasaron dos años escuchando y observando a trabajadores de centros logísticos de Amazon. [pausa 0.6s] En su estudio, publicado en arXiv (pronunciado "Árkaiv") y aceptado por la comunidad académica de informática y trabajo, mostraron cómo los escáneres portátiles y las metas automáticas miden cada movimiento segundo a segundo.
+[pausa 0.8s] Dos años escuchando y observando de cerca la vida cotidiana en centros logísticos de Amazon dejaron algo muy claro. [pausa 0.6s] En muchos depósitos modernos, los escáneres portátiles y las metas automáticas miden cada movimiento segundo a segundo.
 
 [pausa 0.7s] Cuando todo se traduce en un puntaje de velocidad, el sistema deja de ver a una persona que se cansa y ve apenas un número en la pantalla. [pausa 0.6s] Es como caminar sobre una cinta que nunca pregunta si te duelen las rodillas, pero te califica todo el tiempo. [pausa 0.6s] Frente a esa presión, los trabajadores crean lo que la sociología llama juegos laborales: pequeños trucos e ingenio cotidiano para cumplir las cuotas y rescatar unos minutos de respiro.
 
 [pausa 0.8s] Ya en mil ochocientos noventa y uno, la encíclica *Rerum Novarum* (pronunciado "Rérum Novárum") advertía que jamás se debe exigir al trabajador más de lo que sus fuerzas soportan ni tratarlo como mercancía. [pausa 0.6s] Y la mirada de *Magnifica Humanitas* (pronunciado "Mañífica Umanítas") nos recuerda hoy lo mismo: el ser humano tiene una dignidad que ningún algoritmo puede reducir a una planilla.
 
-[pausa 0.7s] Si querés leer esta investigación en lenguaje claro y explorar sus claves, entrá en profevale punto com punto ar, barra artículos. [pausa 0.5s] Hasta la próxima.
+[pausa 0.7s] Si querés leer esta nota en lenguaje claro y explorar sus claves, entrá en profevale punto com punto ar, barra artículos. [pausa 0.5s] Hasta la próxima.
 
 ## [reel] Guion de Social Reel (45 segundos · Instagram / Facebook / YouTube Shorts)
 
@@ -127,11 +127,11 @@ Hola, soy Profe Vale. [pausa 0.6s] La próxima vez que compres algo por internet
   - **0-3 s:** Plano detalle de una caja de envío sobre una mesa familiar que Profe Vale abre con calma, levantando la mirada a cámara.
   - **3-18 s:** Ilustración en claymation de la nota (dos trabajadores de depósito conversando en su pausa con un termo mientras el escáner queda apoyado en un estante) con zoom suave.
   - **18-33 s:** Plano medio de Profe Vale explicando con claridad: "Cuotas segundo a segundo", "Estrategias para respirar", "Dignidad antes que velocidad".
-  - **33-45 s:** Placa sobria en crema `#FAF7F2` y naranja `#EE6E0B` citando `Cheon & Erickson · arXiv:2508.09438` y `profevale.com.ar/articulos`.
+  - **33-45 s:** Placa sobria en crema `#FAF7F2` y naranja `#EE6E0B` con el cierre «El trabajo humano no es mercancía» y `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
   - `0-3 s`: **Detrás del envío rápido**
-  - `8-18 s`: **Dos años escuchando a trabajadores de depósitos** *(Cheon & Erickson, arXiv)*
+  - `8-18 s`: **Dos años escuchando a trabajadores de depósitos**
   - `20-33 s`: **El cansancio no es un puntaje · El trabajo humano no es mercancía**
   - `35-45 s`: **Dignidad del trabajo · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Sabías que en muchos depósitos el ritmo de trabajo lo marca un escáner que nunca descansa? Dos investigadoras estudiaron durante dos años cómo viven los trabajadores de centros logísticos de Amazon bajo cuotas automáticas medidas segundo a segundo. Cuando todo se reduce a un puntaje, el sistema ignora el cansancio real y empuja a la gente a inventar pequeños trucos solo para poder tomar aire. Como recuerda Rerum Novarum desde hace más de un siglo, el trabajo humano no es una mercancía y la salud no se negocia. La tecnología tiene que aliviar esfuerzos, no exprimir personas. Leé la nota completa en profevale punto com punto ar."
+  "¿Sabías que en muchos depósitos el ritmo de trabajo lo marca un escáner que nunca descansa? Dos años escuchando a trabajadores de centros logísticos de Amazon revelan cómo las cuotas automáticas miden cada gesto segundo a segundo. Cuando todo se reduce a un puntaje, el sistema ignora el cansancio real y empuja a la gente a inventar pequeños trucos solo para poder tomar aire. Como recuerda Rerum Novarum desde hace más de un siglo, el trabajo humano no es una mercancía y la salud no se negocia. La tecnología tiene que aliviar esfuerzos, no exprimir personas. Leé la nota completa en profevale punto com punto ar."

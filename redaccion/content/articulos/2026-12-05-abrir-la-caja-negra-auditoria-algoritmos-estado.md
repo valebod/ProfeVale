@@ -7,7 +7,7 @@ date: "2026-12-05"
 category: "sesgos-y-derechos"
 tags: ["auditoría algorítmica", "transparencia", "Estado", "derechos digitales", "Ada Lovelace Institute"]
 read_time: "3 min"
-summary: "El informe Examining the Black Box del Ada Lovelace Institute y DataKind UK ordena las cuatro herramientas clave para inspeccionar sistemas algorítmicos antes y después de usarlos, evitando que la ética quede solo en promesas."
+summary: "No todas las revisiones de algoritmos son iguales: cuáles son las cuatro herramientas clave para inspeccionar sistemas automáticos antes y después de usarlos en el Estado, y por qué la ética voluntaria no alcanza."
 source_url: "https://www.adalovelaceinstitute.org/report/examining-the-black-box-tools-for-assessing-algorithmic-systems/"
 source_doi: "watchdog:adalovelace-examining-black-box-2020"
 source_title: "Examining the Black Box: Tools for Assessing Algorithmic Systems"
@@ -23,29 +23,29 @@ nano_banana_prompt: "Handcrafted soft claymation stop-motion diorama in warm day
 
 Cuando se construye un puente en una ruta o se habilita un ascensor en un edificio, nadie se conforma con que la empresa constructora diga «confiá en nosotros, quedó bárbaro». Antes de que pase la primera familia, ingenieros independientes revisan los planos, prueban cuánto peso soporta la estructura y, una vez en marcha, vuelven a inspeccionarlo periódicamente para detectar grietas a tiempo.
 
-Con los algoritmos que deciden becas, asignan prioridades médicas, filtran ayudas sociales o evalúan créditos suele pasar lo contrario: primero se ponen en funcionamiento como una «caja negra» cerrada y recién cuando aparece un escándalo alguien pregunta cómo tomaban sus decisiones. Para ordenar ese terreno y evitar que la palabra «auditoría» se vacíe de sentido, el **Ada Lovelace Institute** y **DataKind UK** publicaron un mapa fundamental que vale la pena conocer en lenguaje claro.
+Con los algoritmos que deciden becas, asignan prioridades médicas, filtran ayudas sociales o evalúan créditos suele pasar lo contrario: primero se ponen en funcionamiento como una «caja negra» cerrada y recién cuando aparece un escándalo alguien pregunta cómo tomaban sus decisiones. Cuando se habla de «auditar un algoritmo», muchas veces se mete todo en la misma bolsa y una revisión interna liviana termina disfrazada de control independiente. Entender qué herramientas reales existen para abrir esa caja negra es clave para cuidar nuestros derechos.
 
-## [breakdown] Qué propone el informe «Examining the Black Box», en palabras simples
+## [breakdown] Cuatro herramientas concretas para inspeccionar un algoritmo, en palabras simples
 
-Publicado en abril de 2020 por el **Ada Lovelace Institute** junto a **DataKind UK**, el informe *Examining the Black Box: Tools for Assessing Algorithmic Systems* detectó un problema muy concreto: gobiernos, empresas e investigadores usaban términos como «auditoría» o «evaluación de impacto» como si fueran sinónimos. Esa confusión terminológica no es un detalle académico; cuando todo se llama igual, una revisión superficial interna puede disfrazarse de control independiente.
+Gobiernos, empresas y organismos suelen usar palabras como «auditoría» o «evaluación de impacto» como si fueran sinónimos. Esa confusión no es un simple detalle de diccionario: cuando todo se llama igual, resulta muy fácil confundir un chequeo interno de buena voluntad con una inspección pública exigente.
 
-Para devolver claridad, el informe ordena el campo en **dos grandes familias** que agrupan **cuatro herramientas distintas**, cada una con un momento y un propósito propio:
+Para devolver claridad, el control algorítmico puede ordenarse en **dos grandes familias** que agrupan **cuatro herramientas distintas**, cada una con un momento y un propósito propio:
 
 La primera familia son las **auditorías algorítmicas**, enfocadas en examinar el sistema y sus resultados concretos. Dentro de ellas se distinguen las **auditorías de sesgo**, que son pruebas focalizadas para detectar si un algoritmo discrimina de manera injusta según género, origen, edad o situación socioeconómica; y las **inspecciones regulatorias**, mucho más amplias, realizadas por organismos públicos de control para verificar si el sistema cumple con las leyes, las normas de privacidad y los derechos vigentes.
 
 La segunda familia son las **evaluaciones de impacto algorítmico**, que miran más allá del código y preguntan cómo afecta el sistema a la vida de la comunidad. Aquí aparecen las **evaluaciones de riesgo previas** (*ex-ante*), que se hacen antes de lanzar la herramienta para anticipar posibles daños y corregir el diseño —como revisar los planos del puente antes de abrir el tránsito—, y las **evaluaciones de impacto posteriores** (*ex-post*), que analizan qué pasó realmente con las personas una vez que el sistema ya está funcionando en la calle.
 
-El informe deja tres advertencias muy actuales: los chequeos voluntarios de las propias empresas no alcanzan; los organismos reguladores necesitan facultades legales reales y capacidad técnica para inspeccionar sistemas; y las evaluaciones posteriores sobre el impacto social real son todavía las menos maduras, por lo que requieren colaboración abierta y transparencia sobre los errores detectados.
+En la práctica, hay tres advertencias muy actuales que conviene no perder de vista: los chequeos voluntarios de las propias empresas no alcanzan; los organismos reguladores necesitan facultades legales reales y capacidad técnica para inspeccionar sistemas; y las evaluaciones posteriores sobre el impacto social real son todavía las menos maduras, por lo que requieren colaboración abierta y transparencia sobre los errores detectados.
 
 ## [widget] Las 4 llaves para abrir la caja negra de un algoritmo
 
 ```json
 {
   "type": "interactive-matrix",
-  "title": "Cómo se evalúa un sistema algorítmico según el Ada Lovelace Institute y DataKind UK",
-  "subtitle": "Explorá las cuatro herramientas del informe Examining the Black Box para distinguir qué controla cada una y en qué momento.",
+  "title": "Cuatro formas de evaluar un sistema algorítmico en el Estado",
+  "subtitle": "Explorá cada herramienta para distinguir qué controla, quién la realiza y en qué momento debe aplicarse.",
   "controlsLabel": "Elegí un tipo de evaluación",
-  "sourceNote": "Ada Lovelace Institute & DataKind UK · Examining the Black Box (abril 2020)",
+  "sourceNote": "Mapa de herramientas de evaluación algorítmica · Ver referencia completa al final",
   "items": [
     {
       "label": "Auditoría de sesgo",
@@ -130,9 +130,7 @@ Abrir la caja negra no significa que todos tengamos que estudiar programación. 
 
 Hola, soy Profe Vale. [pausa 0.6s] Pensá un segundo en un puente nuevo sobre un río. [pausa 0.5s] Antes de abrirlo al tránsito, nadie se conforma con que la constructora diga «quedó bárbaro, pasen tranquilos». [pausa 0.6s] Se revisan los planos, se hacen pruebas de carga independientes y después se lo controla periódicamente para detectar cualquier grieta.
 
-[pausa 0.8s] Con los algoritmos que ayudan a decidir becas, trámites o beneficios en el Estado debería pasar lo mismo. [pausa 0.6s] Por eso, en dos mil veinte, el Instituto Ada Lovelace —pronunciado "Éida Lávleis"— y la organización DataKind (pronunciado "Deita-Kaind") del Reino Unido publicaron un informe clave llamado *Examining the Black Box*, es decir, examinando la caja negra.
-
-[pausa 0.7s] Su punto de partida es muy simple: muchas veces se habla de «auditar un algoritmo» metiendo todo en la misma bolsa, y así una revisión interna liviana parece un control serio. [pausa 0.7s] El informe propone ordenar el mapa en cuatro herramientas claras.
+[pausa 0.8s] Con los algoritmos que ayudan a decidir becas, trámites o beneficios en el Estado debería pasar lo mismo. [pausa 0.6s] Sin embargo, muchas veces se habla de «auditar un algoritmo» metiendo todo en la misma bolsa, y así una revisión interna liviana parece un control serio. [pausa 0.7s] Para abrir de verdad la caja negra hace falta ordenar el mapa en cuatro herramientas claras.
 
 [pausa 0.6s] Primero, las auditorías de sesgo, que prueban si el sistema discrimina a ciertos grupos. [pausa 0.5s] Segundo, las inspecciones regulatorias, hechas por organismos públicos con autoridad legal real. [pausa 0.6s] Tercero, las evaluaciones de riesgo previas, antes de encender el sistema, para anticipar daños. [pausa 0.5s] Y cuarto, las evaluaciones de impacto posteriores, que miran qué pasó de verdad con la gente una vez que la herramienta está en uso.
 
@@ -148,8 +146,8 @@ Hola, soy Profe Vale. [pausa 0.6s] Pensá un segundo en un puente nuevo sobre un
   - **33–45 s:** Vuelta a Profe Vale cerrando con invitación a leer la guía y compartir en comentarios.
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **¿Un algoritmo sin inspección técnica?**
-  - `8–20 s`: **4 controles reales: Sesgo · Ley · Antes · Después** *(Ada Lovelace Institute)*
+  - `8–20 s`: **4 controles reales: Sesgo · Ley · Antes · Después**
   - `21–33 s`: **La ética voluntaria de empresas no alcanza**
   - `35–45 s`: **Abrir la caja negra es cuidar derechos · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Cruzarías un puente que nunca pasó una inspección técnica? Seguro que no. Pero muchos algoritmos que influyen en trámites, becas o servicios públicos se usan como cajas negras sin revisión independiente. El Instituto Ada Lovelace y DataKind explicaron en su informe cómo ordenar estos controles en cuatro pasos claros: auditorías de sesgo para detectar discriminación, inspecciones regulatorias con poder legal, evaluaciones de riesgo antes de lanzar el sistema y evaluaciones de impacto real después de ponerlo en marcha. Porque en democracia nadie debería conformarse con un «el sistema dijo que no». Leé la guía completa en profevale punto com punto ar."
+  "¿Cruzarías un puente que nunca pasó una inspección técnica? Seguro que no. Pero muchos algoritmos que influyen en trámites, becas o servicios públicos se usan como cajas negras sin revisión independiente. Para abrir esa caja negra de verdad hacen falta cuatro controles distintos: auditorías de sesgo para detectar discriminación, inspecciones regulatorias con poder legal, evaluaciones de riesgo antes de lanzar el sistema y evaluaciones de impacto real después de ponerlo en marcha. Porque en democracia nadie debería conformarse con un «el sistema dijo que no». Leé la guía completa en profevale punto com punto ar."

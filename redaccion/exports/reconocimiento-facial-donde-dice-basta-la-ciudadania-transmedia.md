@@ -23,13 +23,13 @@ Editorial 35mm photograph shot on Kodak Portra 400, crisp late-morning natural s
 
 Hola, soy Profe Vale. [pausa 0.6s] Hoy te propongo pensar en una escena de todos los días. [pausa 0.5s] Imaginate entrar al almacén del barrio o acompañar a tus hijos a la puerta de la escuela, y que alguien te saque una foto de cerca y anote todos tus movimientos en una planilla, sin avisarte ni pedirte permiso. [pausa 0.7s] Seguramente pondrías un freno enseguida.
 
-[pausa 0.8s] Bueno, eso mismo investigó el Instituto Ada Lovelace —pronunciado "Éida Lávleis"— en el Reino Unido, junto a la encuestadora YouGov (pronunciado "Iú-Gov"), en un informe clásico llamado *Beyond Face Value*. [pausa 0.7s] Le preguntaron a más de cuatro mil cien adultos qué piensan realmente del reconocimiento facial.
+[pausa 0.8s] Bueno, eso mismo se investigó en una gran encuesta representativa a más de cuatro mil cien adultos en el Reino Unido, para saber qué piensa realmente la ciudadanía sobre el reconocimiento facial.
 
 [pausa 0.6s] Mirá lo que apareció. Primero, apenas un cinco por ciento de la gente dice saber en profundidad cómo funciona esta tecnología. [pausa 0.6s] Pero, aun así, la ciudadanía tiene muy claro dónde decir basta. [pausa 0.7s] El setenta y siete por ciento se siente incómodo con cámaras de reconocimiento facial en comercios para rastrear clientes. [pausa 0.5s] El setenta y seis por ciento las rechaza en búsquedas laborales. [pausa 0.5s] El sesenta y siete por ciento dice no en las escuelas, y el sesenta y uno por ciento se opone en el transporte público.
 
 [pausa 0.8s] Incluso frente a la policía, no hay un cheque en blanco: casi la mitad solo aceptaría su uso cotidiano si existen leyes estrictas y controles reales, y siete de cada diez personas apoyan pausar su venta hasta que haya reglas claras.
 
-[pausa 0.7s] Tu cara no es una clave que puedas cambiar si se filtra. [pausa 0.5s] Poder caminar por el barrio sin que te fichen es parte de nuestra libertad cotidiana. [pausa 0.6s] Si querés ver el gráfico completo y acceder al informe original, te espero en profevale punto com punto ar, barra artículos. [pausa 0.5s] Nos escuchamos pronto.
+[pausa 0.7s] Tu cara no es una clave que puedas cambiar si se filtra. [pausa 0.5s] Poder caminar por el barrio sin que te fichen es parte de nuestra libertad cotidiana. [pausa 0.6s] Si querés ver el gráfico completo y leer la nota entera, te espero en profevale punto com punto ar, barra artículos. [pausa 0.5s] Nos escuchamos pronto.
 
 ### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
 
@@ -41,10 +41,10 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy te propongo pensar en una escena de todos
   - **32–45 s:** Vuelta a Profe Vale cerrando con tono sereno y cercano, invitando a opinar en comentarios.
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **¿Reconocimiento facial en el súper y la escuela?**
-  - `6–18 s`: **77 % lo rechaza en tiendas · 67 % en escuelas** *(Ada Lovelace Institute)*
+  - `6–18 s`: **77 % lo rechaza en tiendas · 67 % en escuelas**
   - `19–30 s`: **70 % pide pausar su venta hasta tener leyes claras**
   - `35–45 s`: **Tu rostro no es una contraseña · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Aceptarías que te escaneen la cara para entrar al súper o a la escuela? Cuando el Instituto Ada Lovelace encuestó a más de cuatro mil cien adultos, la ciudadanía marcó un límite clarísimo: el setenta y siete por ciento rechaza el reconocimiento facial en comercios, el setenta y seis por ciento en selección laboral, el sesenta y siete por ciento en escuelas y el sesenta y uno por ciento en el transporte público. Además, siete de cada diez personas piden pausar su venta hasta que existan leyes y controles estrictos. Tu rostro no es una contraseña que podés cambiar si se filtra. Leé el informe explicado en profevale punto com punto ar."
+  "¿Aceptarías que te escaneen la cara para entrar al súper o a la escuela? Cuando se encuestó a más de cuatro mil cien adultos sobre el tema, la ciudadanía marcó un límite clarísimo: el setenta y siete por ciento rechaza el reconocimiento facial en comercios, el setenta y seis por ciento en selección laboral, el sesenta y siete por ciento en escuelas y el sesenta y uno por ciento en el transporte público. Además, siete de cada diez personas piden pausar su venta hasta que existan leyes y controles estrictos. Tu rostro no es una contraseña que podés cambiar si se filtra. Leé la nota completa en profevale punto com punto ar."
 
 ---

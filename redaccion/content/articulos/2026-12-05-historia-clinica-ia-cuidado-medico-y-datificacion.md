@@ -7,7 +7,7 @@ date: "2026-12-05"
 category: "vigilancia-y-privacidad"
 tags: ["salud", "privacidad", "datos médicos", "apps de bienestar", "Ada Lovelace Institute"]
 read_time: "3 min"
-summary: "El informe The Data Will See You Now del Ada Lovelace Institute analiza cómo relojes inteligentes, apps de bienestar e IA borran la frontera entre el cuidado clínico regulado y la explotación comercial de datos íntimos."
+summary: "Relojes inteligentes, apps de bienestar e inteligencia artificial están borrando la frontera entre el cuidado clínico regulado y la explotación comercial de los datos más íntimos de tu cuerpo."
 source_url: "https://www.adalovelaceinstitute.org/report/the-data-will-see-you-now/"
 source_doi: "watchdog:adalovelace-data-will-see-you-now-2020"
 source_title: "The Data Will See You Now: Datafication and the Boundaries of Health"
@@ -23,27 +23,27 @@ nano_banana_prompt: "Editorial 35mm photograph shot on Kodak Portra 400, soft mo
 
 Durante décadas hubo una frontera bastante clara: cuando hablabas con tu médico de cabecera, tu historia clínica quedaba resguardada bajo secreto profesional, dentro de un consultorio y sujeta a reglas sanitarias estrictas. Hoy, en cambio, un reloj en la muñeca cuenta cuántas horas dormís, una aplicación en el celular anota tus síntomas o tu ciclo menstrual, y un buscador registra a las dos de la mañana qué dolor te preocupa.
 
-Todo eso promete comodidad y prevención, y en muchos casos puede ayudar. Pero también abre una pregunta que rara vez nos hacemos al tocar «Aceptar» en la pantalla: *¿dónde termina el cuidado de la salud y dónde empieza el negocio silencioso con los datos más íntimos de nuestro cuerpo?* Eso es exactamente lo que investigó el **Ada Lovelace Institute** en un informe cuyo título lo resume con ironía británica: *Los datos lo atenderán ahora*.
+Todo eso promete comodidad y prevención, y en muchos casos puede ayudar. Pero también abre una pregunta que rara vez nos hacemos al tocar «Aceptar» en la pantalla: *¿dónde termina el cuidado de la salud y dónde empieza el negocio silencioso con los datos más íntimos de nuestro cuerpo?* Cuando cada señal corporal se vuelve información digital procesada por plataformas privadas, cambia por completo cómo se cuida —y quién usa— nuestra salud.
 
-## [breakdown] Qué advierte «The Data Will See You Now», en palabras simples
+## [breakdown] Cómo la datificación está borrando las fronteras de la salud
 
-Publicado en octubre de 2020 por el **Ada Lovelace Institute**, el informe *The Data Will See You Now: Datafication and the Boundaries of Health* examina cómo la **datificación** —el proceso de transformar cada gesto cotidiano y señal corporal en datos cuantificables para computadoras— está borrando las fronteras tradicionales de la salud.
+Lo que está ocurriendo tiene un nombre claro: **datificación**. Es el proceso de transformar cada gesto cotidiano y señal corporal en datos cuantificables para computadoras, borrando poco a poco las fronteras tradicionales de la salud.
 
-El primer cambio profundo que señala el estudio es que los datos de salud ya no viven únicamente en hospitales, laboratorios o historias clínicas reguladas. Teléfonos inteligentes, pulseras de actividad, monitores de sueño y aplicaciones de bienestar capturan un flujo continuo de información fisiológica y conductual. El problema es que muchas de esas herramientas habitan una **zona gris regulatoria**: se venden como productos de «bienestar» o «estilo de vida» en lugar de dispositivos médicos. De ese modo esquivan las pruebas clínicas rigurosas y los controles sanitarios, aunque influyan directamente en la ansiedad, los hábitos y las decisiones médicas de quienes las usan.
+El primer cambio profundo es que los datos de salud ya no viven únicamente en hospitales, laboratorios o historias clínicas reguladas. Teléfonos inteligentes, pulseras de actividad, monitores de sueño y aplicaciones de bienestar capturan un flujo continuo de información fisiológica y conductual. El problema es que muchas de esas herramientas habitan una **zona gris regulatoria**: se venden como productos de «bienestar» o «estilo de vida» en lugar de dispositivos médicos. De ese modo esquivan las pruebas clínicas rigurosas y los controles sanitarios, aunque influyan directamente en la ansiedad, los hábitos y las decisiones médicas de quienes las usan.
 
 El segundo alerta apunta a la **comercialización y las inferencias invisibles**. A diferencia de un sistema de salud público o una consulta protegida por confidencialidad clínica, los datos recopilados por aplicaciones privadas suelen quedar expuestos a acuerdos comerciales, publicidad segmentada y cesiones a terceros escondidas detrás de términos y condiciones imposibles de leer. Más aún: con algoritmos de aprendizaje automático, una empresa puede inferir señales sensibles —como indicios de malestar emocional, cambios neurológicos o condiciones crónicas— cruzando huellas digitales cotidianas que la persona nunca imaginó estar compartiendo como información médica.
 
-Por último, el informe advierte sobre la **desigualdad**. Un modelo de salud cada vez más apoyado en dispositivos pagos y grandes volúmenes de datos puede ampliar brechas existentes y crear nuevas formas de exclusión digital o «pobreza de datos» para personas mayores o sectores menos representados. Por eso el instituto pide cerrar los vacíos legales de las apps de bienestar, exigir transparencia real más allá de la letra chica, definir responsabilidades claras si una app aconseja mal y asegurar una gobernanza orientada al bien público.
+Por último, crece el riesgo de **desigualdad**. Un modelo de salud cada vez más apoyado en dispositivos pagos y grandes volúmenes de datos puede ampliar brechas existentes y crear nuevas formas de exclusión digital o «pobreza de datos» para personas mayores o sectores menos representados. Por eso cada vez más especialistas en salud digital piden cerrar los vacíos legales de las apps de bienestar, exigir transparencia real más allá de la letra chica, definir responsabilidades claras si una app aconseja mal y asegurar una gobernanza orientada al bien público.
 
 ## [widget] Las tres fronteras que hoy se mezclan en nuestra salud digital
 
 ```json
 {
   "type": "interactive-matrix",
-  "title": "Cuidado médico frente a datificación: claves del informe del Ada Lovelace Institute",
+  "title": "Cuidado médico frente a datificación: qué cambia con apps y algoritmos",
   "subtitle": "Tocá cada frontera para entender qué cambia cuando nuestra salud pasa por apps comerciales y algoritmos.",
   "controlsLabel": "Elegí una frontera de salud",
-  "sourceNote": "Ada Lovelace Institute · The Data Will See You Now (octubre 2020)",
+  "sourceNote": "Claves sobre datificación en salud · Referencia completa al final",
   "items": [
     {
       "label": "Zona gris legal",
@@ -80,7 +80,7 @@ Por último, el informe advierte sobre la **desigualdad**. Un modelo de salud ca
       "tone": "verde",
       "status": "Derecho a la salud · Cuidado sin exclusión",
       "heading": "Los datos pueden ayudar, pero no reemplazan la escucha humana",
-      "summary": "El informe alerta que una medicina centrada solo en dispositivos conectados puede profundizar desigualdades y dejar atrás a quienes no usan o no pueden costear esa tecnología.",
+      "summary": "Una medicina centrada solo en dispositivos conectados puede profundizar desigualdades y dejar atrás a quienes no usan o no pueden costear esa tecnología.",
       "doList": [
         "Defender la consulta presencial y la escucha clínica como centro del cuidado.",
         "Apoyar reglas claras para que los datos de salud sirvan al interés público y no solo al lucro."
@@ -112,7 +112,7 @@ Aprovechar lo bueno de la inteligencia artificial en diagnóstico o prevención 
 
 Hola, soy Profe Vale. [pausa 0.6s] Antes, cuidar tu historia clínica era algo fácil de imaginar: era una carpeta guardada bajo llave en el consultorio de tu médico, protegida por el secreto profesional. [pausa 0.7s] Hoy, en cambio, un reloj en la muñeca mide tu pulso y tu sueño, una aplicación anota tus síntomas y el celular recuerda cada consulta que hiciste de madrugada.
 
-[pausa 0.8s] Sobre ese cambio silencioso trata un informe muy lúcido del Instituto Ada Lovelace —pronunciado "Éida Lávleis"— titulado *The Data Will See You Now*, algo así como «los datos lo atenderán ahora». [pausa 0.7s] El estudio analiza lo que llama la datificación de la salud: convertir cada señal cotidiana del cuerpo en datos procesables por computadoras.
+[pausa 0.8s] Ese cambio silencioso tiene nombre: la datificación de la salud. [pausa 0.7s] Es el proceso de convertir cada señal cotidiana de tu cuerpo en datos procesables por computadoras, muchas veces lejos de cualquier control médico.
 
 [pausa 0.7s] ¿Dónde aparece el problema? En tres fronteras que hoy se desdibujan. [pausa 0.6s] Primero, muchas aplicaciones de bienestar se venden como estilo de vida y no como dispositivos médicos, así que esquivan controles sanitarios estrictos aunque influyan en tus decisiones. [pausa 0.7s] Segundo, a diferencia del hospital, esas apps comerciales pueden monetizar o compartir información sensible, e incluso inferir problemas físicos o emocionales a partir de huellas digitales cotidianas. [pausa 0.7s] Y tercero, si la salud depende cada vez más de aparatos pagos y plataformas, quienes tienen menos acceso quedan excluidos.
 
@@ -128,8 +128,8 @@ Hola, soy Profe Vale. [pausa 0.6s] Antes, cuidar tu historia clínica era algo f
   - **32–45 s:** Vuelta a Profe Vale cerrando con consejo práctico y sonrisa serena.
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **¿Cuidado médico o negocio con tus datos?**
-  - `7–18 s`: **Apps de bienestar: fuera de las reglas médicas** *(Ada Lovelace Institute)*
+  - `7–18 s`: **Apps de bienestar: fuera de las reglas médicas**
   - `19–32 s`: **Las IA pueden inferir tu salud desde huellas cotidianas**
   - `35–45 s`: **Cuidar no es solo medir · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Sabés a dónde van los datos que junta tu reloj inteligente o tu app de salud? El informe *The Data Will See You Now*, del Instituto Ada Lovelace, muestra cómo la frontera entre tu historia clínica y el negocio digital se está borrando. Muchas aplicaciones de sueño o bienestar se presentan como estilo de vida, esquivan controles médicos estrictos y esconden acuerdos comerciales detrás de términos imposibles de leer. Peor aún: los algoritmos pueden inferir condiciones sensibles a partir de tus hábitos diarios. Antes de subir estudios o aceptar permisos a ciegas, frená un segundo. La guía práctica está en profevale punto com punto ar."
+  "¿Sabés a dónde van los datos que junta tu reloj inteligente o tu app de salud? Hoy la frontera entre tu historia clínica y el negocio digital se está borrando en silencio. Muchas aplicaciones de sueño o bienestar se presentan como estilo de vida, esquivan controles médicos estrictos y esconden acuerdos comerciales detrás de términos imposibles de leer. Peor aún: los algoritmos pueden inferir condiciones sensibles a partir de tus hábitos diarios. Antes de subir estudios o aceptar permisos a ciegas, frená un segundo. La guía práctica está en profevale punto com punto ar."

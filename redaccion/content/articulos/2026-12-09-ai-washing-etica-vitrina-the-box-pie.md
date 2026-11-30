@@ -7,7 +7,7 @@ date: "2026-12-09"
 category: "filosofia-y-sociedad"
 tags: ["ética en IA", "ethics washing", "AI Ethics Lab", "transparencia", "pensamiento crítico"]
 read_time: "3 min"
-summary: "La filósofa Cansu Canca y el equipo de AI Ethics Lab diseñaron el modelo PiE y la herramienta visual The Box para bajar la ética de la IA de los folletos corporativos a decisiones concretas de diseño, autonomía y justicia."
+summary: "Cómo distinguir entre la ética de vitrina y un compromiso real en inteligencia artificial: tres pilares concretos —autonomía, daño y beneficio, y justicia— para evaluar cualquier sistema más allá del marketing."
 source_url: "https://aiethicslab.com/big-picture/"
 source_doi: "watchdog:aiethicslab-box-pie-model"
 source_title: "The Box & PiE Model: Operationalizing AI Ethics Beyond Ethics Washing (Dynamics of AI Principles)"
@@ -23,15 +23,15 @@ nano_banana_prompt: "Warm editorial 35mm documentary photograph of a sunlit stud
 
 En los últimos años, casi todas las grandes empresas tecnológicas publicaron páginas muy prolijas declarando que su inteligencia artificial es «justa, transparente, responsable y centrada en el ser humano». Las palabras suenan tan bien que nadie podría estar en contra. Sin embargo, cuando una herramienta discrimina en un crédito, recopila datos sin aviso o deja sin respuesta a un ciudadano, ese folleto de buenos deseos sirve de muy poco.
 
-En el mundo de la ética tecnológica, esa práctica tiene nombre propio: ***ethics washing*** o **ética de vitrina** (y su pariente cercano, el *AI-washing*). Se trata de exhibir listas bonitas de principios generales para mejorar la imagen pública o frenar regulaciones, sin cambiar de verdad cómo se construye ni cómo se audita un sistema. Para salir de esa trampa, la filósofa aplicada **Cansu Canca**, fundadora del **AI Ethics Lab**, desarrolló dos herramientas prácticas pensadas para llevar la ética de la declaración al taller diario: el **modelo PiE** y la matriz visual **The Box**.
+En el mundo de la ética tecnológica, esa práctica tiene nombre propio: ***ethics washing*** o **ética de vitrina** (y su pariente cercano, el *AI-washing*). Se trata de exhibir listas bonitas de principios generales para mejorar la imagen pública o frenar regulaciones, sin cambiar de verdad cómo se construye ni cómo se audita un sistema. Pero bajar la ética de la declaración al taller diario es posible si contamos con herramientas prácticas para mirar qué pasa puertas adentro.
 
-## [breakdown] Del folleto al taller: qué proponen el modelo PiE y «The Box»
+## [breakdown] Del folleto al taller: el enfoque PiE y los tres pilares de «The Box»
 
-Canca advierte que muchas organizaciones caen en uno de dos extremos igual de ineficaces. Por un lado, la **ética de vitrina**, que se queda en frases lindas sin consecuencias prácticas. Por el otro, la **ética policial** (*ethics policing*), que trata a los especialistas en ética como inspectores que llegan recién al final del proyecto, con una planilla burocrática para poner un sello de aprobado cuando el producto ya está terminado y casi nada se puede modificar.
+Muchas organizaciones caen en uno de dos extremos igual de ineficaces. Por un lado, la **ética de vitrina**, que se queda en frases lindas sin consecuencias prácticas. Por el otro, la **ética policial** (*ethics policing*), que trata a los especialistas en ética como inspectores que llegan recién al final del proyecto, con una planilla burocrática para poner un sello de aprobado cuando el producto ya está terminado y casi nada se puede modificar.
 
-Para romper esa falsa disyuntiva, AI Ethics Lab creó en 2018 el **modelo PiE** (*Puzzle-solving in Ethics*, o «resolución de rompecabezas en ética»). La idea es tan concreta como armar un mueble o diseñar una casa segura: la ética no es el barniz que se pasa al final, sino parte de la estructura desde el primer plano. El enfoque combina filosofía aplicada, pensamiento sistémico y diseño para que equipos interdisciplinarios —ingenieros, filósofos, juristas y usuarios— trabajen juntos durante todo el ciclo de vida de un sistema, resolviendo dilemas como piezas de un rompecabezas antes de que lleguen a dañar a alguien.
+Para romper esa falsa disyuntiva, el laboratorio interdisciplinario **AI Ethics Lab** propuso el **modelo PiE** (*Puzzle-solving in Ethics*, o «resolución de rompecabezas en ética»). La idea es tan concreta como armar un mueble o diseñar una casa segura: la ética no es el barniz que se pasa al final, sino parte de la estructura desde el primer plano. Ingenieros, filósofos, juristas y usuarios trabajan juntos durante todo el ciclo de vida de un sistema, resolviendo dilemas como piezas de un rompecabezas antes de que lleguen a dañar a alguien.
 
-¿Y cómo saber si una empresa o institución está cumpliendo de verdad y no solo haciendo marketing? Ahí entra **The Box** (*Dynamics of AI Principles*), una herramienta visual de evaluación que baja los grandes principios abstractos a **tres pilares medibles**:
+¿Y cómo saber si una empresa o institución está cumpliendo de verdad y no solo haciendo marketing? La herramienta visual **The Box** baja los grandes principios abstractos a **tres pilares medibles**:
 
 - **Autonomía:** revisa si las personas conservan control y supervisión humana, si reciben información comprensible, si hay transparencia real, consentimiento genuino y respeto por la privacidad.
 - **Daño y beneficio:** evalúa si la herramienta es precisa, confiable y segura, y qué impacto concreto produce en el bienestar cotidiano de quienes la usan o la padecen.
@@ -44,10 +44,10 @@ Pensalo como revisar la etiqueta y los controles reales de un alimento, en lugar
 ```json
 {
   "type": "interactive-matrix",
-  "title": "Tres preguntas de AI Ethics Lab para evaluar cualquier sistema de IA",
+  "title": "Tres preguntas clave para evaluar cualquier sistema de IA",
   "subtitle": "Tocá cada pilar de The Box para distinguir entre una promesa de marketing y garantías verificables para las personas.",
   "controlsLabel": "Elegí un pilar ético",
-  "sourceNote": "Canca, C. · AI Ethics Lab (The Box & PiE Model · aiethicslab.com/big-picture/)",
+  "sourceNote": "Marco práctico The Box & PiE · AI Ethics Lab (ver referencia completa abajo)",
   "items": [
     {
       "label": "1. Autonomía",
@@ -121,7 +121,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Pensá en esto: si entrás a un comercio que 
 
 [pausa 0.8s] Bueno, en el mundo de la inteligencia artificial pasa algo muy parecido y tiene nombre propio: ***ethics washing*** (pronunciado "ézics wóshing"), o ética de vitrina. [pausa 0.6s] Muchas empresas publican hermosos listados de valores —justicia, transparencia, respeto humano— que sirven para mejorar su imagen pública, pero que después no se traducen en controles reales cuando un sistema se equivoca.
 
-[pausa 0.8s] Para pasar de las palabras lindas a la práctica, la filósofa Cansu Canca —fundadora del **AI Ethics Lab** (pronunciado "Ei-ái ézics lab")— creó dos herramientas muy claras. [pausa 0.6s] La primera es el **modelo PiE**, que significa resolver dilemas éticos como un rompecabezas desde el primer día de diseño, con equipos diversos, en lugar de poner un sello burocrático al final cuando ya es tarde.
+[pausa 0.8s] Para pasar de las palabras lindas a la práctica, el enfoque desarrollado por el laboratorio **AI Ethics Lab** (pronunciado "Ei-ái ézics lab") propone dos herramientas muy claras. [pausa 0.6s] La primera es el **modelo PiE**, que significa resolver dilemas éticos como un rompecabezas desde el primer día de diseño, con equipos diversos, en lugar de poner un sello burocrático al final cuando ya es tarde.
 
 [pausa 0.8s] Y la segunda herramienta se llama **The Box** (pronunciado "De box"), una brújula práctica organizada en tres grandes pilares: **Autonomía**, para revisar si entendés qué hace el sistema y conservás control humano; **Daño y beneficio**, para comprobar que la herramienta es segura y confiable de verdad; y **Justicia**, para verificar que no discrimina y que siempre tenés ante quién reclamar si falla.
 
@@ -138,7 +138,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Pensá en esto: si entrás a un comercio que 
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **¿IA ética real o pura «ética de vitrina»?**
   - `8–17 s`: **Un cartel bonito sin controles es marketing (ethics washing)**
-  - `18–33 s`: **Filtro AI Ethics Lab: 1. Autonomía · 2. Seguridad · 3. Justicia**
+  - `18–33 s`: **3 pilares clave: 1. Autonomía · 2. Seguridad · 3. Justicia**
   - `35–45 s`: **Guardá estas 3 preguntas · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Cómo distinguís cuando una empresa tecnológica hace ética en inteligencia artificial de verdad o solo marketing de vitrina? La filósofa Cansu Canca, del AI Ethics Lab, propone dejar atrás los folletos vacíos y evaluar cualquier sistema con tres pilares muy simples. Uno, Autonomía: ¿sabés que usás IA y podés decidir? Dos, Daño y beneficio: ¿probaron que es segura en la vida real? Y tres, Justicia: ¿a quién le reclamás si el algoritmo se equivoca? No hace falta ser programador para cuidar tus derechos; alcanza con hacer buenas preguntas. Encontrá la guía completa en profevale punto com punto ar."
+  "¿Cómo distinguís cuando una empresa tecnológica hace ética en inteligencia artificial de verdad o solo marketing de vitrina? Para salir de los folletos vacíos, conviene evaluar cualquier sistema con tres pilares muy simples. Uno, Autonomía: ¿sabés que usás IA y podés decidir? Dos, Daño y beneficio: ¿probaron que es segura en la vida real? Y tres, Justicia: ¿a quién le reclamás si el algoritmo se equivoca? No hace falta ser programador para cuidar tus derechos; alcanza con hacer buenas preguntas. Encontrá la guía completa en profevale punto com punto ar."

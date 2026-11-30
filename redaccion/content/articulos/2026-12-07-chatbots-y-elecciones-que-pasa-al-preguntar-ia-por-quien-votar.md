@@ -7,7 +7,7 @@ date: "2026-12-07"
 category: "sesgos-y-derechos"
 tags: ["elecciones", "democracia", "chatbots", "desinformación", "AlgorithmWatch", "verificación"]
 read_time: "3 min"
-summary: "Una investigación de AlgorithmWatch y AI Forensics probó las respuestas de Bing Chat en elecciones de Suiza y Alemania: cerca de un tercio contenía errores de hecho, incluyendo fechas mal dadas, candidatos retirados y escándalos inventados."
+summary: "Al poner a prueba chatbots con inteligencia artificial en elecciones reales de Suiza y Alemania, cerca de un tercio de las respuestas tuvo errores graves: fechas mal dadas, candidatos retirados y hasta escándalos inventados."
 source_url: "https://algorithmwatch.org/en/ai-and-elections/"
 source_doi: "watchdog:algorithmwatch-ai-elections"
 source_title: "AI & Elections Monitoring: Chatbots and Political Information"
@@ -23,17 +23,17 @@ nano_banana_prompt: "Warm editorial 35mm film photograph inside a sunlit neighbo
 
 Imaginá que faltan pocos días para una elección y, en lugar de buscar la boleta oficial o leer dos diarios distintos, le preguntás a un conocido que habla con muchísima seguridad, usa un tono impecable y cita nombres de periodistas, pero cada tanto se confunde las fechas, mezcla candidatos que ya se jubilaron y te cuenta un escándalo que jamás existió. Si supieras que falla una de cada tres veces, seguro chequearías todo antes de creerle o de reenviar ese mensaje al grupo familiar.
 
-Con los chatbots y buscadores con inteligencia artificial pasa algo muy parecido, solo que su tono prolijo nos hace bajar la guardia. El observatorio independiente **AlgorithmWatch**, junto a **AI Forensics** y medios públicos suizos como SRF y RTS, puso a prueba qué responden estas herramientas cuando un ciudadano común les hace preguntas sobre elecciones reales. Los resultados encienden una luz amarilla clave para cualquier democracia.
+Con los chatbots y buscadores con inteligencia artificial pasa algo muy parecido, solo que su tono prolijo nos hace bajar la guardia. Cuando se puso a prueba qué responden estas herramientas ante preguntas comunes de votantes en elecciones reales de Europa, los resultados encendieron una luz amarilla clave para cualquier democracia.
 
-## [breakdown] Qué encontraron las pruebas de AlgorithmWatch en elecciones reales
+## [breakdown] Qué ocurrió al probar chatbots con IA en elecciones reales
 
-A fines de 2023, antes de las elecciones federales de **Suiza** y de los comicios regionales alemanes en **Baviera y Hesse**, el equipo de AlgorithmWatch y AI Forensics evaluó sistemáticamente las respuestas de **Bing Chat** (luego renombrado como Microsoft Copilot) frente a preguntas típicas de votantes: cuándo se vota, quién encabeza una lista, qué propone un partido o qué dicen las encuestas.
+Antes de las elecciones federales de **Suiza** y de los comicios regionales alemanes en **Baviera y Hesse**, se evaluaron sistemáticamente las respuestas de **Bing Chat** (luego renombrado como Microsoft Copilot) frente a preguntas típicas de votantes: cuándo se vota, quién encabeza una lista, qué propone un partido o qué dicen las encuestas.
 
-El hallazgo central es contundente: **cerca de un tercio de las respuestas electorales (alrededor del 33%) contenía errores de hecho o información directamente disparatada**. No se trató de pequeños matices de opinión, sino de datos básicos mal informados: fechas electorales incorrectas, listas desactualizadas y encuestas inventadas. En Hesse, por ejemplo, el sistema señaló reiteradamente como principal candidato de la CDU a Volker Bouffier, un dirigente que ya se había retirado del cargo. En Baviera, llegó a atribuir controversias equivocadas a postulantes reales y a fabricar pronósticos de intención de voto completamente erróneos para partidos como *Freie Wähler*. Más grave aún: en ocasiones **inventó escándalos falsos sobre políticos reales** y se los adjudicó a medios periodísticos serios.
+El hallazgo central es contundente: **cerca de un tercio de las respuestas electorales (alrededor del 33%) contenía errores de hecho o información directamente disparatada**. No se trató de pequeños matices de opinión, sino de datos básicos mal informados: fechas electorales incorrectas, listas desactualizadas y encuestas inventadas. En Hesse, por ejemplo, el sistema señaló reiteradamente como principal candidato a un exgobernador que ya se había retirado del cargo. En Baviera, llegó a atribuir controversias equivocadas a postulantes reales y a fabricar pronósticos de intención de voto completamente erróneos para partidos locales. Más grave aún: en ocasiones **inventó escándalos falsos sobre políticos reales** y se los adjudicó a medios periodísticos serios.
 
-La investigación también reveló un segundo problema: **las salvaguardas eran desparejas e impredecibles**. En aproximadamente el **40% de las consultas**, el chatbot directamente evadió responder preguntas políticas —incluso cuestiones logísticas básicas sobre cómo votar—, mientras que en otras sí contestó con total soltura y entregó datos falsos. Para el ciudadano común, eso vuelve imposible saber cuándo el silencio es una medida de prudencia y cuándo una respuesta fluida es en realidad una invención.
+Las pruebas también revelaron un segundo problema: **las salvaguardas eran desparejas e impredecibles**. En aproximadamente el **40% de las consultas**, el chatbot directamente evadió responder preguntas políticas —incluso cuestiones logísticas básicas sobre cómo votar—, mientras que en otras sí contestó con total soltura y entregó datos falsos. Para el ciudadano común, eso vuelve imposible saber cuándo el silencio es una medida de prudencia y cuándo una respuesta fluida es en realidad una invención.
 
-Durante el monitoreo hacia las elecciones al Parlamento Europeo de 2024, AlgorithmWatch advirtió además un riesgo silencioso para el ecosistema informativo: cuando los buscadores muestran resúmenes automáticos en lugar de llevarnos a las fuentes oficiales y al periodismo local, se debilita a quienes verifican hechos en el terreno —precisamente las fuentes de las que luego se nutren las propias IA—.
+En el monitoreo posterior hacia las elecciones al Parlamento Europeo de 2024 apareció además un riesgo silencioso para el ecosistema informativo: cuando los buscadores muestran resúmenes automáticos en lugar de llevarnos a las fuentes oficiales y al periodismo local, se debilita a quienes verifican hechos en el terreno —precisamente las fuentes de las que luego se nutren las propias IA—.
 
 ## [widget] Radiografía de los fallos electorales de los chatbots y cómo verificar
 
@@ -41,9 +41,9 @@ Durante el monitoreo hacia las elecciones al Parlamento Europeo de 2024, Algorit
 {
   "type": "interactive-matrix",
   "title": "Qué falla cuando le preguntamos por elecciones a un chatbot y cómo cuidarnos",
-  "subtitle": "Revisá los patrones detectados por AlgorithmWatch y AI Forensics, junto con hábitos sencillos antes de votar o reenviar.",
+  "subtitle": "Revisá los patrones detectados en pruebas electorales reales, junto con hábitos sencillos antes de votar o reenviar.",
   "controlsLabel": "Elegí un riesgo electoral detectado",
-  "sourceNote": "AlgorithmWatch & AI Forensics · Monitoreo de IA y elecciones (Suiza, Baviera y Hesse 2023; elecciones europeas 2024)",
+  "sourceNote": "Pruebas electorales en Suiza, Alemania y la Unión Europea (2023–2024) · Referencia completa al final",
   "items": [
     {
       "label": "Errores de hecho (~33%)",
@@ -113,7 +113,7 @@ Cuidar la democracia en tiempos de inteligencia artificial no requiere saber pro
 
 Hola, soy Profe Vale. [pausa 0.6s] Pensá en esto: si un vecino te contara quién se presenta a votar el domingo, pero supieras que una de cada tres veces se confunde las fechas o inventa un chisme que nunca pasó, ¿le creerías sin chequear?
 
-[pausa 0.8s] Bueno, algo muy parecido descubrió el observatorio europeo AlgorithmWatch (pronunciado "Álgoridm Uoch") junto a AI Forensics (pronunciado "Ei Ai Forénsics") cuando puso a prueba a Bing Chat —el buscador con inteligencia artificial de Microsoft, hoy llamado Copilot— antes de las elecciones en Suiza y en los estados alemanes de Baviera y Hesse.
+[pausa 0.8s] Bueno, algo muy parecido pasó cuando se puso a prueba a Bing Chat —el buscador con inteligencia artificial de Microsoft, hoy llamado Copilot— antes de las elecciones en Suiza y en los estados alemanes de Baviera y Hesse.
 
 [pausa 0.7s] El resultado da para frenar y prestar atención: cerca de un tercio de las respuestas sobre las elecciones tenían errores concretos. [pausa 0.5s] Fechas mal dadas, candidatos ya retirados presentados como cabezas de lista, encuestas inventadas y, lo más delicado, escándalos completamente falsos sobre políticos reales, a veces atribuidos a medios serios.
 
@@ -128,11 +128,11 @@ Hola, soy Profe Vale. [pausa 0.6s] Pensá en esto: si un vecino te contara quié
   - **0-3 s:** Profe Vale deja el celular boca abajo sobre la mesa y abre una libreta y un diario impreso, mirando a cámara.
   - **3-18 s:** Fotografía editorial 35 mm de la nota (adulta leyendo el diario y mirando con criterio crítico su celular en un café) con zoom lento.
   - **18-33 s:** Plano medio de Profe Vale mostrando 3 pasos claros de verificación: "Fuente oficial", "Chequear el medio citado", "No reenviar sin confirmar".
-  - **33-45 s:** Placa limpia en crema `#FAF7F2` y azul `#005388` citando `AlgorithmWatch & AI Forensics` y `profevale.com.ar/articulos`.
+  - **33-45 s:** Placa limpia en crema `#FAF7F2` y azul `#005388` con `Voto informado entre personas · profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
   - `0-3 s`: **¿Chatbots como guía electoral?**
-  - `8-18 s`: **~1 de cada 3 respuestas tuvo errores** *(AlgorithmWatch / AI Forensics)*
+  - `8-18 s`: **~1 de cada 3 respuestas tuvo errores**
   - `20-33 s`: **1. Sitio electoral oficial · 2. Comprobar la noticia · 3. Frenar antes de reenviar**
   - `35-45 s`: **Voto informado entre personas · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Le preguntarías a un chatbot por quién votar si falla una de cada tres veces? AlgorithmWatch y AI Forensics probaron a Bing Chat en elecciones reales de Suiza y Alemania, y cerca de un tercio de sus respuestas tenía errores: fechas mal dadas, candidatos ya retirados y hasta escándalos inventados atribuidos a diarios reales. Además, cuatro de cada diez veces esquivó responder sin un criterio claro. Que una IA escriba prolijo no significa que diga la verdad. En elecciones, chequemos siempre en fuentes oficiales y conversemos entre personas. Encontrá la guía completa en profevale punto com punto ar."
+  "¿Le preguntarías a un chatbot por quién votar si falla una de cada tres veces? Cuando se puso a prueba a Bing Chat en elecciones reales de Suiza y Alemania, cerca de un tercio de sus respuestas tenía errores: fechas mal dadas, candidatos ya retirados y hasta escándalos inventados atribuidos a diarios reales. Además, cuatro de cada diez veces esquivó responder sin un criterio claro. Que una IA escriba prolijo no significa que diga la verdad. En elecciones, chequemos siempre en fuentes oficiales y conversemos entre personas. Encontrá la guía completa en profevale punto com punto ar."

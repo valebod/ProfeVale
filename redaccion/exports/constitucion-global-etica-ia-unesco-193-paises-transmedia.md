@@ -23,13 +23,13 @@ Warm editorial 35mm film photograph from a gentle overhead angle of a sunlit cir
 
 Hola, soy Profe Vale. [pausa 0.6s] A veces parece que en el mundo de la inteligencia artificial no hubiera reglas, como si cada empresa gigante pudiera avanzar sin consultar a nadie. [pausa 0.7s] Pero hoy quiero contarte algo que muchos no saben: existe una especie de Constitución ética global para la IA, y la firmaron por unanimidad **ciento noventa y tres países**.
 
-[pausa 0.8s] Fue el veintitrés de noviembre de dos mil veintiuno, en la UNESCO. [pausa 0.6s] Su nombre oficial es *Recommendation on the Ethics of Artificial Intelligence* (pronunciado "Recomendeishon on di Ézics of Artifíshal Intélillens"). [pausa 0.7s] ¿Y qué pusieron por escrito tantos países diferentes? Cuatro valores centrales —derechos humanos, cuidado del ambiente, diversidad e inclusión, y sociedades justas—, diez principios prácticos y once áreas de acción pública.
+[pausa 0.8s] Fue el veintitrés de noviembre de dos mil veintiuno, en la UNESCO, cuando se aprobó la Recomendación sobre la Ética de la Inteligencia Artificial. [pausa 0.7s] ¿Y qué pusieron por escrito tantos países diferentes? Cuatro valores centrales —derechos humanos, cuidado del ambiente, diversidad e inclusión, y sociedades justas—, diez principios prácticos y once áreas de acción pública.
 
 [pausa 0.8s] Hay dos definiciones que vale la pena recordar siempre. [pausa 0.5s] Primera: el documento dice con todas las letras que **la inteligencia artificial no debe usarse para vigilancia masiva ni para sistemas de puntuación social**. [pausa 0.7s] Y segunda: ninguna máquina puede reemplazar la **supervisión y la responsabilidad humana** cuando están en juego derechos, salud, justicia o trabajo.
 
 [pausa 0.8s] Pensalo como las normas básicas de seguridad de los alimentos. [pausa 0.5s] Cada casa cocina a su manera, pero todos acordamos que nadie puede vender comida en mal estado. [pausa 0.6s] Con la IA pasa igual: innovar no da permiso para borrar nuestra privacidad ni dañar el planeta. [pausa 0.7s] Conocer este acuerdo nos da fuerza para preguntar, opinar y pedir cuentas.
 
-[pausa 0.8s] En profevale punto com punto ar, barra artículos, tenés un resumen interactivo con los cuatro pilares de esta carta global de la UNESCO. [pausa 0.5s] Te espero allá.
+[pausa 0.8s] En profevale punto com punto ar, barra artículos, tenés un resumen interactivo con los cuatro pilares de esta carta global. [pausa 0.5s] Te espero allá.
 
 ### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
 

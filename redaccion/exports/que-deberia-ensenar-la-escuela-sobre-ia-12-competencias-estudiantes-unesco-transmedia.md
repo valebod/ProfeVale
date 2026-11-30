@@ -23,7 +23,7 @@ Editorial 35mm documentary photograph shot on Kodak Portra 400, bright natural a
 
 Hola, soy Profe Vale. [pausa 0.6s] Muchas veces decimos que los chicos de hoy “nacieron con un chip” porque manejan el celular a toda velocidad. [pausa 0.6s] Pero manejar rápido una pantalla no es lo mismo que entender qué hace la inteligencia artificial por detrás. [pausa 0.7s] ¿Qué debería enseñar entonces la escuela hoy?
 
-[pausa 0.8s] En dos mil veinticuatro, la UNESCO publicó una guía clarísima: el *AI competency framework for students* (pronunciado "Ei-ái cómpetensi fréim-uork for stiú-dents"), escrito por Fengchun Miao, Kelly Shiohira y Natalie Lao. [pausa 0.7s] En vez de casarse con una app comercial, propone **doce competencias** repartidas en cuatro pilares y tres escalones: **Comprender, Aplicar y Crear**.
+[pausa 0.8s] La UNESCO publicó en dos mil veinticuatro una guía clarísima pensada para estudiantes. [pausa 0.7s] En vez de casarse con una app comercial, propone **doce competencias** repartidas en cuatro pilares y tres escalones: **Comprender, Aplicar y Crear**.
 
 [pausa 0.8s] Y fijate cuáles son los dos primeros pilares: primero, una **mentalidad centrada en el ser humano**, para que los chicos sepan que la responsabilidad final siempre es de las personas; y segundo, la **ética de la IA**, cuidando la privacidad, la equidad y el ambiente. [pausa 0.7s] Recién después vienen las técnicas de IA y el diseño de pequeños proyectos propios.
 

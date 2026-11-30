@@ -23,11 +23,11 @@ Handcrafted soft claymation stop-motion diorama of a warm neighborhood grocery c
 
 Hola, soy Profe Vale. [pausa 0.6s] Cuando vas al supermercado y agarrás un producto de la góndola, seguramente lo das vuelta para mirar la etiqueta nutricional o los octógonos negros. [pausa 0.5s] No hace falta ser químico para saber qué estás llevando a tu mesa. [pausa 0.7s] Ahora preguntate: ¿por qué usamos sistemas de inteligencia artificial todos los días sin una etiqueta parecida?
 
-[pausa 0.8s] Justamente de eso trata un estudio muy influyente de dos mil diecinueve llamado *Model Cards for Model Reporting* (pronunciado "Módel Cards for Módel Ripórting"), presentado en la conferencia ACM FAT* (pronunciado "A-C-M Fat Star") por Margaret Mitchell, Timnit Gebru, Deborah Raji y seis colegas más.
+[pausa 0.8s] Para responder a esa necesidad existen las llamadas Model Cards —tarjetas de modelo—, una idea tan simple como poderosa: que cada sistema de inteligencia artificial venga acompañado de una ficha breve de nueve puntos, como un prospecto claro.
 
-[pausa 0.8s] Su propuesta es simple y poderosa: que cada modelo de inteligencia artificial venga acompañado de una ficha breve de nueve puntos, como un prospecto claro. [pausa 0.6s] Allí debería figurar quién lo creó, para qué sirve y, sobre todo, para qué está contraindicado; con qué datos se entrenó; qué riesgos éticos tiene; y algo fundamental: cómo rinde por separado en distintos grupos de personas.
+[pausa 0.6s] Allí debería figurar quién lo creó, para qué sirve y, sobre todo, para qué está contraindicado; con qué datos se entrenó; qué riesgos éticos tiene; y algo fundamental: cómo rinde por separado en distintos grupos de personas.
 
-[pausa 0.8s] Porque un promedio general puede engañarnos. [pausa 0.5s] Si un programa acierta nueve de cada diez veces en promedio, pero falla seguido con adultos mayores o con ciertos acentos, la cifra global esconde una injusticia. [pausa 0.7s] Por eso el equipo demostró estas tarjetas en dos ejemplos concretos: un detector de rostros sonrientes y un filtro de comentarios tóxicos.
+[pausa 0.8s] Porque un promedio general puede engañarnos. [pausa 0.5s] Si un programa acierta nueve de cada diez veces en promedio, pero falla seguido con adultos mayores o con ciertos acentos, la cifra global esconde una injusticia. [pausa 0.7s] Esta lógica ya se probó en ejemplos bien concretos, como un detector de rostros sonrientes o un filtro de comentarios tóxicos.
 
 [pausa 0.8s] Nombrar los límites con honestidad es la primera forma de cuidado. [pausa 0.6s] Exigir estas etiquetas claras nos devuelve criterio y libertad. [pausa 0.6s] Si querés ver los bloques completos y explorar la guía interactiva, te espero en profevale punto com punto ar, barra artículos. [pausa 0.5s] Hasta la próxima.
 
@@ -38,13 +38,13 @@ Hola, soy Profe Vale. [pausa 0.6s] Cuando vas al supermercado y agarrás un prod
   - **0–3 s:** Plano cerrado de Profe Vale girando un envase de almacén para leer la etiqueta nutricional y mirando a cámara con gesto amable.
   - **3–18 s:** Ilustración en plastilina de la persona con lupa revisando una tarjeta clara junto a una caja de engranajes en el mostrador del almacén.
   - **18–32 s:** Corte a Profe Vale marcando en pantalla tres bloques de una Model Card: "Usos contraindicados", "Rendimiento por grupos", "Riesgos y límites".
-  - **32–45 s:** Placa en crema `#FAF7F2` y azul `#005388` citando Mitchell, Gebru et al. (ACM FAT* 2019) y `profevale.com.ar/articulos`.
+  - **32–45 s:** Placa en crema `#FAF7F2` y azul `#005388` con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **Etiqueta nutricional para algoritmos**
-  - `8–18 s`: **Model Cards: la ficha técnica de la IA** *(Mitchell, Gebru et al. · FAT* 2019)*
+  - `8–18 s`: **Model Cards: la ficha técnica de 9 puntos de la IA**
   - `20–32 s`: **1. Para qué NO sirve · 2. Dónde falla por grupo · 3. Límites claros**
   - `35–45 s`: **Transparencia para decidir mejor · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Aceptarías comprar comida sin etiqueta? Entonces, ¿por qué usamos algoritmos sin ficha técnica? En dos mil diecinueve, Margaret Mitchell, Timnit Gebru y su equipo presentaron en ACM FAT* una idea brillante: las Model Cards. Son fichas breves de nueve puntos que funcionan como un rótulo nutricional para cada inteligencia artificial: explican quién la hizo, en qué casos está contraindicada, qué riesgos tiene y cómo rinde en distintos grupos de personas, más allá del promedio general. Nombrar los límites es la base de la confianza. Descubrí cómo leerlas en profevale punto com punto ar."
+  "¿Aceptarías comprar comida sin etiqueta? Entonces, ¿por qué usamos algoritmos sin ficha técnica? Para cambiar eso existen las Model Cards: fichas breves de nueve puntos que funcionan como un rótulo nutricional para cada inteligencia artificial. Explican quién la hizo, en qué casos está contraindicada, qué riesgos tiene y cómo rinde en distintos grupos de personas, más allá del promedio general. Nombrar los límites es la base de la confianza. Descubrí cómo leerlas en profevale punto com punto ar."
 
 ---

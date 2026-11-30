@@ -7,7 +7,7 @@ date: "2026-12-06"
 category: "filosofia-y-sociedad"
 tags: ["ambiente", "energía", "huella de carbono", "centros de datos", "arXiv"]
 read_time: "3 min"
-summary: "El estudio pionero de Emma Strubell, Ananya Ganesh y Andrew McCallum demostró que la «nube» de la inteligencia artificial no es etérea: entrenar y ajustar un solo modelo grande puede emitir casi cinco veces el CO2 de toda la vida útil de un auto."
+summary: "La «nube» de la inteligencia artificial no flota en el aire: entrenar y ajustar un solo modelo grande de lenguaje puede emitir casi cinco veces el CO2 de toda la vida útil de un auto."
 source_url: "https://arxiv.org/abs/1906.02243"
 source_doi: "arXiv:1906.02243"
 source_title: "Energy and Policy Considerations for Deep Learning in NLP"
@@ -25,27 +25,27 @@ Cuando guardamos fotos o le hacemos una pregunta a un asistente de inteligencia 
 
 Sin embargo, detrás de cada respuesta instantánea en tu teléfono hay galpones enormes repletos de computadoras encendidas día y noche, alimentadas por redes eléctricas concretas y sostenidas por sistemas continuos de refrigeración que consumen energía y agua para que los procesadores no se recalienten. En 2019, un equipo universitario decidió hacer algo que casi nadie había hecho hasta entonces: mirar el medidor de luz de la inteligencia artificial y traducirlo a comparaciones que cualquier familia pueda entender.
 
-## [breakdown] Qué midió el estudio pionero de Strubell, Ganesh y McCallum, en palabras simples
+## [breakdown] Cuánto pesa entrenar una IA, en comparaciones de todos los días
 
-En el artículo académico *Energy and Policy Considerations for Deep Learning in NLP* (presentado en el congreso ACL 2019 y publicado en arXiv como `arXiv:1906.02243`), los investigadores **Emma Strubell, Ananya Ganesh y Andrew McCallum**, de la Universidad de Massachusetts Amherst, cuantificaron cuánta electricidad, cuántas emisiones de dióxido de carbono equivalente (CO₂e) y cuánto costo en cómputo en la nube demanda entrenar y ajustar modelos modernos de procesamiento del lenguaje.
+Un estudio científico pionero midió con precisión cuánta electricidad, cuántas emisiones de dióxido de carbono equivalente (CO₂e) y cuánto costo en cómputo en la nube demanda entrenar y ajustar modelos modernos de procesamiento del lenguaje.
 
-Para que los números no quedaran abstractos, los autores los compararon con referencias cotidianas en la Tabla 1 del estudio. Un vuelo ida y vuelta en avión de Nueva York a San Francisco por pasajero representa unas **1.984 libras de CO₂** (alrededor de 900 kilos), y un solo entrenamiento aislado de un modelo como BERT-base genera unas **1.438 libras** (unos 652 kilos). La huella anual promedio de una persona en el mundo ronda las **11.023 libras** (cerca de 5 toneladas), y toda la vida útil completa de un automóvil promedio —incluida su fabricación y el combustible que quema hasta que deja de circular— equivale a unas **126.000 libras** (alrededor de 57 toneladas).
+Para que los números no queden abstractos, vale compararlos con referencias cotidianas. Un vuelo ida y vuelta en avión de Nueva York a San Francisco por pasajero representa unas **1.984 libras de CO₂** (alrededor de 900 kilos), y un solo entrenamiento aislado de un modelo como BERT-base genera unas **1.438 libras** (unos 652 kilos). La huella anual promedio de una persona en el mundo ronda las **11.023 libras** (cerca de 5 toneladas), y toda la vida útil completa de un automóvil promedio —incluida su fabricación y el combustible que quema hasta que deja de circular— equivale a unas **126.000 libras** (alrededor de 57 toneladas).
 
 El salto impresiona cuando se mira lo que realmente ocurre durante la investigación y el ajuste intensivo. Entrenar un modelo Transformer aplicando búsqueda automática de arquitectura (*Neural Architecture Search*, una técnica que entrena miles de variantes de prueba para exprimir décimas extra de precisión) alcanzó unas **626.155 libras de CO₂e** (cerca de 284 toneladas): casi **cinco veces las emisiones de toda la vida útil de un auto**.
 
-Frente a esa carrera por modelos cada vez más grandes, los autores no piden apagar la tecnología, sino cambiar las reglas del juego con tres propuestas concretas: **informar siempre el tiempo de entrenamiento, el hardware usado y el consumo energético** en cada estudio científico; **premiar algoritmos y equipos más eficientes** en lugar de apostar solo a la fuerza bruta por mejoras mínimas; y **crear infraestructura pública compartida** para que universidades y grupos con menos presupuesto no queden afuera de la ciencia frente a las grandes corporaciones.
+Frente a esa carrera por modelos cada vez más grandes, la salida no es apagar la tecnología, sino cambiar las reglas del juego con tres propuestas concretas: **informar siempre el tiempo de entrenamiento, el hardware usado y el consumo energético** en cada desarrollo; **premiar algoritmos y equipos más eficientes** en lugar de apostar solo a la fuerza bruta por mejoras mínimas; y **crear infraestructura pública compartida** para que universidades y grupos con menos presupuesto no queden afuera de la ciencia frente a las grandes corporaciones.
 
-## [widget] Comparación verificada de emisiones de CO2 (Strubell et al., 2019)
+## [widget] Comparación de emisiones de CO2 en escala cotidiana
 
 ```json
 {
   "type": "chartjs",
   "title": "La huella invisible en escala cotidiana: emisiones estimadas de CO2e",
-  "subtitle": "Valores de la Tabla 1 de Strubell, Ganesh & McCallum (2019), expresados en libras de CO2 equivalente (con aproximación en toneladas en la tabla).",
-  "ariaLabel": "Gráfico de barras horizontales comparando las emisiones estimadas en libras de CO2e según Strubell et al. (2019): entrenamiento único de BERT-base (1.438 lb), vuelo ida y vuelta Nueva York-San Francisco por pasajero (1.984 lb), huella anual promedio de una persona (11.023 lb), vida útil completa de un auto promedio (126.000 lb) y entrenamiento de un Transformer con búsqueda automática de arquitectura NAS (626.155 lb).",
+  "subtitle": "Emisiones estimadas en libras de CO2 equivalente (con su aproximación en toneladas en la tabla).",
+  "ariaLabel": "Gráfico de barras horizontales comparando las emisiones estimadas en libras de CO2e: entrenamiento único de BERT-base (1.438 lb), vuelo ida y vuelta Nueva York-San Francisco por pasajero (1.984 lb), huella anual promedio de una persona (11.023 lb), vida útil completa de un auto promedio (126.000 lb) y entrenamiento de un Transformer con búsqueda automática de arquitectura NAS (626.155 lb).",
   "caption": "Mientras un entrenamiento aislado equivale a menos que un vuelo largo, la búsqueda exhaustiva de arquitecturas multiplica las emisiones hasta casi cinco autos completos.",
-  "sourceNote": "Strubell, Ganesh & McCallum (2019) · Energy and Policy Considerations for Deep Learning in NLP (arXiv:1906.02243, Tabla 1)",
-  "tableHeaders": ["Actividad o entrenamiento medido", "Libras de CO2e (paper)", "Equivalencia aproximada"],
+  "sourceNote": "Mediciones de consumo energético en modelos de lenguaje · Referencia completa al final",
+  "tableHeaders": ["Actividad o entrenamiento medido", "Libras de CO2e", "Equivalencia aproximada"],
   "tableRows": [
     { "label": "Entrenamiento único de BERT-base", "values": ["1.438 lb", "~0,65 toneladas"] },
     { "label": "Vuelo ida y vuelta NY–San Francisco (1 pasajero)", "values": ["1.984 lb", "~0,90 toneladas"] },
@@ -120,13 +120,13 @@ Recordar que lo digital forma parte de la naturaleza —y consume electricidad, 
 
 Hola, soy Profe Vale. [pausa 0.6s] ¿Alguna vez te pusiste a pensar por qué le decimos «la nube» a internet y a la inteligencia artificial? [pausa 0.6s] Suena tan liviano, como si nuestros mensajes flotaran en el aire sin pesar nada. [pausa 0.7s] Pero detrás de esa palabra poética hay edificios enormes llenos de computadoras prendidas todo el día, cables, redes eléctricas y sistemas de enfriamiento reales.
 
-[pausa 0.8s] En dos mil diecinueve, tres investigadores de la Universidad de Massachusetts —Emma Strubell (pronunciado "Éma Strúbel"), Ananya Ganesh y Andrew McCallum— publicaron un estudio pionero en el repositorio arXiv (pronunciado "Árkaiv") para ponerle números concretos a esa factura invisible.
+[pausa 0.8s] Cuando se le pone números concretos a esa factura energética invisible, la escala sorprende y ayuda a dimensionar el esfuerzo material que hay detrás.
 
-[pausa 0.7s] Mirá las comparaciones que armaron para que todos podamos imaginarlo. [pausa 0.6s] Un solo entrenamiento básico de un modelo de lenguaje como BERT (pronunciado "Bert") genera cerca de mil cuatrocientas treinta y ocho libras de dióxido de carbono, algo menos que un vuelo de ida y vuelta entre Nueva York y San Francisco. [pausa 0.7s] Pero cuando se buscan arquitecturas nuevas probando miles de variantes —una técnica llamada *Neural Architecture Search*— las emisiones saltaron a seiscientas veintiséis mil ciento cincuenta y cinco libras de dióxido de carbono: unas doscientas ochenta y cuatro toneladas, casi cinco veces toda la vida útil de un auto, sumando su fabricación y todo el combustible que usa.
+[pausa 0.7s] Mirá estas comparaciones cotidianas para imaginarlo mejor. [pausa 0.6s] Un solo entrenamiento básico de un modelo de lenguaje como BERT (pronunciado "Bert") genera cerca de mil cuatrocientas treinta y ocho libras de dióxido de carbono, algo menos que un vuelo de ida y vuelta entre Nueva York y San Francisco. [pausa 0.7s] Pero cuando se buscan arquitecturas nuevas probando miles de variantes —una técnica llamada *Neural Architecture Search*— las emisiones saltaron a seiscientas veintiséis mil ciento cincuenta y cinco libras de dióxido de carbono: unas doscientas ochenta y cuatro toneladas, casi cinco veces toda la vida útil de un auto, sumando su fabricación y todo el combustible que usa.
 
-[pausa 0.8s] Los autores no proponen renunciar a la ciencia, sino usarla con responsabilidad: transparentar el consumo energético de cada modelo, premiar la eficiencia por encima del tamaño desmedido y garantizar acceso público para que las universidades también puedan investigar.
+[pausa 0.8s] La respuesta no es renunciar a la ciencia, sino usarla con responsabilidad: transparentar el consumo energético de cada modelo, premiar la eficiencia por encima del tamaño desmedido y garantizar acceso público para que las universidades también puedan investigar.
 
-[pausa 0.7s] Así como en casa apagamos la luz al salir de una habitación, pedir transparencia ambiental a la inteligencia artificial también es cuidar nuestra casa común. [pausa 0.6s] Podés ver el gráfico comparativo y el estudio original en profevale punto com punto ar, barra artículos. [pausa 0.5s] Hasta pronto.
+[pausa 0.7s] Así como en casa apagamos la luz al salir de una habitación, pedir transparencia ambiental a la inteligencia artificial también es cuidar nuestra casa común. [pausa 0.6s] Podés ver el gráfico comparativo y la nota completa en profevale punto com punto ar, barra artículos. [pausa 0.5s] Hasta pronto.
 
 ## [reel] Guion de Social Reel (45 segundos · Instagram / Facebook / YouTube Shorts)
 
@@ -138,8 +138,8 @@ Hola, soy Profe Vale. [pausa 0.6s] ¿Alguna vez te pusiste a pensar por qué le 
   - **32–45 s:** Vuelta a Profe Vale cerrando con calma e invitando a leer la nota completa.
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **La nube tiene cables y medidor de luz**
-  - `6–18 s`: **1 entrenamiento con NAS = ~284 t de CO2 (casi 5 autos)** *(Strubell et al., 2019)*
+  - `6–18 s`: **1 entrenamiento con NAS = ~284 t de CO2 (casi 5 autos)**
   - `19–32 s`: **Más eficiencia y transparencia energética en la IA**
   - `35–45 s`: **Cuidar la casa común · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "Le decimos «la nube», pero entrenar inteligencia artificial puede contaminar casi como cinco autos juntos. En un estudio pionero de la Universidad de Massachusetts, Emma Strubell y su equipo midieron el costo eléctrico y ambiental de entrenar modelos de lenguaje. Mientras un entrenamiento único emite menos que un vuelo largo, probar miles de variantes para exprimir un poquito más de precisión llegó a seiscientas veintiséis mil libras de dióxido de carbono: unas doscientas ochenta y cuatro toneladas, casi cinco veces la vida útil completa de un automóvil. La solución no es miedo, sino exigencia ciudadana: transparencia energética y modelos más eficientes. Leé el estudio explicado en profevale punto com punto ar."
+  "Le decimos «la nube», pero entrenar inteligencia artificial puede contaminar casi como cinco autos juntos. Cuando se mide el costo eléctrico y ambiental de entrenar modelos de lenguaje, la escala sorprende. Mientras un entrenamiento único emite menos que un vuelo largo, probar miles de variantes para exprimir un poquito más de precisión llegó a seiscientas veintiséis mil libras de dióxido de carbono: unas doscientas ochenta y cuatro toneladas, casi cinco veces la vida útil completa de un automóvil. La solución no es miedo, sino exigencia ciudadana: transparencia energética y modelos más eficientes. Leé la nota completa en profevale punto com punto ar."

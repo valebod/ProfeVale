@@ -23,13 +23,13 @@ Editorial 35mm documentary photograph shot on Kodak Portra 400, warm natural win
 
 Hola, soy Profe Vale. [pausa 0.6s] Si sos docente —o tenés un maestro querido en la familia— seguro escuchaste esa sensación de correr siempre de atrás cada vez que sale una aplicación nueva de inteligencia artificial. [pausa 0.7s] Por eso hoy quiero compartirte una brújula que trae mucha calma: el Marco de Competencias en IA para Docentes de la UNESCO.
 
-[pausa 0.8s] Publicado en dos mil veinticuatro por Fengchun Miao y Mutlu Cukurova —su título original es *AI competency framework for teachers* (pronunciado "Ei-ái cómpetensi fréim-uork for tí-chers")—, este documento organiza **quince competencias** en cinco áreas y tres niveles: Adquirir, Profundizar y Crear.
+[pausa 0.8s] Publicado en dos mil veinticuatro, este mapa organiza **quince competencias** en cinco áreas y tres niveles: Adquirir, Profundizar y Crear.
 
-[pausa 0.8s] Pero lo más valioso no es el número, sino el orden. [pausa 0.5s] ¿Cuál es la primera competencia que pone la UNESCO? No es programar ni saber trucos de prompts. [pausa 0.6s] La número uno es la **mentalidad centrada en el ser humano**: recordar que la decisión pedagógica y el vínculo con los estudiantes pertenecen siempre a la persona. [pausa 0.7s] Recién después vienen la **ética**, los fundamentos técnicos, la pedagogía con IA y el desarrollo profesional.
+[pausa 0.8s] Pero lo más valioso no es el número, sino el orden. [pausa 0.5s] ¿Cuál es la primera competencia que pone arriba de todo? No es programar ni saber trucos de prompts. [pausa 0.6s] La número uno es la **mentalidad centrada en el ser humano**: recordar que la decisión pedagógica y el vínculo con los estudiantes pertenecen siempre a la persona. [pausa 0.7s] Recién después vienen la **ética**, los fundamentos técnicos, la pedagogía con IA y el desarrollo profesional.
 
 [pausa 0.8s] Pensalo como una escuela de cocina. [pausa 0.5s] Antes de elegir la batidora de moda, aprendés higiene, ingredientes y para quién estás cocinando. [pausa 0.6s] Con la IA en el aula pasa igual: si la herramienta te ahorra trabajo administrativo para darte más tiempo de mirada y escucha real, bienvenida sea. [pausa 0.7s] Pero si desplaza el criterio docente, perdimos el rumbo.
 
-[pausa 0.8s] En profevale punto com punto ar, barra artículos, tenés un explorador interactivo de los tres niveles del marco de la UNESCO para mirar con tu equipo docente. [pausa 0.5s] Te espero allá.
+[pausa 0.8s] En profevale punto com punto ar, barra artículos, tenés un explorador interactivo de los tres niveles para mirar con tu equipo docente. [pausa 0.5s] Te espero allá.
 
 ### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
 

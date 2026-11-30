@@ -7,7 +7,7 @@ date: "2026-12-03"
 category: "sesgos-y-derechos"
 tags: ["modelos de lenguaje", "loros estocásticos", "sesgos", "ambiente", "ACM FAccT"]
 read_time: "3 min"
-summary: "El célebre estudio de Emily Bender, Timnit Gebru y colegas en ACM FAccT 2021 explica por qué los grandes modelos de lenguaje redactan con fluidez sin comprender el mundo, y qué costos ambientales y culturales esconde la carrera por modelos cada vez más grandes."
+summary: "Por qué los grandes modelos de lenguaje redactan con fluidez sin comprender el mundo, de dónde nace la metáfora de los 'loros estocásticos' y qué costos ambientales y culturales esconde la carrera por sistemas cada vez más grandes."
 source_url: "https://dl.acm.org/doi/10.1145/3442188.3445922"
 source_doi: "10.1145/3442188.3445922"
 source_title: "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?"
@@ -23,31 +23,31 @@ nano_banana_prompt: "Handcrafted soft claymation stop-motion diorama of a warm s
 
 Imaginá a un locutor de radio con una voz cálida, pausada y perfecta. Lee en voz alta un texto largo en finlandés o en japonés sin trabarse ni una sola vez, respetando cada coma y cada entonación. Quien lo escucha desde la cocina piensa de inmediato: *“qué bien maneja este tema”*. Pero si al terminar la lectura le preguntás qué quiso decir el segundo párrafo, el locutor te mira con sinceridad y te confiesa que no habla ni una palabra de ese idioma: solo entrenó su oído para pronunciar secuencias de sonidos con enorme precisión.
 
-Eso mismo nos ocurre casi todos los días cuando conversamos con un chatbot. Como sus respuestas suenan prolijas, seguras y bien redactadas, nuestro cerebro humano completa lo que falta y supone que del otro lado hay alguien que comprende, razona y verifica la verdad. Un estudio histórico de la conferencia **ACM FAccT** puso un nombre inolvidable a esa confusión: los **loros estocásticos**.
+Eso mismo nos ocurre casi todos los días cuando conversamos con un chatbot. Como sus respuestas suenan prolijas, seguras y bien redactadas, nuestro cerebro humano completa lo que falta y supone que del otro lado hay alguien que comprende, razona y verifica la verdad. En el debate ético sobre inteligencia artificial, esa confusión recibió un nombre inolvidable: los **loros estocásticos**.
 
-## [breakdown] Qué advirtió el paper de los “loros estocásticos”, en palabras simples
+## [breakdown] Por qué se habla de “loros estocásticos” y qué riesgos esconde la carrera por el tamaño
 
-En 2021, la lingüista **Emily M. Bender**, la investigadora **Timnit Gebru**, **Angelina McMillan-Major** y **Shmargaret Shmitchell** presentaron en la conferencia académica **ACM FAccT** el trabajo *On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?* (“Sobre los peligros de los loros estocásticos: ¿pueden los modelos de lenguaje ser demasiado grandes?”). Su pregunta central desafió la idea dominante de la industria tecnológica según la cual acumular más datos y más potencia de cálculo siempre produce sistemas mejores.
+Durante años dominó en la industria tecnológica una idea casi indiscutida: acumular más datos de internet y multiplicar la potencia de cálculo siempre produce sistemas mejores. La metáfora del **loro estocástico** nació justamente para cuestionar esa carrera y explicar, en palabras simples, qué hace —y qué no hace— un gran modelo de lenguaje.
 
-¿Por qué usaron la imagen del **loro estocástico**? Porque “estocástico” significa basado en probabilidades. Un gran modelo de lenguaje entrelaza fragmentos de texto según qué palabra suele aparecer después de otra en millones de páginas de internet, pero **no tiene experiencia del mundo real, ni intención comunicativa, ni comprensión del significado**. Cuando un lector humano lee una respuesta fluida, proyecta sentido sobre ese texto —una ilusión de entendimiento— y corre el riesgo de confiar ciegamente en afirmaciones falsas, inventadas o engañosas producidas a gran escala.
+¿Por qué se usa la imagen del **loro estocástico**? Porque “estocástico” significa basado en probabilidades. Un gran modelo de lenguaje entrelaza fragmentos de texto según qué palabra suele aparecer después de otra en millones de páginas de internet, pero **no tiene experiencia del mundo real, ni intención comunicativa, ni comprensión del significado**. Cuando un lector humano lee una respuesta fluida, proyecta sentido sobre ese texto —una ilusión de entendimiento— y corre el riesgo de confiar ciegamente en afirmaciones falsas, inventadas o engañosas producidas a gran escala.
 
-El estudio identifica además otros tres riesgos concretos que rara vez aparecen en las publicidades:
+Detrás de esa fluidez aparente aparecen además otros tres riesgos concretos que rara vez figuran en las publicidades:
 
-- **Costos ambientales y desigualdad:** entrenar modelos gigantescos exige enormes cantidades de electricidad y servidores. Las autoras advierten que las emisiones asociadas al cambio climático golpean primero a las comunidades más vulnerables, que casi nunca son quienes se benefician de estas herramientas ni quienes hablan los pocos idiomas dominantes en los que se entrenan.
+- **Costos ambientales y desigualdad:** entrenar modelos gigantescos exige enormes cantidades de electricidad y servidores. Las emisiones asociadas al cambio climático golpean primero a las comunidades más vulnerables, que casi nunca son quienes se benefician de estas herramientas ni quienes hablan los pocos idiomas dominantes en los que se entrenan.
 - **Basura acumulada en los datos:** cuando se raspa internet a granel sin curaduría, el volumen impide revisar qué entra. Así quedan adentro discursos de odio, estereotipos de género o raza y datos personales, mientras las visiones de comunidades minoritarias quedan subrepresentadas o directamente borradas.
 - **Idiomas y culturas congelados en el pasado:** como los sistemas repiten patrones ya publicados en la red, tienden a reproducir prejuicios históricos como si fueran verdades actuales y a concentrar el desarrollo de la tecnología en unas pocas empresas con presupuesto multimillonario.
 
-Frente a la carrera del “cuanto más grande, mejor”, el trabajo propone un camino más sensato: **evaluar costos ambientales y sociales antes de entrenar**, invertir en **conjuntos de datos más pequeños, cuidados y documentados**, y diseñar tecnología pensando primero en las personas afectadas y no en batir récords de tamaño.
+Frente a la carrera del “cuanto más grande, mejor”, se abre un camino mucho más sensato: **evaluar costos ambientales y sociales antes de entrenar**, invertir en **conjuntos de datos más pequeños, cuidados y documentados**, y diseñar tecnología pensando primero en las personas afectadas y no en batir récords de tamaño.
 
 ## [widget] Cómo leer a un “loro estocástico” sin caer en la ilusión de entendimiento
 
 ```json
 {
   "type": "interactive-matrix",
-  "title": "Tres alertas clave del estudio de Bender, Gebru y colegas (ACM FAccT 2021)",
+  "title": "Tres alertas clave para usar chatbots con criterio",
   "subtitle": "Recorré cada dimensión para entender por qué la fluidez de un texto no equivale a comprensión ni a neutralidad.",
-  "controlsLabel": "Seleccioná una alerta del estudio",
-  "sourceNote": "Bender, Gebru, McMillan-Major & Shmitchell · ACM FAccT (2021)",
+  "controlsLabel": "Seleccioná una alerta clave",
+  "sourceNote": "Concepto de loros estocásticos · Ver referencia completa al final",
   "items": [
     {
       "label": "Ilusión de sentido",
@@ -85,7 +85,7 @@ Frente a la carrera del “cuanto más grande, mejor”, el trabajo propone un c
       "tone": "verde",
       "status": "Propuesta ética · Evaluar antes de escalar",
       "heading": "Más grande no siempre es mejor ni más justo",
-      "summary": "Las autoras llaman a pesar el costo energético, climático y social antes de entrenar modelos cada vez más masivos.",
+      "summary": "Conviene pesar el costo energético, climático y social antes de entrenar modelos cada vez más masivos.",
       "doList": [
         "Elegir herramientas proporcionales al problema real, en vez de automatizar todo por moda.",
         "Apoyar regulaciones y criterios públicos de transparencia ambiental y documental."
@@ -119,9 +119,9 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero que charlemos sobre una idea que c
 
 [pausa 0.8s] Pensá en un locutor de radio con una voz impecable que lee un texto largo en un idioma que no habla. [pausa 0.5s] Pronuncia cada palabra con soltura y seguridad, pero si le preguntás qué significa lo que acaba de decir, no lo sabe. [pausa 0.7s] Algo muy parecido pasa con los grandes modelos de lenguaje.
 
-[pausa 0.8s] En dos mil veintiuno, las investigadoras Emily Bender, Timnit Gebru, Angelina McMillan-Major y Shmargaret Shmitchell presentaron en la conferencia académica ACM FAccT (pronunciado "A-C-M Fact") un trabajo titulado *On the Dangers of Stochastic Parrots* (pronunciado "On de Déinyers of Stocástic Párrots"). [pausa 0.7s] Allí explicaron que estas máquinas combinan palabras según probabilidades tomadas de millones de textos, pero no entienden el mundo ni verifican si algo es verdadero. [pausa 0.6s] El sentido lo ponemos nosotros al leerlas.
+[pausa 0.8s] De ahí nació la expresión loros estocásticos, porque estocástico significa basado en probabilidades. [pausa 0.7s] Estas máquinas combinan palabras según cálculos estadísticos tomados de millones de textos, pero no entienden el mundo ni verifican si algo es verdadero. [pausa 0.6s] El sentido lo ponemos nosotros al leerlas.
 
-[pausa 0.8s] Además, el estudio dejó tres alertas muy concretas: el enorme costo energético y ambiental de entrenar modelos cada vez más grandes, la acumulación de prejuicios cuando se raspa internet sin curaduría, y el riesgo de confundir una redacción prolija con criterio real.
+[pausa 0.8s] Además, esta mirada pone sobre la mesa tres alertas muy concretas: el enorme costo energético y ambiental de entrenar modelos cada vez más grandes, la acumulación de prejuicios cuando se raspa internet sin curaduría, y el riesgo de confundir una redacción prolija con criterio real.
 
 [pausa 0.7s] Por eso, la próxima vez que un programa te entregue un texto impecable, usalo como borrador o ayuda, pero nunca delegues tu mirada ni tu verificación. [pausa 0.6s] Las palabras humanas importan porque detrás hay alguien que se hace cargo. [pausa 0.6s] Si querés leer la nota completa y explorar la guía interactiva, te espero en profevale punto com punto ar, barra artículos. [pausa 0.5s] Hasta la próxima.
 
@@ -132,11 +132,11 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero que charlemos sobre una idea que c
   - **0–3 s:** Plano medio cercano de Profe Vale sosteniendo un micrófono clásico de mesa, gesto cómplice y sereno.
   - **3–18 s:** Ilustración en plastilina del loro frente a la radio antigua y las dos personas conversando en la mesa, con paneo lento.
   - **18–32 s:** Corte a Profe Vale señalando tres ideas clave con claridad: "Calcula probabilidades", "Arrastra sesgos de internet", "Consume mucha energía".
-  - **32–45 s:** Placa limpia en crema `#FAF7F2` y azul `#005388` citando ACM FAccT 2021 y `profevale.com.ar/articulos`.
+  - **32–45 s:** Placa limpia en crema `#FAF7F2` y azul `#005388` con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **¿Por qué se habla de “loros estocásticos”?**
-  - `8–18 s`: **Fluidez ≠ comprensión** *(Bender, Gebru et al. · ACM FAccT 2021)*
+  - `8–18 s`: **Fluidez ≠ comprensión · La IA calcula probabilidades**
   - `20–32 s`: **1. Probabilidad, no sentido · 2. Datos con sesgos · 3. Costo ambiental**
   - `35–45 s`: **El criterio sigue siendo humano · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Sabías que una IA puede escribir perfecto sobre algo que no entiende en absoluto? Es como un locutor que lee con voz impecable un idioma que no habla. En dos mil veintiuno, un estudio histórico de Emily Bender, Timnit Gebru y colegas en ACM FAccT llamó a estos sistemas loros estocásticos: combinan palabras por probabilidad, pero no conocen la realidad ni distinguen la verdad del error. Además, entrenar modelos gigantescos sin curar los datos multiplica sesgos y consumo energético. Usá la IA como borrador, nunca como autoridad final. Leé la nota completa en profevale punto com punto ar."
+  "¿Sabías que una IA puede escribir perfecto sobre algo que no entiende en absoluto? Es como un locutor que lee con voz impecable un idioma que no habla. Por eso a estos sistemas se los llama loros estocásticos: combinan palabras por probabilidad, pero no conocen la realidad ni distinguen la verdad del error. Además, entrenar modelos gigantescos sin curar los datos multiplica sesgos y consumo energético. Usá la IA como borrador, nunca como autoridad final. Leé la nota completa en profevale punto com punto ar."

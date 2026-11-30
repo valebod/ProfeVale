@@ -1,11 +1,11 @@
 ---
-title: "Cuando el jefe es un algoritmo: qué revela AlgorithmWatch sobre la vigilancia en el trabajo y la dignidad humana"
+title: "Cuando el jefe es un algoritmo: la vigilancia silenciosa en el trabajo y la dignidad humana"
 slug: "cuando-el-jefe-es-un-algoritmo-vigilancia-y-dignidad-del-trabajo"
 date: "2026-11-24"
 category: "trabajo-y-dignidad"
 tags: ["trabajo", "vigilancia", "dignidad humana", "AlgorithmWatch", "Rerum Novarum"]
 read_time: "3 min"
-summary: "Una investigación de AlgorithmWatch en cuatro países europeos muestra cómo el control algorítmico saltó de las apps de reparto a oficinas, comercios y fábricas. Qué implica esto para la salud laboral y la dignidad de quien trabaja."
+summary: "El control algorítmico saltó de las apps de reparto a oficinas, comercios y fábricas. Qué implica esta vigilancia silenciosa para la salud laboral y la dignidad de quien trabaja."
 source_url: "https://algorithmwatch.org/en/study-data-practices-surveillance-work/"
 source_doi: "watchdog:algorithmwatch-surveillance-work-2023"
 source_title: "Data Practices and Surveillance in the World of Work: Country Analyses"
@@ -21,25 +21,25 @@ nano_banana_prompt: "Handcrafted soft claymation stop-motion diorama of a warm n
 
 Pensá en una panadería de barrio o en una oficina chica donde todos se conocen. El encargado sabe cuándo hubo un día complicado, entiende si alguien necesitó cinco minutos para atender un llamado familiar y valora no solo cuántos paquetes salieron, sino el trato con el vecino y el compañerismo. Ahora imaginá que ese criterio humano se reemplaza por un reloj invisible pegado a tu computadora o a tu teléfono, que cuenta cuántos segundos tardaste entre una tecla y otra, mide tus recorridos y calcula una nota automática sin preguntarte nunca qué pasó.
 
-Muchos creíamos que ese tipo de control existía únicamente en las aplicaciones de reparto en bicicleta. Pero una investigación de campo del observatorio independiente **AlgorithmWatch** demuestra que esa lógica silenciosa ya cruzó la puerta de trabajos muy tradicionales.
+Muchos creíamos que ese tipo de control existía únicamente en las aplicaciones de reparto en bicicleta. Sin embargo, esa lógica silenciosa ya cruzó la puerta de trabajos muy tradicionales.
 
-## [breakdown] Qué encontró AlgorithmWatch en el mundo laboral, en palabras simples
+## [breakdown] Cómo entra la vigilancia algorítmica al trabajo cotidiano
 
-En el estudio *Data Practices and Surveillance in the World of Work: Country Analyses*, dirigido por Fabio Chiusi para **AlgorithmWatch** (junto a Cracked Labs y con el apoyo de la Cámara de Trabajadores de Viena), el equipo entrevistó a especialistas y representantes laborales en cuatro países: **Italia, Polonia, Suecia y el Reino Unido**. La conclusión central tiene un nombre elocuente: la **“plataformización” o “gigificación” del trabajo tradicional**.
+Distintos relevamientos laborales en países europeos como **Italia, Polonia, Suecia y el Reino Unido** pusieron nombre a un fenómeno que crece sin hacer ruido: la **“plataformización” o “gigificación” del trabajo tradicional**.
 
 ¿Qué significa esto en la práctica? Que las herramientas de monitoreo digital y gestión algorítmica —esas que antes solo asignaban viajes a choferes o pedidos a repartidores— ahora se instalan en depósitos, supermercados, comercios, oficinas administrativas y servicios de salud. Desde software que registra pulsaciones de teclado, pausas en el escritorio o tiempo frente a la cámara, hasta sistemas automáticos que reparten turnos y califican el rendimiento minuto a minuto bajo la promesa de “optimizar la productividad”.
 
-Usando una metáfora cotidiana, es como si en la mesa familiar midiéramos el cariño únicamente por los gramos de comida servidos por minuto. Cuando todo se reduce a lo que un sensor puede contar, lo más valioso del trabajo humano —resolver un imprevisto, ayudar a un compañero nuevo, escuchar con paciencia a un cliente mayor— desaparece del tablero porque no cabe en una planilla. Además, el informe advierte que esta vigilancia constante dispara el estrés y el desgaste psicológico, porque la persona siente que trabaja bajo un examen permanente sin saber exactamente qué datos se recolectan ni cómo se usan para decidir un ascenso o un despido.
+Usando una metáfora cotidiana, es como si en la mesa familiar midiéramos el cariño únicamente por los gramos de comida servidos por minuto. Cuando todo se reduce a lo que un sensor puede contar, lo más valioso del trabajo humano —resolver un imprevisto, ayudar a un compañero nuevo, escuchar con paciencia a un cliente mayor— desaparece del tablero porque no cabe en una planilla. Además, esta vigilancia constante dispara el estrés y el desgaste psicológico, porque la persona siente que trabaja bajo un examen permanente sin saber exactamente qué datos se recolectan ni cómo se usan para decidir un ascenso o un despido.
 
-Frente a este escenario, AlgorithmWatch propone cuatro caminos concretos que no requieren ser programador para entenderlos: **negociar los algoritmos** en los acuerdos laborales, garantizar **transparencia real** sobre qué datos se recogen, poner **límites legales a la vigilancia invasiva** por su impacto en la salud mental y **capacitar a trabajadores y delegados** para que puedan preguntar, auditar y opinar antes de que una empresa instale un sistema automatizado.
+Frente a este escenario existen cuatro caminos concretos que no requieren ser programador para entenderlos: **negociar los algoritmos** en los acuerdos laborales, garantizar **transparencia real** sobre qué datos se recogen, poner **límites legales a la vigilancia invasiva** por su impacto en la salud mental y **capacitar a trabajadores y delegados** para que puedan preguntar, auditar y opinar antes de que una empresa instale un sistema automatizado.
 
 ## [widget] Radiografía de la gestión algorítmica y respuestas humanas
 
 ```json
 {
   "type": "interactive-matrix",
-  "title": "Cómo entra la vigilancia algorítmica en el trabajo cotidiano y qué propone AlgorithmWatch",
-  "subtitle": "Explorá cada dimensión del informe para ver qué cambia en la práctica y qué derechos conviene resguardar.",
+  "title": "Cómo entra la vigilancia algorítmica en el trabajo cotidiano",
+  "subtitle": "Explorá cada dimensión para ver qué cambia en la práctica y qué derechos conviene resguardar.",
   "controlsLabel": "Seleccioná una dimensión laboral",
   "sourceNote": "AlgorithmWatch · Data Practices and Surveillance in the World of Work (2023)",
   "items": [
@@ -62,7 +62,7 @@ Frente a este escenario, AlgorithmWatch propone cuatro caminos concretos que no 
     {
       "label": "Transparencia",
       "tone": "azul",
-      "status": "Recomendación central · Derecho a saber",
+      "status": "Clave central · Derecho a saber",
       "heading": "Ninguna evaluación importante debería ser una caja negra",
       "summary": "Muchos trabajadores desconocen qué datos personales se recopilan o cómo un sistema automático calcula su calificación o asigna turnos.",
       "doList": [
@@ -77,9 +77,9 @@ Frente a este escenario, AlgorithmWatch propone cuatro caminos concretos que no 
     {
       "label": "Salud y acuerdos",
       "tone": "verde",
-      "status": "Propuesta institucional · Negociar el algoritmo",
+      "status": "Camino institucional · Negociar el algoritmo",
       "heading": "La tecnología laboral se conversa entre personas, no se impone en silencio",
-      "summary": "AlgorithmWatch subraya que los equipos y sindicatos necesitan formación práctica para participar en la evaluación de estas herramientas antes de su despliegue.",
+      "summary": "Los equipos de trabajo y sus representantes necesitan formación práctica para participar en la evaluación de estas herramientas antes de su despliegue.",
       "doList": [
         "Incluir cláusulas de privacidad y límites de vigilancia en acuerdos laborales.",
         "Promover instancias de diálogo y capacitación tecnológica en lenguaje claro."
@@ -103,7 +103,7 @@ En la misma línea, la tradición humanista que inspira la mirada de *Magnifica 
 
 - **Nota elaborada con asistencia de Inteligencia Artificial.**
 - **Imagen ilustrativa generada con Nano Banana Pro en Antigravity.**
-- **Cita completa:** Chiusi, F. (2023). *Data Practices and Surveillance in the World of Work: Country Analyses*. Berlín: AlgorithmWatch / Cracked Labs (proyecto *Surveillance and Digital Control at Work*, con apoyo de AK Wien). Disponible en [AlgorithmWatch — Study: Data Practices and Surveillance in the World of Work](https://algorithmwatch.org/en/study-data-practices-surveillance-work/).
+- **Fuente verificada:** Chiusi, F. (2023). *Data Practices and Surveillance in the World of Work: Country Analyses*. Berlín: AlgorithmWatch / Cracked Labs (proyecto *Surveillance and Digital Control at Work*, con apoyo de AK Wien). Disponible en [AlgorithmWatch — Study: Data Practices and Surveillance in the World of Work](https://algorithmwatch.org/en/study-data-practices-surveillance-work/).
 
 ## [elevenlabs] Guion de Podcast / Voz para ElevenLabs (~2 minutos)
 
@@ -111,13 +111,13 @@ En la misma línea, la tradición humanista que inspira la mirada de *Magnifica 
 
 Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero que pensemos en algo que toca la vida de millones de personas: cómo cambia nuestro trabajo cuando el que mira el reloj deja de ser una persona y pasa a ser un programa.
 
-[pausa 0.8s] Durante años creímos que la gestión por algoritmos era solo cosa de las aplicaciones de reparto en bicicleta. [pausa 0.6s] Sin embargo, un estudio del observatorio europeo AlgorithmWatch (pronunciado "Álgoridm Uoch"), realizado en Italia, Polonia, Suecia y el Reino Unido, muestra otra realidad: esa vigilancia digital ya entró en oficinas, comercios, depósitos y servicios de salud. [pausa 0.7s] Programas que cuentan teclas, miden pausas y asignan turnos o puntajes sin que el trabajador sepa exactamente qué datos se guardan ni cómo se usan.
+[pausa 0.8s] Durante años creímos que la gestión por algoritmos era solo cosa de las aplicaciones de reparto en bicicleta. [pausa 0.6s] Sin embargo, esa vigilancia digital ya entró en oficinas, comercios, depósitos y servicios de salud. [pausa 0.7s] Programas que cuentan teclas, miden pausas y asignan turnos o puntajes sin que el trabajador sepa exactamente qué datos se guardan ni cómo se usan.
 
 [pausa 0.8s] Pensalo así: es como intentar medir el cariño en una casa contando solamente cuántos platos se lavaron por minuto. [pausa 0.6s] Cuando reducimos todo a lo que un sensor puede contar, dejamos afuera el compañerismo, el criterio frente a un imprevisto y la escucha humana. [pausa 0.7s] Y además, vivir bajo un cronómetro invisible enferma y desgasta.
 
 [pausa 0.8s] En mil ochocientos noventa y uno, la encíclica *Rerum Novarum* (pronunciado "Rérum Novárum") ya recordaba que el trabajo humano nunca es una mercancía. [pausa 0.6s] Y la tradición humanista de *Magnifica Humanitas* (pronunciado "Mañífica Umanítas") nos vuelve a señalar lo esencial: ninguna métrica vale más que la dignidad de la persona.
 
-[pausa 0.7s] Por eso AlgorithmWatch propone algo muy concreto: transparencia real, límites a la vigilancia y sentar a las personas a la mesa antes de instalar un algoritmo. [pausa 0.6s] Si querés leer la nota completa y explorar la guía interactiva, te espero en profevale punto com punto ar, barra artículos. [pausa 0.5s] Hasta la próxima.
+[pausa 0.7s] Por eso hoy necesitamos algo muy concreto: transparencia real, límites a la vigilancia y sentar a las personas a la mesa antes de instalar un algoritmo. [pausa 0.6s] Si querés leer la nota completa y explorar la guía interactiva, te espero en profevale punto com punto ar, barra artículos. [pausa 0.5s] Hasta la próxima.
 
 ## [reel] Guion de Social Reel (45 segundos · Instagram / Facebook / YouTube Shorts)
 
@@ -126,11 +126,11 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero que pensemos en algo que toca la v
   - **0–3 s:** Plano cerrado de un cronómetro clásico sobre un escritorio que la mano de Profe Vale detiene con suavidad.
   - **3–18 s:** Ilustración en claymation de la nota (dos trabajadores conversando con café mientras una mano detiene el cronómetro mecánico) con zoom suave.
   - **18–32 s:** Corte a Profe Vale enumerando con calma en plano medio 3 claves: "Transparencia", "Límites a la vigilancia", "Dignidad humana".
-  - **32–45 s:** Cierre con placa sobria en crema `#FAF7F2` y azul `#005388` citando AlgorithmWatch y `profevale.com.ar/articulos`.
+  - **32–45 s:** Cierre con placa sobria en crema `#FAF7F2` y azul `#005388` con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **Cuando el jefe es un algoritmo**
-  - `8–18 s`: **Del reparto a la oficina: vigilancia digital** *(AlgorithmWatch)*
+  - `8–18 s`: **Del reparto a la oficina: vigilancia digital**
   - `20–32 s`: **1. Derecho a saber · 2. Cuidar la salud mental · 3. Dignidad del trabajo**
   - `35–45 s`: **La técnica al servicio de la persona · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Y si tu próximo jefe fuera un cronómetro invisible que nunca te pregunta cómo estás? Un estudio de AlgorithmWatch en cuatro países mostró que el control algorítmico ya no está solo en las apps de reparto: llegó a oficinas, comercios y depósitos, midiendo teclas, pausas y ritmos minuto a minuto. Cuando todo se reduce a un número, se borra lo más humano del trabajo y crece el desgaste. Hace más de un siglo que sabemos que el trabajo no es una mercancía. La inteligencia artificial tiene que aliviar tareas, no convertirnos en engranajes. Leé el informe completo y sus propuestas en profevale punto com punto ar."
+  "¿Y si tu próximo jefe fuera un cronómetro invisible que nunca te pregunta cómo estás? El control algorítmico ya no está solo en las apps de reparto: llegó a oficinas, comercios y depósitos, midiendo teclas, pausas y ritmos minuto a minuto. Cuando todo se reduce a un número, se borra lo más humano del trabajo y crece el desgaste. Hace más de un siglo que sabemos que el trabajo no es una mercancía. La inteligencia artificial tiene que aliviar tareas, no convertirnos en engranajes. Leé la nota completa y sus propuestas en profevale punto com punto ar."
