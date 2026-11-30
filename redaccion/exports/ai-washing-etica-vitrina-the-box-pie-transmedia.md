@@ -25,7 +25,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Pensá en esto: si entrás a un comercio que 
 
 [pausa 0.8s] Bueno, en el mundo de la inteligencia artificial pasa algo muy parecido y tiene nombre propio: ***ethics washing*** (pronunciado "ézics wóshing"), o ética de vitrina. [pausa 0.6s] Muchas empresas publican hermosos listados de valores —justicia, transparencia, respeto humano— que sirven para mejorar su imagen pública, pero que después no se traducen en controles reales cuando un sistema se equivoca.
 
-[pausa 0.8s] Para pasar de las palabras lindas a la práctica, la filósofa Cansu Canca —fundadora del **AI Ethics Lab** (pronunciado "Ei-ái ézics lab")— creó dos herramientas muy claras. [pausa 0.6s] La primera es el **modelo PiE**, que significa resolver dilemas éticos como un rompecabezas desde el primer día de diseño, con equipos diversos, en lugar de poner un sello burocrático al final cuando ya es tarde.
+[pausa 0.8s] Para pasar de las palabras lindas a la práctica, el enfoque desarrollado por el laboratorio **AI Ethics Lab** (pronunciado "Ei-ái ézics lab") propone dos herramientas muy claras. [pausa 0.6s] La primera es el **modelo PiE**, que significa resolver dilemas éticos como un rompecabezas desde el primer día de diseño, con equipos diversos, en lugar de poner un sello burocrático al final cuando ya es tarde.
 
 [pausa 0.8s] Y la segunda herramienta se llama **The Box** (pronunciado "De box"), una brújula práctica organizada en tres grandes pilares: **Autonomía**, para revisar si entendés qué hace el sistema y conservás control humano; **Daño y beneficio**, para comprobar que la herramienta es segura y confiable de verdad; y **Justicia**, para verificar que no discrimina y que siempre tenés ante quién reclamar si falla.
 
@@ -42,9 +42,9 @@ Hola, soy Profe Vale. [pausa 0.6s] Pensá en esto: si entrás a un comercio que 
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **¿IA ética real o pura «ética de vitrina»?**
   - `8–17 s`: **Un cartel bonito sin controles es marketing (ethics washing)**
-  - `18–33 s`: **Filtro AI Ethics Lab: 1. Autonomía · 2. Seguridad · 3. Justicia**
+  - `18–33 s`: **3 pilares clave: 1. Autonomía · 2. Seguridad · 3. Justicia**
   - `35–45 s`: **Guardá estas 3 preguntas · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Cómo distinguís cuando una empresa tecnológica hace ética en inteligencia artificial de verdad o solo marketing de vitrina? La filósofa Cansu Canca, del AI Ethics Lab, propone dejar atrás los folletos vacíos y evaluar cualquier sistema con tres pilares muy simples. Uno, Autonomía: ¿sabés que usás IA y podés decidir? Dos, Daño y beneficio: ¿probaron que es segura en la vida real? Y tres, Justicia: ¿a quién le reclamás si el algoritmo se equivoca? No hace falta ser programador para cuidar tus derechos; alcanza con hacer buenas preguntas. Encontrá la guía completa en profevale punto com punto ar."
+  "¿Cómo distinguís cuando una empresa tecnológica hace ética en inteligencia artificial de verdad o solo marketing de vitrina? Para salir de los folletos vacíos, conviene evaluar cualquier sistema con tres pilares muy simples. Uno, Autonomía: ¿sabés que usás IA y podés decidir? Dos, Daño y beneficio: ¿probaron que es segura en la vida real? Y tres, Justicia: ¿a quién le reclamás si el algoritmo se equivoca? No hace falta ser programador para cuidar tus derechos; alcanza con hacer buenas preguntas. Encontrá la guía completa en profevale punto com punto ar."
 
 ---

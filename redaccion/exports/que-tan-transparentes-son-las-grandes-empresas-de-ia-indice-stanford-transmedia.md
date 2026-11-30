@@ -23,7 +23,7 @@ Editorial 35mm photograph shot on Kodak Portra 400, crisp natural window light o
 
 Hola, soy Profe Vale. [pausa 0.6s] Imaginá ir a comer a un restaurante donde almuerza toda la ciudad y pedir la lista de ingredientes y cuidados para alergias… y que te entreguen una carta con seis de cada diez hojas en blanco. [pausa 0.7s] Algo muy parecido pasa hoy con los grandes modelos de inteligencia artificial.
 
-[pausa 0.8s] Para medirlo sin conjeturas, un equipo de investigadores de la Universidad de Stanford, el MIT (pronunciado "Eme-I-Te") y Princeton —encabezado por Rishi Bommasani y Percy Liang— creó el *Foundation Model Transparency Index* (pronunciado "Faundéishon Módel Transpárensi Índex"). [pausa 0.7s] Evaluaron a diez grandes desarrolladores de inteligencia artificial a través de cien indicadores concretos: desde cómo obtienen sus datos, cómo pagan a quienes etiquetan información y qué hacen con los derechos de autor, hasta cómo miden riesgos y qué impacto tienen en los usuarios.
+[pausa 0.8s] Para medirlo sin conjeturas, un índice impulsado desde la Universidad de Stanford evaluó a diez grandes desarrolladores de inteligencia artificial a través de cien indicadores concretos: desde cómo obtienen sus datos, cómo pagan a quienes etiquetan información y qué hacen con los derechos de autor, hasta cómo miden riesgos y qué impacto tienen en los usuarios.
 
 [pausa 0.8s] Los números hablaron por sí solos. [pausa 0.5s] El promedio general fue apenas treinta y siete sobre cien. [pausa 0.6s] Meta con Llama 2 lideró con cincuenta y cuatro puntos, OpenAI con GPT-4 obtuvo cuarenta y ocho, Google con PaLM 2 alcanzó cuarenta, Anthropic con Claude 2 sumó treinta y seis y Amazon Titan Text quedó en doce. [pausa 0.7s] Pero lo más llamativo estuvo en el origen de los datos: ninguna de las diez empresas logró un solo punto en transparencia sobre autores y derechos de autor de los materiales usados para entrenar.
 
@@ -36,13 +36,13 @@ Hola, soy Profe Vale. [pausa 0.6s] Imaginá ir a comer a un restaurante donde al
   - **0–3 s:** Plano medio de Profe Vale abriendo una carpeta con hojas mayormente en blanco y mirando a cámara con gesto sereno y crítico.
   - **3–18 s:** Ilustración en plastilina de la mujer alumbrando con una pequeña linterna la maqueta de cristal esmerilado, seguida de las barras de puntaje del índice de Stanford.
   - **18–32 s:** Corte a Profe Vale destacando dos cifras claras: "Promedio: 37 sobre 100" y "Cero puntos en derechos de autor de los datos".
-  - **32–45 s:** Placa limpia en crema `#FAF7F2` y azul `#005388` citando Stanford CRFM / HAI (`arXiv:2310.12941`) y `profevale.com.ar/articulos`.
+  - **32–45 s:** Placa limpia en crema `#FAF7F2` y azul `#005388` con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **¿Qué tan transparentes son las empresas de IA?**
-  - `8–18 s`: **Promedio: 37 / 100 en el índice de Stanford** *(Bommasani et al.)*
+  - `8–18 s`: **Promedio: 37 / 100 en el índice de Stanford**
   - `20–32 s`: **0 / 10 empresas detallan derechos de autor · 82 / 100 indicadores sí son posibles**
   - `35–45 s`: **Exigir transparencia es cuidar derechos · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Qué nota se sacan en transparencia las grandes empresas de inteligencia artificial? Investigadores de Stanford, el MIT y Princeton evaluaron a diez desarrolladores clave en cien indicadores concretos. El resultado fue contundente: el promedio general fue apenas treinta y siete sobre cien, con Llama 2 en cincuenta y cuatro, GPT-4 en cuarenta y ocho y PaLM 2 en cuarenta. Además, ninguna empresa obtuvo puntos al informar sobre autores y derechos de autor de sus datos. Lo bueno: ochenta y dos de esos cien indicadores ya son posibles hoy. Mirá el gráfico completo en profevale punto com punto ar."
+  "¿Qué nota se sacan en transparencia las grandes empresas de inteligencia artificial? Un índice de la Universidad de Stanford evaluó a diez desarrolladores clave en cien indicadores concretos. El resultado fue contundente: el promedio general fue apenas treinta y siete sobre cien, con Llama 2 en cincuenta y cuatro, GPT-4 en cuarenta y ocho y PaLM 2 en cuarenta. Además, ninguna empresa obtuvo puntos al informar sobre autores y derechos de autor de sus datos. Lo bueno: ochenta y dos de esos cien indicadores ya son posibles hoy. Mirá el gráfico completo en profevale punto com punto ar."
 
 ---

@@ -7,7 +7,7 @@ date: "2026-12-09"
 category: "trabajo-y-dignidad"
 tags: ["derechos de autor", "artistas", "oficio creativo", "robots.txt", "IA generativa"]
 read_time: "3 min"
-summary: "Una investigación de la Universidad de California en San Diego y la Universidad de Chicago encuestó a 203 artistas profesionales y comprobó que, aunque la gran mayoría quiere proteger sus obras de los rastreadores de IA, las barreras técnicas y plataformas les quitan poder real."
+summary: "Aunque la gran mayoría de los artistas profesionales quiere proteger sus obras de los rastreadores de IA, una encuesta a 203 creadores demuestra que las barreras técnicas, las plataformas cerradas y los acuerdos voluntarios sin control les quitan poder real."
 source_url: "https://arxiv.org/abs/2411.15091"
 source_doi: "arXiv:2411.15091"
 source_title: "Somesite I Used To Crawl: Awareness, Agency and Efficacy in Protecting Content Creators From AI Crawlers"
@@ -23,29 +23,29 @@ nano_banana_prompt: "Editorial 35mm photograph shot on Kodak Portra 400, warm af
 
 Cuando un ilustrador, una fotógrafa o un escritor muestra su trabajo en internet para conseguir clientes, hace lo mismo que un artesano que acomoda sus piezas en la vidriera de su local: invita a mirar, conocer su estilo y valorar un oficio construido durante años. Nadie entiende que exhibir una obra en público autorice a una fábrica automatizada a pasar de madrugada, fotocopiar todo el catálogo y entrenar una máquina para imitar ese estilo sin permiso ni pago.
 
-En el debate sobre la inteligencia artificial generativa suele repetirse que las máquinas «aprenden igual que una persona que visita un museo». Pero un equipo de investigadores de la **Universidad de California en San Diego** y la **Universidad de Chicago** —Enze Liu, Elisa Luo, Shawn Shan, Geoffrey M. Voelker, Ben Y. Zhao y Stefan Savage— decidió ir más allá de los discursos y medir qué pasa realmente en la web cuando los creadores intentan proteger sus obras de los rastreadores automáticos de IA (*AI crawlers*).
+En el debate sobre la inteligencia artificial generativa suele repetirse que las máquinas «aprenden igual que una persona que visita un museo». Pero cuando miramos qué pasa realmente en la web —encuestando a más de doscientos artistas profesionales y midiendo cómo actúan los rastreadores automáticos de IA (*AI crawlers*)—, la realidad desmiente enseguida esa comparación.
 
-## [breakdown] Qué encontraron al escuchar a 203 artistas y medir la web
+## [breakdown] Qué pasa realmente cuando 203 artistas intentan proteger sus obras
 
-En su estudio *Somesite I Used To Crawl* (publicado en **arXiv** y aceptado en la **ACM Internet Measurement Conference**), los autores analizaron las herramientas que hoy se proponen para frenar el rastreo automático de imágenes y textos —como el archivo `robots.txt`, las etiquetas `NoAI` y los bloqueos activos en red— y realizaron una encuesta detallada a **203 artistas profesionales**.
+Al revisar las herramientas que hoy se proponen para frenar el rastreo automático de imágenes y textos —como el archivo `robots.txt`, las etiquetas `NoAI` y los bloqueos activos en red— junto con una encuesta detallada a **203 artistas profesionales**, aparece una brecha enorme entre lo que prometen las soluciones técnicas voluntarias y lo que viven los trabajadores creativos todos los días.
 
-Los resultados muestran una brecha enorme entre lo que prometen las soluciones técnicas voluntarias y lo que viven los trabajadores creativos todos los días. El equipo organiza esa brecha en tres obstáculos concretos:
+Esa brecha se resume en tres obstáculos muy concretos:
 
 - **Falta de información clara (conciencia):** aunque cerca de tres de cada cuatro artistas encuestados expresaron un deseo claro de bloquear a los rastreadores de IA, el **59 % nunca había oído hablar de `robots.txt`**, el viejo archivo de texto creado hace décadas para indicar qué partes de un sitio pueden leer los buscadores. Pedirle a un dibujante que configure reglas técnicas ocultas es como exigirle a un panadero que diseñe su propia cerradura electrónica para que no entren de noche al local.
-- **Falta de poder real en las plataformas (agencia):** la mayoría de los ilustradores no administra un servidor propio, sino que publica sus portfolios en plataformas comerciales populares. Los investigadores comprobaron que muchos de esos servicios directamente no permiten editar `robots.txt` ni ofrecen un botón simple para oponerse al rastreo de IA, dejando al creador sin capacidad real de decidir sobre su obra.
-- **Límites de los acuerdos voluntarios (eficacia):** incluso cuando un sitio coloca el cartel de «prohibido pasar» mediante `robots.txt`, el protocolo depende por completo de la buena voluntad de quien rastrea. Las mediciones a gran escala del estudio revelaron que varios rastreadores ligados a herramientas de IA ignoran directamente esas señales administrativas, lo que obliga a recurrir a bloqueos técnicos más complejos que pocos artistas individuales pueden sostener solos.
+- **Falta de poder real en las plataformas (agencia):** la mayoría de los ilustradores no administra un servidor propio, sino que publica sus portfolios en plataformas comerciales populares. Muchos de esos servicios directamente no permiten editar `robots.txt` ni ofrecen un botón simple para oponerse al rastreo de IA, dejando al creador sin capacidad real de decidir sobre su obra.
+- **Límites de los acuerdos voluntarios (eficacia):** incluso cuando un sitio coloca el cartel de «prohibido pasar» mediante `robots.txt`, el protocolo depende por completo de la buena voluntad de quien rastrea. Mediciones a gran escala en la web revelaron que varios rastreadores ligados a herramientas de IA ignoran directamente esas señales administrativas, lo que obliga a recurrir a bloqueos técnicos más complejos que pocos artistas individuales pueden sostener solos.
 
 En suma, el problema no es que los creadores «no quieran adaptarse»: el problema es que el sistema actual traslada toda la carga de defenderse a la parte más pequeña, mientras las grandes plataformas extraen trabajo humano a escala industrial.
 
-## [widget] Los tres obstáculos que enfrentan los creadores según la investigación
+## [widget] Los tres obstáculos que enfrentan los creadores en internet
 
 ```json
 {
   "type": "interactive-matrix",
   "title": "Por qué hoy cuesta tanto proteger una obra en internet frente a los rastreadores de IA",
-  "subtitle": "Tocá cada uno de los tres ejes del estudio de Liu et al. para entender qué falla y qué cambios de fondo se necesitan.",
-  "controlsLabel": "Elegí un eje del estudio",
-  "sourceNote": "Liu et al. (2024) · Somesite I Used To Crawl (arXiv:2411.15091)",
+  "subtitle": "Tocá cada obstáculo para entender qué falla hoy en internet y qué cambios de fondo se necesitan.",
+  "controlsLabel": "Elegí un obstáculo",
+  "sourceNote": "Encuesta a 203 artistas y mediciones web (2024) · Ver referencia completa abajo",
   "items": [
     {
       "label": "1. Conciencia",
@@ -68,7 +68,7 @@ En suma, el problema no es que los creadores «no quieran adaptarse»: el proble
       "tone": "celeste",
       "status": "Muchas plataformas impiden al autor decidir",
       "heading": "Publicar en un portfolio ajeno quita control",
-      "summary": "El estudio analizó servicios masivos de portfolios y alojamientos web y halló que varios no dejan modificar reglas anti-rastreo ni ofrecen interruptores claros.",
+      "summary": "Muchos servicios masivos de portfolios y alojamientos web directamente no dejan modificar reglas anti-rastreo ni ofrecen interruptores claros.",
       "doList": [
         "Revisar los términos de uso y las opciones de privacidad antes de concentrar toda una obra en una sola plataforma.",
         "Apoyar reclamos colectivos de asociaciones de ilustradores, fotógrafos y autores para exigir controles reales."
@@ -117,11 +117,11 @@ Defender a los creadores no significa frenar la innovación tecnológica, sino r
 
 Hola, soy Profe Vale. [pausa 0.6s] Pensá un segundo en la vidriera de un artesano o un ilustrador del barrio. [pausa 0.5s] Si alguien cuelga sus dibujos a la vista para mostrar su oficio y conseguir trabajo, ¿eso autoriza a que una fábrica pase de noche, copie todo su catálogo y fabrique imitaciones para competirle? [pausa 0.7s] Claro que no.
 
-[pausa 0.8s] Sin embargo, algo muy parecido ocurre hoy en internet con los rastreadores automáticos que juntan imágenes y textos para entrenar modelos de inteligencia artificial. [pausa 0.6s] Un equipo de la Universidad de California en San Diego y la Universidad de Chicago —Enze Liu, Ben Zhao, Stefan Savage y colegas— publicó en arXiv el estudio *Somesite I Used To Crawl* (pronunciado "Sámsait ai iúst tu cról"), donde encuestó a **doscientos tres artistas profesionales** y midió cómo funcionan en la práctica las herramientas para frenar ese rastreo.
+[pausa 0.8s] Sin embargo, algo muy parecido ocurre hoy en internet con los rastreadores automáticos que juntan imágenes y textos para entrenar modelos de inteligencia artificial. [pausa 0.6s] Una encuesta a **doscientos tres artistas profesionales**, combinada con mediciones reales en la web, dejó al descubierto cómo funcionan en la práctica las herramientas que supuestamente frenan ese rastreo.
 
-[pausa 0.8s] ¿Qué encontraron? Tres trabas muy concretas. [pausa 0.5s] Primero, la barrera técnica: aunque la gran mayoría de los artistas quiere bloquear el uso no autorizado de sus obras, el **cincuenta y nueve por ciento nunca había oído hablar de robots punto te equis te**, el archivo técnico que supuestamente sirve para decir «no pasen». [pausa 0.7s] Segundo, la falta de control: muchas plataformas donde publican sus portfolios directamente no les dejan activar ese bloqueo. [pausa 0.7s] Y tercero, que varios rastreadores ligados a la inteligencia artificial simplemente ignoran esas señales voluntarias.
+[pausa 0.8s] Aparecen tres trabas muy concretas. [pausa 0.5s] Primero, la barrera técnica: aunque la gran mayoría de los artistas quiere bloquear el uso no autorizado de sus obras, el **cincuenta y nueve por ciento nunca había oído hablar de robots punto te equis te**, el archivo técnico que supuestamente sirve para decir «no pasen». [pausa 0.7s] Segundo, la falta de control: muchas plataformas donde publican sus portfolios directamente no les dejan activar ese bloqueo. [pausa 0.7s] Y tercero, que varios rastreadores ligados a la inteligencia artificial simplemente ignoran esas señales voluntarias.
 
-[pausa 0.8s] Detrás de cada ilustración o texto hay años de aprendizaje y el trabajo real de una persona. [pausa 0.6s] La tecnología justa no se construye pidiéndole al creador que levante murallas informáticas solo, sino con consentimiento claro, transparencia y respeto por el oficio humano. [pausa 0.7s] En profevale punto com punto ar, barra artículos, tenés el análisis completo y un mapa interactivo con los tres hallazgos del estudio. [pausa 0.5s] Te espero allá.
+[pausa 0.8s] Detrás de cada ilustración o texto hay años de aprendizaje y el trabajo real de una persona. [pausa 0.6s] La tecnología justa no se construye pidiéndole al creador que levante murallas informáticas solo, sino con consentimiento claro, transparencia y respeto por el oficio humano. [pausa 0.7s] En profevale punto com punto ar, barra artículos, tenés el análisis completo y un mapa interactivo con las tres claves de este problema. [pausa 0.5s] Te espero allá.
 
 ## [reel] Guion de Social Reel (45 segundos · Instagram / Facebook / YouTube Shorts)
 
@@ -134,7 +134,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Pensá un segundo en la vidriera de un artesa
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **Artistas frente a rastreadores de IA: ¿quién los protege?**
   - `8–17 s`: **Mostrar tu obra en vidriera no es regalarla**
-  - `18–33 s`: **Estudio con 203 artistas: 59 % no conocía robots.txt**
+  - `18–33 s`: **203 artistas encuestados: 59 % no conocía robots.txt**
   - `35–45 s`: **Consentimiento y respeto al oficio · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Sabías que casi seis de cada diez artistas profesionales nunca oyeron hablar de robots punto te equis te, el archivo que supuestamente frena a los rastreadores de inteligencia artificial? Lo comprobó un estudio de universidades de Estados Unidos con doscientos tres artistas publicado en arXiv. Aunque la mayoría quiere proteger sus obras, muchas plataformas ni siquiera les dejan configurar ese bloqueo, y varios rastreadores lo ignoran igual. Mostrar tu trabajo en una vidriera nunca significó autorizar la copia masiva. Cuidar la cultura también es exigir reglas claras de consentimiento. Leé la nota completa en profevale punto com punto ar."
+  "¿Sabías que casi seis de cada diez artistas profesionales nunca oyeron hablar de robots punto te equis te, el archivo que supuestamente frena a los rastreadores de inteligencia artificial? Así lo mostró una encuesta a doscientos tres artistas combinada con mediciones reales de la web. Aunque la mayoría quiere proteger sus obras, muchas plataformas ni siquiera les dejan configurar ese bloqueo, y varios rastreadores lo ignoran igual. Mostrar tu trabajo en una vidriera nunca significó autorizar la copia masiva. Cuidar la cultura también es exigir reglas claras de consentimiento. Leé la nota completa en profevale punto com punto ar."

@@ -23,9 +23,7 @@ Handcrafted soft claymation stop-motion diorama in warm daylight. Two thoughtful
 
 Hola, soy Profe Vale. [pausa 0.6s] Pensá un segundo en un puente nuevo sobre un río. [pausa 0.5s] Antes de abrirlo al tránsito, nadie se conforma con que la constructora diga «quedó bárbaro, pasen tranquilos». [pausa 0.6s] Se revisan los planos, se hacen pruebas de carga independientes y después se lo controla periódicamente para detectar cualquier grieta.
 
-[pausa 0.8s] Con los algoritmos que ayudan a decidir becas, trámites o beneficios en el Estado debería pasar lo mismo. [pausa 0.6s] Por eso, en dos mil veinte, el Instituto Ada Lovelace —pronunciado "Éida Lávleis"— y la organización DataKind (pronunciado "Deita-Kaind") del Reino Unido publicaron un informe clave llamado *Examining the Black Box*, es decir, examinando la caja negra.
-
-[pausa 0.7s] Su punto de partida es muy simple: muchas veces se habla de «auditar un algoritmo» metiendo todo en la misma bolsa, y así una revisión interna liviana parece un control serio. [pausa 0.7s] El informe propone ordenar el mapa en cuatro herramientas claras.
+[pausa 0.8s] Con los algoritmos que ayudan a decidir becas, trámites o beneficios en el Estado debería pasar lo mismo. [pausa 0.6s] Sin embargo, muchas veces se habla de «auditar un algoritmo» metiendo todo en la misma bolsa, y así una revisión interna liviana parece un control serio. [pausa 0.7s] Para abrir de verdad la caja negra hace falta ordenar el mapa en cuatro herramientas claras.
 
 [pausa 0.6s] Primero, las auditorías de sesgo, que prueban si el sistema discrimina a ciertos grupos. [pausa 0.5s] Segundo, las inspecciones regulatorias, hechas por organismos públicos con autoridad legal real. [pausa 0.6s] Tercero, las evaluaciones de riesgo previas, antes de encender el sistema, para anticipar daños. [pausa 0.5s] Y cuarto, las evaluaciones de impacto posteriores, que miran qué pasó de verdad con la gente una vez que la herramienta está en uso.
 
@@ -41,10 +39,10 @@ Hola, soy Profe Vale. [pausa 0.6s] Pensá un segundo en un puente nuevo sobre un
   - **33–45 s:** Vuelta a Profe Vale cerrando con invitación a leer la guía y compartir en comentarios.
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **¿Un algoritmo sin inspección técnica?**
-  - `8–20 s`: **4 controles reales: Sesgo · Ley · Antes · Después** *(Ada Lovelace Institute)*
+  - `8–20 s`: **4 controles reales: Sesgo · Ley · Antes · Después**
   - `21–33 s`: **La ética voluntaria de empresas no alcanza**
   - `35–45 s`: **Abrir la caja negra es cuidar derechos · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Cruzarías un puente que nunca pasó una inspección técnica? Seguro que no. Pero muchos algoritmos que influyen en trámites, becas o servicios públicos se usan como cajas negras sin revisión independiente. El Instituto Ada Lovelace y DataKind explicaron en su informe cómo ordenar estos controles en cuatro pasos claros: auditorías de sesgo para detectar discriminación, inspecciones regulatorias con poder legal, evaluaciones de riesgo antes de lanzar el sistema y evaluaciones de impacto real después de ponerlo en marcha. Porque en democracia nadie debería conformarse con un «el sistema dijo que no». Leé la guía completa en profevale punto com punto ar."
+  "¿Cruzarías un puente que nunca pasó una inspección técnica? Seguro que no. Pero muchos algoritmos que influyen en trámites, becas o servicios públicos se usan como cajas negras sin revisión independiente. Para abrir esa caja negra de verdad hacen falta cuatro controles distintos: auditorías de sesgo para detectar discriminación, inspecciones regulatorias con poder legal, evaluaciones de riesgo antes de lanzar el sistema y evaluaciones de impacto real después de ponerlo en marcha. Porque en democracia nadie debería conformarse con un «el sistema dijo que no». Leé la guía completa en profevale punto com punto ar."
 
 ---

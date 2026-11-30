@@ -23,13 +23,13 @@ Editorial 35mm photograph shot on Kodak Portra 400, warm late-afternoon window l
 
 Hola, soy Profe Vale. [pausa 0.6s] Hoy te propongo empezar con una imagen bien de todos los días. [pausa 0.5s] Imaginate que alguien diseña un auto nuevo que frena solo. El ingeniero que armó el motor se sube feliz, porque conoce cada cable. [pausa 0.6s] Pero vos, que vas en el asiento de atrás con tu familia, hacés una pregunta lógica: ¿quién responde si el freno falla una noche de lluvia?
 
-[pausa 0.8s] Bueno, esa misma escena acaba de quedar retratada en el informe anual de la Universidad de Stanford —el *AI Index Report* dos mil veintiséis, del instituto Stanford HAI (pronunciado "Stanford Hache-A-I"). [pausa 0.7s] Mirá este dato que me dejó pensando: el setenta y tres por ciento de los expertos en inteligencia artificial cree que la IA va a mejorar mucho nuestro trabajo. [pausa 0.5s] Pero cuando les preguntan a las personas de a pie, solo el veintitrés por ciento coincide. [pausa 0.8s] ¡Cincuenta puntos de distancia mirando exactamente lo mismo!
+[pausa 0.8s] Bueno, esa misma escena se repite hoy con la inteligencia artificial. [pausa 0.6s] Mirá este dato que me dejó pensando: el setenta y tres por ciento de los expertos en IA cree que estas herramientas van a mejorar mucho nuestro trabajo. [pausa 0.5s] Pero cuando les preguntan a las personas de a pie, solo el veintitrés por ciento coincide. [pausa 0.8s] ¡Cincuenta puntos de distancia mirando exactamente lo mismo!
 
-[pausa 0.7s] Y en la escuela pasa algo parecido. El informe muestra que ocho de cada diez estudiantes ya usan inteligencia artificial generativa para sus tareas. [pausa 0.5s] Sin embargo, solo la mitad de las escuelas tiene normas escritas, y apenas un seis por ciento de los docentes siente que esas reglas son claras. [pausa 0.8s] Es como abrir una avenida rapidísima en la puerta del colegio antes de pintar la senda peatonal.
+[pausa 0.7s] Y en la escuela pasa algo parecido. Ocho de cada diez estudiantes ya usan inteligencia artificial generativa para sus tareas. [pausa 0.5s] Sin embargo, solo la mitad de las escuelas tiene normas escritas, y apenas un seis por ciento de los docentes siente que esas reglas son claras. [pausa 0.8s] Es como abrir una avenida rapidísima en la puerta del colegio antes de pintar la senda peatonal.
 
 [pausa 0.7s] Además, los incidentes documentados por fallas de inteligencia artificial subieron a trescientos sesenta y dos casos, mientras las empresas muestran menos información sobre cómo entrenan sus modelos. [pausa 0.8s] Por eso, si a veces sentís curiosidad pero también cierta cautela, no es que te hayas quedado atrás. [pausa 0.5s] Es sentido común saludable.
 
-[pausa 0.7s] La tecnología no debería pedirnos fe ciega, sino claridad, acuerdos compartidos y tiempo para pensar juntos. [pausa 0.6s] Si querés ver el gráfico interactivo y leer la fuente completa de Stanford, te dejo la nota en profevale punto com punto ar, barra artículos. [pausa 0.5s] Nos escuchamos muy pronto.
+[pausa 0.7s] La tecnología no debería pedirnos fe ciega, sino claridad, acuerdos compartidos y tiempo para pensar juntos. [pausa 0.6s] Si querés ver el gráfico interactivo y la nota completa, te espero en profevale punto com punto ar, barra artículos. [pausa 0.5s] Nos escuchamos muy pronto.
 
 ### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
 
@@ -41,10 +41,10 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy te propongo empezar con una imagen bien d
   - **30–45 s:** Vuelta a Profe Vale cerrando con sonrisa serena y gesto de invitación a conversar en comentarios.
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **50 puntos de distancia en la IA**
-  - `8–16 s`: **73 % expertos vs. 23 % público general** *(Stanford HAI 2026)*
+  - `8–16 s`: **73 % expertos vs. 23 % público general**
   - `17–29 s`: **80 % estudiantes usan IA · Solo 6 % docentes tienen reglas claras**
   - `35–45 s`: **Dudar no es atraso: es criterio · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Por qué los creadores de la IA festejan mientras en la calle y la escuela dudamos? El nuevo informe dos mil veintiséis de Stanford muestra una brecha enorme: el setenta y tres por ciento de los expertos cree que la IA mejorará nuestro trabajo, pero solo el veintitrés por ciento del público confía en eso. Y en educación el dato impresiona todavía más: ocho de cada diez estudiantes ya la usan, pero apenas un seis por ciento de los docentes tiene reglas claras en su escuela. Mientras tanto, subieron los incidentes documentados y bajó la transparencia. Dudar no es quedarse atrás: es pedir reglas claras antes de cruzar la calle. Leé el informe explicado en profevale punto com punto ar."
+  "¿Por qué los creadores de la IA festejan mientras en la calle y la escuela dudamos? Los datos globales muestran una brecha enorme: el setenta y tres por ciento de los expertos cree que la IA mejorará nuestro trabajo, pero solo el veintitrés por ciento del público confía en eso. Y en educación el contraste impresiona todavía más: ocho de cada diez estudiantes ya la usan, pero apenas un seis por ciento de los docentes tiene reglas claras en su escuela. Mientras tanto, subieron los incidentes documentados y bajó la transparencia. Dudar no es quedarse atrás: es pedir reglas claras antes de cruzar la calle. Leé la nota explicada en profevale punto com punto ar."
 
 ---

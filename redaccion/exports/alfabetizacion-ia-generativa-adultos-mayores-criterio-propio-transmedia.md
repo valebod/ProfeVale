@@ -21,11 +21,11 @@ Warm editorial 35mm film photograph bathed in natural afternoon window light ins
 
 [tono cálido, cercano y respetuoso, ritmo pausado ideal para escuchar con mate o café]
 
-Hola, soy Profe Vale. [pausa 0.6s] ¿Alguna vez escuchaste en una reunión familiar esa frase de “dejá, esto de la inteligencia artificial es cosa de los chicos”? [pausa 0.7s] Hoy quiero contarte por qué esa idea se queda muy corta, a partir de un estudio muy interesante publicado en arXiv (pronunciado "árcaiv").
+Hola, soy Profe Vale. [pausa 0.6s] ¿Alguna vez escuchaste en una reunión familiar esa frase de “dejá, esto de la inteligencia artificial es cosa de los chicos”? [pausa 0.7s] Hoy quiero contarte por qué esa idea se queda muy corta, y qué pasa de verdad cuando las personas mayores se acercan a estas herramientas.
 
-[pausa 0.8s] Los investigadores Eunhye Grace Ko, Shaini Nanayakkara y Earl Huff trabajaron con adultos mayores de sesenta y cinco años para explorar cómo enseñarles sobre inteligencia artificial generativa. [pausa 0.6s] Usaron entrevistas y un chatbot educativo llamado Litti (pronunciado "Líti"), pensado para conversar paso a paso sobre cómo funciona la IA, para qué puede servir y qué cuidados éticos requiere.
+[pausa 0.8s] Cuando se trabaja con adultos mayores de sesenta y cinco años combinando entrevistas y sesiones prácticas guiadas con un chatbot educativo —pensado para conversar paso a paso sobre cómo funciona la IA, para qué sirve y qué cuidados éticos requiere—, aparecen dos enseñanzas valiosísimas.
 
-[pausa 0.8s] ¿Qué descubrieron? Dos cosas valiosísimas. [pausa 0.5s] Primero, que la curiosidad sobra: las personas mayores tienen ganas de entender estas herramientas y no quieren quedar afuera del conocimiento actual. [pausa 0.7s] Pero segundo —y acá está la clave—, una charla introductoria amable, por sí sola, no hizo desaparecer las dudas sobre privacidad, desinformación o estafas.
+[pausa 0.8s] Primero, que la curiosidad sobra: las personas mayores tienen ganas de entender estas herramientas y no quieren quedar afuera del conocimiento actual. [pausa 0.7s] Pero segundo —y acá está la clave—, una charla introductoria amable, por sí sola, no hizo desaparecer las dudas sobre privacidad, desinformación o estafas.
 
 [pausa 0.8s] Y fijate qué buena noticia es esa. [pausa 0.5s] Porque esa cautela no es terquedad: es criterio. [pausa 0.6s] Pensalo como cruzar una avenida transitada: aprender a caminar seguro no significa perder el cuidado, sino conocer bien el semáforo. [pausa 0.7s] Enseñar IA después de los sesenta no es apurar a nadie ni dar clases llenas de palabras en inglés; es respetar la experiencia de vida, explicar los límites con honestidad y acompañar para que cada persona decida con libertad.
 
@@ -40,11 +40,11 @@ Hola, soy Profe Vale. [pausa 0.6s] ¿Alguna vez escuchaste en una reunión famil
   - **18–33 s:** Placa gráfica en colores ProfeVale con 3 claves: `1. Sobra curiosidad` (celeste), `2. Práctica sin jerga` (verde), `3. Prudencia = criterio` (naranja).
   - **33–45 s:** Profe Vale cerrando a cámara invitando a compartir el video con padres, abuelos o coordinadores de talleres.
 - **Textos en pantalla (overlays):**
-  - `0–3 s`: **¿IA después de los 65? Qué encontró la ciencia**
+  - `0–3 s`: **¿IA después de los 65? De la desconfianza al criterio**
   - `8–17 s`: **Sobra curiosidad · Falta explicar sin jerga**
   - `18–32 s`: **La desconfianza no es miedo: es prudencia**
   - `35–45 s`: **Compartilo en familia · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Pensás que después de los sesenta y cinco ya es tarde para entender la inteligencia artificial? Un estudio publicado en arXiv muestra todo lo contrario. Cuando investigadores acompañaron a personas mayores con un chatbot educativo llamado Litti, encontraron muchísima curiosidad y ganas de aprender. Pero también algo súper valioso: una sola charla no borró sus dudas sobre privacidad y estafas. Y eso no es terquedad, es criterio propio. Aprender IA en la adultez mayor no es apretar botones sin preguntar: es entender cómo funciona para decidir con libertad qué sirve y qué no. En profevale punto com punto ar te dejé una guía interactiva para acompañarlo en casa."
+  "¿Pensás que después de los sesenta y cinco ya es tarde para entender la inteligencia artificial? La evidencia muestra todo lo contrario. Cuando se acompaña a personas mayores con práctica guiada y sin apuro, sobra curiosidad y ganas de aprender. Pero también pasa algo súper valioso: una sola charla no borra sus dudas sobre privacidad y estafas. Y eso no es terquedad, es criterio propio. Aprender IA en la adultez mayor no es apretar botones sin preguntar: es entender cómo funciona para decidir con libertad qué sirve y qué no. En profevale punto com punto ar te dejé una guía interactiva para acompañarlo en casa."
 
 ---

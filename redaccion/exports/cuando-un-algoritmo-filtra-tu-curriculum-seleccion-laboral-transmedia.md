@@ -23,9 +23,9 @@ Editorial 35mm photograph shot on Kodak Portra 400, warm natural daylight throug
 
 Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero hablar de algo que preocupa a muchísima gente que busca trabajo o cambia de rumbo después de los cuarenta: qué pasa cuando el primero que lee tu currículum no es una persona, sino un algoritmo.
 
-[pausa 0.8s] Muchas empresas compran programas que filtran currículums, evalúan juegos digitales o analizan entrevistas grabadas en video, bajo la promesa de eliminar los prejuicios humanos. [pausa 0.6s] Pero en dos mil veinte, cuatro investigadores —Manish Raghavan, Solon Barocas, Jon Kleinberg y Karen Levy— publicaron en la conferencia académica ACM FAT* (pronunciado "A-C-M Fat Star") un análisis detallado de dieciocho proveedores comerciales de este tipo de software.
+[pausa 0.8s] Muchas empresas compran programas que filtran currículums, evalúan juegos digitales o analizan entrevistas grabadas en video, bajo la promesa de eliminar los prejuicios humanos. [pausa 0.6s] Sin embargo, una investigación que analizó a dieciocho proveedores comerciales de este tipo de software mostró una realidad muy distinta.
 
-[pausa 0.8s] ¿Qué encontraron? [pausa 0.5s] Primero, que casi todas las promesas de “cero sesgos” descansan sobre sistemas cerrados bajo secreto comercial, imposibles de auditar por fuera. [pausa 0.7s] Y segundo, que estos programas aprenden mirando datos del pasado. [pausa 0.5s] Es como elegir al próximo cocinero de un restaurante midiendo únicamente cuánto se parece al cocinero de hace veinte años: si antes hubo discriminación por edad o por género, el programa la repite disfrazada de cálculo objetivo.
+[pausa 0.8s] ¿Qué aparece cuando miramos detrás del telón? [pausa 0.5s] Primero, que casi todas las promesas de “cero sesgos” descansan sobre sistemas cerrados bajo secreto comercial, imposibles de auditar por fuera. [pausa 0.7s] Y segundo, que estos programas aprenden mirando datos del pasado. [pausa 0.5s] Es como elegir al próximo cocinero de un restaurante midiendo únicamente cuánto se parece al cocinero de hace veinte años: si antes hubo discriminación por edad o por género, el programa la repite disfrazada de cálculo objetivo.
 
 [pausa 0.8s] Hace más de un siglo, *Rerum Novarum* (pronunciado "Rérum Novárum") ya nos advertía que el trabajo humano no es una mercancía. [pausa 0.6s] Y la tradición de *Magnifica Humanitas* (pronunciado "Mañífica Umanítas") nos recuerda que detrás de cada currículum hay una vida entera que merece escucha real, no un descarte automático.
 
@@ -37,14 +37,14 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero hablar de algo que preocupa a much
 - **Dirección visual / B-roll:**
   - **0–3 s:** Plano cerrado de un currículum impreso sobre un escritorio de madera mientras la mano de Profe Vale apoya un lápiz al costado con calma.
   - **3–18 s:** Fotografía editorial en 35mm de la entrevista cara a cara entre dos adultos en una oficina luminosa, con movimiento suave de cámara.
-  - **18–32 s:** Corte a Profe Vale explicando tres alertas del estudio: "18 plataformas analizadas", "Secretos comerciales sin auditoría", "Datos del pasado que repiten sesgos".
-  - **32–45 s:** Placa sobria en crema `#FAF7F2` y azul `#005388` citando ACM FAT* 2020 y `profevale.com.ar/articulos`.
+  - **18–32 s:** Corte a Profe Vale explicando tres alertas concretas: "18 plataformas analizadas", "Secretos comerciales sin auditoría", "Datos del pasado que repiten sesgos".
+  - **32–45 s:** Placa sobria en crema `#FAF7F2` y azul `#005388` con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **Cuando un algoritmo filtra tu currículum**
-  - `8–18 s`: **18 proveedores analizados · Promesas sin prueba abierta** *(Raghavan et al. · ACM FAT* 2020)*
+  - `8–18 s`: **18 proveedores analizados · Promesas sin prueba abierta**
   - `20–32 s`: **1. Cajas negras · 2. Sesgos históricos · 3. Derecho a mirada humana**
   - `35–45 s`: **El trabajo es dignidad, no un puntaje · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Y si tu currículum fue rechazado antes de que ningún ser humano leyera tu nombre? Un estudio clave de la conferencia ACM FAT* analizó a dieciocho empresas que venden software para filtrar postulantes y descubrió algo preocupante: muchas prometen cero sesgos, pero sus modelos son cajas negras imposibles de verificar. Además, como aprenden de contrataciones pasadas, pueden repetir viejos prejuicios por edad o género. Un programa puede ordenar archivos, pero evaluar a una persona que ofrece su trabajo exige escucha y dignidad humana. Leé el análisis completo en profevale punto com punto ar."
+  "¿Y si tu currículum fue rechazado antes de que ningún ser humano leyera tu nombre? Un análisis sobre dieciocho empresas que venden software para filtrar postulantes descubrió algo preocupante: muchas prometen cero sesgos, pero sus modelos son cajas negras imposibles de verificar. Además, como aprenden de contrataciones pasadas, pueden repetir viejos prejuicios por edad o género. Un programa puede ordenar archivos, pero evaluar a una persona que ofrece su trabajo exige escucha y dignidad humana. Leé el análisis completo en profevale punto com punto ar."
 
 ---

@@ -7,7 +7,7 @@ date: "2026-12-05"
 category: "vigilancia-y-privacidad"
 tags: ["reconocimiento facial", "privacidad", "espacio público", "escuelas", "Ada Lovelace Institute"]
 read_time: "3 min"
-summary: "La encuesta Beyond Face Value del Ada Lovelace Institute a más de 4.100 adultos muestra un límite ciudadano muy claro: la mayoría rechaza cámaras biométricas en comercios, búsquedas laborales, escuelas y transporte público."
+summary: "Cuando se le pregunta a la ciudadanía dónde acepta cámaras de reconocimiento facial, el límite es muy claro: la mayoría las rechaza en comercios, búsquedas laborales, escuelas y transporte público."
 source_url: "https://www.adalovelaceinstitute.org/report/beyond-face-value-public-attitudes-to-facial-recognition-technology/"
 source_doi: "watchdog:adalovelace-beyond-face-value-2019"
 source_title: "Beyond Face Value: Public Attitudes to Facial Recognition Technology"
@@ -23,11 +23,11 @@ nano_banana_prompt: "Editorial 35mm photograph shot on Kodak Portra 400, crisp l
 
 Imaginá que entrás al supermercado del barrio a comprar yerba y pan, y en la puerta una persona te saca una foto en primer plano, anota tu nombre, registra a qué hora llegaste y qué góndola miraste, y guarda esa ficha en una carpeta que nunca te deja ver. Seguramente preguntarías enseguida: *¿para qué quieren mis datos y quién autorizó esto?*
 
-Con el reconocimiento facial pasa algo muy parecido, solo que en silencio y sin que nadie te extienda la mano en la entrada. Muchas veces se presenta esta tecnología como un avance inevitable para la seguridad. Sin embargo, cuando el **Ada Lovelace Institute** le preguntó directamente a la ciudadanía qué opina y hasta dónde está dispuesta a aceptar estas cámaras, la respuesta fue mucho más matizada —y mucho más firme— de lo que suelen contar los folletos comerciales.
+Con el reconocimiento facial pasa algo muy parecido, solo que en silencio y sin que nadie te extienda la mano en la entrada. Muchas veces se presenta esta tecnología como un avance inevitable para la seguridad. Sin embargo, cuando se consulta directamente a la ciudadanía qué opina y hasta dónde está dispuesta a aceptar estas cámaras, la respuesta resulta mucho más matizada —y mucho más firme— de lo que suelen contar los folletos comerciales.
 
-## [breakdown] Qué reveló la encuesta del Ada Lovelace Institute, en palabras simples
+## [breakdown] Qué opina realmente la ciudadanía sobre el reconocimiento facial
 
-En septiembre de 2019, el observatorio independiente británico **Ada Lovelace Institute**, junto con la consultora YouGov, publicó el informe *Beyond Face Value: Public Attitudes to Facial Recognition Technology*. El estudio relevó una muestra representativa nacional de **4.109 personas adultas** en el Reino Unido para entender qué sabe la gente sobre el reconocimiento facial y en qué lugares cotidianos le parece aceptable o inaceptable.
+Una amplia encuesta representativa realizada a **4.109 personas adultas** en el Reino Unido puso números concretos a lo que mucha gente intuye en la calle: cuánto se sabe realmente sobre el reconocimiento facial y en qué lugares cotidianos parece aceptable o inaceptable.
 
 El primer hallazgo llama a frenar y explicar mejor: aunque el **48 %** de los encuestados dijo tener alguna noción básica sobre qué es el reconocimiento facial, apenas el **5 %** afirmó conocer en profundidad cómo funciona realmente. Es decir, se está instalando una tecnología muy invasiva en espacios compartidos mientras la gran mayoría de la población casi no recibió información clara sobre qué hace con su rostro.
 
@@ -40,11 +40,11 @@ El rechazo también fue mayoritario en lugares donde circulamos por derecho o do
 ```json
 {
   "type": "chartjs",
-  "title": "Reconocimiento facial según el lugar: resultados de Beyond Face Value",
-  "subtitle": "Porcentajes relevados por el Ada Lovelace Institute y YouGov entre 4.109 personas adultas en el Reino Unido (2019).",
-  "ariaLabel": "Gráfico de barras horizontales con los resultados de la encuesta Beyond Face Value: 77% incómodo en comercios, 76% incómodo en selección laboral, 67% opuesto en escuelas, 61% opuesto en transporte público, 49% apoya uso policial cotidiano solo con regulación estricta y 5% declara conocer en profundidad cómo funciona.",
+  "title": "Reconocimiento facial según el lugar: dónde pone límites la ciudadanía",
+  "subtitle": "Porcentajes relevados en una encuesta representativa a 4.109 personas adultas en el Reino Unido.",
+  "ariaLabel": "Gráfico de barras horizontales con resultados de opinión pública sobre reconocimiento facial: 77% incómodo en comercios, 76% incómodo en selección laboral, 67% opuesto en escuelas, 61% opuesto en transporte público, 49% apoya uso policial cotidiano solo con regulación estricta y 5% declara conocer en profundidad cómo funciona.",
   "caption": "Cuanto más comercial o cotidiano es el espacio, mayor es el rechazo ciudadano al escaneo biométrico del rostro.",
-  "sourceNote": "Ada Lovelace Institute & YouGov · Beyond Face Value (septiembre 2019, n = 4.109)",
+  "sourceNote": "Encuesta representativa en el Reino Unido (n = 4.109) · Referencia completa al final",
   "tableHeaders": ["Escenario relevado", "Porcentaje", "Lectura ciudadana"],
   "tableRows": [
     { "label": "Incomodidad con reconocimiento facial en comercios", "values": ["77 %", "Rechazo masivo al rastreo comercial"] },
@@ -110,7 +110,7 @@ El rechazo también fue mayoritario en lugares donde circulamos por derecho o do
 
 Tu rostro no es una contraseña que puedas cambiar si un día se filtra de una base de datos. Es parte de tu identidad más íntima y de tu libertad para caminar por una plaza, acompañar a tus hijos a la escuela o entrar a un negocio sin sentirte bajo sospecha permanente.
 
-El estudio del Ada Lovelace Institute desarma un mito muy repetido: la gente no es indiferente a la privacidad ni acepta cualquier cámara a cambio de una promesa de comodidad. Cuando se le pregunta con honestidad, la ciudadanía pide algo elemental en democracia: límites claros por ley, moratorias donde hay riesgos altos y respeto por el anonimato en los espacios cotidianos. Cuidar la privacidad en la calle y en el aula es, en el fondo, cuidar la confianza que nos permite vivir juntos.
+Estos datos desarman un mito muy repetido: la gente no es indiferente a la privacidad ni acepta cualquier cámara a cambio de una promesa de comodidad. Cuando se le pregunta con honestidad, la ciudadanía pide algo elemental en democracia: límites claros por ley, moratorias donde hay riesgos altos y respeto por el anonimato en los espacios cotidianos. Cuidar la privacidad en la calle y en el aula es, en el fondo, cuidar la confianza que nos permite vivir juntos.
 
 ## [transparency] Referencia verificada y transparencia
 
@@ -124,13 +124,13 @@ El estudio del Ada Lovelace Institute desarma un mito muy repetido: la gente no 
 
 Hola, soy Profe Vale. [pausa 0.6s] Hoy te propongo pensar en una escena de todos los días. [pausa 0.5s] Imaginate entrar al almacén del barrio o acompañar a tus hijos a la puerta de la escuela, y que alguien te saque una foto de cerca y anote todos tus movimientos en una planilla, sin avisarte ni pedirte permiso. [pausa 0.7s] Seguramente pondrías un freno enseguida.
 
-[pausa 0.8s] Bueno, eso mismo investigó el Instituto Ada Lovelace —pronunciado "Éida Lávleis"— en el Reino Unido, junto a la encuestadora YouGov (pronunciado "Iú-Gov"), en un informe clásico llamado *Beyond Face Value*. [pausa 0.7s] Le preguntaron a más de cuatro mil cien adultos qué piensan realmente del reconocimiento facial.
+[pausa 0.8s] Bueno, eso mismo se investigó en una gran encuesta representativa a más de cuatro mil cien adultos en el Reino Unido, para saber qué piensa realmente la ciudadanía sobre el reconocimiento facial.
 
 [pausa 0.6s] Mirá lo que apareció. Primero, apenas un cinco por ciento de la gente dice saber en profundidad cómo funciona esta tecnología. [pausa 0.6s] Pero, aun así, la ciudadanía tiene muy claro dónde decir basta. [pausa 0.7s] El setenta y siete por ciento se siente incómodo con cámaras de reconocimiento facial en comercios para rastrear clientes. [pausa 0.5s] El setenta y seis por ciento las rechaza en búsquedas laborales. [pausa 0.5s] El sesenta y siete por ciento dice no en las escuelas, y el sesenta y uno por ciento se opone en el transporte público.
 
 [pausa 0.8s] Incluso frente a la policía, no hay un cheque en blanco: casi la mitad solo aceptaría su uso cotidiano si existen leyes estrictas y controles reales, y siete de cada diez personas apoyan pausar su venta hasta que haya reglas claras.
 
-[pausa 0.7s] Tu cara no es una clave que puedas cambiar si se filtra. [pausa 0.5s] Poder caminar por el barrio sin que te fichen es parte de nuestra libertad cotidiana. [pausa 0.6s] Si querés ver el gráfico completo y acceder al informe original, te espero en profevale punto com punto ar, barra artículos. [pausa 0.5s] Nos escuchamos pronto.
+[pausa 0.7s] Tu cara no es una clave que puedas cambiar si se filtra. [pausa 0.5s] Poder caminar por el barrio sin que te fichen es parte de nuestra libertad cotidiana. [pausa 0.6s] Si querés ver el gráfico completo y leer la nota entera, te espero en profevale punto com punto ar, barra artículos. [pausa 0.5s] Nos escuchamos pronto.
 
 ## [reel] Guion de Social Reel (45 segundos · Instagram / Facebook / YouTube Shorts)
 
@@ -142,8 +142,8 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy te propongo pensar en una escena de todos
   - **32–45 s:** Vuelta a Profe Vale cerrando con tono sereno y cercano, invitando a opinar en comentarios.
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **¿Reconocimiento facial en el súper y la escuela?**
-  - `6–18 s`: **77 % lo rechaza en tiendas · 67 % en escuelas** *(Ada Lovelace Institute)*
+  - `6–18 s`: **77 % lo rechaza en tiendas · 67 % en escuelas**
   - `19–30 s`: **70 % pide pausar su venta hasta tener leyes claras**
   - `35–45 s`: **Tu rostro no es una contraseña · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Aceptarías que te escaneen la cara para entrar al súper o a la escuela? Cuando el Instituto Ada Lovelace encuestó a más de cuatro mil cien adultos, la ciudadanía marcó un límite clarísimo: el setenta y siete por ciento rechaza el reconocimiento facial en comercios, el setenta y seis por ciento en selección laboral, el sesenta y siete por ciento en escuelas y el sesenta y uno por ciento en el transporte público. Además, siete de cada diez personas piden pausar su venta hasta que existan leyes y controles estrictos. Tu rostro no es una contraseña que podés cambiar si se filtra. Leé el informe explicado en profevale punto com punto ar."
+  "¿Aceptarías que te escaneen la cara para entrar al súper o a la escuela? Cuando se encuestó a más de cuatro mil cien adultos sobre el tema, la ciudadanía marcó un límite clarísimo: el setenta y siete por ciento rechaza el reconocimiento facial en comercios, el setenta y seis por ciento en selección laboral, el sesenta y siete por ciento en escuelas y el sesenta y uno por ciento en el transporte público. Además, siete de cada diez personas piden pausar su venta hasta que existan leyes y controles estrictos. Tu rostro no es una contraseña que podés cambiar si se filtra. Leé la nota completa en profevale punto com punto ar."

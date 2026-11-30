@@ -45,6 +45,12 @@
       "secondaryStyle": "soft-claymation",
       "secondaryRule": "Reservar plastilina / soft-claymation únicamente para representar metáforas visuales o situaciones conceptuales originales que no existirían en una foto real."
     },
+    "attributionStyle": {
+      "rule": "Priorizar la explicación directa del hecho con voz propia de Profe Vale, sin hacer hincapié constante en quién escribió el estudio ni nombrar investigadores o títulos de papers en el cuerpo, widget o guiones.",
+      "inBodyMention": "Opcional y breve solo cuando realmente aporte al relato; no es necesario mencionar la fuente ni autores dentro del cuerpo en todos los artículos.",
+      "footerSource": "Mantener siempre la fuente verificada y su enlace al pie en la sección [transparency] como respaldo de veracidad.",
+      "personBioInReference": "Solo cuando en la nota se cite explícitamente a una persona específica, agregar al pie en la referencia una aclaración breve de quién es en un máximo de 10 palabras."
+    },
     "blockedClickbaitPatterns": [
       "no vas a creer",
       "te dejará sin palabras",

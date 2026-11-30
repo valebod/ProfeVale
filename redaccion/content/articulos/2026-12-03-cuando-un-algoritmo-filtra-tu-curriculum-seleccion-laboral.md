@@ -7,7 +7,7 @@ date: "2026-12-03"
 category: "trabajo-y-dignidad"
 tags: ["selección laboral", "currículum", "sesgos", "dignidad humana", "Rerum Novarum", "ACM FAccT"]
 read_time: "3 min"
-summary: "Una investigación de Manish Raghavan, Solon Barocas, Jon Kleinberg y Karen Levy analizó 18 proveedores de software de selección laboral y mostró por qué sus promesas de 'cero sesgos' son difíciles de verificar y pueden repetir viejas injusticias."
+summary: "Cada vez más empresas usan software automático para filtrar currículums y entrevistas, pero un análisis sobre 18 proveedores mostró por qué sus promesas de 'cero sesgos' son difíciles de verificar y pueden repetir viejas injusticias."
 source_url: "https://dl.acm.org/doi/10.1145/3351095.3372828"
 source_doi: "10.1145/3351095.3372828"
 source_title: "Mitigating Bias in Algorithmic Hiring: Evaluating Claims and Practices"
@@ -25,25 +25,25 @@ Buscar trabajo después de los cuarenta o de los cincuenta ya trae suficientes n
 
 Cada vez más empresas utilizan programas automáticos para preseleccionar candidatos mediante currículums, juegos digitales o grabaciones de video. Sus fabricantes suelen promocionarlos como más rápidos y “libres de prejuicios humanos”. Pero ¿es verdad que un algoritmo elige con mayor justicia que una persona?
 
-## [breakdown] Qué descubrió la investigación de ACM FAT* 2020 sobre selección algorítmica
+## [breakdown] Cómo funcionan los filtros automáticos de empleo y por qué pueden fallar
 
-En el estudio *Mitigating Bias in Algorithmic Hiring: Evaluating Claims and Practices*, presentado en la conferencia académica **ACM FAT\* 2020** (hoy conocida como **ACM FAccT**), los investigadores **Manish Raghavan, Solon Barocas, Jon Kleinberg y Karen Levy** analizaron de manera sistemática las prácticas y declaraciones públicas de **18 proveedores comerciales** de herramientas de evaluación previa al empleo, entre ellos plataformas que analizan cuestionarios, juegos cognitivos y entrevistas en video.
+Al analizar las prácticas y declaraciones públicas de **18 proveedores comerciales** de herramientas de evaluación previa al empleo —plataformas que examinan currículums, cuestionarios, juegos cognitivos y entrevistas en video—, salen a la luz varias grietas detrás de la promesa tecnológica.
 
 El primer hallazgo es revelador: aunque muchas compañías afirman en su publicidad que sus sistemas son “imparciales” o que “eliminan el sesgo”, sus algoritmos y bases de datos se guardan como **secretos comerciales**. Eso impide que auditores independientes, trabajadores o aspirantes verifiquen si esas promesas se cumplen en la realidad. Además, no existe un estándar común en la industria sobre qué significa exactamente “justicia” o “validez” en un proceso de contratación.
 
 El segundo punto clave está en **cómo aprende el programa**. Para predecir quién será un “buen empleado”, el software necesita datos históricos: por ejemplo, calificaciones de antiguos jefes o tiempo de permanencia en el puesto. Pensalo como elegir a los próximos docentes de una escuela mirando únicamente una foto vieja de quiénes recibieron premios veinte años atrás. Si en el pasado una empresa contrató menos mujeres, descartó personas mayores o evaluó con sesgo a ciertos grupos, el algoritmo aprende esos mismos patrones y los reproduce con apariencia de cálculo matemático neutral.
 
-El estudio también analiza un nudo legal y técnico importante. Algunos proveedores intentan corregir el **impacto dispar** —es decir, cuando un filtro perjudica desproporcionadamente a un grupo protegido— quitando variables relacionadas con género o edad o ajustando el modelo. Sin embargo, para medir si un sistema discrimina, hace falta recolectar datos demográficos sensibles, algo que choca a menudo con leyes de privacidad y normas antidiscriminatorias. Por eso los autores concluyen que el sesgo en la contratación no se resuelve con un botón automático: exige **transparencia verificable, auditorías externas y responsabilidad humana** en cada etapa.
+Además, existe un nudo legal y técnico difícil de destrabar. Algunos proveedores intentan corregir el **impacto dispar** —es decir, cuando un filtro perjudica desproporcionadamente a un grupo protegido— quitando variables relacionadas con género o edad o ajustando el modelo. Sin embargo, para medir si un sistema discrimina, hace falta recolectar datos demográficos sensibles, algo que choca a menudo con leyes de privacidad y normas antidiscriminatorias. Por eso el sesgo en la contratación no se resuelve con un botón automático: exige **transparencia verificable, auditorías externas y responsabilidad humana** en cada etapa.
 
 ## [widget] Detrás del filtro automático: qué observar en la selección laboral
 
 ```json
 {
   "type": "interactive-matrix",
-  "title": "Tres claves del estudio de Raghavan, Barocas, Kleinberg y Levy (FAT* 2020)",
+  "title": "Tres claves para entender los filtros automáticos de selección laboral",
   "subtitle": "Explorá por qué las herramientas automáticas de Recursos Humanos necesitan control humano y reglas claras.",
   "controlsLabel": "Seleccioná un aspecto del proceso",
-  "sourceNote": "Raghavan, Barocas, Kleinberg & Levy · ACM FAT* (2020)",
+  "sourceNote": "Análisis de 18 proveedores de software laboral · Ver referencia completa al final",
   "items": [
     {
       "label": "Promesas opacas",
@@ -113,9 +113,9 @@ En sintonía con la mirada humanista de *Magnifica Humanitas*, cada postulante l
 
 Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero hablar de algo que preocupa a muchísima gente que busca trabajo o cambia de rumbo después de los cuarenta: qué pasa cuando el primero que lee tu currículum no es una persona, sino un algoritmo.
 
-[pausa 0.8s] Muchas empresas compran programas que filtran currículums, evalúan juegos digitales o analizan entrevistas grabadas en video, bajo la promesa de eliminar los prejuicios humanos. [pausa 0.6s] Pero en dos mil veinte, cuatro investigadores —Manish Raghavan, Solon Barocas, Jon Kleinberg y Karen Levy— publicaron en la conferencia académica ACM FAT* (pronunciado "A-C-M Fat Star") un análisis detallado de dieciocho proveedores comerciales de este tipo de software.
+[pausa 0.8s] Muchas empresas compran programas que filtran currículums, evalúan juegos digitales o analizan entrevistas grabadas en video, bajo la promesa de eliminar los prejuicios humanos. [pausa 0.6s] Sin embargo, una investigación que analizó a dieciocho proveedores comerciales de este tipo de software mostró una realidad muy distinta.
 
-[pausa 0.8s] ¿Qué encontraron? [pausa 0.5s] Primero, que casi todas las promesas de “cero sesgos” descansan sobre sistemas cerrados bajo secreto comercial, imposibles de auditar por fuera. [pausa 0.7s] Y segundo, que estos programas aprenden mirando datos del pasado. [pausa 0.5s] Es como elegir al próximo cocinero de un restaurante midiendo únicamente cuánto se parece al cocinero de hace veinte años: si antes hubo discriminación por edad o por género, el programa la repite disfrazada de cálculo objetivo.
+[pausa 0.8s] ¿Qué aparece cuando miramos detrás del telón? [pausa 0.5s] Primero, que casi todas las promesas de “cero sesgos” descansan sobre sistemas cerrados bajo secreto comercial, imposibles de auditar por fuera. [pausa 0.7s] Y segundo, que estos programas aprenden mirando datos del pasado. [pausa 0.5s] Es como elegir al próximo cocinero de un restaurante midiendo únicamente cuánto se parece al cocinero de hace veinte años: si antes hubo discriminación por edad o por género, el programa la repite disfrazada de cálculo objetivo.
 
 [pausa 0.8s] Hace más de un siglo, *Rerum Novarum* (pronunciado "Rérum Novárum") ya nos advertía que el trabajo humano no es una mercancía. [pausa 0.6s] Y la tradición de *Magnifica Humanitas* (pronunciado "Mañífica Umanítas") nos recuerda que detrás de cada currículum hay una vida entera que merece escucha real, no un descarte automático.
 
@@ -127,12 +127,12 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero hablar de algo que preocupa a much
 - **Dirección visual / B-roll:**
   - **0–3 s:** Plano cerrado de un currículum impreso sobre un escritorio de madera mientras la mano de Profe Vale apoya un lápiz al costado con calma.
   - **3–18 s:** Fotografía editorial en 35mm de la entrevista cara a cara entre dos adultos en una oficina luminosa, con movimiento suave de cámara.
-  - **18–32 s:** Corte a Profe Vale explicando tres alertas del estudio: "18 plataformas analizadas", "Secretos comerciales sin auditoría", "Datos del pasado que repiten sesgos".
-  - **32–45 s:** Placa sobria en crema `#FAF7F2` y azul `#005388` citando ACM FAT* 2020 y `profevale.com.ar/articulos`.
+  - **18–32 s:** Corte a Profe Vale explicando tres alertas concretas: "18 plataformas analizadas", "Secretos comerciales sin auditoría", "Datos del pasado que repiten sesgos".
+  - **32–45 s:** Placa sobria en crema `#FAF7F2` y azul `#005388` con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **Cuando un algoritmo filtra tu currículum**
-  - `8–18 s`: **18 proveedores analizados · Promesas sin prueba abierta** *(Raghavan et al. · ACM FAT* 2020)*
+  - `8–18 s`: **18 proveedores analizados · Promesas sin prueba abierta**
   - `20–32 s`: **1. Cajas negras · 2. Sesgos históricos · 3. Derecho a mirada humana**
   - `35–45 s`: **El trabajo es dignidad, no un puntaje · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Y si tu currículum fue rechazado antes de que ningún ser humano leyera tu nombre? Un estudio clave de la conferencia ACM FAT* analizó a dieciocho empresas que venden software para filtrar postulantes y descubrió algo preocupante: muchas prometen cero sesgos, pero sus modelos son cajas negras imposibles de verificar. Además, como aprenden de contrataciones pasadas, pueden repetir viejos prejuicios por edad o género. Un programa puede ordenar archivos, pero evaluar a una persona que ofrece su trabajo exige escucha y dignidad humana. Leé el análisis completo en profevale punto com punto ar."
+  "¿Y si tu currículum fue rechazado antes de que ningún ser humano leyera tu nombre? Un análisis sobre dieciocho empresas que venden software para filtrar postulantes descubrió algo preocupante: muchas prometen cero sesgos, pero sus modelos son cajas negras imposibles de verificar. Además, como aprenden de contrataciones pasadas, pueden repetir viejos prejuicios por edad o género. Un programa puede ordenar archivos, pero evaluar a una persona que ofrece su trabajo exige escucha y dignidad humana. Leé el análisis completo en profevale punto com punto ar."

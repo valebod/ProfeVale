@@ -7,7 +7,7 @@ date: "2026-12-04"
 category: "sesgos-y-derechos"
 tags: ["transparencia", "modelos fundacionales", "derechos de autor", "trabajo de datos", "Stanford HAI"]
 read_time: "3 min"
-summary: "El Foundation Model Transparency Index de Stanford, MIT y Princeton evaluó a 10 grandes desarrolladores de IA en 100 indicadores: el promedio fue apenas 37 sobre 100 y ninguna empresa informó con claridad sobre autores ni derechos de autor de sus datos."
+summary: "Al evaluar a 10 grandes desarrolladores de inteligencia artificial en 100 indicadores de transparencia, el promedio fue apenas 37 sobre 100 y ninguna empresa informó con claridad sobre autores ni derechos de autor de los datos que usó para entrenar."
 source_url: "https://arxiv.org/abs/2310.12941"
 source_doi: "arXiv:2310.12941"
 source_title: "The Foundation Model Transparency Index"
@@ -23,13 +23,11 @@ nano_banana_prompt: "Editorial 35mm photograph shot on Kodak Portra 400, crisp n
 
 Imaginá entrar a un restaurante muy concurrido donde toda la ciudad almuerza cada día. Antes de pedir, preguntás algo lógico: *¿de dónde vienen los ingredientes, quién los preparó en la cocina y qué pasa si alguien tiene una alergia?* El mozo sonríe, te entrega una carpeta elegante y, al abrirla, descubrís que seis de cada diez hojas están en blanco. Te dicen que la receta es espectacular, pero te piden que comas a ciegas.
 
-Algo muy parecido ocurre hoy con los llamados **modelos fundacionales** —los grandes sistemas de inteligencia artificial que están detrás de los chatbots, buscadores y asistentes más usados del planeta. Un equipo de investigadores encabezado por la Universidad de Stanford decidió ponerles una lupa sistemática y medir, con números concretos, cuánto nos cuentan realmente las grandes empresas tecnológicas.
+Algo muy parecido ocurre hoy con los llamados **modelos fundacionales** —los grandes sistemas de inteligencia artificial que están detrás de los chatbots, buscadores y asistentes más usados del planeta. Una evaluación independiente impulsada desde la Universidad de Stanford decidió ponerles una lupa y medir, con números concretos, cuánto nos cuentan realmente las grandes empresas tecnológicas.
 
-## [breakdown] Qué midió el Foundation Model Transparency Index de Stanford, en palabras simples
+## [breakdown] Cien indicadores bajo la lupa: qué esconden y qué muestran las grandes empresas de IA
 
-En el informe *The Foundation Model Transparency Index* (`arXiv:2310.12941`), publicado en octubre de 2023 por **Rishi Bommasani, Kevin Klyman, Shayne Longpre, Sayash Kapoor, Nestor Maslej, Betty Xiong, Daniel Zhang y Percy Liang** —investigadores de **Stanford CRFM / HAI**, el **MIT** y **Princeton**—, el equipo evaluó a **10 grandes desarrolladores de inteligencia artificial** analizando sus modelos insignia (como Llama 2 de Meta, GPT-4 de OpenAI, PaLM 2 de Google, Claude 2 de Anthropic y Titan Text de Amazon).
-
-Para que la medición fuera justa y verificable, diseñaron **100 indicadores detallados** divididos en tres grandes tramos de la vida de un modelo:
+El índice de transparencia de Stanford evaluó a **10 grandes desarrolladores de inteligencia artificial** analizando sus modelos insignia —como Llama 2 de Meta, GPT-4 de OpenAI, PaLM 2 de Google, Claude 2 de Anthropic y Titan Text de Amazon— mediante **100 indicadores concretos** divididos en tres grandes tramos de la vida de un modelo:
 
 - **Aguas arriba (32 indicadores):** los ingredientes con los que se construye la IA —origen de los datos, derechos de autor, **condiciones laborales y salarios de quienes etiquetan información**, cómputo y energía utilizados.
 - **El modelo en sí:** su arquitectura, tamaño, capacidades reales y evaluaciones de riesgo.
@@ -39,18 +37,18 @@ Los resultados de aquella primera radiografía fueron elocuentes: el **promedio 
 
 El punto más oscuro estuvo justamente en el origen de los ingredientes: los **32 indicadores aguas arriba** obtuvieron los peores puntajes de todo el índice. Tres compañías (Amazon, AI21 Labs e Inflection) sacaron **cero puntos** en ese bloque completo, y **las diez empresas evaluadas obtuvieron cero** en los indicadores sobre creadores de los datos, estado de derechos de autor y medidas frente al uso de obras protegidas.
 
-Sin embargo, el estudio cierra con una noticia esperanzadora y práctica: **82 de los 100 indicadores fueron cumplidos al menos por alguna de las empresas**. Eso demuestra que la opacidad no es un límite técnico inevitable, sino una decisión comercial que puede y debe cambiar si la sociedad exige reglas claras.
+Sin embargo, esta radiografía cierra con una noticia esperanzadora y práctica: **82 de los 100 indicadores fueron cumplidos al menos por alguna de las empresas**. Eso demuestra que la opacidad no es un límite técnico inevitable, sino una decisión comercial que puede y debe cambiar si la sociedad exige reglas claras.
 
 ## [widget] Radiografía de transparencia: puntajes del índice de Stanford
 
 ```json
 {
   "type": "chartjs",
-  "title": "Transparencia de los grandes modelos de IA según Stanford (sobre 100 indicadores)",
-  "subtitle": "Puntajes verificados del Foundation Model Transparency Index inicial (Bommasani et al., 2023, arXiv:2310.12941).",
-  "ariaLabel": "Gráfico de barras horizontales con los puntajes sobre 100 del Foundation Model Transparency Index 2023: Meta Llama 2 con 54, OpenAI GPT-4 con 48, Google PaLM 2 con 40, promedio de los 10 desarrolladores con 37, Anthropic Claude 2 con 36 y Amazon Titan Text con 12, frente a 82 indicadores alcanzados por al menos una empresa.",
+  "title": "Qué tan transparentes son los grandes modelos de IA (sobre 100 indicadores)",
+  "subtitle": "Puntajes iniciales sobre 100 indicadores de transparencia evaluados por Stanford.",
+  "ariaLabel": "Gráfico de barras horizontales con los puntajes sobre 100 del índice de transparencia de Stanford: Meta Llama 2 con 54, OpenAI GPT-4 con 48, Google PaLM 2 con 40, promedio de los 10 desarrolladores con 37, Anthropic Claude 2 con 36 y Amazon Titan Text con 12, frente a 82 indicadores alcanzados por al menos una empresa.",
   "caption": "El promedio de los 10 desarrolladores evaluados fue 37/100, aunque 82 de los 100 indicadores ya fueron cumplidos por al menos una empresa.",
-  "sourceNote": "Bommasani et al. · Stanford CRFM / HAI, MIT & Princeton (arXiv:2310.12941)",
+  "sourceNote": "Índice de Transparencia de Modelos · Stanford (2023) · Ver referencia completa al final",
   "tableHeaders": ["Modelo / Referencia evaluada", "Puntaje (de 100)", "Lectura clave"],
   "tableRows": [
     { "label": "Indicadores cumplidos por al menos 1 empresa", "values": ["82 / 100", "Demuestra que mayor transparencia es viable"] },
@@ -133,7 +131,7 @@ El índice de Stanford nos regala una lección ciudadana muy alentadora: no esta
 
 Hola, soy Profe Vale. [pausa 0.6s] Imaginá ir a comer a un restaurante donde almuerza toda la ciudad y pedir la lista de ingredientes y cuidados para alergias… y que te entreguen una carta con seis de cada diez hojas en blanco. [pausa 0.7s] Algo muy parecido pasa hoy con los grandes modelos de inteligencia artificial.
 
-[pausa 0.8s] Para medirlo sin conjeturas, un equipo de investigadores de la Universidad de Stanford, el MIT (pronunciado "Eme-I-Te") y Princeton —encabezado por Rishi Bommasani y Percy Liang— creó el *Foundation Model Transparency Index* (pronunciado "Faundéishon Módel Transpárensi Índex"). [pausa 0.7s] Evaluaron a diez grandes desarrolladores de inteligencia artificial a través de cien indicadores concretos: desde cómo obtienen sus datos, cómo pagan a quienes etiquetan información y qué hacen con los derechos de autor, hasta cómo miden riesgos y qué impacto tienen en los usuarios.
+[pausa 0.8s] Para medirlo sin conjeturas, un índice impulsado desde la Universidad de Stanford evaluó a diez grandes desarrolladores de inteligencia artificial a través de cien indicadores concretos: desde cómo obtienen sus datos, cómo pagan a quienes etiquetan información y qué hacen con los derechos de autor, hasta cómo miden riesgos y qué impacto tienen en los usuarios.
 
 [pausa 0.8s] Los números hablaron por sí solos. [pausa 0.5s] El promedio general fue apenas treinta y siete sobre cien. [pausa 0.6s] Meta con Llama 2 lideró con cincuenta y cuatro puntos, OpenAI con GPT-4 obtuvo cuarenta y ocho, Google con PaLM 2 alcanzó cuarenta, Anthropic con Claude 2 sumó treinta y seis y Amazon Titan Text quedó en doce. [pausa 0.7s] Pero lo más llamativo estuvo en el origen de los datos: ninguna de las diez empresas logró un solo punto en transparencia sobre autores y derechos de autor de los materiales usados para entrenar.
 
@@ -146,11 +144,11 @@ Hola, soy Profe Vale. [pausa 0.6s] Imaginá ir a comer a un restaurante donde al
   - **0–3 s:** Plano medio de Profe Vale abriendo una carpeta con hojas mayormente en blanco y mirando a cámara con gesto sereno y crítico.
   - **3–18 s:** Ilustración en plastilina de la mujer alumbrando con una pequeña linterna la maqueta de cristal esmerilado, seguida de las barras de puntaje del índice de Stanford.
   - **18–32 s:** Corte a Profe Vale destacando dos cifras claras: "Promedio: 37 sobre 100" y "Cero puntos en derechos de autor de los datos".
-  - **32–45 s:** Placa limpia en crema `#FAF7F2` y azul `#005388` citando Stanford CRFM / HAI (`arXiv:2310.12941`) y `profevale.com.ar/articulos`.
+  - **32–45 s:** Placa limpia en crema `#FAF7F2` y azul `#005388` con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **¿Qué tan transparentes son las empresas de IA?**
-  - `8–18 s`: **Promedio: 37 / 100 en el índice de Stanford** *(Bommasani et al.)*
+  - `8–18 s`: **Promedio: 37 / 100 en el índice de Stanford**
   - `20–32 s`: **0 / 10 empresas detallan derechos de autor · 82 / 100 indicadores sí son posibles**
   - `35–45 s`: **Exigir transparencia es cuidar derechos · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Qué nota se sacan en transparencia las grandes empresas de inteligencia artificial? Investigadores de Stanford, el MIT y Princeton evaluaron a diez desarrolladores clave en cien indicadores concretos. El resultado fue contundente: el promedio general fue apenas treinta y siete sobre cien, con Llama 2 en cincuenta y cuatro, GPT-4 en cuarenta y ocho y PaLM 2 en cuarenta. Además, ninguna empresa obtuvo puntos al informar sobre autores y derechos de autor de sus datos. Lo bueno: ochenta y dos de esos cien indicadores ya son posibles hoy. Mirá el gráfico completo en profevale punto com punto ar."
+  "¿Qué nota se sacan en transparencia las grandes empresas de inteligencia artificial? Un índice de la Universidad de Stanford evaluó a diez desarrolladores clave en cien indicadores concretos. El resultado fue contundente: el promedio general fue apenas treinta y siete sobre cien, con Llama 2 en cincuenta y cuatro, GPT-4 en cuarenta y ocho y PaLM 2 en cuarenta. Además, ninguna empresa obtuvo puntos al informar sobre autores y derechos de autor de sus datos. Lo bueno: ochenta y dos de esos cien indicadores ya son posibles hoy. Mirá el gráfico completo en profevale punto com punto ar."

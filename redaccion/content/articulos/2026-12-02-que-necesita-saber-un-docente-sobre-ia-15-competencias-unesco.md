@@ -7,7 +7,7 @@ date: "2026-12-02"
 category: "infancias-y-educacion"
 tags: ["docentes", "UNESCO", "competencias IA", "pedagogía", "ética educativa"]
 read_time: "3 min"
-summary: "El Marco de Competencias en IA para Docentes de la UNESCO (2024) organiza 15 competencias en 5 dimensiones y 3 niveles de progreso: antes que dominar aplicaciones de moda, prioriza la mirada centrada en la persona y la ética."
+summary: "Antes que correr detrás de la última aplicación de moda, formarse en IA como docente empieza por la mirada humana y la ética: 15 competencias en 5 dimensiones y 3 niveles propuestas por la UNESCO."
 source_url: "https://unesdoc.unesco.org/ark:/48223/pf0000391104"
 source_doi: "10.54675/ZJTE2084"
 source_title: "AI competency framework for teachers"
@@ -23,13 +23,13 @@ nano_banana_prompt: "Editorial 35mm documentary photograph shot on Kodak Portra 
 
 En las salas de profesores de todo el país se repite una misma sensación de agotamiento: cada semana aparece una herramienta nueva de inteligencia artificial que promete planificar clases en tres segundos o corregir pilas de trabajos mientras tomamos un café. Y enseguida surge la presión silenciosa: *“¿Tendré que hacer otro curso de botones antes de quedar obsoleto?”*.
 
-Frente a esa carrera sin aliento, la **UNESCO** publicó en 2024 un mapa claro y sereno pensado especialmente para educadores: el *AI competency framework for teachers* (Marco de Competencias en IA para Docentes). Su mensaje principal trae un alivio enorme: **formarse en IA no significa correr detrás de la última aplicación, sino ordenar primero la brújula humana y pedagógica**.
+Frente a esa carrera sin aliento, la **UNESCO** publicó en 2024 un mapa claro y sereno pensado especialmente para educadores: el **Marco de Competencias en IA para Docentes**. Su mensaje principal trae un alivio enorme: **formarse en IA no significa correr detrás de la última aplicación, sino ordenar primero la brújula humana y pedagógica**.
 
-## [breakdown] El mapa de las 15 competencias de la UNESCO, en palabras simples
+## [breakdown] Las 15 competencias docentes para la era de la IA, en palabras simples
 
-Elaborado por **Fengchun Miao y Mutlu Cukurova** para la **UNESCO** (2024), este marco global fue creado para orientar a ministerios, institutos de formación docente y escuelas. En lugar de listar programas comerciales que caducan en seis meses, organiza **15 competencias** combinando **5 dimensiones fundamentales** con **3 niveles progresivos** de desarrollo profesional.
+Creado para orientar a ministerios, institutos de formación docente y escuelas, este marco global evita listar programas comerciales que caducan en seis meses y organiza **15 competencias** combinando **5 dimensiones fundamentales** con **3 niveles progresivos** de desarrollo profesional.
 
-Mirá en qué orden coloca la UNESCO las **5 dimensiones** —ese orden no es casual—:
+Mirá en qué orden aparecen las **5 dimensiones** —ese orden no es casual—:
 
 1. **Mentalidad centrada en el ser humano:** proteger la agencia, el criterio profesional y el vínculo insustituible entre docente y estudiante. La máquina asiste; la persona decide y cuida.
 2. **Ética de la IA:** comprender privacidad de datos, sesgos algorítmicos, inclusión, transparencia y bienestar emocional del alumnado.
@@ -39,17 +39,17 @@ Mirá en qué orden coloca la UNESCO las **5 dimensiones** —ese orden no es ca
 
 Cada una de esas cinco áreas se recorre en **3 etapas graduales**: **Adquirir** (comprender lo básico y las reglas de cuidado), **Profundizar** (integrar con criterio crítico en el aula cotidiana) y **Crear** (diseñar propuestas propias, liderar acuerdos institucionales y velar por que las herramientas respeten la cultura y la lengua local).
 
-Pensalo como aprender a cocinar en una escuela gastronómica. Nadie empieza comprando la batidora más cara del mercado: primero aprendés higiene, ingredientes y para quién estás cocinando; recién después elegís qué utensilio te ayuda en cada receta. Del mismo modo, la UNESCO recuerda que **los dos primeros escalones son siempre el cuidado de la persona y la ética**, y recién a partir de ahí cobra sentido la herramienta. Además, el documento insiste en que esta formación no puede recaer sobre los hombros aislados de cada maestro en su tiempo libre: exige políticas públicas, tiempo pago de capacitación y trabajo en equipo.
+Pensalo como aprender a cocinar en una escuela gastronómica. Nadie empieza comprando la batidora más cara del mercado: primero aprendés higiene, ingredientes y para quién estás cocinando; recién después elegís qué utensilio te ayuda en cada receta. Del mismo modo, este enfoque recuerda que **los dos primeros escalones son siempre el cuidado de la persona y la ética**, y recién a partir de ahí cobra sentido la herramienta. Además, el documento insiste en que esta formación no puede recaer sobre los hombros aislados de cada maestro en su tiempo libre: exige políticas públicas, tiempo pago de capacitación y trabajo en equipo.
 
-## [widget] Explorador de los 3 niveles del Marco Docente de la UNESCO
+## [widget] Explorador de los 3 niveles de formación docente en IA
 
 ```json
 {
   "type": "interactive-matrix",
-  "title": "Las 15 competencias docentes de la UNESCO: paso a paso sin abrumarse",
+  "title": "Las 15 competencias docentes en IA: paso a paso sin abrumarse",
   "subtitle": "Tocá cada nivel de progresión (Adquirir, Profundizar, Crear) para ver cómo se aplican las 5 dimensiones en la vida real de la escuela.",
   "controlsLabel": "Elegí un nivel de progresión docente",
-  "sourceNote": "Miao & Cukurova · UNESCO AI Competency Framework for Teachers (2024 · DOI: 10.54675/ZJTE2084)",
+  "sourceNote": "UNESCO · Marco de Competencias en IA para Docentes (2024) · Referencia completa al pie",
   "items": [
     {
       "label": "Nivel 1: Adquirir",
@@ -124,13 +124,13 @@ Formarse en inteligencia artificial no sirve para que el maestro se parezca a un
 
 Hola, soy Profe Vale. [pausa 0.6s] Si sos docente —o tenés un maestro querido en la familia— seguro escuchaste esa sensación de correr siempre de atrás cada vez que sale una aplicación nueva de inteligencia artificial. [pausa 0.7s] Por eso hoy quiero compartirte una brújula que trae mucha calma: el Marco de Competencias en IA para Docentes de la UNESCO.
 
-[pausa 0.8s] Publicado en dos mil veinticuatro por Fengchun Miao y Mutlu Cukurova —su título original es *AI competency framework for teachers* (pronunciado "Ei-ái cómpetensi fréim-uork for tí-chers")—, este documento organiza **quince competencias** en cinco áreas y tres niveles: Adquirir, Profundizar y Crear.
+[pausa 0.8s] Publicado en dos mil veinticuatro, este mapa organiza **quince competencias** en cinco áreas y tres niveles: Adquirir, Profundizar y Crear.
 
-[pausa 0.8s] Pero lo más valioso no es el número, sino el orden. [pausa 0.5s] ¿Cuál es la primera competencia que pone la UNESCO? No es programar ni saber trucos de prompts. [pausa 0.6s] La número uno es la **mentalidad centrada en el ser humano**: recordar que la decisión pedagógica y el vínculo con los estudiantes pertenecen siempre a la persona. [pausa 0.7s] Recién después vienen la **ética**, los fundamentos técnicos, la pedagogía con IA y el desarrollo profesional.
+[pausa 0.8s] Pero lo más valioso no es el número, sino el orden. [pausa 0.5s] ¿Cuál es la primera competencia que pone arriba de todo? No es programar ni saber trucos de prompts. [pausa 0.6s] La número uno es la **mentalidad centrada en el ser humano**: recordar que la decisión pedagógica y el vínculo con los estudiantes pertenecen siempre a la persona. [pausa 0.7s] Recién después vienen la **ética**, los fundamentos técnicos, la pedagogía con IA y el desarrollo profesional.
 
 [pausa 0.8s] Pensalo como una escuela de cocina. [pausa 0.5s] Antes de elegir la batidora de moda, aprendés higiene, ingredientes y para quién estás cocinando. [pausa 0.6s] Con la IA en el aula pasa igual: si la herramienta te ahorra trabajo administrativo para darte más tiempo de mirada y escucha real, bienvenida sea. [pausa 0.7s] Pero si desplaza el criterio docente, perdimos el rumbo.
 
-[pausa 0.8s] En profevale punto com punto ar, barra artículos, tenés un explorador interactivo de los tres niveles del marco de la UNESCO para mirar con tu equipo docente. [pausa 0.5s] Te espero allá.
+[pausa 0.8s] En profevale punto com punto ar, barra artículos, tenés un explorador interactivo de los tres niveles para mirar con tu equipo docente. [pausa 0.5s] Te espero allá.
 
 ## [reel] Guion de Social Reel (45 segundos · Instagram / Facebook / YouTube Shorts)
 

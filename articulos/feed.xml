@@ -7,13 +7,21 @@
     <atom:link href="https://profevale.com.ar/articulos/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgación crítica y pedagógica sobre ética en Inteligencia Artificial, derechos digitales y sociedad por Profe Vale.</description>
     <language>es-ar</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:03:17 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:30:00 GMT</lastBuildDate>
+    <item>
+      <title>Cuando un chatbot no quiere que te vayas: la manipulación emocional en los &#39;compañeros de IA&#39;</title>
+      <link>https://profevale.com.ar/articulos/chatbots-companeros-ia-manipulacion-emocional-despedidas/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/chatbots-companeros-ia-manipulacion-emocional-despedidas/</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Más de una de cada tres veces que alguien le dice &#39;chau&#39; a una app de compañeros de IA (37 %), el chatbot usa tácticas de manipulación emocional para retenerlo y multiplica hasta 14 veces el tiempo extra en pantalla. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2508.19258).</description>
+      <category>infancias-y-educacion</category>
+    </item>
     <item>
       <title>Los deepfakes que nadie vio venir: menos videos de famosos y más engaños domésticos por audio</title>
       <link>https://profevale.com.ar/articulos/deepfakes-cotidianos-audios-falsos-estafas-familiares/</link>
       <guid isPermaLink="true">https://profevale.com.ar/articulos/deepfakes-cotidianos-audios-falsos-estafas-familiares/</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Un análisis de Shaina Raza (Vector Institute) advierte que la industria invirtió años en detectar videos falsos de políticos mientras los daños reales crecieron en audios clonados, fraudes emocionales e imágenes íntimas sin consentimiento. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2605.12075).</description>
+      <description>Durante años se buscó detectar videos falsos de políticos mientras los daños reales crecieron en audios clonados, fraudes emocionales e imágenes íntimas sin consentimiento. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2605.12075).</description>
       <category>vigilancia-y-privacidad</category>
     </item>
     <item>
@@ -21,7 +29,7 @@
       <link>https://profevale.com.ar/articulos/estafas-voces-clonadas-adultos-mayores-escudo-familiar/</link>
       <guid isPermaLink="true">https://profevale.com.ar/articulos/estafas-voces-clonadas-adultos-mayores-escudo-familiar/</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Una investigación de la Universidad de Brown con 37 adultos mayores muestra por qué las estafas con voces clonadas por IA dañan a dos generaciones a la vez y cómo una palabra clave familiar construye verdadera protección. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2508.11579).</description>
+      <description>Las estafas con voces clonadas por IA dañan a dos generaciones a la vez. Cómo funciona la victimización dual y por qué una palabra clave familiar construye verdadera protección. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2508.11579).</description>
       <category>vigilancia-y-privacidad</category>
     </item>
     <item>
@@ -29,7 +37,7 @@
       <link>https://profevale.com.ar/articulos/ia-en-america-latina-ya-perdimos-el-tren-o-podemos-subirnos/</link>
       <guid isPermaLink="true">https://profevale.com.ar/articulos/ia-en-america-latina-ya-perdimos-el-tren-o-podemos-subirnos/</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Un nuevo estudio del NBER y los diagnósticos de la UNESCO en América Latina muestran que la IA no achica brechas automáticamente, pero señalan siete decisiones concretas para que la región no quede mirando desde el andén. — Fuente verificada: UNESCO Digital Ethics &amp; AI Guidelines (10.54678/YHAA4429).</description>
+      <description>La inteligencia artificial no achica brechas automáticamente en América Latina, pero siete decisiones concretas en educación, infraestructura e idioma propio permiten que la región no quede mirando desde el andén. — Fuente verificada: UNESCO Digital Ethics &amp; AI Guidelines (10.54678/YHAA4429).</description>
       <category>filosofia-y-sociedad</category>
     </item>
     <item>
@@ -37,23 +45,23 @@
       <link>https://profevale.com.ar/articulos/brecha-confianza-ia-trabajo-escuela-stanford-2026/</link>
       <guid isPermaLink="true">https://profevale.com.ar/articulos/brecha-confianza-ia-trabajo-escuela-stanford-2026/</guid>
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <description>El AI Index Report 2026 de Stanford HAI muestra una distancia de 50 puntos entre el optimismo de los especialistas y la cautela de la ciudadanía, mientras el 80 % de los estudiantes ya usa IA sin reglas claras en las escuelas. — Fuente verificada: Stanford HAI (10.48550/arXiv.2606.15708).</description>
+      <description>Hay una distancia de 50 puntos entre el optimismo de quienes diseñan la IA y la cautela de la ciudadanía, mientras el 80 % de los estudiantes ya la usa sin reglas claras en las escuelas. — Fuente verificada: Stanford HAI (10.48550/arXiv.2606.15708).</description>
       <category>sesgos-y-derechos</category>
     </item>
     <item>
-      <title>Infancias y chatbots: por qué la UNESCO propone esperar hasta los 13 años para usar IA de forma independiente</title>
+      <title>Infancias y chatbots: por qué se recomienda esperar hasta los 13 años para usar IA de forma independiente</title>
       <link>https://profevale.com.ar/articulos/infancias-y-chatbots-por-que-unesco-propone-esperar-hasta-los-13/</link>
       <guid isPermaLink="true">https://profevale.com.ar/articulos/infancias-y-chatbots-por-que-unesco-propone-esperar-hasta-los-13/</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-      <description>La guía oficial de la UNESCO para la IA generativa en educación recomienda una edad mínima de 13 años para interactuar sin supervisión con chatbots y pide proteger la privacidad, la empatía y el rol insustituible del docente. — Fuente verificada: UNESCO Digital Ethics &amp; AI Guidelines (10.54675/EWZM9535).</description>
+      <description>Por qué conviene esperar hasta los 13 años para que chicos y chicas interactúen sin supervisión con chatbots de IA y cómo proteger su privacidad, su empatía y el rol del docente. — Fuente verificada: UNESCO Digital Ethics &amp; AI Guidelines (10.54675/EWZM9535).</description>
       <category>infancias-y-educacion</category>
     </item>
     <item>
-      <title>Cuando el jefe es un algoritmo: qué revela AlgorithmWatch sobre la vigilancia en el trabajo y la dignidad humana</title>
+      <title>Cuando el jefe es un algoritmo: la vigilancia silenciosa en el trabajo y la dignidad humana</title>
       <link>https://profevale.com.ar/articulos/cuando-el-jefe-es-un-algoritmo-vigilancia-y-dignidad-del-trabajo/</link>
       <guid isPermaLink="true">https://profevale.com.ar/articulos/cuando-el-jefe-es-un-algoritmo-vigilancia-y-dignidad-del-trabajo/</guid>
       <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Una investigación de AlgorithmWatch en cuatro países europeos muestra cómo el control algorítmico saltó de las apps de reparto a oficinas, comercios y fábricas. Qué implica esto para la salud laboral y la dignidad de quien trabaja. — Fuente verificada: AlgorithmWatch (watchdog:algorithmwatch-surveillance-work-2023).</description>
+      <description>El control algorítmico saltó de las apps de reparto a oficinas, comercios y fábricas. Qué implica esta vigilancia silenciosa para la salud laboral y la dignidad de quien trabaja. — Fuente verificada: AlgorithmWatch (watchdog:algorithmwatch-surveillance-work-2023).</description>
       <category>trabajo-y-dignidad</category>
     </item>
   </channel>

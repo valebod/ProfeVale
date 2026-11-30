@@ -23,7 +23,7 @@ Editorial 35mm photograph shot on Kodak Portra 400, soft morning window light in
 
 Hola, soy Profe Vale. [pausa 0.6s] Antes, cuidar tu historia clínica era algo fácil de imaginar: era una carpeta guardada bajo llave en el consultorio de tu médico, protegida por el secreto profesional. [pausa 0.7s] Hoy, en cambio, un reloj en la muñeca mide tu pulso y tu sueño, una aplicación anota tus síntomas y el celular recuerda cada consulta que hiciste de madrugada.
 
-[pausa 0.8s] Sobre ese cambio silencioso trata un informe muy lúcido del Instituto Ada Lovelace —pronunciado "Éida Lávleis"— titulado *The Data Will See You Now*, algo así como «los datos lo atenderán ahora». [pausa 0.7s] El estudio analiza lo que llama la datificación de la salud: convertir cada señal cotidiana del cuerpo en datos procesables por computadoras.
+[pausa 0.8s] Ese cambio silencioso tiene nombre: la datificación de la salud. [pausa 0.7s] Es el proceso de convertir cada señal cotidiana de tu cuerpo en datos procesables por computadoras, muchas veces lejos de cualquier control médico.
 
 [pausa 0.7s] ¿Dónde aparece el problema? En tres fronteras que hoy se desdibujan. [pausa 0.6s] Primero, muchas aplicaciones de bienestar se venden como estilo de vida y no como dispositivos médicos, así que esquivan controles sanitarios estrictos aunque influyan en tus decisiones. [pausa 0.7s] Segundo, a diferencia del hospital, esas apps comerciales pueden monetizar o compartir información sensible, e incluso inferir problemas físicos o emocionales a partir de huellas digitales cotidianas. [pausa 0.7s] Y tercero, si la salud depende cada vez más de aparatos pagos y plataformas, quienes tienen menos acceso quedan excluidos.
 
@@ -39,10 +39,10 @@ Hola, soy Profe Vale. [pausa 0.6s] Antes, cuidar tu historia clínica era algo f
   - **32–45 s:** Vuelta a Profe Vale cerrando con consejo práctico y sonrisa serena.
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **¿Cuidado médico o negocio con tus datos?**
-  - `7–18 s`: **Apps de bienestar: fuera de las reglas médicas** *(Ada Lovelace Institute)*
+  - `7–18 s`: **Apps de bienestar: fuera de las reglas médicas**
   - `19–32 s`: **Las IA pueden inferir tu salud desde huellas cotidianas**
   - `35–45 s`: **Cuidar no es solo medir · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Sabés a dónde van los datos que junta tu reloj inteligente o tu app de salud? El informe *The Data Will See You Now*, del Instituto Ada Lovelace, muestra cómo la frontera entre tu historia clínica y el negocio digital se está borrando. Muchas aplicaciones de sueño o bienestar se presentan como estilo de vida, esquivan controles médicos estrictos y esconden acuerdos comerciales detrás de términos imposibles de leer. Peor aún: los algoritmos pueden inferir condiciones sensibles a partir de tus hábitos diarios. Antes de subir estudios o aceptar permisos a ciegas, frená un segundo. La guía práctica está en profevale punto com punto ar."
+  "¿Sabés a dónde van los datos que junta tu reloj inteligente o tu app de salud? Hoy la frontera entre tu historia clínica y el negocio digital se está borrando en silencio. Muchas aplicaciones de sueño o bienestar se presentan como estilo de vida, esquivan controles médicos estrictos y esconden acuerdos comerciales detrás de términos imposibles de leer. Peor aún: los algoritmos pueden inferir condiciones sensibles a partir de tus hábitos diarios. Antes de subir estudios o aceptar permisos a ciegas, frená un segundo. La guía práctica está en profevale punto com punto ar."
 
 ---

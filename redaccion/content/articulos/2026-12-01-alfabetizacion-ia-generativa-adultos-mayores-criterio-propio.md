@@ -7,7 +7,7 @@ date: "2026-12-01"
 category: "filosofia-y-sociedad"
 tags: ["adultos mayores", "alfabetización digital", "IA generativa", "autonomía", "arXiv"]
 read_time: "3 min"
-summary: "Una investigación con personas mayores de 65 años que interactuaron con un chatbot educativo llamado Litti muestra que sobra curiosidad para aprender sobre IA, pero que la confianza genuina exige hablar claro sobre privacidad, seguridad y límites."
+summary: "Después de los 65 años sobra curiosidad para aprender sobre inteligencia artificial, pero construir confianza real exige espacios continuos que hablen claro sobre privacidad, seguridad, estafas y límites."
 source_url: "https://arxiv.org/abs/2506.06225"
 source_doi: "arXiv:2506.06225"
 source_title: "“We need to avail ourselves of GenAI to enhance knowledge distribution”: Empowering Older Adults through GenAI Literacy"
@@ -23,34 +23,34 @@ nano_banana_prompt: "Warm editorial 35mm film photograph bathed in natural after
 
 Cada vez que en una sobremesa familiar alguien menciona la inteligencia artificial, suele aparecer el mismo prejuicio disfrazado de chiste cariñoso: *“Dejá, abuelo, esto es cosa de los chicos”*. Sin embargo, cuando escuchamos de verdad a las personas mayores de 60 o 70 años, descubrimos algo muy distinto. No falta interés ni capacidad: lo que casi siempre falta es alguien que explique sin apuro, sin siglas en inglés y sin tratar a un adulto con décadas de experiencia como si no pudiera pensar por sí mismo.
 
-Un estudio reciente publicado en **arXiv** por investigadores de la Universidad de Texas en Austin pone esta escena bajo la lupa. El título del trabajo recoge una frase textual de una persona mayor entrevistada que desarma cualquier estereotipo: *“Necesitamos aprovechar la IA generativa para ampliar la distribución del conocimiento”*.
+De hecho, cuando se escucha en profundidad a personas mayores de 65 años que se acercan por primera vez a estas herramientas, aparecen frases que desarman cualquier estereotipo, como la de un participante que lo resumió así: *“Necesitamos aprovechar la IA generativa para ampliar la distribución del conocimiento”*.
 
-## [breakdown] Qué descubrió la investigación sobre adultos mayores e IA generativa
+## [breakdown] Qué pasa cuando los adultos mayores exploran la IA paso a paso
 
-En *“We need to avail ourselves of GenAI to enhance knowledge distribution”: Empowering Older Adults through GenAI Literacy*, **Eunhye Grace Ko, Shaini Nanayakkara y Earl W. Huff Jr.** (2025) exploraron cómo acercar la alfabetización en inteligencia artificial generativa a personas de **65 años o más**. Para hacerlo, combinaron entrevistas en profundidad con sesiones prácticas guiadas por un chatbot educativo diseñado especialmente para el estudio, llamado **Litti**, que conversaba sobre conceptos básicos de IA, usos cotidianos, cuidados de seguridad y dilemas éticos.
+Cuando se trabaja la alfabetización en inteligencia artificial generativa con personas de **65 años o más** —combinando entrevistas en profundidad con sesiones prácticas guiadas por un chatbot educativo pensado para conversar sobre conceptos básicos de IA, usos cotidianos, cuidados de seguridad y dilemas éticos—, aparecen dos realidades muy claras.
 
 El primer hallazgo es una excelente noticia: aunque los participantes llegaban con niveles muy distintos de familiaridad previa con la tecnología, compartían una **curiosidad genuina y un fuerte deseo de aprender**. No querían quedar afuera de los cambios del presente ni depender siempre de un hijo o un nieto para resolver dudas cotidianas. Además, valoraron la conversación guiada como una puerta de entrada amigable y menos intimidante que un manual técnico lleno de términos oscuros.
 
 Pero el segundo hallazgo es todavía más interesante —y muy honesto—: si bien los datos mostraron una tendencia positiva en el conocimiento general después de la experiencia, esa mejora inicial no alcanzó significación estadística y, sobre todo, **no aumentó de forma significativa la confianza ni la sensación de seguridad** frente a la IA generativa.
 
-¿Qué nos enseña esto? Pensá en aprender a manejar un electrodoméstico nuevo o a usar el cajero automático por primera vez. Que alguien te muestre dónde está el botón de encendido en una charla de media hora ayuda a perder el miedo inicial, pero no alcanza para sentirte seguro si nadie te explica qué pasa si apretás mal, cómo evitar una estafa o dónde van a parar tus datos personales. Los autores concluyen que **la desconfianza de las personas mayores no es terquedad: es prudencia**. Por eso, enseñar IA a adultos mayores no puede limitarse a mostrar “trucos” para escribir textos; necesita espacios continuos que hablen de frente sobre privacidad, desinformación, fraudes y límites reales de estas herramientas.
+¿Qué nos enseña esto? Pensá en aprender a manejar un electrodoméstico nuevo o a usar el cajero automático por primera vez. Que alguien te muestre dónde está el botón de encendido en una charla de media hora ayuda a perder el miedo inicial, pero no alcanza para sentirte seguro si nadie te explica qué pasa si apretás mal, cómo evitar una estafa o dónde van a parar tus datos personales. La conclusión es tan clara como valiosa: **la desconfianza de las personas mayores no es terquedad, es prudencia**. Por eso, enseñar IA a adultos mayores no puede limitarse a mostrar “trucos” para escribir textos; necesita espacios continuos que hablen de frente sobre privacidad, desinformación, fraudes y límites reales de estas herramientas.
 
 ## [widget] Hoja de ruta para acompañar el aprendizaje de IA después de los 60
 
 ```json
 {
   "type": "interactive-matrix",
-  "title": "De la desconfianza al criterio propio: claves del estudio de Ko et al. (2025)",
+  "title": "De la desconfianza al criterio propio: tres claves para acompañar el aprendizaje",
   "subtitle": "Tocá cada etapa para ver qué ayuda de verdad cuando acompañamos a adultos mayores a explorar la IA generativa.",
   "controlsLabel": "Elegí una etapa de aprendizaje",
-  "sourceNote": "Ko, Nanayakkara & Huff Jr. (2025) · arXiv:2506.06225",
+  "sourceNote": "Experiencia de alfabetización en IA generativa con mayores de 65 años (2025) · Fuente completa al pie",
   "items": [
     {
       "label": "1. Curiosidad sin prejuicios",
       "tone": "celeste",
       "status": "Punto de partida · Respetar la experiencia",
       "heading": "El interés existe; la barrera suele ser cómo se enseña",
-      "summary": "El estudio comprobó que las personas mayores tienen fuerte motivación por aprender cómo funciona la IA y cómo puede sumar a su vida diaria, incluso cuando parten con poca experiencia previa.",
+      "summary": "Las experiencias con mayores de 65 muestran una fuerte motivación por aprender cómo funciona la IA y cómo puede sumar a la vida diaria, incluso cuando se parte con poca experiencia previa.",
       "doList": [
         "Preguntar qué temas de su vida cotidiana les interesan antes de abrir cualquier aplicación.",
         "Usar lenguaje claro, ritmo pausado y ejemplos concretos de la vida diaria.",
@@ -84,7 +84,7 @@ Pero el segundo hallazgo es todavía más interesante —y muy honesto—: si bi
       "tone": "naranja",
       "status": "Hallazgo clave · Confianza informada",
       "heading": "La cautela no es un obstáculo: es una herramienta de protección",
-      "summary": "El estudio mostró que una breve introducción no elimina las reservas sobre privacidad, desinformación o estafas. Atender esas preocupaciones de frente es indispensable.",
+      "summary": "La evidencia muestra que una breve introducción no elimina las reservas sobre privacidad, desinformación o estafas. Atender esas preocupaciones de frente es indispensable.",
       "doList": [
         "Explicar qué datos nunca conviene escribir en un chat (DNI, claves bancarias, diagnósticos privados).",
         "Mostrar con ejemplos que la IA puede inventar datos con tono muy seguro y que siempre conviene verificar.",
@@ -116,11 +116,11 @@ Aprender sobre IA después de los 60 o 70 años no significa volverse fanático 
 
 [tono cálido, cercano y respetuoso, ritmo pausado ideal para escuchar con mate o café]
 
-Hola, soy Profe Vale. [pausa 0.6s] ¿Alguna vez escuchaste en una reunión familiar esa frase de “dejá, esto de la inteligencia artificial es cosa de los chicos”? [pausa 0.7s] Hoy quiero contarte por qué esa idea se queda muy corta, a partir de un estudio muy interesante publicado en arXiv (pronunciado "árcaiv").
+Hola, soy Profe Vale. [pausa 0.6s] ¿Alguna vez escuchaste en una reunión familiar esa frase de “dejá, esto de la inteligencia artificial es cosa de los chicos”? [pausa 0.7s] Hoy quiero contarte por qué esa idea se queda muy corta, y qué pasa de verdad cuando las personas mayores se acercan a estas herramientas.
 
-[pausa 0.8s] Los investigadores Eunhye Grace Ko, Shaini Nanayakkara y Earl Huff trabajaron con adultos mayores de sesenta y cinco años para explorar cómo enseñarles sobre inteligencia artificial generativa. [pausa 0.6s] Usaron entrevistas y un chatbot educativo llamado Litti (pronunciado "Líti"), pensado para conversar paso a paso sobre cómo funciona la IA, para qué puede servir y qué cuidados éticos requiere.
+[pausa 0.8s] Cuando se trabaja con adultos mayores de sesenta y cinco años combinando entrevistas y sesiones prácticas guiadas con un chatbot educativo —pensado para conversar paso a paso sobre cómo funciona la IA, para qué sirve y qué cuidados éticos requiere—, aparecen dos enseñanzas valiosísimas.
 
-[pausa 0.8s] ¿Qué descubrieron? Dos cosas valiosísimas. [pausa 0.5s] Primero, que la curiosidad sobra: las personas mayores tienen ganas de entender estas herramientas y no quieren quedar afuera del conocimiento actual. [pausa 0.7s] Pero segundo —y acá está la clave—, una charla introductoria amable, por sí sola, no hizo desaparecer las dudas sobre privacidad, desinformación o estafas.
+[pausa 0.8s] Primero, que la curiosidad sobra: las personas mayores tienen ganas de entender estas herramientas y no quieren quedar afuera del conocimiento actual. [pausa 0.7s] Pero segundo —y acá está la clave—, una charla introductoria amable, por sí sola, no hizo desaparecer las dudas sobre privacidad, desinformación o estafas.
 
 [pausa 0.8s] Y fijate qué buena noticia es esa. [pausa 0.5s] Porque esa cautela no es terquedad: es criterio. [pausa 0.6s] Pensalo como cruzar una avenida transitada: aprender a caminar seguro no significa perder el cuidado, sino conocer bien el semáforo. [pausa 0.7s] Enseñar IA después de los sesenta no es apurar a nadie ni dar clases llenas de palabras en inglés; es respetar la experiencia de vida, explicar los límites con honestidad y acompañar para que cada persona decida con libertad.
 
@@ -135,9 +135,9 @@ Hola, soy Profe Vale. [pausa 0.6s] ¿Alguna vez escuchaste en una reunión famil
   - **18–33 s:** Placa gráfica en colores ProfeVale con 3 claves: `1. Sobra curiosidad` (celeste), `2. Práctica sin jerga` (verde), `3. Prudencia = criterio` (naranja).
   - **33–45 s:** Profe Vale cerrando a cámara invitando a compartir el video con padres, abuelos o coordinadores de talleres.
 - **Textos en pantalla (overlays):**
-  - `0–3 s`: **¿IA después de los 65? Qué encontró la ciencia**
+  - `0–3 s`: **¿IA después de los 65? De la desconfianza al criterio**
   - `8–17 s`: **Sobra curiosidad · Falta explicar sin jerga**
   - `18–32 s`: **La desconfianza no es miedo: es prudencia**
   - `35–45 s`: **Compartilo en familia · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Pensás que después de los sesenta y cinco ya es tarde para entender la inteligencia artificial? Un estudio publicado en arXiv muestra todo lo contrario. Cuando investigadores acompañaron a personas mayores con un chatbot educativo llamado Litti, encontraron muchísima curiosidad y ganas de aprender. Pero también algo súper valioso: una sola charla no borró sus dudas sobre privacidad y estafas. Y eso no es terquedad, es criterio propio. Aprender IA en la adultez mayor no es apretar botones sin preguntar: es entender cómo funciona para decidir con libertad qué sirve y qué no. En profevale punto com punto ar te dejé una guía interactiva para acompañarlo en casa."
+  "¿Pensás que después de los sesenta y cinco ya es tarde para entender la inteligencia artificial? La evidencia muestra todo lo contrario. Cuando se acompaña a personas mayores con práctica guiada y sin apuro, sobra curiosidad y ganas de aprender. Pero también pasa algo súper valioso: una sola charla no borra sus dudas sobre privacidad y estafas. Y eso no es terquedad, es criterio propio. Aprender IA en la adultez mayor no es apretar botones sin preguntar: es entender cómo funciona para decidir con libertad qué sirve y qué no. En profevale punto com punto ar te dejé una guía interactiva para acompañarlo en casa."

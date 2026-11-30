@@ -7,7 +7,7 @@ date: "2026-12-02"
 category: "infancias-y-educacion"
 tags: ["estudiantes", "UNESCO", "escuela", "ciudadanía digital", "pensamiento crítico"]
 read_time: "3 min"
-summary: "El Marco de Competencias en IA para Estudiantes de la UNESCO (2024) define 12 competencias en 4 áreas y 3 niveles —Comprender, Aplicar y Crear— para formar ciudadanos críticos y responsables, no usuarios en piloto automático."
+summary: "Más allá de manejar una app, la escuela necesita formar criterio propio: 12 competencias en 4 áreas y 3 niveles —Comprender, Aplicar y Crear— propuestas por la UNESCO para pasar de usuarios en piloto automático a ciudadanos críticos."
 source_url: "https://unesdoc.unesco.org/ark:/48223/pf0000391105"
 source_doi: "10.54675/JKJB9835"
 source_title: "AI competency framework for students"
@@ -23,11 +23,11 @@ nano_banana_prompt: "Editorial 35mm documentary photograph shot on Kodak Portra 
 
 Muchas veces escuchamos decir que los chicos y adolescentes de hoy son “nativos digitales” porque deslizan el dedo en el celular más rápido que cualquier adulto. Pero saber tocar una pantalla para pedirle a un chatbot que resuma un cuento no significa entender cómo funciona esa herramienta, qué sesgos esconde ni qué pasa con la propia capacidad de pensar cuando delegamos todo en piloto automático.
 
-Para responder qué debería enseñar la escuela hoy —sin caer ni en la prohibición ciega ni en el entusiasmo ingenuo—, la **UNESCO** lanzó en 2024 el *AI competency framework for students* (Marco de Competencias en IA para Estudiantes). Su apuesta es tan simple como profunda: **pasar de consumidores pasivos a ciudadanos conscientes y co-creadores responsables**.
+Para responder qué debería enseñar la escuela hoy —sin caer ni en la prohibición ciega ni en el entusiasmo ingenuo—, la **UNESCO** publicó en 2024 su **Marco de Competencias en IA para Estudiantes**. Su apuesta es tan simple como profunda: **pasar de consumidores pasivos a ciudadanos conscientes y co-creadores responsables**.
 
-## [breakdown] Qué propone la UNESCO para el aula, en palabras claras
+## [breakdown] Qué debería aprender cada estudiante sobre IA, en palabras claras
 
-Escrito por **Fengchun Miao, Kelly Shiohira y Natalie Lao** para la **UNESCO** (2024), este marco no está atado a ninguna marca ni empresa tecnológica comercial. Está pensado para ayudar a escuelas y ministerios a incorporar el aprendizaje sobre inteligencia artificial de manera gradual a lo largo de la escolaridad, combinando **4 pilares esenciales** con **3 niveles de avance**, que dan lugar a **12 competencias clave**.
+A diferencia de muchos cursos de moda, este marco de la **UNESCO** no está atado a ninguna marca ni empresa tecnológica comercial. Está pensado para ayudar a escuelas y ministerios a incorporar el aprendizaje sobre inteligencia artificial de manera gradual a lo largo de la escolaridad, combinando **4 pilares esenciales** con **3 niveles de avance**, que dan lugar a **12 competencias clave**.
 
 Los **4 pilares** muestran qué importa de verdad formar en niños y jóvenes:
 
@@ -40,15 +40,15 @@ Y esos cuatro pilares se despliegan en **3 etapas progresivas**: **Comprender** 
 
 Pensalo como aprender educación vial o nutrición en la escuela. No enseñamos a los chicos solamente a abrir un paquete de galletitas; les enseñamos a leer ingredientes, distinguir un alimento sano de una publicidad engañosa y, con el tiempo, preparar su propia comida. Con la inteligencia artificial ocurre exactamente lo mismo: el objetivo de la escuela no es formar “apretadores de botones” más obedientes, sino jóvenes capaces de preguntar *de dónde salió este dato*, *a quién deja afuera este algoritmo* y *qué parte de esta tarea necesito hacer con mi propia cabeza para aprender de verdad*.
 
-## [widget] Los 3 escalones de aprendizaje estudiantil según la UNESCO
+## [widget] Los 3 escalones de aprendizaje estudiantil sobre IA
 
 ```json
 {
   "type": "interactive-matrix",
-  "title": "De usuario en piloto automático a ciudadano crítico: las 3 etapas de la UNESCO",
+  "title": "De usuario en piloto automático a ciudadano crítico: las 3 etapas de aprendizaje",
   "subtitle": "Tocá cada nivel (Comprender, Aplicar, Crear) para ver qué aprenden niños y jóvenes y cómo acompañarlo desde la escuela y la casa.",
   "controlsLabel": "Seleccioná una etapa de aprendizaje estudiantil",
-  "sourceNote": "Miao, Shiohira & Lao · UNESCO AI Competency Framework for Students (2024 · DOI: 10.54675/JKJB9835)",
+  "sourceNote": "UNESCO · Marco de Competencias en IA para Estudiantes (2024) · Referencia completa al pie",
   "items": [
     {
       "label": "1. Comprender",
@@ -123,7 +123,7 @@ Las 12 competencias que propone la UNESCO nos invitan a defender una escuela que
 
 Hola, soy Profe Vale. [pausa 0.6s] Muchas veces decimos que los chicos de hoy “nacieron con un chip” porque manejan el celular a toda velocidad. [pausa 0.6s] Pero manejar rápido una pantalla no es lo mismo que entender qué hace la inteligencia artificial por detrás. [pausa 0.7s] ¿Qué debería enseñar entonces la escuela hoy?
 
-[pausa 0.8s] En dos mil veinticuatro, la UNESCO publicó una guía clarísima: el *AI competency framework for students* (pronunciado "Ei-ái cómpetensi fréim-uork for stiú-dents"), escrito por Fengchun Miao, Kelly Shiohira y Natalie Lao. [pausa 0.7s] En vez de casarse con una app comercial, propone **doce competencias** repartidas en cuatro pilares y tres escalones: **Comprender, Aplicar y Crear**.
+[pausa 0.8s] La UNESCO publicó en dos mil veinticuatro una guía clarísima pensada para estudiantes. [pausa 0.7s] En vez de casarse con una app comercial, propone **doce competencias** repartidas en cuatro pilares y tres escalones: **Comprender, Aplicar y Crear**.
 
 [pausa 0.8s] Y fijate cuáles son los dos primeros pilares: primero, una **mentalidad centrada en el ser humano**, para que los chicos sepan que la responsabilidad final siempre es de las personas; y segundo, la **ética de la IA**, cuidando la privacidad, la equidad y el ambiente. [pausa 0.7s] Recién después vienen las técnicas de IA y el diseño de pequeños proyectos propios.
 
