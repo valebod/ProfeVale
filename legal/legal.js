@@ -60,7 +60,7 @@
     d.setAttribute('role','dialog');
     d.setAttribute('aria-label','Aviso de cookies');
     d.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:620px;margin:0 auto;background:#fff;color:#13263A;border:2px solid #005388;border-radius:14px;padding:16px 18px;font:500 15px/1.5 Montserrat,system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.18)';
-    d.innerHTML = '<p style="margin:0 0 12px">Esta página no usa cookies propias de seguimiento. Los videos de YouTube, Facebook e Instagram sí pueden dejar cookies de esas empresas cuando los mirás acá. Si rechazás, los videos se abren en su sitio, en otra pestaña. <a href="'+base+'cookies.html" style="color:#005388">Política de Cookies</a></p>'+
+    d.innerHTML = '<p style="margin:0 0 12px"><b>¿Me dejás usar cookies?</b> Las uso para saber cuánta gente visita la página y qué le sirve (con Google Tag Manager y Google Analytics), y para que veas los videos de YouTube, Facebook e Instagram acá mismo. Solo se activan si tocás Aceptar. Si rechazás, la página funciona igual y los videos se abren en su sitio. <a href="'+base+'cookies.html" style="color:#005388">Política de Cookies</a></p>'+
       '<div style="display:flex;gap:10px;flex-wrap:wrap">'+
       '<button type="button" data-d="aceptado" style="background:#005388;color:#fff;border:0;border-radius:999px;padding:10px 20px;font:800 15px Montserrat,system-ui,sans-serif;cursor:pointer">Aceptar</button>'+
       '<button type="button" data-d="rechazado" style="background:#fff;color:#005388;border:2px solid #005388;border-radius:999px;padding:8px 20px;font:800 15px Montserrat,system-ui,sans-serif;cursor:pointer">Rechazar</button>'+
