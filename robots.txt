@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://profevale.com.ar/sitemap.xml
+Sitemap: https://profevale.com.ar/articulos/feed.xml
