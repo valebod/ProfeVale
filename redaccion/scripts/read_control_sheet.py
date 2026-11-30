@@ -104,11 +104,44 @@ def rows_to_dicts(rows):
     return out
 
 
+EXCEL_EPOCH = datetime(1899, 12, 30)
+
+
+def normalize_excel_date(val: str) -> str:
+    s = (val or "").strip()
+    if not s:
+        return ""
+    if len(s) == 10 and s[4] == "-" and s[7] == "-":
+        return s
+    try:
+        num = float(s)
+        if 30000 <= num <= 70000:
+            return (EXCEL_EPOCH + timedelta(days=int(num))).strftime("%Y-%m-%d")
+    except ValueError:
+        pass
+    return s
+
+
+def normalize_excel_time(val: str) -> str:
+    s = (val or "").strip()
+    if not s:
+        return ""
+    if ":" in s:
+        parts = s.split(":")
+        return f"{int(parts[0]):02d}:{int(parts[1]):02d}"
+    try:
+        num = float(s)
+        if 0 <= num < 1:
+            total_min = round(num * 24 * 60)
+            return f"{total_min // 60:02d}:{total_min % 60:02d}"
+    except ValueError:
+        pass
+    return s
+
+
 def parse_dt(date_str: str, hour_str: str):
-    d = (date_str or "").strip()
-    h = (hour_str or "08:00").strip()
-    if len(h) == 4 and ":" in h:
-        h = "0" + h
+    d = normalize_excel_date(date_str)
+    h = normalize_excel_time(hour_str) or "08:00"
     try:
         return datetime.strptime(f"{d} {h[:5]}", "%Y-%m-%d %H:%M")
     except ValueError:

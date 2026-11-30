@@ -2,7 +2,7 @@
 title: "Estafas con voces clonadas a adultos mayores: cómo armar un escudo familiar intergeneracional"
 slug: "estafas-voces-clonadas-adultos-mayores-escudo-familiar"
 date: "2026-11-30"
-status: "draft"
+status: "published"
 article_id: "ART-004"
 category: "vigilancia-y-privacidad"
 tags: ["estafas", "voces clonadas", "adultos mayores", "familia", "seguridad digital"]

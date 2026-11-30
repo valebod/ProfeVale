@@ -7,7 +7,15 @@
     <atom:link href="https://profevale.com.ar/articulos/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgación crítica y pedagógica sobre ética en Inteligencia Artificial, derechos digitales y sociedad por Profe Vale.</description>
     <language>es-ar</language>
-    <lastBuildDate>Sun, 29 Nov 2026 22:36:38 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:04:50 GMT</lastBuildDate>
+    <item>
+      <title>Estafas con voces clonadas a adultos mayores: cómo armar un escudo familiar intergeneracional</title>
+      <link>https://profevale.com.ar/articulos/estafas-voces-clonadas-adultos-mayores-escudo-familiar/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/estafas-voces-clonadas-adultos-mayores-escudo-familiar/</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Una investigación de la Universidad de Brown con 37 adultos mayores muestra por qué las estafas con voces clonadas por IA dañan a dos generaciones a la vez y cómo una palabra clave familiar construye verdadera protección. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2508.11579).</description>
+      <category>vigilancia-y-privacidad</category>
+    </item>
     <item>
       <title>La brecha de confianza en la IA: por qué quienes la diseñan festejan mientras la escuela y la calle dudan</title>
       <link>https://profevale.com.ar/articulos/brecha-confianza-ia-trabajo-escuela-stanford-2026/</link>
