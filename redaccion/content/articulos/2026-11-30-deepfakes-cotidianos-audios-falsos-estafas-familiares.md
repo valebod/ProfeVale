@@ -2,7 +2,7 @@
 title: "Los deepfakes que nadie vio venir: menos videos de famosos y más engaños domésticos por audio"
 slug: "deepfakes-cotidianos-audios-falsos-estafas-familiares"
 date: "2026-11-30"
-status: "draft"
+status: "published"
 article_id: "ART-005"
 category: "vigilancia-y-privacidad"
 tags: ["deepfakes", "audio falso", "privacidad", "estafas", "seguridad digital"]
@@ -13,7 +13,7 @@ source_doi: "arXiv:2605.12075"
 source_title: "The Deepfakes We Missed: We Built Detectors for a Threat That Didn't Arrive"
 source_citation: "Raza, S. (2026). The Deepfakes We Missed: We Built Detectors for a Threat That Didn't Arrive. Vector Institute for Artificial Intelligence. arXiv:2605.12075."
 image: "img/deepfakes-cotidianos-audios-falsos-estafas-familiares.jpg"
-image_alt: "Fotografía editorial en 35 mm de un adulto mayor sentado en una cocina luminosa sosteniendo un teléfono celular con expresión atenta y reflexiva junto a una libreta con teléfonos familiares anotados a mano."
+image_alt: "Fotografía editorial en 35 mm de una mujer mayor de unos sesenta años con anteojos de lectura sentada en una cocina luminosa, sosteniendo un teléfono celular con expresión atenta junto a un mate humeante y una libreta con teléfonos familiares anotados a mano."
 has_widget: true
 nano_banana_style: "editorial-35mm"
 nano_banana_prompt: "Editorial 35mm photograph shot on Kodak Portra 400, warm natural morning light in a real South American home kitchen. An older adult in their 60s wearing reading glasses holds a smartphone thoughtfully beside a ceramic mug and a handwritten notebook of family phone numbers on a wooden table. Authentic candid documentary realism, natural film grain, shallow depth of field. No sci-fi visuals, no holograms, no text."

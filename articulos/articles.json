@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-11-30T14:02:55.774Z",
+  "generated_at": "2026-11-30T16:03:17.600Z",
   "site": "https://profevale.com.ar/articulos/",
-  "count": 5,
+  "count": 6,
   "articles": [
+    {
+      "title": "Los deepfakes que nadie vio venir: menos videos de famosos y más engaños domésticos por audio",
+      "slug": "deepfakes-cotidianos-audios-falsos-estafas-familiares",
+      "url": "https://profevale.com.ar/articulos/deepfakes-cotidianos-audios-falsos-estafas-familiares/",
+      "date": "2026-11-30",
+      "category": "vigilancia-y-privacidad",
+      "tags": [
+        "deepfakes",
+        "audio falso",
+        "privacidad",
+        "estafas",
+        "seguridad digital"
+      ],
+      "read_time": "3 min",
+      "summary": "Un análisis de Shaina Raza (Vector Institute) advierte que la industria invirtió años en detectar videos falsos de políticos mientras los daños reales crecieron en audios clonados, fraudes emocionales e imágenes íntimas sin consentimiento.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2605.12075",
+      "source_doi": "arXiv:2605.12075",
+      "image": "https://profevale.com.ar/articulos/img/deepfakes-cotidianos-audios-falsos-estafas-familiares.jpg",
+      "has_widget": true,
+      "nano_banana_style": "editorial-35mm"
+    },
     {
       "title": "Estafas con voces clonadas a adultos mayores: cómo armar un escudo familiar intergeneracional",
       "slug": "estafas-voces-clonadas-adultos-mayores-escudo-familiar",

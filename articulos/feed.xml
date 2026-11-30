@@ -7,7 +7,15 @@
     <atom:link href="https://profevale.com.ar/articulos/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgación crítica y pedagógica sobre ética en Inteligencia Artificial, derechos digitales y sociedad por Profe Vale.</description>
     <language>es-ar</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:02:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:03:17 GMT</lastBuildDate>
+    <item>
+      <title>Los deepfakes que nadie vio venir: menos videos de famosos y más engaños domésticos por audio</title>
+      <link>https://profevale.com.ar/articulos/deepfakes-cotidianos-audios-falsos-estafas-familiares/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/deepfakes-cotidianos-audios-falsos-estafas-familiares/</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Un análisis de Shaina Raza (Vector Institute) advierte que la industria invirtió años en detectar videos falsos de políticos mientras los daños reales crecieron en audios clonados, fraudes emocionales e imágenes íntimas sin consentimiento. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2605.12075).</description>
+      <category>vigilancia-y-privacidad</category>
+    </item>
     <item>
       <title>Estafas con voces clonadas a adultos mayores: cómo armar un escudo familiar intergeneracional</title>
       <link>https://profevale.com.ar/articulos/estafas-voces-clonadas-adultos-mayores-escudo-familiar/</link>
