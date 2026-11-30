@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://profevale.com.ar/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://profevale.com.ar/</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://profevale.com.ar/cooperacion</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://profevale.com.ar/articulos/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.95</priority></url>
   <url><loc>https://profevale.com.ar/articulos/chatbots-companeros-ia-manipulacion-emocional-despedidas/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
@@ -10,4 +10,8 @@
   <url><loc>https://profevale.com.ar/articulos/brecha-confianza-ia-trabajo-escuela-stanford-2026/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://profevale.com.ar/articulos/infancias-y-chatbots-por-que-unesco-propone-esperar-hasta-los-13/</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://profevale.com.ar/articulos/cuando-el-jefe-es-un-algoritmo-vigilancia-y-dignidad-del-trabajo/</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://profevale.com.ar/AppMicrobitRF/</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://profevale.com.ar/AppMicrobitFlechas/</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://profevale.com.ar/AppMicrobitImageTrainer/</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://profevale.com.ar/AppMicrobitTeachable/</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
 </urlset>
