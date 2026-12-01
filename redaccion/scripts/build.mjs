@@ -551,7 +551,7 @@ async function updateSitemap(sortedItems, config) {
   const base = config.site.baseUrl;
 
   const urls = [
-    { loc: `${base}/`, lastmod: "2026-11-26", changefreq: "weekly", priority: "1.0" },
+    { loc: `${base}/`, lastmod: "2026-11-30", changefreq: "weekly", priority: "1.0" },
     { loc: `${base}/cooperacion`, lastmod: "2026-11-28", changefreq: "monthly", priority: "0.9" },
     { loc: `${base}/articulos/`, lastmod: today, changefreq: "daily", priority: "0.95" },
     ...sortedItems.map((item) => ({
@@ -559,6 +559,12 @@ async function updateSitemap(sortedItems, config) {
       lastmod: item.frontmatter.date,
       changefreq: "monthly",
       priority: "0.85"
+    })),
+    // Apps de micro:bit enlazadas desde la portada (sin lastmod: no se actualizan seguido)
+    ...["AppMicrobitRF", "AppMicrobitFlechas", "AppMicrobitImageTrainer", "AppMicrobitTeachable"].map((app) => ({
+      loc: `${base}/${app}/`,
+      changefreq: "yearly",
+      priority: "0.5"
     }))
   ];
 
@@ -567,7 +573,7 @@ async function updateSitemap(sortedItems, config) {
 ${urls
   .map(
     (u) =>
-      `  <url><loc>${escapeHtml(u.loc)}</loc><lastmod>${escapeHtml(u.lastmod)}</lastmod><changefreq>${u.changefreq}</changefreq><priority>${u.priority}</priority></url>`
+      `  <url><loc>${escapeHtml(u.loc)}</loc>${u.lastmod ? `<lastmod>${escapeHtml(u.lastmod)}</lastmod>` : ""}<changefreq>${u.changefreq}</changefreq><priority>${u.priority}</priority></url>`
   )
   .join("\n")}
 </urlset>
