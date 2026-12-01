@@ -212,6 +212,7 @@ function renderArticlePage(item, allItems, config) {
   <link rel="canonical" href="${escapeHtml(canonicalUrl)}">
   <meta name="author" content="${escapeHtml(config.site.author.name)}">
   <meta name="theme-color" content="#005388">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4002570136562913" crossorigin="anonymous"></script>
   <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
   <link rel="icon" type="image/png" href="../../LogoProfeVale.png">
   <link rel="alternate" type="application/rss+xml" title="Artículos IA · ProfeVale.IA" href="../feed.xml">
