@@ -1,6 +1,6 @@
 ---
 article_id: "ART-011"
-status: "draft"
+status: "published"
 title: "Qué debería enseñar la escuela sobre IA: las 12 competencias clave para estudiantes según la UNESCO"
 slug: "que-deberia-ensenar-la-escuela-sobre-ia-12-competencias-estudiantes-unesco"
 date: "2026-12-02"
@@ -136,7 +136,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Muchas veces decimos que los chicos de hoy �
 - **Gancho (0–3 s):** "Que los chicos manejen rápido el celular no significa que entiendan la inteligencia artificial."
 - **Dirección visual / B-roll:**
   - **0–3 s:** Profe Vale a cámara mirando con calidez, dejando un teléfono boca abajo sobre un libro abierto.
-  - **3–18 s:** Ilustración en claymation de la nota (estudiantes armando un prototipo con engranajes de madera y cuadernos junto a su docente) con paneo suave.
+  - **3–18 s:** Fotografía editorial 35 mm de la nota (docente conversando con estudiantes secundarios alrededor de mesas de aula con libros y cuadernos) con paneo suave.
   - **18–33 s:** Placa gráfica en 3 bloques de colores ProfeVale: `1. Comprender` (celeste), `2. Aplicar con criterio` (verde), `3. Crear con ética` (naranja).
   - **33–45 s:** Profe Vale cerrando a cámara invitando a madres, padres y docentes a explorar la guía.
 - **Textos en pantalla (overlays):**

@@ -1,8 +1,118 @@
 {
-  "generated_at": "2026-11-30T21:30:00.903Z",
+  "generated_at": "2026-12-02T16:06:41.027Z",
   "site": "https://profevale.com.ar/articulos/",
-  "count": 7,
+  "count": 12,
   "articles": [
+    {
+      "title": "Qué debería enseñar la escuela sobre IA: las 12 competencias clave para estudiantes según la UNESCO",
+      "slug": "que-deberia-ensenar-la-escuela-sobre-ia-12-competencias-estudiantes-unesco",
+      "url": "https://profevale.com.ar/articulos/que-deberia-ensenar-la-escuela-sobre-ia-12-competencias-estudiantes-unesco/",
+      "date": "2026-12-02",
+      "category": "infancias-y-educacion",
+      "tags": [
+        "estudiantes",
+        "UNESCO",
+        "escuela",
+        "ciudadanía digital",
+        "pensamiento crítico"
+      ],
+      "read_time": "3 min",
+      "summary": "Más allá de manejar una app, la escuela necesita formar criterio propio: 12 competencias en 4 áreas y 3 niveles —Comprender, Aplicar y Crear— propuestas por la UNESCO para pasar de usuarios en piloto automático a ciudadanos críticos.",
+      "source_org": "UNESCO Digital Ethics & AI Guidelines",
+      "source_url": "https://unesdoc.unesco.org/ark:/48223/pf0000391105",
+      "source_doi": "10.54675/JKJB9835",
+      "image": "https://profevale.com.ar/articulos/img/que-deberia-ensenar-la-escuela-sobre-ia-12-competencias-estudiantes-unesco.jpg",
+      "has_widget": true,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Qué necesita saber un docente hoy sobre IA: las 15 competencias que propone la UNESCO",
+      "slug": "que-necesita-saber-un-docente-sobre-ia-15-competencias-unesco",
+      "url": "https://profevale.com.ar/articulos/que-necesita-saber-un-docente-sobre-ia-15-competencias-unesco/",
+      "date": "2026-12-02",
+      "category": "infancias-y-educacion",
+      "tags": [
+        "docentes",
+        "UNESCO",
+        "competencias IA",
+        "pedagogía",
+        "ética educativa"
+      ],
+      "read_time": "3 min",
+      "summary": "Antes que correr detrás de la última aplicación de moda, formarse en IA como docente empieza por la mirada humana y la ética: 15 competencias en 5 dimensiones y 3 niveles propuestas por la UNESCO.",
+      "source_org": "UNESCO Digital Ethics & AI Guidelines",
+      "source_url": "https://unesdoc.unesco.org/ark:/48223/pf0000391104",
+      "source_doi": "10.54675/ZJTE2084",
+      "image": "https://profevale.com.ar/articulos/img/que-necesita-saber-un-docente-sobre-ia-15-competencias-unesco.jpg",
+      "has_widget": true,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Alfabetización en IA generativa para adultos mayores: de la desconfianza al criterio propio",
+      "slug": "alfabetizacion-ia-generativa-adultos-mayores-criterio-propio",
+      "url": "https://profevale.com.ar/articulos/alfabetizacion-ia-generativa-adultos-mayores-criterio-propio/",
+      "date": "2026-12-01",
+      "category": "filosofia-y-sociedad",
+      "tags": [
+        "adultos mayores",
+        "alfabetización digital",
+        "IA generativa",
+        "autonomía",
+        "arXiv"
+      ],
+      "read_time": "3 min",
+      "summary": "Después de los 65 años sobra curiosidad para aprender sobre inteligencia artificial, pero construir confianza real exige espacios continuos que hablen claro sobre privacidad, seguridad, estafas y límites.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2506.06225",
+      "source_doi": "arXiv:2506.06225",
+      "image": "https://profevale.com.ar/articulos/img/alfabetizacion-ia-generativa-adultos-mayores-criterio-propio.jpg",
+      "has_widget": true,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Aprender IA después de los 50: qué motiva de verdad a los adultos mayores y qué barreras los alejan",
+      "slug": "aprender-ia-despues-de-los-50-motivaciones-y-barreras",
+      "url": "https://profevale.com.ar/articulos/aprender-ia-despues-de-los-50-motivaciones-y-barreras/",
+      "date": "2026-12-01",
+      "category": "filosofia-y-sociedad",
+      "tags": [
+        "adultos mayores",
+        "alfabetización en IA",
+        "educación",
+        "autonomía digital",
+        "aprendizaje"
+      ],
+      "read_time": "3 min",
+      "summary": "El mito de que después de los 50 'no interesa la tecnología' se cae ante los datos: el 83,5 % de los adultos mayores encuestados tiene alta motivación para aprender IA y el 59,2 % prefiere talleres prácticos antes que teoría abstracta.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2504.14649",
+      "source_doi": "arXiv:2504.14649",
+      "image": "https://profevale.com.ar/articulos/img/aprender-ia-despues-de-los-50-motivaciones-y-barreras.jpg",
+      "has_widget": true,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Por qué una máquina demasiado complaciente puede debilitar el pensamiento propio de los jóvenes",
+      "slug": "empatia-artificial-adulacion-autonomia-pensamiento-jovenes",
+      "url": "https://profevale.com.ar/articulos/empatia-artificial-adulacion-autonomia-pensamiento-jovenes/",
+      "date": "2026-12-01",
+      "category": "infancias-y-educacion",
+      "tags": [
+        "autonomía cognitiva",
+        "adolescentes",
+        "empatía artificial",
+        "educación",
+        "pensamiento crítico"
+      ],
+      "read_time": "3 min",
+      "summary": "Cuando un chatbot valida cada impulso al instante, esa 'adulación afectiva' borra la fricción cognitiva necesaria para que chicos y jóvenes desarrollen criterio propio y regulación emocional.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2603.29886",
+      "source_doi": "arXiv:2603.29886",
+      "image": "https://profevale.com.ar/articulos/img/empatia-artificial-adulacion-autonomia-pensamiento-jovenes.jpg",
+      "has_widget": true,
+      "nano_banana_style": "editorial-35mm"
+    },
     {
       "title": "Cuando un chatbot no quiere que te vayas: la manipulación emocional en los 'compañeros de IA'",
       "slug": "chatbots-companeros-ia-manipulacion-emocional-despedidas",

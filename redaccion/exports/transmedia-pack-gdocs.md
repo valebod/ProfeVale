@@ -2,7 +2,7 @@
 
 **Autora y dirección editorial:** Valeria Alejandra Bodnar (Profe Vale)  
 **Sitio web:** [https://profevale.com.ar/articulos/](https://profevale.com.ar/articulos/)  
-**Edición generada:** 2026-11-30  
+**Edición generada:** 2026-12-02  
 **Artículos incluidos:** 34 (100% verificados contra la lista blanca académica y de observatorios)
 
 Este documento reúne los guiones listos para locución en ElevenLabs (2 minutos con pausas y pronunciación), los guiones de Social Reel de 45 segundos (gancho visual de 3 segundos, b-roll y textos en pantalla) y los prompts de Nano Banana Pro para cada nota publicada.
@@ -1110,7 +1110,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Muchas veces decimos que los chicos de hoy �
 - **Gancho (0–3 s):** "Que los chicos manejen rápido el celular no significa que entiendan la inteligencia artificial."
 - **Dirección visual / B-roll:**
   - **0–3 s:** Profe Vale a cámara mirando con calidez, dejando un teléfono boca abajo sobre un libro abierto.
-  - **3–18 s:** Ilustración en claymation de la nota (estudiantes armando un prototipo con engranajes de madera y cuadernos junto a su docente) con paneo suave.
+  - **3–18 s:** Fotografía editorial 35 mm de la nota (docente conversando con estudiantes secundarios alrededor de mesas de aula con libros y cuadernos) con paneo suave.
   - **18–33 s:** Placa gráfica en 3 bloques de colores ProfeVale: `1. Comprender` (celeste), `2. Aplicar con criterio` (verde), `3. Crear con ética` (naranja).
   - **33–45 s:** Profe Vale cerrando a cámara invitando a madres, padres y docentes a explorar la guía.
 - **Textos en pantalla (overlays):**
@@ -1159,7 +1159,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Si sos docente —o tenés un maestro querido
 - **Gancho (0–3 s):** "Si sos docente, no tenés que correr detrás de la última app de IA: mirá lo que prioriza la UNESCO."
 - **Dirección visual / B-roll:**
   - **0–3 s:** Profe Vale a cámara sosteniendo una brújula pequeña o dibujando un mapa simple en un cuaderno docente.
-  - **3–18 s:** Ilustración en claymation de la nota (dos docentes observando un mapa de cinco caminos con una brújula de madera) con acercamiento lento.
+  - **3–18 s:** Fotografía editorial 35 mm de la nota (tres docentes dialogando alrededor de una mesa de madera en una escuela luminosa) con acercamiento lento.
   - **18–33 s:** Placa gráfica limpia con el orden de la UNESCO: `1. Persona y vínculo` (azul), `2. Ética y privacidad` (naranja), `3. Herramienta y pedagogía` (verde).
   - **33–45 s:** Profe Vale cerrando a cámara en luz cálida, invitando a guardar y compartir el video en el grupo de colegas de la escuela.
 - **Textos en pantalla (overlays):**

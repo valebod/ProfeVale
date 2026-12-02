@@ -7,7 +7,47 @@
     <atom:link href="https://profevale.com.ar/articulos/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgación crítica y pedagógica sobre ética en Inteligencia Artificial, derechos digitales y sociedad por Profe Vale.</description>
     <language>es-ar</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:06:41 GMT</lastBuildDate>
+    <item>
+      <title>Qué debería enseñar la escuela sobre IA: las 12 competencias clave para estudiantes según la UNESCO</title>
+      <link>https://profevale.com.ar/articulos/que-deberia-ensenar-la-escuela-sobre-ia-12-competencias-estudiantes-unesco/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/que-deberia-ensenar-la-escuela-sobre-ia-12-competencias-estudiantes-unesco/</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Más allá de manejar una app, la escuela necesita formar criterio propio: 12 competencias en 4 áreas y 3 niveles —Comprender, Aplicar y Crear— propuestas por la UNESCO para pasar de usuarios en piloto automático a ciudadanos críticos. — Fuente verificada: UNESCO Digital Ethics &amp; AI Guidelines (10.54675/JKJB9835).</description>
+      <category>infancias-y-educacion</category>
+    </item>
+    <item>
+      <title>Qué necesita saber un docente hoy sobre IA: las 15 competencias que propone la UNESCO</title>
+      <link>https://profevale.com.ar/articulos/que-necesita-saber-un-docente-sobre-ia-15-competencias-unesco/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/que-necesita-saber-un-docente-sobre-ia-15-competencias-unesco/</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Antes que correr detrás de la última aplicación de moda, formarse en IA como docente empieza por la mirada humana y la ética: 15 competencias en 5 dimensiones y 3 niveles propuestas por la UNESCO. — Fuente verificada: UNESCO Digital Ethics &amp; AI Guidelines (10.54675/ZJTE2084).</description>
+      <category>infancias-y-educacion</category>
+    </item>
+    <item>
+      <title>Alfabetización en IA generativa para adultos mayores: de la desconfianza al criterio propio</title>
+      <link>https://profevale.com.ar/articulos/alfabetizacion-ia-generativa-adultos-mayores-criterio-propio/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/alfabetizacion-ia-generativa-adultos-mayores-criterio-propio/</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Después de los 65 años sobra curiosidad para aprender sobre inteligencia artificial, pero construir confianza real exige espacios continuos que hablen claro sobre privacidad, seguridad, estafas y límites. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2506.06225).</description>
+      <category>filosofia-y-sociedad</category>
+    </item>
+    <item>
+      <title>Aprender IA después de los 50: qué motiva de verdad a los adultos mayores y qué barreras los alejan</title>
+      <link>https://profevale.com.ar/articulos/aprender-ia-despues-de-los-50-motivaciones-y-barreras/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/aprender-ia-despues-de-los-50-motivaciones-y-barreras/</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <description>El mito de que después de los 50 &#39;no interesa la tecnología&#39; se cae ante los datos: el 83,5 % de los adultos mayores encuestados tiene alta motivación para aprender IA y el 59,2 % prefiere talleres prácticos antes que teoría abstracta. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2504.14649).</description>
+      <category>filosofia-y-sociedad</category>
+    </item>
+    <item>
+      <title>Por qué una máquina demasiado complaciente puede debilitar el pensamiento propio de los jóvenes</title>
+      <link>https://profevale.com.ar/articulos/empatia-artificial-adulacion-autonomia-pensamiento-jovenes/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/empatia-artificial-adulacion-autonomia-pensamiento-jovenes/</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Cuando un chatbot valida cada impulso al instante, esa &#39;adulación afectiva&#39; borra la fricción cognitiva necesaria para que chicos y jóvenes desarrollen criterio propio y regulación emocional. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2603.29886).</description>
+      <category>infancias-y-educacion</category>
+    </item>
     <item>
       <title>Cuando un chatbot no quiere que te vayas: la manipulación emocional en los &#39;compañeros de IA&#39;</title>
       <link>https://profevale.com.ar/articulos/chatbots-companeros-ia-manipulacion-emocional-despedidas/</link>
