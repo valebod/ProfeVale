@@ -390,7 +390,7 @@ function renderIndexPage(sortedItems, config) {
         <div class="news-card-meta">
           <span class="cat-badge cat-badge--${escapeHtml(cat.accent)}">${escapeHtml(cat.label)}</span>
           <span class="source-tag">${escapeHtml(item.matchedSource.name)}</span>
-          ${item.widgetData ? '<span class="widget-pill">Con gráfico interactivo</span>' : ""}
+          ${item.widgetData && ["chartjs", "bar-comparison"].includes(item.widgetData.type) ? '<span class="widget-pill">Con gráfico interactivo</span>' : item.widgetData ? '<span class="widget-pill">Con guía para explorar</span>' : ""}
         </div>
         <h3><a href="./${escapeHtml(fm.slug)}/">${escapeHtml(fm.title)}</a></h3>
         <p>${escapeHtml(fm.summary)}</p>

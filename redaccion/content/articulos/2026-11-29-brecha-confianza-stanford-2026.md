@@ -5,11 +5,11 @@ date: "2026-11-29"
 category: "sesgos-y-derechos"
 tags: ["confianza", "educación", "trabajo", "transparencia", "Stanford HAI"]
 read_time: "3 min"
-summary: "Hay una distancia de 50 puntos entre el optimismo de quienes diseñan la IA y la cautela de la ciudadanía, mientras el 80 % de los estudiantes ya la usa sin reglas claras en las escuelas."
+summary: "Hay una distancia de 50 puntos entre el optimismo de quienes diseñan la IA y la cautela de la ciudadanía, mientras 4 de cada 5 estudiantes de EE. UU. ya la usan y casi ningún docente siente que las reglas de su escuela sean claras."
 source_url: "https://hai.stanford.edu/ai-index/2026-ai-index-report"
-source_doi: "10.48550/arXiv.2606.15708"
+source_doi: "watchdog:stanford-hai-ai-index-2026"
 source_title: "Artificial Intelligence Index Report 2026"
-source_citation: "Stanford Institute for Human-Centered Artificial Intelligence (HAI). (2026). Artificial Intelligence Index Report 2026 (9th Edition). Stanford University. DOI: 10.48550/arXiv.2606.15708."
+source_citation: "Stanford Institute for Human-Centered Artificial Intelligence (HAI). (2026). Artificial Intelligence Index Report 2026 (9th Edition). Stanford University."
 image: "img/brecha-confianza-stanford-2026.jpg"
 image_alt: "Dos docentes adultos de unos cincuenta años conversando en la mesa de madera de una biblioteca escolar iluminada por el sol de la tarde, con cuadernos escritos a mano, anteojos, una taza de cerámica y una tableta abierta entre ambos."
 has_widget: true
@@ -25,13 +25,13 @@ Algo muy parecido está pasando hoy con la inteligencia artificial. Mientras las
 
 ## [breakdown] Por qué existe esta distancia entre los expertos y la vida cotidiana
 
-Los relevamientos globales más recientes ponen números concretos a esa distancia cotidiana: mientras el **73 % de los especialistas en IA** cree que estas herramientas van a mejorar de forma profunda cómo trabajamos, entre el público general solo el **23 %** comparte esa mirada. Son **50 puntos porcentuales de diferencia** mirando exactamente la misma tecnología.
+Las encuestas que recopila el AI Index 2026 ponen números concretos a esa distancia cotidiana: mientras el **73 % de los especialistas en IA** cree que estas herramientas van a mejorar de forma profunda cómo trabajamos, entre el público general solo el **23 %** comparte esa mirada. Son **50 puntos porcentuales de diferencia** mirando exactamente la misma tecnología.
 
-Para entender por qué ocurre esto, pensá en una cocina compartida donde alguien trae una multiprocesadora industrial rapidísima, pero sin manual en castellano y sin tapa de seguridad. En apenas tres años, la adopción de IA generativa llegó a cerca del **53 % de las personas a nivel global**, mucho más rápido que la computadora personal o internet. Sin embargo, al mismo tiempo subieron los incidentes documentados de fallas y daños vinculados a sistemas de IA —alcanzando **362 casos reportados**, frente a los 233 registrados en 2024— y disminuyó la transparencia pública de quienes fabrican los modelos más grandes.
+Para entender por qué ocurre esto, pensá en una cocina compartida donde alguien trae una multiprocesadora industrial rapidísima, pero sin manual en castellano y sin tapa de seguridad. En apenas tres años, la adopción de IA generativa llegó a cerca del **53 % de las personas a nivel global**. Sin embargo, al mismo tiempo subieron los incidentes documentados de fallas y daños vinculados a sistemas de IA —alcanzando **362 casos reportados en 2025**, frente a los 233 de 2024— y disminuyó la transparencia pública de quienes fabrican los modelos más grandes.
 
-En el aula la foto es todavía más elocuente. Cerca del **80 % de los estudiantes secundarios y universitarios** ya usa inteligencia artificial generativa para investigar, corregir borradores o destrabar ideas. Pero apenas la **mitad de las escuelas** cuenta con normas formales de uso y solo el **6 % de los docentes** siente que esas reglas son claras. Es como abrir una avenida de seis carriles frente a la escuela antes de pintar la senda peatonal ni poner semáforos.
+En el aula la foto es todavía más elocuente. En Estados Unidos, **4 de cada 5 estudiantes secundarios y universitarios** ya usan inteligencia artificial generativa para investigar, corregir borradores o destrabar ideas. Pero apenas la **mitad de las escuelas** cuenta con normas formales de uso y, entre los docentes de las escuelas que sí tienen normas, solo el **6 %** siente que son claras. Es como abrir una avenida de seis carriles frente a la escuela antes de pintar la senda peatonal ni poner semáforos.
 
-Aparece también una paradoja que explica el cansancio ciudadano: a nivel global, el **59 %** reconoce que la IA ofrece beneficios prácticos, pero el **52 %** admite sentir nerviosismo frente a su avance. Y cuando se pregunta si el Estado y las instituciones logran regularla a tiempo, la confianza en países como Estados Unidos cayó a un mínimo histórico del **31 %**. No se trata de miedo irracional a lo nuevo, sino de una alerta sana frente a herramientas que entran en la casa antes de que podamos revisar sus ingredientes.
+Aparece también una paradoja que explica el cansancio ciudadano: a nivel global, el **59 %** reconoce que la IA ofrece beneficios prácticos, pero el **52 %** admite sentir nerviosismo frente a su avance. Y cuando se pregunta si el Estado y las instituciones logran regularla a tiempo, Estados Unidos registra la confianza más baja de todos los países relevados: **31 %**. No se trata de miedo irracional a lo nuevo, sino de una alerta sana frente a herramientas que entran en la casa antes de que podamos revisar sus ingredientes.
 
 ## [widget] La brecha en números
 
@@ -40,16 +40,16 @@ Aparece también una paradoja que explica el cansancio ciudadano: a nivel global
   "type": "chartjs",
   "title": "La brecha en números: entusiasmo técnico frente a la vida cotidiana",
   "subtitle": "Indicadores globales recientes sobre trabajo, aula y percepción ciudadana expresados en porcentajes.",
-  "ariaLabel": "Gráfico de barras comparando el porcentaje de especialistas en IA optimistas sobre el trabajo (73%) frente al público general (23%), junto con el uso estudiantil de IA (80%), escuelas con normas (50%), docentes que consideran claras esas normas (6%) y ciudadanía que siente nerviosismo (52%).",
+  "ariaLabel": "Gráfico de barras comparando el porcentaje de especialistas en IA optimistas sobre el trabajo (73%) frente al público general (23%), junto con el uso de IA entre estudiantes de EE. UU. (80%), escuelas de EE. UU. con política de IA (50%), docentes de esas escuelas que la consideran clara (6%) y ciudadanía que siente nerviosismo (52%).",
   "caption": "Mientras la adopción estudiantil y el optimismo técnico superan el 70 %, la claridad normativa en las escuelas apenas alcanza el 6 %.",
-  "sourceNote": "Stanford HAI · Artificial Intelligence Index Report 2026 (DOI: 10.48550/arXiv.2606.15708)",
+  "sourceNote": "Stanford HAI · Artificial Intelligence Index Report 2026 ",
   "tableHeaders": ["Indicador relevado", "Porcentaje", "Lectura pedagógica"],
   "tableRows": [
     { "label": "Especialistas en IA que creen que mejorará el trabajo", "values": ["73 %", "Alto optimismo técnico"] },
     { "label": "Público general que cree que mejorará el trabajo", "values": ["23 %", "Brecha de 50 puntos"] },
-    { "label": "Estudiantes que usan IA generativa en tareas", "values": ["80 %", "Adopción masiva"] },
-    { "label": "Escuelas con políticas formales sobre IA", "values": ["50 %", "Cobertura incompleta"] },
-    { "label": "Docentes que consideran claras esas políticas", "values": ["6 %", "Vacío práctico en el aula"] },
+    { "label": "Estudiantes de EE. UU. que usan IA generativa", "values": ["80 %", "Adopción masiva"] },
+    { "label": "Escuelas medias y secundarias de EE. UU. con política de IA", "values": ["50 %", "Cobertura incompleta"] },
+    { "label": "Docentes (en escuelas con política) que la consideran clara", "values": ["6 %", "Vacío práctico en el aula"] },
     { "label": "Ciudadanía global que siente nerviosismo ante la IA", "values": ["52 %", "Cautela mayoritaria"] }
   ],
   "chart": {
@@ -58,9 +58,9 @@ Aparece también una paradoja que explica el cansancio ciudadano: a nivel global
       "labels": [
         "Especialistas: IA mejora trabajo",
         "Público: IA mejora trabajo",
-        "Estudiantes que usan IA",
+        "Estudiantes EE. UU. que usan IA",
         "Escuelas con política de IA",
-        "Docentes con reglas claras",
+        "Docentes: política clara",
         "Público nervioso ante la IA"
       ],
       "datasets": [
@@ -114,7 +114,7 @@ Cuidar nuestra autonomía hoy implica recuperar una pregunta muy sencilla que va
 
 - **Nota elaborada con asistencia de Inteligencia Artificial.**
 - **Imagen ilustrativa generada con Nano Banana Pro en Antigravity.**
-- **Fuente verificada:** Stanford Institute for Human-Centered Artificial Intelligence (HAI). (2026). *Artificial Intelligence Index Report 2026* (9.ª edición). Stanford University. Disponible en [Stanford HAI AI Index](https://hai.stanford.edu/ai-index/2026-ai-index-report) y en [arXiv:2606.15708](https://arxiv.org/abs/2606.15708) · DOI: [10.48550/arXiv.2606.15708](https://doi.org/10.48550/arXiv.2606.15708).
+- **Fuente verificada:** Stanford Institute for Human-Centered Artificial Intelligence (HAI). (2026). *Artificial Intelligence Index Report 2026* (9.ª edición). Stanford University. Disponible en [Stanford HAI AI Index](https://hai.stanford.edu/ai-index/2026-ai-index-report).
 
 ## [elevenlabs] Guion de Podcast / Voz para ElevenLabs (~2 minutos)
 
@@ -124,7 +124,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy te propongo empezar con una imagen bien d
 
 [pausa 0.8s] Bueno, esa misma escena se repite hoy con la inteligencia artificial. [pausa 0.6s] Mirá este dato que me dejó pensando: el setenta y tres por ciento de los expertos en IA cree que estas herramientas van a mejorar mucho nuestro trabajo. [pausa 0.5s] Pero cuando les preguntan a las personas de a pie, solo el veintitrés por ciento coincide. [pausa 0.8s] ¡Cincuenta puntos de distancia mirando exactamente lo mismo!
 
-[pausa 0.7s] Y en la escuela pasa algo parecido. Ocho de cada diez estudiantes ya usan inteligencia artificial generativa para sus tareas. [pausa 0.5s] Sin embargo, solo la mitad de las escuelas tiene normas escritas, y apenas un seis por ciento de los docentes siente que esas reglas son claras. [pausa 0.8s] Es como abrir una avenida rapidísima en la puerta del colegio antes de pintar la senda peatonal.
+[pausa 0.7s] Y en la escuela pasa algo parecido. En Estados Unidos, ocho de cada diez estudiantes ya usan inteligencia artificial generativa para sus tareas. [pausa 0.5s] Sin embargo, solo la mitad de las escuelas tiene normas escritas, y dentro de esas escuelas apenas un seis por ciento de los docentes siente que las reglas son claras. [pausa 0.8s] Es como abrir una avenida rapidísima en la puerta del colegio antes de pintar la senda peatonal.
 
 [pausa 0.7s] Además, los incidentes documentados por fallas de inteligencia artificial subieron a trescientos sesenta y dos casos, mientras las empresas muestran menos información sobre cómo entrenan sus modelos. [pausa 0.8s] Por eso, si a veces sentís curiosidad pero también cierta cautela, no es que te hayas quedado atrás. [pausa 0.5s] Es sentido común saludable.
 
@@ -136,12 +136,12 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy te propongo empezar con una imagen bien d
 - **Dirección visual / B-roll:**
   - **0–3 s:** Plano medio de Profe Vale mirando a cámara en escritorio cálido con luz natural y un cuaderno abierto.
   - **3–15 s:** Plano detalle de manos comparando dos tarjetas en papel (73 % vs. 23 %) o gráfico animado simple sobre fondo crema `#FAF7F2` con acento azul `#005388` y naranja `#EE6E0B`.
-  - **15–30 s:** B-roll suave de aula o mesa de estudio con libros, lápices y una tableta; corte a pizarra con las cifras "80 % estudiantes · 6 % docentes con reglas claras".
+  - **15–30 s:** B-roll suave de aula o mesa de estudio con libros, lápices y una tableta; corte a pizarra con las cifras "4 de cada 5 estudiantes (EE. UU.) · 6 % docentes ven reglas claras".
   - **30–45 s:** Vuelta a Profe Vale cerrando con sonrisa serena y gesto de invitación a conversar en comentarios.
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **50 puntos de distancia en la IA**
   - `8–16 s`: **73 % expertos vs. 23 % público general**
-  - `17–29 s`: **80 % estudiantes usan IA · Solo 6 % docentes tienen reglas claras**
+  - `17–29 s`: **4 de cada 5 estudiantes usan IA (EE. UU.) · Solo 6 % de docentes ve reglas claras**
   - `35–45 s`: **Dudar no es atraso: es criterio · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
   "¿Por qué los creadores de la IA festejan mientras en la calle y la escuela dudamos? Los datos globales muestran una brecha enorme: el setenta y tres por ciento de los expertos cree que la IA mejorará nuestro trabajo, pero solo el veintitrés por ciento del público confía en eso. Y en educación el contraste impresiona todavía más: ocho de cada diez estudiantes ya la usan, pero apenas un seis por ciento de los docentes tiene reglas claras en su escuela. Mientras tanto, subieron los incidentes documentados y bajó la transparencia. Dudar no es quedarse atrás: es pedir reglas claras antes de cruzar la calle. Leé la nota explicada en profevale punto com punto ar."
