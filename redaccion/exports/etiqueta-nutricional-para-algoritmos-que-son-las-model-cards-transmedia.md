@@ -9,12 +9,12 @@
 | **Artículo web** | [https://profevale.com.ar/articulos/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/](https://profevale.com.ar/articulos/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/) |
 | **Fuente verificada** | ACM FAccT Conference Papers — [Model Cards for Model Reporting](https://dl.acm.org/doi/10.1145/3287560.3287596) |
 | **DOI / Identificador** | DOI: 10.1145/3287560.3287596 |
-| **Estilo Nano Banana Pro** | soft-claymation |
+| **Estilo Nano Banana Pro** | editorial-35mm |
 
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Handcrafted soft claymation stop-motion diorama of a warm neighborhood grocery counter. A friendly middle-aged clay shopper holds a small brass magnifying glass to inspect a clean, structured paper card attached to a handcrafted wooden-and-glass box containing tiny geometric gears, right next to jars of pantry staples with clear nutritional tags. Warm sunlit studio light, palette of warm paper cream (#FAF7F2), deep ocean blue (#005388), muted orange (#EE6E0B), and olive green (#75A90F). No readable text, no letters, no numbers, no watermarks.
+Authentic 35mm documentary still-life photograph shot on Kodak Portra 400 in warm natural window daylight. On a worn wooden counter sit a crisp structured technical card with a classic brass-and-glass magnifying glass resting over it, placed beside glass pantry jars with clean minimalist paper labels and a closed notebook. Serious editorial journalism aesthetic, genuine textures, shallow depth of field, no clay, no readable text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -36,7 +36,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Cuando vas al supermercado y agarrás un prod
 - **Gancho (0–3 s):** "¿Aceptarías comprar comida sin etiqueta? Entonces, ¿por qué usamos algoritmos sin ficha técnica?"
 - **Dirección visual / B-roll:**
   - **0–3 s:** Plano cerrado de Profe Vale girando un envase de almacén para leer la etiqueta nutricional y mirando a cámara con gesto amable.
-  - **3–18 s:** Ilustración en plastilina de la persona con lupa revisando una tarjeta clara junto a una caja de engranajes en el mostrador del almacén.
+  - **3–18 s:** Fotografía editorial 35 mm de la ficha técnica con lupa junto a frascos rotulados sobre un mostrador iluminado, con paneo suave.
   - **18–32 s:** Corte a Profe Vale marcando en pantalla tres bloques de una Model Card: "Usos contraindicados", "Rendimiento por grupos", "Riesgos y límites".
   - **32–45 s:** Placa en crema `#FAF7F2` y azul `#005388` con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**

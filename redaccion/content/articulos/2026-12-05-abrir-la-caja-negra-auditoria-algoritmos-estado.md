@@ -13,10 +13,10 @@ source_doi: "watchdog:adalovelace-examining-black-box-2020"
 source_title: "Examining the Black Box: Tools for Assessing Algorithmic Systems"
 source_citation: "Ada Lovelace Institute & DataKind UK. (2020). Examining the Black Box: Tools for Assessing Algorithmic Systems. Londres: Ada Lovelace Institute."
 image: "img/abrir-la-caja-negra-auditoria-algoritmos-estado.jpg"
-image_alt: "Ilustración artesanal en plastilina de un puente de piedra y madera sobre un arroyo donde dos inspectoras adultas revisan planos en papel y prueban las bases con lupa antes de levantar la barrera para que crucen los vecinos."
+image_alt: "Fotografía editorial en 35 mm de una mesa de ingeniería pública con planos arquitectónicos desplegados de un puente, una regla metálica, una lupa, un casco de inspección y carpetas de auditoría bajo luz natural de ventana."
 has_widget: true
-nano_banana_style: "soft-claymation"
-nano_banana_prompt: "Handcrafted soft claymation stop-motion diorama in warm daylight. Two thoughtful middle-aged clay inspectors wearing deep blue and olive green jackets carefully examine paper blueprints and check the sturdy arches of a charming wooden-and-stone neighborhood footbridge with a small magnifying glass, while a wooden safety barrier gently holds back a few smiling clay pedestrians until inspection is complete. Tactile plasticine textures, warm paper cream (#FAF7F2), deep ocean blue (#005388), warm orange (#EE6E0B), and olive green (#75A90F). No text, no numbers, no futuristic glowing circuits."
+nano_banana_style: "editorial-35mm"
+nano_banana_prompt: "Authentic 35mm documentary editorial still-life photograph shot on Kodak Portra 400 in crisp natural daylight. A civil engineering desk with rolled and unfolded paper blueprints of a bridge, a steel ruler, a glass magnifying lens, a worn safety helmet, and bound inspection folders. Authentic wood and paper textures, serious journalistic realism, shallow depth of field, no clay, no readable text, no logos."
 ---
 
 ## [hook] ¿Cruzarías un puente nuevo si nadie hizo la inspección técnica antes de abrirlo?

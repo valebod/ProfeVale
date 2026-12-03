@@ -34,7 +34,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Pensá un segundo en la vidriera de un artesa
 - **Gancho (0–3 s):** "¿Sabías que casi 6 de cada 10 artistas profesionales nunca oyeron hablar de la herramienta que supuestamente protege sus dibujos de la IA?"
 - **Dirección visual / B-roll:**
   - **0–3 s:** Profe Vale a cámara sosteniendo un cuaderno de bocetos dibujado a mano con lápiz.
-  - **3–18 s:** Ilustración claymation del taller de la ilustradora pintando con acuarelas mientras bichitos metálicos miran desde afuera de la ventana.
+  - **3–18 s:** Fotografía editorial 35 mm de un taller real de ilustración con acuarelas, pinceles y cuadernos de bocetos bajo luz natural.
   - **18–34 s:** Placa gráfica en 3 pasos con datos verificados: `203 artistas encuestados` (azul), `59 % no conocía robots.txt` (naranja), `Varias plataformas no dejan bloquear` (verde).
   - **34–45 s:** Profe Vale cerrando a cámara invitando a valorar y defender el trabajo creativo humano.
 - **Textos en pantalla (overlays):**

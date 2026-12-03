@@ -125,7 +125,7 @@ Hola, soy Profe Vale. [pausa 0.6s] La próxima vez que compres algo por internet
 - **Gancho (0-3 s):** "¿Sabías que en muchos depósitos el ritmo de trabajo lo marca un escáner que nunca descansa?"
 - **Dirección visual / B-roll:**
   - **0-3 s:** Plano detalle de una caja de envío sobre una mesa familiar que Profe Vale abre con calma, levantando la mirada a cámara.
-  - **3-18 s:** Ilustración en claymation de la nota (dos trabajadores de depósito conversando en su pausa con un termo mientras el escáner queda apoyado en un estante) con zoom suave.
+  - **3-18 s:** Fotografía editorial 35 mm de la nota (espacio de pausa en un depósito laboral con termo y escáner apoyado en un estante) con zoom suave.
   - **18-33 s:** Plano medio de Profe Vale explicando con claridad: "Cuotas segundo a segundo", "Estrategias para respirar", "Dignidad antes que velocidad".
   - **33-45 s:** Placa sobria en crema `#FAF7F2` y naranja `#EE6E0B` con el cierre «El trabajo humano no es mercancía» y `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**

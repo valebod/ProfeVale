@@ -142,7 +142,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Imaginá ir a comer a un restaurante donde al
 - **Gancho (0–3 s):** "¿Qué nota se sacan en transparencia las grandes empresas de inteligencia artificial? Un índice de Stanford les puso puntaje."
 - **Dirección visual / B-roll:**
   - **0–3 s:** Plano medio de Profe Vale abriendo una carpeta con hojas mayormente en blanco y mirando a cámara con gesto sereno y crítico.
-  - **3–18 s:** Ilustración en plastilina de la mujer alumbrando con una pequeña linterna la maqueta de cristal esmerilado, seguida de las barras de puntaje del índice de Stanford.
+  - **3–18 s:** Fotografía editorial 35 mm de la nota, seguida de las barras de puntaje del índice de transparencia de Stanford.
   - **18–32 s:** Corte a Profe Vale destacando dos cifras claras: "Promedio: 37 sobre 100" y "Cero puntos en derechos de autor de los datos".
   - **32–45 s:** Placa limpia en crema `#FAF7F2` y azul `#005388` con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**

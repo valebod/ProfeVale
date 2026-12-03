@@ -9,12 +9,12 @@
 | **Artículo web** | [https://profevale.com.ar/articulos/infancias-y-chatbots-por-que-unesco-propone-esperar-hasta-los-13/](https://profevale.com.ar/articulos/infancias-y-chatbots-por-que-unesco-propone-esperar-hasta-los-13/) |
 | **Fuente verificada** | UNESCO Digital Ethics & AI Guidelines — [Guidance for generative AI in education and research](https://unesdoc.unesco.org/ark:/48223/pf0000386693) |
 | **DOI / Identificador** | DOI: 10.54675/EWZM9535 |
-| **Estilo Nano Banana Pro** | soft-claymation |
+| **Estilo Nano Banana Pro** | editorial-35mm |
 
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Handcrafted soft claymation stop-motion diorama, warm afternoon sunlight in a cozy living room. A kind clay parent in deep ocean blue and a clay educator in sage green sit at a wooden table with a curious 9-year-old clay child building wooden blocks and drawing with crayons together, while a rounded tablet sits calmly closed on a high shelf behind them. Rich plasticine textures, shallow depth of field, warm cream (#FAF7F2), deep blue (#005388), warm orange (#EE6E0B), olive green (#75A90F). No text, no numbers, no watermarks.
+Authentic 35mm documentary editorial still-life photograph shot on Kodak Portra 400 in warm late-afternoon window light. A sunlit wooden family or classroom table holding natural unpainted wooden building blocks, an open paper notebook with simple childlike pencil sketches of a sun and trees, wooden pencils, a small classic analog clock, and a closed dark tablet resting face-down near the back edge of the table. Natural wood grain, tactile paper fibers, shallow depth of field, serious yet warm journalistic tone, no clay, no readable text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -36,7 +36,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Te hago una pregunta directa. [pausa 0.5s] Si
 - **Gancho (0–3 s):** "¿Sabías que se recomienda esperar hasta los 13 años para usar chatbots solos?"
 - **Dirección visual / B-roll:**
   - **0–3 s:** Profe Vale a cámara sosteniendo una tablet cerrada boca abajo sobre la mesa.
-  - **3–18 s:** Ilustración en claymation de la nota (adultos jugando con bloques junto a un niño mientras la tablet descansa en un estante alto) con paneo lento.
+  - **3–18 s:** Fotografía editorial 35 mm de la nota (mesa de madera iluminada con bloques, cuaderno de dibujos, lápices y la tableta cerrada al fondo) con paneo lento.
   - **18–33 s:** Placa gráfica limpia de 3 pasos en colores ProfeVale: `1. Vínculos reales` (naranja), `2. Privacidad infantil` (celeste), `3. Docentes primero` (verde).
   - **33–45 s:** Profe Vale cerrando a cámara en luz cálida, invitando a guardar y compartir el video con otras familias y docentes.
 - **Textos en pantalla (overlays):**

@@ -9,12 +9,12 @@
 | **Artículo web** | [https://profevale.com.ar/articulos/patrones-oscuros-adiccion-algoritmica-celular/](https://profevale.com.ar/articulos/patrones-oscuros-adiccion-algoritmica-celular/) |
 | **Fuente verificada** | arXiv (cs.CY & cs.AI) — [Algorithmic Addiction by Design: Big Tech's Leverage of Dark Patterns to Maintain Market Dominance and its Challenge for Content Moderation](https://arxiv.org/abs/2505.00054) |
 | **DOI / Identificador** | arXiv:2505.00054 |
-| **Estilo Nano Banana Pro** | soft-claymation |
+| **Estilo Nano Banana Pro** | editorial-35mm |
 
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Handcrafted soft claymation stop-motion diorama of a peaceful cozy bedroom nightstand at night. Warm amber bedside lamp light. A calm 50-year-old clay person in a soft deep ocean blue sweater gently places a rounded smartphone face-down on a wooden table next to an open hardcover book, reading glasses, and a steaming ceramic mug of herbal tea. Through the window, a calm starry night sky. Tactile plasticine textures, shallow depth of field, warm cream (#FAF7F2), deep blue (#005388), warm orange (#EE6E0B), soft sky blue (#23AEDD). No text, no numbers, no logos, no watermarks.
+Authentic 35mm documentary editorial still-life photograph shot on Kodak Portra 800 at night. A real wooden bedroom nightstand bathed in warm amber bedside lamp light, holding a matte smartphone placed face-down beside an open hardcover book, reading glasses, and a ceramic mug of herbal tea, with a calm dark window in the soft background. Natural film grain, genuine wood and fabric textures, serious quiet editorial mood, no clay, no readable text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -36,7 +36,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Contame si te pasó alguna vez esto. [pausa 0
 - **Gancho (0–3 s):** "¿Por qué entrás al celular por cinco minutos de noche y salís una hora después?"
 - **Dirección visual / B-roll:**
   - **0–3 s:** Profe Vale a cámara en luz cálida nocturna, sosteniendo el celular y apoyándolo boca abajo sobre la mesa.
-  - **3–18 s:** Ilustración claymation de la mesa de luz con el teléfono apoyado boca abajo junto a un libro y una taza de té, con movimiento suave de cámara.
+  - **3–18 s:** Fotografía editorial 35 mm de la mesa de luz con el teléfono apoyado boca abajo junto a un libro y una taza de té, con movimiento suave de cámara.
   - **18–34 s:** Placa gráfica limpia de 3 puntos en colores ProfeVale: `1. Scroll infinito` (naranja), `2. Reproducción automática` (celeste), `3. Notificaciones` (verde).
   - **34–45 s:** Profe Vale a cámara sonriendo con tono tranquilo, invitando a guardar el video y probar un cambio esta noche.
 - **Textos en pantalla (overlays):**

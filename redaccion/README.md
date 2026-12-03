@@ -14,7 +14,7 @@ ProfeVale/
 │   ├── feed.xml                            # RSS 2.0
 │   ├── articles.json                       # Manifiesto JSON (integrable con ValeBot / RAG)
 │   ├── assets/redaccion.css & .js          # Estilos WCAG AA/AAA + interactividad progresiva
-│   ├── img/                                # Ilustraciones (Nano Banana Pro · 35mm / claymation)
+│   ├── img/                                # Ilustraciones realistas (Nano Banana Pro · editorial-35mm)
 │   └── <slug>/index.html                   # Páginas individuales con JSON-LD y Kit Transmedia
 └── redaccion/
     ├── config/newsroom.config.json         # Lista blanca de 7 fuentes, categorías y guardrails

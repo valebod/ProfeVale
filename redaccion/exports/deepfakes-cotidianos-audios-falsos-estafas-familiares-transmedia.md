@@ -14,7 +14,7 @@
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm photograph shot on Kodak Portra 400, warm natural morning light in a real South American home kitchen. An older adult in their 60s wearing reading glasses holds a smartphone thoughtfully beside a ceramic mug and a handwritten notebook of family phone numbers on a wooden table. Authentic candid documentary realism, natural film grain, shallow depth of field. No sci-fi visuals, no holograms, no text.
+Authentic 35mm documentary still-life photograph shot on Kodak Portra 400 in soft morning window light on a worn wooden kitchen table. An unbranded dark smartphone lying flat displays only a clean minimalist white audio waveform on a dark screen, placed beside a matte-black corded landline telephone handset, tortoise-shell reading glasses, a pen, and a small spiral paper notebook with blurred illegible handwritten lines. Natural film grain, shallow depth of field, serious investigative editorial tone, no readable text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -34,7 +34,7 @@ Hola, soy Profe Vale. [pausa 0.6s] ¿Alguna vez te pasó de revisar tres veces l
 - **Gancho (0–3 s):** "Nos preocupamos por videos falsos de famosos, pero los deepfakes que más dañan hoy llegan por audio."
 - **Dirección visual / B-roll:**
   - **0–3 s:** Plano medio de Profe Vale apagando un control remoto simbólico y señalando un teléfono apoyado sobre la mesa.
-  - **3–18 s:** Fotografía editorial 35 mm de la cocina luminosa con teléfono celular, mate y libreta de teléfonos familiares anotados a mano, con paneo suave.
+  - **3–18 s:** Fotografía editorial 35 mm de la mesa iluminada con el teléfono mostrando una onda de audio, el tubo de teléfono fijo, anteojos y la libreta familiar, con paneo suave.
   - **18–33 s:** Placa limpia en crema `#FAF7F2` enumerando los tres frentes reales: `1. Voces clonadas` (`#EE6E0B`), `2. Imágenes sin consentimiento` (`#005388`), `3. Fraudes emocionales` (`#75A90F`).
   - **33–45 s:** Profe Vale mirando a cámara cerrando con mensaje de prevención cotidiana y placa final con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**

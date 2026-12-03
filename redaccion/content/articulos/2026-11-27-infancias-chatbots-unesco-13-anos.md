@@ -10,11 +10,11 @@ source_url: "https://unesdoc.unesco.org/ark:/48223/pf0000386693"
 source_doi: "10.54675/EWZM9535"
 source_title: "Guidance for generative AI in education and research"
 source_citation: "Miao, F., & Holmes, W. (2023). Guidance for generative AI in education and research. UNESCO. ISBN 978-92-3-100612-8. DOI: 10.54675/EWZM9535."
-image: "img/infancias-unesco-13-anos.jpg"
-image_alt: "Ilustración artesanal en plastilina de una mesa familiar iluminada por la tarde, donde un adulto y una docente acompañan a un niño de unos nueve años que construye una torre de bloques de madera y dibuja, mientras una tableta permanece cerrada en un estante alto detrás."
+image: "img/infancias-unesco-13-anos-v2.jpg"
+image_alt: "Fotografía editorial en 35 mm de una mesa de madera iluminada por el sol de la tarde, con bloques de madera natural, un cuaderno abierto con dibujos infantiles hechos con lápices de colores y un reloj analógico en primer plano, mientras una tableta permanece cerrada y apoyada boca abajo al fondo."
 has_widget: true
-nano_banana_style: "soft-claymation"
-nano_banana_prompt: "Handcrafted soft claymation stop-motion diorama, warm afternoon sunlight in a cozy living room. A kind clay parent in deep ocean blue and a clay educator in sage green sit at a wooden table with a curious 9-year-old clay child building wooden blocks and drawing with crayons together, while a rounded tablet sits calmly closed on a high shelf behind them. Rich plasticine textures, shallow depth of field, warm cream (#FAF7F2), deep blue (#005388), warm orange (#EE6E0B), olive green (#75A90F). No text, no numbers, no watermarks."
+nano_banana_style: "editorial-35mm"
+nano_banana_prompt: "Authentic 35mm documentary editorial still-life photograph shot on Kodak Portra 400 in warm late-afternoon window light. A sunlit wooden family or classroom table holding natural unpainted wooden building blocks, an open paper notebook with simple childlike pencil sketches of a sun and trees, wooden pencils, a small classic analog clock, and a closed dark tablet resting face-down near the back edge of the table. Natural wood grain, tactile paper fibers, shallow depth of field, serious yet warm journalistic tone, no clay, no readable text, no logos."
 ---
 
 ## [hook] ¿Le darías a un chico de nueve años un adulto desconocido que siempre le dice que sí?
@@ -132,7 +132,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Te hago una pregunta directa. [pausa 0.5s] Si
 - **Gancho (0–3 s):** "¿Sabías que se recomienda esperar hasta los 13 años para usar chatbots solos?"
 - **Dirección visual / B-roll:**
   - **0–3 s:** Profe Vale a cámara sosteniendo una tablet cerrada boca abajo sobre la mesa.
-  - **3–18 s:** Ilustración en claymation de la nota (adultos jugando con bloques junto a un niño mientras la tablet descansa en un estante alto) con paneo lento.
+  - **3–18 s:** Fotografía editorial 35 mm de la nota (mesa de madera iluminada con bloques, cuaderno de dibujos, lápices y la tableta cerrada al fondo) con paneo lento.
   - **18–33 s:** Placa gráfica limpia de 3 pasos en colores ProfeVale: `1. Vínculos reales` (naranja), `2. Privacidad infantil` (celeste), `3. Docentes primero` (verde).
   - **33–45 s:** Profe Vale cerrando a cámara en luz cálida, invitando a guardar y compartir el video con otras familias y docentes.
 - **Textos en pantalla (overlays):**

@@ -12,11 +12,11 @@ source_url: "https://dl.acm.org/doi/10.1145/3442188.3445922"
 source_doi: "10.1145/3442188.3445922"
 source_title: "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?"
 source_citation: "Bender, E. M., Gebru, T., McMillan-Major, A., & Shmitchell, S. (2021). On the Dangers of Stochastic Parrots: Can Language Models Be Too Big? Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency (FAccT '21), 610–623. DOI: 10.1145/3442188.3445922."
-image: "img/loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe.jpg"
-image_alt: "Ilustración artesanal en plastilina de una sala cálida con una radio antigua de madera y un loro colorido de plastilina leyendo con soltura un guion largo frente a un micrófono, mientras dos personas adultas conversan en una mesa con mates y libros abiertos en primer plano."
+image: "img/loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe-v2.jpg"
+image_alt: "Fotografía editorial en 35 mm de un estudio de madera iluminado por la luz de una ventana: un loro verde real posado sobre el respaldo de una silla observa un escritorio de roble con una máquina de escribir mecánica clásica con papel en blanco, anteojos y pilas de libros antiguos."
 has_widget: true
-nano_banana_style: "soft-claymation"
-nano_banana_prompt: "Handcrafted soft claymation stop-motion diorama of a warm sunlit neighborhood living room. On a vintage wooden radio desk in the background, a charming sculpted clay parrot speaks fluently into a classic brass microphone reading from an endless paper scroll of patterned symbols; in the foreground, two expressive middle-aged adults sit at a wooden table with books and ceramic mugs, sharing a thoughtful, attentive human conversation. Warm cinematic studio lighting, palette of warm paper cream (#FAF7F2), deep ocean blue (#005388), muted orange (#EE6E0B), and olive green (#75A90F). No text, no letters, no watermarks."
+nano_banana_style: "editorial-35mm"
+nano_banana_prompt: "Authentic 35mm documentary editorial photograph shot on Kodak Portra 400 in natural sunlit study light. A real green South American parrot with sharp detailed natural feathers perched calmly on the carved wooden back of a chair beside an oak desk holding a vintage black mechanical typewriter with a blank cream sheet of paper, wire-rimmed glasses, and stacks of worn hardcover books. Shallow depth of field, genuine wood and feather textures, serious magazine editorial style, no clay, no readable text, no logos."
 ---
 
 ## [hook] Un locutor que lee con voz impecable un idioma que no comprende
@@ -130,7 +130,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero que charlemos sobre una idea que c
 - **Gancho (0–3 s):** "¿Sabías que una IA puede escribir perfecto sobre algo que no entiende en absoluto?"
 - **Dirección visual / B-roll:**
   - **0–3 s:** Plano medio cercano de Profe Vale sosteniendo un micrófono clásico de mesa, gesto cómplice y sereno.
-  - **3–18 s:** Ilustración en plastilina del loro frente a la radio antigua y las dos personas conversando en la mesa, con paneo lento.
+  - **3–18 s:** Fotografía editorial 35 mm del loro real posado sobre una silla junto a una máquina de escribir mecánica y libros antiguos en un escritorio iluminado, con paneo lento.
   - **18–32 s:** Corte a Profe Vale señalando tres ideas clave con claridad: "Calcula probabilidades", "Arrastra sesgos de internet", "Consume mucha energía".
   - **32–45 s:** Placa limpia en crema `#FAF7F2` y azul `#005388` con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**

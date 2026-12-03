@@ -36,7 +36,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Cuando comprás una heladera o un lavarropas,
 - **Gancho (0-3 s):** "Si una heladera tiene etiqueta de consumo eléctrico, ¿por qué aceptamos promesas verdes de la IA a ciegas?"
 - **Dirección visual / B-roll:**
   - **0-3 s:** Profe Vale señala una etiqueta real de eficiencia energética en un electrodoméstico doméstico y mira a cámara con una sonrisa serena.
-  - **3-18 s:** Ilustración en claymation de la balanza con la planta, el agua y el pequeño servidor siendo inspeccionado con lupa, con paneo suave.
+  - **3-18 s:** Fotografía editorial 35 mm de la nota vinculando infraestructura tecnológica y entorno natural, con paneo suave.
   - **18-33 s:** Plano medio de Profe Vale marcando con los dedos los 3 pilares de SustAIn: "Ambiental", "Social", "Económico".
   - **33-45 s:** Placa de cierre limpia en crema `#FAF7F2` y verde `#75A90F` con `Índice SustAIn · profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**

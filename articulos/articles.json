@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:40:18.124Z",
+  "generated_at": "2026-12-03T19:28:31.111Z",
   "site": "https://profevale.com.ar/articulos/",
   "count": 15,
   "articles": [
@@ -21,9 +21,11 @@
       "source_org": "ACM FAccT Conference Papers",
       "source_url": "https://dl.acm.org/doi/10.1145/3442188.3445922",
       "source_doi": "10.1145/3442188.3445922",
-      "image": "https://profevale.com.ar/articulos/img/loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe.jpg",
+      "image": "https://profevale.com.ar/articulos/img/loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe-v2.jpg",
       "has_widget": true,
-      "nano_banana_style": "soft-claymation"
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
     },
     {
       "title": "¿Por qué los asistentes de voz casi siempre tienen voz femenina y responden con sumisión?",
@@ -45,6 +47,8 @@
       "source_doi": "watchdog:unesco-id-blush-2019",
       "image": "https://profevale.com.ar/articulos/img/por-que-asistentes-de-voz-tienen-voz-femenina-y-responden-con-sumision.jpg",
       "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
       "nano_banana_style": "editorial-35mm"
     },
     {
@@ -67,6 +71,8 @@
       "source_doi": "watchdog:unesco-recommendation-ai-ethics-2021",
       "image": "https://profevale.com.ar/articulos/img/constitucion-global-etica-ia-unesco-193-paises.jpg",
       "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
       "nano_banana_style": "editorial-35mm"
     },
     {
@@ -89,6 +95,8 @@
       "source_doi": "10.54675/JKJB9835",
       "image": "https://profevale.com.ar/articulos/img/que-deberia-ensenar-la-escuela-sobre-ia-12-competencias-estudiantes-unesco.jpg",
       "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
       "nano_banana_style": "editorial-35mm"
     },
     {
@@ -111,6 +119,8 @@
       "source_doi": "10.54675/ZJTE2084",
       "image": "https://profevale.com.ar/articulos/img/que-necesita-saber-un-docente-sobre-ia-15-competencias-unesco.jpg",
       "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
       "nano_banana_style": "editorial-35mm"
     },
     {
@@ -133,6 +143,8 @@
       "source_doi": "arXiv:2506.06225",
       "image": "https://profevale.com.ar/articulos/img/alfabetizacion-ia-generativa-adultos-mayores-criterio-propio.jpg",
       "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
       "nano_banana_style": "editorial-35mm"
     },
     {
@@ -155,6 +167,8 @@
       "source_doi": "arXiv:2504.14649",
       "image": "https://profevale.com.ar/articulos/img/aprender-ia-despues-de-los-50-motivaciones-y-barreras.jpg",
       "has_widget": true,
+      "widget_type": "chartjs",
+      "has_interactive_chart": true,
       "nano_banana_style": "editorial-35mm"
     },
     {
@@ -177,6 +191,8 @@
       "source_doi": "arXiv:2603.29886",
       "image": "https://profevale.com.ar/articulos/img/empatia-artificial-adulacion-autonomia-pensamiento-jovenes.jpg",
       "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
       "nano_banana_style": "editorial-35mm"
     },
     {
@@ -197,9 +213,11 @@
       "source_org": "arXiv (cs.CY & cs.AI)",
       "source_url": "https://arxiv.org/abs/2508.19258",
       "source_doi": "arXiv:2508.19258",
-      "image": "https://profevale.com.ar/articulos/img/chatbots-companeros-ia-manipulacion-emocional-despedidas.jpg",
+      "image": "https://profevale.com.ar/articulos/img/chatbots-companeros-ia-manipulacion-emocional-despedidas-v2.jpg",
       "has_widget": true,
-      "nano_banana_style": "soft-claymation"
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
     },
     {
       "title": "Los deepfakes que nadie vio venir: menos videos de famosos y más engaños domésticos por audio",
@@ -219,8 +237,10 @@
       "source_org": "arXiv (cs.CY & cs.AI)",
       "source_url": "https://arxiv.org/abs/2605.12075",
       "source_doi": "arXiv:2605.12075",
-      "image": "https://profevale.com.ar/articulos/img/deepfakes-cotidianos-audios-falsos-estafas-familiares.jpg",
+      "image": "https://profevale.com.ar/articulos/img/deepfakes-cotidianos-audios-falsos-estafas-familiares-v2.jpg",
       "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
       "nano_banana_style": "editorial-35mm"
     },
     {
@@ -243,6 +263,8 @@
       "source_doi": "arXiv:2508.11579",
       "image": "https://profevale.com.ar/articulos/img/estafas-voces-clonadas-adultos-mayores-escudo-familiar.jpg",
       "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
       "nano_banana_style": "editorial-35mm"
     },
     {
@@ -265,6 +287,8 @@
       "source_doi": "10.54678/YHAA4429",
       "image": "https://profevale.com.ar/articulos/img/ia-en-america-latina-ya-perdimos-el-tren-o-podemos-subirnos.jpg",
       "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
       "nano_banana_style": "editorial-35mm"
     },
     {
@@ -287,6 +311,8 @@
       "source_doi": "10.48550/arXiv.2606.15708",
       "image": "https://profevale.com.ar/articulos/img/brecha-confianza-stanford-2026.jpg",
       "has_widget": true,
+      "widget_type": "chartjs",
+      "has_interactive_chart": true,
       "nano_banana_style": "editorial-35mm"
     },
     {
@@ -307,9 +333,11 @@
       "source_org": "UNESCO Digital Ethics & AI Guidelines",
       "source_url": "https://unesdoc.unesco.org/ark:/48223/pf0000386693",
       "source_doi": "10.54675/EWZM9535",
-      "image": "https://profevale.com.ar/articulos/img/infancias-unesco-13-anos.jpg",
+      "image": "https://profevale.com.ar/articulos/img/infancias-unesco-13-anos-v2.jpg",
       "has_widget": true,
-      "nano_banana_style": "soft-claymation"
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
     },
     {
       "title": "Cuando el jefe es un algoritmo: la vigilancia silenciosa en el trabajo y la dignidad humana",
@@ -329,9 +357,11 @@
       "source_org": "AlgorithmWatch",
       "source_url": "https://algorithmwatch.org/en/study-data-practices-surveillance-work/",
       "source_doi": "watchdog:algorithmwatch-surveillance-work-2023",
-      "image": "https://profevale.com.ar/articulos/img/jefe-algoritmo-dignidad-trabajo.jpg",
+      "image": "https://profevale.com.ar/articulos/img/jefe-algoritmo-dignidad-trabajo-v2.jpg",
       "has_widget": true,
-      "nano_banana_style": "soft-claymation"
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
     }
   ]
 }

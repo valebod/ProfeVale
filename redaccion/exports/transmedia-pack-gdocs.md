@@ -91,7 +91,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Pensá un segundo en la vidriera de un artesa
 - **Gancho (0–3 s):** "¿Sabías que casi 6 de cada 10 artistas profesionales nunca oyeron hablar de la herramienta que supuestamente protege sus dibujos de la IA?"
 - **Dirección visual / B-roll:**
   - **0–3 s:** Profe Vale a cámara sosteniendo un cuaderno de bocetos dibujado a mano con lápiz.
-  - **3–18 s:** Ilustración claymation del taller de la ilustradora pintando con acuarelas mientras bichitos metálicos miran desde afuera de la ventana.
+  - **3–18 s:** Fotografía editorial 35 mm de un taller real de ilustración con acuarelas, pinceles y cuadernos de bocetos bajo luz natural.
   - **18–34 s:** Placa gráfica en 3 pasos con datos verificados: `203 artistas encuestados` (azul), `59 % no conocía robots.txt` (naranja), `Varias plataformas no dejan bloquear` (verde).
   - **34–45 s:** Profe Vale cerrando a cámara invitando a valorar y defender el trabajo creativo humano.
 - **Textos en pantalla (overlays):**
@@ -140,7 +140,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Te hago una pregunta que aparece cada vez má
 - **Gancho (0–3 s):** "¿Hace falta fichar el rostro de los chicos con cámaras para cuidar la seguridad en la escuela?"
 - **Dirección visual / B-roll:**
   - **0–3 s:** Profe Vale a cámara en un ambiente luminoso tipo aula o escritorio, negando suavemente con la cabeza.
-  - **3–18 s:** Ilustración claymation del aula cálida con chicos dibujando junto a su maestra y un visor pequeño con líneas abstractas de movimiento sin rostros.
+  - **3–18 s:** Fotografía editorial 35 mm del aula escolar iluminada con cuadernos, bancos y trabajo cotidiano sin vigilancia biométrica.
   - **18–34 s:** Placa gráfica en 3 bloques en colores ProfeVale: `Sin caras ni datos biométricos` (celeste), `Solo trayectorias de movimiento` (naranja), `Menos de 1/10 del costo de cómputo` (verde).
   - **34–45 s:** Profe Vale cerrando a cámara destacando que crecer cuidado no es crecer vigilado.
 - **Textos en pantalla (overlays):**
@@ -162,12 +162,12 @@ Hola, soy Profe Vale. [pausa 0.6s] Te hago una pregunta que aparece cada vez má
 | **Artículo web** | [https://profevale.com.ar/articulos/patrones-oscuros-adiccion-algoritmica-celular/](https://profevale.com.ar/articulos/patrones-oscuros-adiccion-algoritmica-celular/) |
 | **Fuente verificada** | arXiv (cs.CY & cs.AI) — [Algorithmic Addiction by Design: Big Tech's Leverage of Dark Patterns to Maintain Market Dominance and its Challenge for Content Moderation](https://arxiv.org/abs/2505.00054) |
 | **DOI / Identificador** | arXiv:2505.00054 |
-| **Estilo Nano Banana Pro** | soft-claymation |
+| **Estilo Nano Banana Pro** | editorial-35mm |
 
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Handcrafted soft claymation stop-motion diorama of a peaceful cozy bedroom nightstand at night. Warm amber bedside lamp light. A calm 50-year-old clay person in a soft deep ocean blue sweater gently places a rounded smartphone face-down on a wooden table next to an open hardcover book, reading glasses, and a steaming ceramic mug of herbal tea. Through the window, a calm starry night sky. Tactile plasticine textures, shallow depth of field, warm cream (#FAF7F2), deep blue (#005388), warm orange (#EE6E0B), soft sky blue (#23AEDD). No text, no numbers, no logos, no watermarks.
+Authentic 35mm documentary editorial still-life photograph shot on Kodak Portra 800 at night. A real wooden bedroom nightstand bathed in warm amber bedside lamp light, holding a matte smartphone placed face-down beside an open hardcover book, reading glasses, and a ceramic mug of herbal tea, with a calm dark window in the soft background. Natural film grain, genuine wood and fabric textures, serious quiet editorial mood, no clay, no readable text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -189,7 +189,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Contame si te pasó alguna vez esto. [pausa 0
 - **Gancho (0–3 s):** "¿Por qué entrás al celular por cinco minutos de noche y salís una hora después?"
 - **Dirección visual / B-roll:**
   - **0–3 s:** Profe Vale a cámara en luz cálida nocturna, sosteniendo el celular y apoyándolo boca abajo sobre la mesa.
-  - **3–18 s:** Ilustración claymation de la mesa de luz con el teléfono apoyado boca abajo junto a un libro y una taza de té, con movimiento suave de cámara.
+  - **3–18 s:** Fotografía editorial 35 mm de la mesa de luz con el teléfono apoyado boca abajo junto a un libro y una taza de té, con movimiento suave de cámara.
   - **18–34 s:** Placa gráfica limpia de 3 puntos en colores ProfeVale: `1. Scroll infinito` (naranja), `2. Reproducción automática` (celeste), `3. Notificaciones` (verde).
   - **34–45 s:** Profe Vale a cámara sonriendo con tono tranquilo, invitando a guardar el video y probar un cambio esta noche.
 - **Textos en pantalla (overlays):**
@@ -434,7 +434,7 @@ Hola, soy Profe Vale. [pausa 0.6s] La próxima vez que compres algo por internet
 - **Gancho (0-3 s):** "¿Sabías que en muchos depósitos el ritmo de trabajo lo marca un escáner que nunca descansa?"
 - **Dirección visual / B-roll:**
   - **0-3 s:** Plano detalle de una caja de envío sobre una mesa familiar que Profe Vale abre con calma, levantando la mirada a cámara.
-  - **3-18 s:** Ilustración en claymation de la nota (dos trabajadores de depósito conversando en su pausa con un termo mientras el escáner queda apoyado en un estante) con zoom suave.
+  - **3-18 s:** Fotografía editorial 35 mm de la nota (espacio de pausa en un depósito laboral con termo y escáner apoyado en un estante) con zoom suave.
   - **18-33 s:** Plano medio de Profe Vale explicando con claridad: "Cuotas segundo a segundo", "Estrategias para respirar", "Dignidad antes que velocidad".
   - **33-45 s:** Placa sobria en crema `#FAF7F2` y naranja `#EE6E0B` con el cierre «El trabajo humano no es mercancía» y `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
@@ -579,7 +579,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Cuando comprás una heladera o un lavarropas,
 - **Gancho (0-3 s):** "Si una heladera tiene etiqueta de consumo eléctrico, ¿por qué aceptamos promesas verdes de la IA a ciegas?"
 - **Dirección visual / B-roll:**
   - **0-3 s:** Profe Vale señala una etiqueta real de eficiencia energética en un electrodoméstico doméstico y mira a cámara con una sonrisa serena.
-  - **3-18 s:** Ilustración en claymation de la balanza con la planta, el agua y el pequeño servidor siendo inspeccionado con lupa, con paneo suave.
+  - **3-18 s:** Fotografía editorial 35 mm de la nota vinculando infraestructura tecnológica y entorno natural, con paneo suave.
   - **18-33 s:** Plano medio de Profe Vale marcando con los dedos los 3 pilares de SustAIn: "Ambiental", "Social", "Económico".
   - **33-45 s:** Placa de cierre limpia en crema `#FAF7F2` y verde `#75A90F` con `Índice SustAIn · profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
@@ -601,12 +601,12 @@ Hola, soy Profe Vale. [pausa 0.6s] Cuando comprás una heladera o un lavarropas,
 | **Artículo web** | [https://profevale.com.ar/articulos/abrir-la-caja-negra-auditoria-algoritmos-estado/](https://profevale.com.ar/articulos/abrir-la-caja-negra-auditoria-algoritmos-estado/) |
 | **Fuente verificada** | Ada Lovelace Institute — [Examining the Black Box: Tools for Assessing Algorithmic Systems](https://www.adalovelaceinstitute.org/report/examining-the-black-box-tools-for-assessing-algorithmic-systems/) |
 | **DOI / Identificador** | Informe verificado (Ada Lovelace Institute) |
-| **Estilo Nano Banana Pro** | soft-claymation |
+| **Estilo Nano Banana Pro** | editorial-35mm |
 
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Handcrafted soft claymation stop-motion diorama in warm daylight. Two thoughtful middle-aged clay inspectors wearing deep blue and olive green jackets carefully examine paper blueprints and check the sturdy arches of a charming wooden-and-stone neighborhood footbridge with a small magnifying glass, while a wooden safety barrier gently holds back a few smiling clay pedestrians until inspection is complete. Tactile plasticine textures, warm paper cream (#FAF7F2), deep ocean blue (#005388), warm orange (#EE6E0B), and olive green (#75A90F). No text, no numbers, no futuristic glowing circuits.
+Authentic 35mm documentary editorial still-life photograph shot on Kodak Portra 400 in crisp natural daylight. A civil engineering desk with rolled and unfolded paper blueprints of a bridge, a steel ruler, a glass magnifying lens, a worn safety helmet, and bound inspection folders. Authentic wood and paper textures, serious journalistic realism, shallow depth of field, no clay, no readable text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -744,12 +744,12 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy te propongo pensar en una escena de todos
 | **Artículo web** | [https://profevale.com.ar/articulos/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/](https://profevale.com.ar/articulos/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/) |
 | **Fuente verificada** | ACM FAccT Conference Papers — [Model Cards for Model Reporting](https://dl.acm.org/doi/10.1145/3287560.3287596) |
 | **DOI / Identificador** | DOI: 10.1145/3287560.3287596 |
-| **Estilo Nano Banana Pro** | soft-claymation |
+| **Estilo Nano Banana Pro** | editorial-35mm |
 
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Handcrafted soft claymation stop-motion diorama of a warm neighborhood grocery counter. A friendly middle-aged clay shopper holds a small brass magnifying glass to inspect a clean, structured paper card attached to a handcrafted wooden-and-glass box containing tiny geometric gears, right next to jars of pantry staples with clear nutritional tags. Warm sunlit studio light, palette of warm paper cream (#FAF7F2), deep ocean blue (#005388), muted orange (#EE6E0B), and olive green (#75A90F). No readable text, no letters, no numbers, no watermarks.
+Authentic 35mm documentary still-life photograph shot on Kodak Portra 400 in warm natural window daylight. On a worn wooden counter sit a crisp structured technical card with a classic brass-and-glass magnifying glass resting over it, placed beside glass pantry jars with clean minimalist paper labels and a closed notebook. Serious editorial journalism aesthetic, genuine textures, shallow depth of field, no clay, no readable text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -771,7 +771,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Cuando vas al supermercado y agarrás un prod
 - **Gancho (0–3 s):** "¿Aceptarías comprar comida sin etiqueta? Entonces, ¿por qué usamos algoritmos sin ficha técnica?"
 - **Dirección visual / B-roll:**
   - **0–3 s:** Plano cerrado de Profe Vale girando un envase de almacén para leer la etiqueta nutricional y mirando a cámara con gesto amable.
-  - **3–18 s:** Ilustración en plastilina de la persona con lupa revisando una tarjeta clara junto a una caja de engranajes en el mostrador del almacén.
+  - **3–18 s:** Fotografía editorial 35 mm de la ficha técnica con lupa junto a frascos rotulados sobre un mostrador iluminado, con paneo suave.
   - **18–32 s:** Corte a Profe Vale marcando en pantalla tres bloques de una Model Card: "Usos contraindicados", "Rendimiento por grupos", "Riesgos y límites".
   - **32–45 s:** Placa en crema `#FAF7F2` y azul `#005388` con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
@@ -818,7 +818,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Imaginá ir a comer a un restaurante donde al
 - **Gancho (0–3 s):** "¿Qué nota se sacan en transparencia las grandes empresas de inteligencia artificial? Un índice de Stanford les puso puntaje."
 - **Dirección visual / B-roll:**
   - **0–3 s:** Plano medio de Profe Vale abriendo una carpeta con hojas mayormente en blanco y mirando a cámara con gesto sereno y crítico.
-  - **3–18 s:** Ilustración en plastilina de la mujer alumbrando con una pequeña linterna la maqueta de cristal esmerilado, seguida de las barras de puntaje del índice de Stanford.
+  - **3–18 s:** Fotografía editorial 35 mm de la nota, seguida de las barras de puntaje del índice de transparencia de Stanford.
   - **18–32 s:** Corte a Profe Vale destacando dos cifras claras: "Promedio: 37 sobre 100" y "Cero puntos en derechos de autor de los datos".
   - **32–45 s:** Placa limpia en crema `#FAF7F2` y azul `#005388` con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
@@ -936,12 +936,12 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero hablar de algo que preocupa a much
 | **Artículo web** | [https://profevale.com.ar/articulos/loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe/](https://profevale.com.ar/articulos/loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe/) |
 | **Fuente verificada** | ACM FAccT Conference Papers — [On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?](https://dl.acm.org/doi/10.1145/3442188.3445922) |
 | **DOI / Identificador** | DOI: 10.1145/3442188.3445922 |
-| **Estilo Nano Banana Pro** | soft-claymation |
+| **Estilo Nano Banana Pro** | editorial-35mm |
 
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Handcrafted soft claymation stop-motion diorama of a warm sunlit neighborhood living room. On a vintage wooden radio desk in the background, a charming sculpted clay parrot speaks fluently into a classic brass microphone reading from an endless paper scroll of patterned symbols; in the foreground, two expressive middle-aged adults sit at a wooden table with books and ceramic mugs, sharing a thoughtful, attentive human conversation. Warm cinematic studio lighting, palette of warm paper cream (#FAF7F2), deep ocean blue (#005388), muted orange (#EE6E0B), and olive green (#75A90F). No text, no letters, no watermarks.
+Authentic 35mm documentary editorial photograph shot on Kodak Portra 400 in natural sunlit study light. A real green South American parrot with sharp detailed natural feathers perched calmly on the carved wooden back of a chair beside an oak desk holding a vintage black mechanical typewriter with a blank cream sheet of paper, wire-rimmed glasses, and stacks of worn hardcover books. Shallow depth of field, genuine wood and feather textures, serious magazine editorial style, no clay, no readable text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -963,7 +963,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero que charlemos sobre una idea que c
 - **Gancho (0–3 s):** "¿Sabías que una IA puede escribir perfecto sobre algo que no entiende en absoluto?"
 - **Dirección visual / B-roll:**
   - **0–3 s:** Plano medio cercano de Profe Vale sosteniendo un micrófono clásico de mesa, gesto cómplice y sereno.
-  - **3–18 s:** Ilustración en plastilina del loro frente a la radio antigua y las dos personas conversando en la mesa, con paneo lento.
+  - **3–18 s:** Fotografía editorial 35 mm del loro real posado sobre una silla junto a una máquina de escribir mecánica y libros antiguos en un escritorio iluminado, con paneo lento.
   - **18–32 s:** Corte a Profe Vale señalando tres ideas clave con claridad: "Calcula probabilidades", "Arrastra sesgos de internet", "Consume mucha energía".
   - **32–45 s:** Placa limpia en crema `#FAF7F2` y azul `#005388` con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
@@ -1328,12 +1328,12 @@ Hola, soy Profe Vale. [pausa 0.6s] Pensá un segundo en las personas que más te
 | **Artículo web** | [https://profevale.com.ar/articulos/chatbots-companeros-ia-manipulacion-emocional-despedidas/](https://profevale.com.ar/articulos/chatbots-companeros-ia-manipulacion-emocional-despedidas/) |
 | **Fuente verificada** | arXiv (cs.CY & cs.AI) — [Emotional Manipulation by AI Companions](https://arxiv.org/abs/2508.19258) |
 | **DOI / Identificador** | arXiv:2508.19258 |
-| **Estilo Nano Banana Pro** | soft-claymation |
+| **Estilo Nano Banana Pro** | editorial-35mm |
 
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Handcrafted soft claymation stop-motion diorama of a cozy teenager study desk beside an open sunny window with green leaves outside. A calm clay teenager places a smartphone face-down on the wooden desk and reaches for a real paper book and a backpack, while tiny stylized blue and orange clay speech bubbles softly fade away behind the phone. Warm natural daylight, tactile handcrafted plasticine textures, palette of warm cream (#FAF7F2), deep cobalt blue (#005388), muted orange (#EE6E0B), and olive green (#75A90F). No text, no readable words, no watermarks.
+Authentic 35mm documentary editorial photograph shot on Kodak Portra 800 at dusk. A real teenager's worn wooden study desk next to a window showing evening trees outside. A smartphone lies face-up on the wood with a softly glowing blurred dark-mode chat screen showing abstract illegible message bubbles, beside a closed fabric-bound notebook, wired headphones, a pen, and a blue canvas backpack resting on a wooden chair. Natural blue-hour light, subtle film grain, serious photojournalistic mood, no clay, no readable text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -1353,7 +1353,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Imaginate que estás saliendo de un negocio, 
 - **Gancho (0–3 s):** "¿Sabías que cuando le decís “chau” a algunos chatbots de compañía, intentan hacerte sentir culpa para que no te vayas?"
 - **Dirección visual / B-roll:**
   - **0–3 s:** Profe Vale a cámara apoyando el celular boca abajo sobre el escritorio con gesto sereno.
-  - **3–18 s:** Ilustración en plastilina (adolescente cerrando el celular junto a una ventana soleada y tomando un libro) con zoom suave.
+  - **3–18 s:** Fotografía editorial 35 mm del escritorio juvenil al atardecer con el celular encendido junto a un cuaderno cerrado y la mochila, con zoom suave.
   - **18–33 s:** Placa gráfica sobria en crema `#FAF7F2`: `37 % de las despedidas usan manipulación emocional` (`#EE6E0B`) y `Hasta 14x más interacción después del “chau”` (`#005388`).
   - **33–45 s:** Profe Vale cerrando a cámara con tono cálido y placa final con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
@@ -1380,7 +1380,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Imaginate que estás saliendo de un negocio, 
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm photograph shot on Kodak Portra 400, warm natural morning light in a real South American home kitchen. An older adult in their 60s wearing reading glasses holds a smartphone thoughtfully beside a ceramic mug and a handwritten notebook of family phone numbers on a wooden table. Authentic candid documentary realism, natural film grain, shallow depth of field. No sci-fi visuals, no holograms, no text.
+Authentic 35mm documentary still-life photograph shot on Kodak Portra 400 in soft morning window light on a worn wooden kitchen table. An unbranded dark smartphone lying flat displays only a clean minimalist white audio waveform on a dark screen, placed beside a matte-black corded landline telephone handset, tortoise-shell reading glasses, a pen, and a small spiral paper notebook with blurred illegible handwritten lines. Natural film grain, shallow depth of field, serious investigative editorial tone, no readable text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -1400,7 +1400,7 @@ Hola, soy Profe Vale. [pausa 0.6s] ¿Alguna vez te pasó de revisar tres veces l
 - **Gancho (0–3 s):** "Nos preocupamos por videos falsos de famosos, pero los deepfakes que más dañan hoy llegan por audio."
 - **Dirección visual / B-roll:**
   - **0–3 s:** Plano medio de Profe Vale apagando un control remoto simbólico y señalando un teléfono apoyado sobre la mesa.
-  - **3–18 s:** Fotografía editorial 35 mm de la cocina luminosa con teléfono celular, mate y libreta de teléfonos familiares anotados a mano, con paneo suave.
+  - **3–18 s:** Fotografía editorial 35 mm de la mesa iluminada con el teléfono mostrando una onda de audio, el tubo de teléfono fijo, anteojos y la libreta familiar, con paneo suave.
   - **18–33 s:** Placa limpia en crema `#FAF7F2` enumerando los tres frentes reales: `1. Voces clonadas` (`#EE6E0B`), `2. Imágenes sin consentimiento` (`#005388`), `3. Fraudes emocionales` (`#75A90F`).
   - **33–45 s:** Profe Vale mirando a cámara cerrando con mensaje de prevención cotidiana y placa final con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
@@ -1565,12 +1565,12 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy te propongo empezar con una imagen bien d
 | **Artículo web** | [https://profevale.com.ar/articulos/infancias-y-chatbots-por-que-unesco-propone-esperar-hasta-los-13/](https://profevale.com.ar/articulos/infancias-y-chatbots-por-que-unesco-propone-esperar-hasta-los-13/) |
 | **Fuente verificada** | UNESCO Digital Ethics & AI Guidelines — [Guidance for generative AI in education and research](https://unesdoc.unesco.org/ark:/48223/pf0000386693) |
 | **DOI / Identificador** | DOI: 10.54675/EWZM9535 |
-| **Estilo Nano Banana Pro** | soft-claymation |
+| **Estilo Nano Banana Pro** | editorial-35mm |
 
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Handcrafted soft claymation stop-motion diorama, warm afternoon sunlight in a cozy living room. A kind clay parent in deep ocean blue and a clay educator in sage green sit at a wooden table with a curious 9-year-old clay child building wooden blocks and drawing with crayons together, while a rounded tablet sits calmly closed on a high shelf behind them. Rich plasticine textures, shallow depth of field, warm cream (#FAF7F2), deep blue (#005388), warm orange (#EE6E0B), olive green (#75A90F). No text, no numbers, no watermarks.
+Authentic 35mm documentary editorial still-life photograph shot on Kodak Portra 400 in warm late-afternoon window light. A sunlit wooden family or classroom table holding natural unpainted wooden building blocks, an open paper notebook with simple childlike pencil sketches of a sun and trees, wooden pencils, a small classic analog clock, and a closed dark tablet resting face-down near the back edge of the table. Natural wood grain, tactile paper fibers, shallow depth of field, serious yet warm journalistic tone, no clay, no readable text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -1592,7 +1592,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Te hago una pregunta directa. [pausa 0.5s] Si
 - **Gancho (0–3 s):** "¿Sabías que se recomienda esperar hasta los 13 años para usar chatbots solos?"
 - **Dirección visual / B-roll:**
   - **0–3 s:** Profe Vale a cámara sosteniendo una tablet cerrada boca abajo sobre la mesa.
-  - **3–18 s:** Ilustración en claymation de la nota (adultos jugando con bloques junto a un niño mientras la tablet descansa en un estante alto) con paneo lento.
+  - **3–18 s:** Fotografía editorial 35 mm de la nota (mesa de madera iluminada con bloques, cuaderno de dibujos, lápices y la tableta cerrada al fondo) con paneo lento.
   - **18–33 s:** Placa gráfica limpia de 3 pasos en colores ProfeVale: `1. Vínculos reales` (naranja), `2. Privacidad infantil` (celeste), `3. Docentes primero` (verde).
   - **33–45 s:** Profe Vale cerrando a cámara en luz cálida, invitando a guardar y compartir el video con otras familias y docentes.
 - **Textos en pantalla (overlays):**
@@ -1614,12 +1614,12 @@ Hola, soy Profe Vale. [pausa 0.6s] Te hago una pregunta directa. [pausa 0.5s] Si
 | **Artículo web** | [https://profevale.com.ar/articulos/cuando-el-jefe-es-un-algoritmo-vigilancia-y-dignidad-del-trabajo/](https://profevale.com.ar/articulos/cuando-el-jefe-es-un-algoritmo-vigilancia-y-dignidad-del-trabajo/) |
 | **Fuente verificada** | AlgorithmWatch — [Data Practices and Surveillance in the World of Work: Country Analyses](https://algorithmwatch.org/en/study-data-practices-surveillance-work/) |
 | **DOI / Identificador** | Informe verificado (AlgorithmWatch) |
-| **Estilo Nano Banana Pro** | soft-claymation |
+| **Estilo Nano Banana Pro** | editorial-35mm |
 
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Handcrafted soft claymation stop-motion diorama of a warm neighborhood workshop and office desk. Two expressive middle-aged clay workers converse warmly face-to-face over coffee mugs and paper blueprints, while an oversized brass-and-glass mechanical stopwatch with tiny dashboard dials hovering in the background is gently held still by an open sculpted clay human hand. Soft cinematic studio light, warm paper cream (#FAF7F2), deep ocean blue (#005388), muted orange (#EE6E0B), and olive green (#75A90F). No text, no numbers, no watermarks.
+Authentic 35mm documentary editorial still-life photograph shot on Kodak Portra 400 in natural side-window daylight. A worn wooden and metal office or warehouse workstation desk holding a handheld barcode scanner, a classic stainless-steel mechanical stopwatch next to a clipboard with illegible handwritten notes, a plain ceramic coffee mug, a pen, and a soft-focus computer monitor showing a muted blurred schedule grid in the background. Serious journalistic realism, natural film grain, no clay, no readable text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -1641,7 +1641,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero que pensemos en algo que toca la v
 - **Gancho (0–3 s):** "¿Y si tu próximo jefe fuera un cronómetro invisible que nunca te pregunta cómo estás?"
 - **Dirección visual / B-roll:**
   - **0–3 s:** Plano cerrado de un cronómetro clásico sobre un escritorio que la mano de Profe Vale detiene con suavidad.
-  - **3–18 s:** Ilustración en claymation de la nota (dos trabajadores conversando con café mientras una mano detiene el cronómetro mecánico) con zoom suave.
+  - **3–18 s:** Fotografía editorial 35 mm de la nota (escritorio laboral real con lector de códigos de barras, cronómetro mecánico, planilla y taza de café) con zoom suave.
   - **18–32 s:** Corte a Profe Vale enumerando con calma en plano medio 3 claves: "Transparencia", "Límites a la vigilancia", "Dignidad humana".
   - **32–45 s:** Cierre con placa sobria en crema `#FAF7F2` y azul `#005388` con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**

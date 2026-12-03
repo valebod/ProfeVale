@@ -9,12 +9,12 @@
 | **Artículo web** | [https://profevale.com.ar/articulos/cuando-el-jefe-es-un-algoritmo-vigilancia-y-dignidad-del-trabajo/](https://profevale.com.ar/articulos/cuando-el-jefe-es-un-algoritmo-vigilancia-y-dignidad-del-trabajo/) |
 | **Fuente verificada** | AlgorithmWatch — [Data Practices and Surveillance in the World of Work: Country Analyses](https://algorithmwatch.org/en/study-data-practices-surveillance-work/) |
 | **DOI / Identificador** | Informe verificado (AlgorithmWatch) |
-| **Estilo Nano Banana Pro** | soft-claymation |
+| **Estilo Nano Banana Pro** | editorial-35mm |
 
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Handcrafted soft claymation stop-motion diorama of a warm neighborhood workshop and office desk. Two expressive middle-aged clay workers converse warmly face-to-face over coffee mugs and paper blueprints, while an oversized brass-and-glass mechanical stopwatch with tiny dashboard dials hovering in the background is gently held still by an open sculpted clay human hand. Soft cinematic studio light, warm paper cream (#FAF7F2), deep ocean blue (#005388), muted orange (#EE6E0B), and olive green (#75A90F). No text, no numbers, no watermarks.
+Authentic 35mm documentary editorial still-life photograph shot on Kodak Portra 400 in natural side-window daylight. A worn wooden and metal office or warehouse workstation desk holding a handheld barcode scanner, a classic stainless-steel mechanical stopwatch next to a clipboard with illegible handwritten notes, a plain ceramic coffee mug, a pen, and a soft-focus computer monitor showing a muted blurred schedule grid in the background. Serious journalistic realism, natural film grain, no clay, no readable text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -36,7 +36,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero que pensemos en algo que toca la v
 - **Gancho (0–3 s):** "¿Y si tu próximo jefe fuera un cronómetro invisible que nunca te pregunta cómo estás?"
 - **Dirección visual / B-roll:**
   - **0–3 s:** Plano cerrado de un cronómetro clásico sobre un escritorio que la mano de Profe Vale detiene con suavidad.
-  - **3–18 s:** Ilustración en claymation de la nota (dos trabajadores conversando con café mientras una mano detiene el cronómetro mecánico) con zoom suave.
+  - **3–18 s:** Fotografía editorial 35 mm de la nota (escritorio laboral real con lector de códigos de barras, cronómetro mecánico, planilla y taza de café) con zoom suave.
   - **18–32 s:** Corte a Profe Vale enumerando con calma en plano medio 3 claves: "Transparencia", "Límites a la vigilancia", "Dignidad humana".
   - **32–45 s:** Cierre con placa sobria en crema `#FAF7F2` y azul `#005388` con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**

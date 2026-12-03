@@ -36,7 +36,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Te hago una pregunta que aparece cada vez má
 - **Gancho (0–3 s):** "¿Hace falta fichar el rostro de los chicos con cámaras para cuidar la seguridad en la escuela?"
 - **Dirección visual / B-roll:**
   - **0–3 s:** Profe Vale a cámara en un ambiente luminoso tipo aula o escritorio, negando suavemente con la cabeza.
-  - **3–18 s:** Ilustración claymation del aula cálida con chicos dibujando junto a su maestra y un visor pequeño con líneas abstractas de movimiento sin rostros.
+  - **3–18 s:** Fotografía editorial 35 mm del aula escolar iluminada con cuadernos, bancos y trabajo cotidiano sin vigilancia biométrica.
   - **18–34 s:** Placa gráfica en 3 bloques en colores ProfeVale: `Sin caras ni datos biométricos` (celeste), `Solo trayectorias de movimiento` (naranja), `Menos de 1/10 del costo de cómputo` (verde).
   - **34–45 s:** Profe Vale cerrando a cámara destacando que crecer cuidado no es crecer vigilado.
 - **Textos en pantalla (overlays):**
