@@ -1,6 +1,6 @@
 ---
 article_id: "ART-014"
-status: "draft"
+status: "published"
 title: "Loros estocásticos: por qué un texto impecable de la IA no significa que la máquina 'entienda'"
 slug: "loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe"
 date: "2026-12-03"

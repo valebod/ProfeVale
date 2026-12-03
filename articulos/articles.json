@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-03T12:59:49.280Z",
+  "generated_at": "2026-12-03T16:40:18.124Z",
   "site": "https://profevale.com.ar/articulos/",
-  "count": 14,
+  "count": 15,
   "articles": [
+    {
+      "title": "Loros estocásticos: por qué un texto impecable de la IA no significa que la máquina 'entienda'",
+      "slug": "loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe",
+      "url": "https://profevale.com.ar/articulos/loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe/",
+      "date": "2026-12-03",
+      "category": "sesgos-y-derechos",
+      "tags": [
+        "modelos de lenguaje",
+        "loros estocásticos",
+        "sesgos",
+        "ambiente",
+        "ACM FAccT"
+      ],
+      "read_time": "3 min",
+      "summary": "Por qué los grandes modelos de lenguaje redactan con fluidez sin comprender el mundo, de dónde nace la metáfora de los 'loros estocásticos' y qué costos ambientales y culturales esconde la carrera por sistemas cada vez más grandes.",
+      "source_org": "ACM FAccT Conference Papers",
+      "source_url": "https://dl.acm.org/doi/10.1145/3442188.3445922",
+      "source_doi": "10.1145/3442188.3445922",
+      "image": "https://profevale.com.ar/articulos/img/loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe.jpg",
+      "has_widget": true,
+      "nano_banana_style": "soft-claymation"
+    },
     {
       "title": "¿Por qué los asistentes de voz casi siempre tienen voz femenina y responden con sumisión?",
       "slug": "por-que-asistentes-de-voz-tienen-voz-femenina-y-responden-con-sumision",

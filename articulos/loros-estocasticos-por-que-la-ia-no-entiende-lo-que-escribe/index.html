@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loros estocásticos: por qué un texto impecable de la IA no significa que la máquina &#39;entienda&#39; | Artículos IA · ProfeVale.IA</title>
+  <meta name="description" content="Por qué los grandes modelos de lenguaje redactan con fluidez sin comprender el mundo, de dónde nace la metáfora de los &#39;loros estocásticos&#39; y qué costos ambientales y culturales esconde la carrera por sistemas cada vez más grandes.">
+  <link rel="canonical" href="https://profevale.com.ar/articulos/loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe/">
+  <meta name="author" content="Valeria Alejandra Bodnar">
+  <meta name="theme-color" content="#005388">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="icon" type="image/png" href="../../LogoProfeVale.png">
+  <link rel="alternate" type="application/rss+xml" title="Artículos IA · ProfeVale.IA" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="ProfeVale.IA · Artículos IA">
+  <meta property="og:title" content="Loros estocásticos: por qué un texto impecable de la IA no significa que la máquina &#39;entienda&#39;">
+  <meta property="og:description" content="Por qué los grandes modelos de lenguaje redactan con fluidez sin comprender el mundo, de dónde nace la metáfora de los &#39;loros estocásticos&#39; y qué costos ambientales y culturales esconde la carrera por sistemas cada vez más grandes.">
+  <meta property="og:url" content="https://profevale.com.ar/articulos/loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe/">
+  <meta property="og:image" content="https://profevale.com.ar/articulos/img/loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe.jpg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta property="og:image:alt" content="Ilustración artesanal en plastilina de una sala cálida con una radio antigua de madera y un loro colorido de plastilina leyendo con soltura un guion largo frente a un micrófono, mientras dos personas adultas conversan en una mesa con mates y libros abiertos en primer plano.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Loros estocásticos: por qué un texto impecable de la IA no significa que la máquina 'entienda'","description":"Por qué los grandes modelos de lenguaje redactan con fluidez sin comprender el mundo, de dónde nace la metáfora de los 'loros estocásticos' y qué costos ambientales y culturales esconde la carrera por sistemas cada vez más grandes.","datePublished":"2026-12-03","dateModified":"2026-12-03","inLanguage":"es-AR","mainEntityOfPage":"https://profevale.com.ar/articulos/loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe/","image":["https://profevale.com.ar/articulos/img/loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe.jpg"],"author":{"@type":"Person","name":"Valeria Alejandra Bodnar","alternateName":"Profe Vale","url":"https://profevale.com.ar/"},"publisher":{"@type":"Organization","name":"ProfeVale.IA","logo":{"@type":"ImageObject","url":"https://profevale.com.ar/LogoProfeVale.png"}},"citation":{"@type":"ScholarlyArticle","name":"On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?","url":"https://dl.acm.org/doi/10.1145/3442188.3445922","identifier":"10.1145/3442188.3445922"}}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/redaccion.css">
+  
+  <script type="module" src="../assets/redaccion.js"></script>
+</head>
+<body class="page-article">
+  <div id="reading-progress" class="reading-progress"></div>
+  <a href="#contenido-principal" class="skip-link visually-hidden">Saltar al contenido principal</a>
+
+  <header class="site-header">
+  <div class="header-inner">
+    <a class="site-logo" href="../index.html">
+      <svg class="site-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="10 30 226 180" aria-hidden="true">
+  <defs>
+    <mask id="pv-cel" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M101 123V135L88 148V152" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="88" cy="159" r="6.5" fill="none" stroke="#000" stroke-width="5"/>
+      <path d="M72 123V131" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="72" cy="136.5" r="3.6" fill="#000"/>
+    </mask>
+    <mask id="pv-up" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M176 65.5L187.3 72L187.3 85L176 91.5L164.7 85L164.7 72Z" fill="#000"/>
+      <line x1="176" y1="65.5" x2="124" y2="35.5" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="72" x2="187.3" y2="12" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="85" x2="239.2" y2="55" stroke="#000" stroke-width="5"/>
+      <line x1="176" y1="91.5" x2="228" y2="121.5" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="85" x2="164.7" y2="145" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="72" x2="112.8" y2="102" stroke="#000" stroke-width="5"/>
+    </mask>
+    <mask id="pv-low" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M112 192C148 160 182 140 214 128C186 146 156 166 120 196Z" fill="#000"/>
+    </mask>
+  </defs>
+  <path d="M20 40H62L88 101.2 114 40H156L123.3 117H52.7Z" fill="#005388"/>
+  <path d="M55.3 123H120.7L88 200Z" fill="#23AEDD" mask="url(#pv-cel)"/>
+  <path d="M162 40H182A38.5 38.5 0 0 1 182 117H129.3Z" fill="#EE6E0B" mask="url(#pv-up)"/>
+  <path d="M126.7 123H226C220 164 206 200 168 200H94Z" fill="#75A90F" mask="url(#pv-low)"/>
+</svg>
+      <span class="site-logo-text">
+        <span class="site-logo-brand">ProfeVale.IA</span>
+        <span class="site-logo-sub">Artículos IA · Ética y Sociedad</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="Principal">
+      <button
+        class="menu-button"
+        type="button"
+        popovertarget="site-menu"
+        popovertargetaction="toggle"
+        aria-controls="site-menu"
+      >
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+        <span>Menú</span>
+      </button>
+
+      <ul id="site-menu" class="site-menu" popover="auto">
+        <li><a href="../../index.html">ProfeVale.IA</a></li>
+        <li><a href="../index.html">Artículos IA</a></li>
+        <li><a href="../index.html#fuentes-verificadas">Fuentes verificadas</a></li>
+        <li><a href="../feed.xml">RSS</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <main class="article-main">
+    <article class="article-shell">
+      <header class="article-hero container">
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="../../index.html">Inicio</a></li>
+            <li><a href="../index.html">Artículos IA</a></li>
+            <li aria-current="page">Sesgos y Derechos Digitales</li>
+          </ol>
+        </nav>
+
+        <div class="article-meta-top">
+          <span class="cat-badge cat-badge--azul">Sesgos y Derechos Digitales</span>
+          <time datetime="2026-12-03">3 de diciembre de 2026</time>
+          <span class="read-time">Lectura: 3 min</span>
+        </div>
+
+        <h1 id="contenido-principal" tabindex="-1">Loros estocásticos: por qué un texto impecable de la IA no significa que la máquina &#39;entienda&#39;</h1>
+        <p class="article-summary">Por qué los grandes modelos de lenguaje redactan con fluidez sin comprender el mundo, de dónde nace la metáfora de los &#39;loros estocásticos&#39; y qué costos ambientales y culturales esconde la carrera por sistemas cada vez más grandes.</p>
+
+        <div class="article-toolbar">
+          <div class="author-byline">
+            <span>Por <strong>Profe Vale (Vale Bodnar)</strong></span>
+          </div>
+
+          <div class="reader-tools" role="group" aria-label="Herramientas de lectura">
+            <button type="button" class="tool-btn" data-font-scale="toggle" aria-pressed="false">
+              <span aria-hidden="true">A+</span> Letra cómoda
+            </button>
+          </div>
+        </div>
+
+        <figure class="article-cover">
+          <img
+            src="../img/loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe.jpg"
+            alt="Ilustración artesanal en plastilina de una sala cálida con una radio antigua de madera y un loro colorido de plastilina leyendo con soltura un guion largo frente a un micrófono, mientras dos personas adultas conversan en una mesa con mates y libros abiertos en primer plano."
+            width="1376"
+            height="768"
+            fetchpriority="high"
+            decoding="async"
+          >
+        </figure>
+      </header>
+
+      <div class="article-body container">
+        <section class="prose-block prose-block--hook" aria-labelledby="sec-hook">
+          <h2 id="sec-hook" class="section-kicker-heading">Un locutor que lee con voz impecable un idioma que no comprende</h2>
+          <p>Imaginá a un locutor de radio con una voz cálida, pausada y perfecta. Lee en voz alta un texto largo en finlandés o en japonés sin trabarse ni una sola vez, respetando cada coma y cada entonación. Quien lo escucha desde la cocina piensa de inmediato: <em>“qué bien maneja este tema”</em>. Pero si al terminar la lectura le preguntás qué quiso decir el segundo párrafo, el locutor te mira con sinceridad y te confiesa que no habla ni una palabra de ese idioma: solo entrenó su oído para pronunciar secuencias de sonidos con enorme precisión.</p>
+<p>Eso mismo nos ocurre casi todos los días cuando conversamos con un chatbot. Como sus respuestas suenan prolijas, seguras y bien redactadas, nuestro cerebro humano completa lo que falta y supone que del otro lado hay alguien que comprende, razona y verifica la verdad. En el debate ético sobre inteligencia artificial, esa confusión recibió un nombre inolvidable: los <strong>loros estocásticos</strong>.</p>
+        </section>
+
+        <section class="prose-block" aria-labelledby="sec-breakdown">
+          <h2 id="sec-breakdown">Por qué se habla de “loros estocásticos” y qué riesgos esconde la carrera por el tamaño</h2>
+          <p>Durante años dominó en la industria tecnológica una idea casi indiscutida: acumular más datos de internet y multiplicar la potencia de cálculo siempre produce sistemas mejores. La metáfora del <strong>loro estocástico</strong> nació justamente para cuestionar esa carrera y explicar, en palabras simples, qué hace —y qué no hace— un gran modelo de lenguaje.</p>
+<p>¿Por qué se usa la imagen del <strong>loro estocástico</strong>? Porque “estocástico” significa basado en probabilidades. Un gran modelo de lenguaje entrelaza fragmentos de texto según qué palabra suele aparecer después de otra en millones de páginas de internet, pero <strong>no tiene experiencia del mundo real, ni intención comunicativa, ni comprensión del significado</strong>. Cuando un lector humano lee una respuesta fluida, proyecta sentido sobre ese texto —una ilusión de entendimiento— y corre el riesgo de confiar ciegamente en afirmaciones falsas, inventadas o engañosas producidas a gran escala.</p>
+<p>Detrás de esa fluidez aparente aparecen además otros tres riesgos concretos que rara vez figuran en las publicidades:</p>
+<ul>
+<li><strong>Costos ambientales y desigualdad:</strong> entrenar modelos gigantescos exige enormes cantidades de electricidad y servidores. Las emisiones asociadas al cambio climático golpean primero a las comunidades más vulnerables, que casi nunca son quienes se benefician de estas herramientas ni quienes hablan los pocos idiomas dominantes en los que se entrenan.</li>
+<li><strong>Basura acumulada en los datos:</strong> cuando se raspa internet a granel sin curaduría, el volumen impide revisar qué entra. Así quedan adentro discursos de odio, estereotipos de género o raza y datos personales, mientras las visiones de comunidades minoritarias quedan subrepresentadas o directamente borradas.</li>
+<li><strong>Idiomas y culturas congelados en el pasado:</strong> como los sistemas repiten patrones ya publicados en la red, tienden a reproducir prejuicios históricos como si fueran verdades actuales y a concentrar el desarrollo de la tecnología en unas pocas empresas con presupuesto multimillonario.</li>
+</ul>
+<p>Frente a la carrera del “cuanto más grande, mejor”, se abre un camino mucho más sensato: <strong>evaluar costos ambientales y sociales antes de entrenar</strong>, invertir en <strong>conjuntos de datos más pequeños, cuidados y documentados</strong>, y diseñar tecnología pensando primero en las personas afectadas y no en batir récords de tamaño.</p>
+        </section>
+
+        
+<section class="editorial-widget editorial-widget--matrix" aria-labelledby="widget-matrix-loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe-title">
+  <div class="widget-header">
+    <span class="widget-kicker">Guía práctica interactiva</span>
+    <h3 id="widget-matrix-loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe-title">Tres alertas clave para usar chatbots con criterio</h3>
+    <p class="widget-subtitle">Recorré cada dimensión para entender por qué la fluidez de un texto no equivale a comprensión ni a neutralidad.</p>
+  </div>
+
+  <div class="matrix-controls" role="group" aria-label="Seleccioná una alerta clave">
+    <button
+        type="button"
+        class="matrix-pill is-active"
+        data-matrix-trigger="widget-matrix-loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe"
+        data-matrix-index="0"
+        aria-pressed="true"
+      >
+        <span class="matrix-dot matrix-dot--azul" aria-hidden="true"></span>
+        <span>Ilusión de sentido</span>
+      </button>
+<button
+        type="button"
+        class="matrix-pill"
+        data-matrix-trigger="widget-matrix-loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe"
+        data-matrix-index="1"
+        aria-pressed="false"
+      >
+        <span class="matrix-dot matrix-dot--naranja" aria-hidden="true"></span>
+        <span>Datos sin curaduría</span>
+      </button>
+<button
+        type="button"
+        class="matrix-pill"
+        data-matrix-trigger="widget-matrix-loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe"
+        data-matrix-index="2"
+        aria-pressed="false"
+      >
+        <span class="matrix-dot matrix-dot--verde" aria-hidden="true"></span>
+        <span>Huella y límites</span>
+      </button>
+  </div>
+
+  <div class="matrix-stage" aria-live="polite">
+    <div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe"
+        data-matrix-index="0"
+        
+      >
+        <div class="matrix-badge matrix-badge--azul">Riesgo comunicacional · Fluidez sin comprensión</div>
+        <h4>Escribir bien no significa saber si algo es cierto</h4>
+        <p>Un modelo probabilístico combina formas lingüísticas plausibles sin contacto con la realidad. El sentido lo construimos nosotros al leerlo.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>Qué conviene priorizar</h5>
+            <ul><li>Verificar siempre datos de salud, fechas, leyes o citas con fuentes confiables.</li><li>Usar el chatbot como borrador o disparador de ideas, nunca como autoridad final.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>Qué conviene evitar</h5>
+            <ul><li>Atribuirle intención, criterio moral o conocimiento genuino porque redacta con tono seguro.</li><li>Compartir textos generados automáticamente sin revisarlos línea por línea.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>En palabras simples:</strong> Un locutor que lee perfecto un guion en un idioma que no habla: la voz convence, pero no garantiza comprensión.</p>
+      </div>
+<div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe"
+        data-matrix-index="1"
+        hidden
+      >
+        <div class="matrix-badge matrix-badge--naranja">Riesgo cultural · Tamaño no es diversidad</div>
+        <h4>Raspar todo internet amplifica prejuicios existentes</h4>
+        <p>Cuando un archivo de entrenamiento es tan enorme que nadie puede revisarlo, arrastra sesgos históricos, odio y silencios culturales.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>Qué conviene priorizar</h5>
+            <ul><li>Preguntar con qué datos y en qué idiomas fue entrenada una herramienta educativa o laboral.</li><li>Valorar proyectos que documentan sus fuentes y cuidan la diversidad lingüística.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>Qué conviene evitar</h5>
+            <ul><li>Suponer que un modelo entrenado con millones de páginas web representa a toda la humanidad por igual.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>En palabras simples:</strong> Cargar un camión entero de libros sin abrir ninguna tapa no te asegura tener una buena biblioteca.</p>
+      </div>
+<div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe"
+        data-matrix-index="2"
+        hidden
+      >
+        <div class="matrix-badge matrix-badge--verde">Propuesta ética · Evaluar antes de escalar</div>
+        <h4>Más grande no siempre es mejor ni más justo</h4>
+        <p>Conviene pesar el costo energético, climático y social antes de entrenar modelos cada vez más masivos.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>Qué conviene priorizar</h5>
+            <ul><li>Elegir herramientas proporcionales al problema real, en vez de automatizar todo por moda.</li><li>Apoyar regulaciones y criterios públicos de transparencia ambiental y documental.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>Qué conviene evitar</h5>
+            <ul><li>Creer que el único progreso posible en IA consiste en multiplicar servidores y consumo eléctrico.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>En palabras simples:</strong> No hace falta encender un horno industrial para tostar dos rebanadas de pan en casa.</p>
+      </div>
+  </div>
+
+  <p class="widget-caption"><span class="widget-source">Basado en: Concepto de loros estocásticos · Ver referencia completa al final</span></p>
+</section>
+
+        <section class="prose-block prose-block--humanistic" aria-labelledby="sec-humanistic">
+          <span class="humanistic-label">Mirada humanista y ética</span>
+          <h2 id="sec-humanistic">Hablar de verdad requiere mundo compartido, cuerpo y responsabilidad</h2>
+          <p>En nuestra vida cotidiana, las palabras no son fichas estadísticas que se apilan unas detrás de otras. Cuando un abuelo cuenta una anécdota, cuando una maestra explica con paciencia un error o cuando dos amigos discuten con respeto, hay alguien que se hace cargo de lo que dice porque comparte una historia, un cuerpo y un mundo con el otro. La comunicación humana nace del encuentro y de la responsabilidad.</p>
+<p>Recordar que una máquina es un <strong>loro estocástico</strong> no sirve para despreciar las herramientas digitales ni para darles la espalda, sino para devolverlas a su justo lugar. El lenguaje nos hace comunidad; por eso la claridad, la verdad y el cuidado por las voces menos escuchadas siguen siendo tareas irrenunciables de las personas.</p>
+        </section>
+
+        <aside class="transparency-box" aria-labelledby="sec-transparency">
+          <h2 id="sec-transparency">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            Nota al pie, transparencia y fuente verificada
+          </h2>
+          <div class="transparency-badges">
+            <span class="t-badge">Nota elaborada con asistencia de Inteligencia Artificial.</span>
+            <span class="t-badge">Imagen ilustrativa generada con Nano Banana Pro en Antigravity.</span>
+          </div>
+          <div class="transparency-citation">
+            <ul>
+<li><strong>Cita completa:</strong> Bender, E. M., Gebru, T., McMillan-Major, A., &amp; Shmitchell, S. (2021). <em>On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?</em> En <em>Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency (FAccT &#39;21)</em>, pp. 610–623. Disponible en <a href="https://dl.acm.org/doi/10.1145/3442188.3445922" target="_blank" rel="noopener noreferrer">ACM Digital Library — DOI 10.1145/3442188.3445922</a>.</li>
+</ul>
+          </div>
+          <p class="source-direct-cta">
+            <a class="btn-outline" href="https://dl.acm.org/doi/10.1145/3442188.3445922" target="_blank" rel="noopener noreferrer">
+              Leer documento original en ACM FAccT Conference Papers
+              <span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+            </a>
+          </p>
+        </aside>
+
+        <ul class="tag-list" role="list" aria-label="Etiquetas de la nota">
+          <li class="tag-chip">#modelos de lenguaje</li><li class="tag-chip">#loros estocásticos</li><li class="tag-chip">#sesgos</li><li class="tag-chip">#ambiente</li><li class="tag-chip">#ACM FAccT</li>
+        </ul>
+      </div>
+    </article>
+
+    <section class="related-section" aria-labelledby="related-heading">
+      <div class="container">
+        <h2 id="related-heading">Seguí leyendo en la Redacción</h2>
+        <div class="related-grid"><article class="related-card">
+        <a href="../por-que-asistentes-de-voz-tienen-voz-femenina-y-responden-con-sumision/">
+          <span class="cat-badge cat-badge--azul">Sesgos y Derechos Digitales</span>
+          <h3>¿Por qué los asistentes de voz casi siempre tienen voz femenina y responden con sumisión?</h3>
+          <p>Por qué la mayoría de los asistentes de voz nacieron con voz femenina por defecto y respuestas dóciles frente a insultos, cómo eso refuerza viejos estereotipos dentro de casa y qué propuso la UNESCO para cambiarlo.</p>
+          <span class="related-meta">3 min · UNESCO Digital Ethics &amp; AI Guidelines</span>
+        </a>
+      </article>
+<article class="related-card">
+        <a href="../constitucion-global-etica-ia-unesco-193-paises/">
+          <span class="cat-badge cat-badge--azul">Humanismo y Sociedad</span>
+          <h3>La Constitución global de la ética en IA: qué firmaron 193 países en la UNESCO y por qué importa</h3>
+          <p>Ciento noventa y tres países aprobaron en la UNESCO la primera norma mundial sobre ética de la IA: 4 valores, 10 principios, 11 áreas de acción y un límite tajante contra la vigilancia masiva y la puntuación social.</p>
+          <span class="related-meta">3 min · UNESCO Digital Ethics &amp; AI Guidelines</span>
+        </a>
+      </article></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">ProfeVale.IA · Artículos IA</p>
+      <p class="footer-desc">
+        Artículos respaldados por fuentes verificadas, para comprender la inteligencia artificial sin jerga y fortalecer nuestro pensamiento crítico. Cada publicación enlaza directamente a investigaciones revisadas por pares u observatorios independientes.
+      </p>
+    </div>
+    <nav class="footer-nav" aria-label="Enlaces institucionales">
+      <ul>
+        <li><a href="../../index.html">Inicio ProfeVale.IA</a></li>
+        <li><a href="../index.html">Portada de Artículos IA</a></li>
+        <li><a href="../index.html#fuentes-verificadas">Carta de Fuentes Verificadas</a></li>
+        <li><a href="../feed.xml">Suscribirse por RSS</a></li>
+        <li><a href="mailto:profevalebod@gmail.com">Contacto editorial</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 Valeria Alejandra Bodnar · Esquel / Montevideo · Inteligencia artificial con mirada humana.</p>
+  </div>
+</footer>
+</body>
+</html>

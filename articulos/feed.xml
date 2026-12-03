@@ -7,7 +7,15 @@
     <atom:link href="https://profevale.com.ar/articulos/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgación crítica y pedagógica sobre ética en Inteligencia Artificial, derechos digitales y sociedad por Profe Vale.</description>
     <language>es-ar</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:59:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:40:18 GMT</lastBuildDate>
+    <item>
+      <title>Loros estocásticos: por qué un texto impecable de la IA no significa que la máquina &#39;entienda&#39;</title>
+      <link>https://profevale.com.ar/articulos/loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Por qué los grandes modelos de lenguaje redactan con fluidez sin comprender el mundo, de dónde nace la metáfora de los &#39;loros estocásticos&#39; y qué costos ambientales y culturales esconde la carrera por sistemas cada vez más grandes. — Fuente verificada: ACM FAccT Conference Papers (10.1145/3442188.3445922).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
     <item>
       <title>¿Por qué los asistentes de voz casi siempre tienen voz femenina y responden con sumisión?</title>
       <link>https://profevale.com.ar/articulos/por-que-asistentes-de-voz-tienen-voz-femenina-y-responden-con-sumision/</link>
