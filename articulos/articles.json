@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-02T16:06:41.027Z",
+  "generated_at": "2026-12-03T12:59:49.280Z",
   "site": "https://profevale.com.ar/articulos/",
-  "count": 12,
+  "count": 14,
   "articles": [
+    {
+      "title": "¿Por qué los asistentes de voz casi siempre tienen voz femenina y responden con sumisión?",
+      "slug": "por-que-asistentes-de-voz-tienen-voz-femenina-y-responden-con-sumision",
+      "url": "https://profevale.com.ar/articulos/por-que-asistentes-de-voz-tienen-voz-femenina-y-responden-con-sumision/",
+      "date": "2026-12-03",
+      "category": "sesgos-y-derechos",
+      "tags": [
+        "sesgos de género",
+        "asistentes de voz",
+        "UNESCO",
+        "derechos digitales",
+        "educación"
+      ],
+      "read_time": "3 min",
+      "summary": "Por qué la mayoría de los asistentes de voz nacieron con voz femenina por defecto y respuestas dóciles frente a insultos, cómo eso refuerza viejos estereotipos dentro de casa y qué propuso la UNESCO para cambiarlo.",
+      "source_org": "UNESCO Digital Ethics & AI Guidelines",
+      "source_url": "https://unesdoc.unesco.org/ark:/48223/pf0000367416",
+      "source_doi": "watchdog:unesco-id-blush-2019",
+      "image": "https://profevale.com.ar/articulos/img/por-que-asistentes-de-voz-tienen-voz-femenina-y-responden-con-sumision.jpg",
+      "has_widget": true,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "La Constitución global de la ética en IA: qué firmaron 193 países en la UNESCO y por qué importa",
+      "slug": "constitucion-global-etica-ia-unesco-193-paises",
+      "url": "https://profevale.com.ar/articulos/constitucion-global-etica-ia-unesco-193-paises/",
+      "date": "2026-12-02",
+      "category": "filosofia-y-sociedad",
+      "tags": [
+        "UNESCO",
+        "ética IA",
+        "derechos humanos",
+        "privacidad",
+        "ambiente"
+      ],
+      "read_time": "3 min",
+      "summary": "Ciento noventa y tres países aprobaron en la UNESCO la primera norma mundial sobre ética de la IA: 4 valores, 10 principios, 11 áreas de acción y un límite tajante contra la vigilancia masiva y la puntuación social.",
+      "source_org": "UNESCO Digital Ethics & AI Guidelines",
+      "source_url": "https://unesdoc.unesco.org/ark:/48223/pf0000381137",
+      "source_doi": "watchdog:unesco-recommendation-ai-ethics-2021",
+      "image": "https://profevale.com.ar/articulos/img/constitucion-global-etica-ia-unesco-193-paises.jpg",
+      "has_widget": true,
+      "nano_banana_style": "editorial-35mm"
+    },
     {
       "title": "Qué debería enseñar la escuela sobre IA: las 12 competencias clave para estudiantes según la UNESCO",
       "slug": "que-deberia-ensenar-la-escuela-sobre-ia-12-competencias-estudiantes-unesco",

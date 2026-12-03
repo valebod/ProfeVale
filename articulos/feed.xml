@@ -7,7 +7,23 @@
     <atom:link href="https://profevale.com.ar/articulos/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgación crítica y pedagógica sobre ética en Inteligencia Artificial, derechos digitales y sociedad por Profe Vale.</description>
     <language>es-ar</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:06:41 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:59:49 GMT</lastBuildDate>
+    <item>
+      <title>¿Por qué los asistentes de voz casi siempre tienen voz femenina y responden con sumisión?</title>
+      <link>https://profevale.com.ar/articulos/por-que-asistentes-de-voz-tienen-voz-femenina-y-responden-con-sumision/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/por-que-asistentes-de-voz-tienen-voz-femenina-y-responden-con-sumision/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Por qué la mayoría de los asistentes de voz nacieron con voz femenina por defecto y respuestas dóciles frente a insultos, cómo eso refuerza viejos estereotipos dentro de casa y qué propuso la UNESCO para cambiarlo. — Fuente verificada: UNESCO Digital Ethics &amp; AI Guidelines (watchdog:unesco-id-blush-2019).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>La Constitución global de la ética en IA: qué firmaron 193 países en la UNESCO y por qué importa</title>
+      <link>https://profevale.com.ar/articulos/constitucion-global-etica-ia-unesco-193-paises/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/constitucion-global-etica-ia-unesco-193-paises/</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Ciento noventa y tres países aprobaron en la UNESCO la primera norma mundial sobre ética de la IA: 4 valores, 10 principios, 11 áreas de acción y un límite tajante contra la vigilancia masiva y la puntuación social. — Fuente verificada: UNESCO Digital Ethics &amp; AI Guidelines (watchdog:unesco-recommendation-ai-ethics-2021).</description>
+      <category>filosofia-y-sociedad</category>
+    </item>
     <item>
       <title>Qué debería enseñar la escuela sobre IA: las 12 competencias clave para estudiantes según la UNESCO</title>
       <link>https://profevale.com.ar/articulos/que-deberia-ensenar-la-escuela-sobre-ia-12-competencias-estudiantes-unesco/</link>

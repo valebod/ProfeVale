@@ -1,6 +1,6 @@
 ---
 article_id: "ART-013"
-status: "draft"
+status: "published"
 title: "¿Por qué los asistentes de voz casi siempre tienen voz femenina y responden con sumisión?"
 slug: "por-que-asistentes-de-voz-tienen-voz-femenina-y-responden-con-sumision"
 date: "2026-12-03"

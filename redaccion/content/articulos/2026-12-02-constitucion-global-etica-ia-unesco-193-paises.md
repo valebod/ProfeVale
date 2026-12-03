@@ -1,6 +1,6 @@
 ---
 article_id: "ART-012"
-status: "draft"
+status: "published"
 title: "La Constitución global de la ética en IA: qué firmaron 193 países en la UNESCO y por qué importa"
 slug: "constitucion-global-etica-ia-unesco-193-paises"
 date: "2026-12-02"
