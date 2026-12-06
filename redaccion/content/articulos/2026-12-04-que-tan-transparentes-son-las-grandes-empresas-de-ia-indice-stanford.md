@@ -1,6 +1,6 @@
 ---
 article_id: "ART-018"
-status: "draft"
+status: "published"
 title: "¿Qué tan transparentes son las grandes empresas de IA? La radiografía del índice de Stanford"
 slug: "que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford"
 date: "2026-12-04"
@@ -13,7 +13,7 @@ source_doi: "arXiv:2310.12941"
 source_title: "The Foundation Model Transparency Index"
 source_citation: "Bommasani, R., Klyman, K., Longpre, S., Kapoor, S., Maslej, N., Xiong, B., Zhang, D., & Liang, P. (2023). The Foundation Model Transparency Index. Stanford Center for Research on Foundation Models (CRFM) / Stanford HAI, MIT & Princeton. arXiv:2310.12941."
 image: "img/que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford.jpg"
-image_alt: "Fotografía editorial en 35 mm de una persona adulta en un escritorio luminoso revisando informes impresos con una lupa sencilla y anotaciones a mano junto a una computadora portátil."
+image_alt: "Fotografía editorial en 35 mm de un escritorio de madera junto a una ventana luminosa: informes impresos apilados con señaladores de papel, anteojos de lectura y una pluma encima, una computadora portátil cerrada y una taza de té en cerámica."
 has_widget: true
 nano_banana_style: "editorial-35mm"
 nano_banana_prompt: "Editorial 35mm photograph shot on Kodak Portra 400, crisp natural window light on a warm wooden desk. Hands of an adult researcher in their 50s reviewing printed policy reports with handwritten margin notes, reading glasses, and a laptop beside a warm cup of tea. Calm investigative journalism mood, subtle film grain, shallow depth of field. No glowing screens, no text overlays."

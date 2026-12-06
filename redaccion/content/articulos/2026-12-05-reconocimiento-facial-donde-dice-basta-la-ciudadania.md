@@ -1,6 +1,6 @@
 ---
 article_id: "ART-019"
-status: "draft"
+status: "published"
 title: "Reconocimiento facial en la calle, el súper y la escuela: dónde dice «basta» la ciudadanía"
 slug: "reconocimiento-facial-donde-dice-basta-la-ciudadania"
 date: "2026-12-05"
@@ -13,7 +13,7 @@ source_doi: "watchdog:adalovelace-beyond-face-value-2019"
 source_title: "Beyond Face Value: Public Attitudes to Facial Recognition Technology"
 source_citation: "Ada Lovelace Institute. (2019). Beyond Face Value: Public Attitudes to Facial Recognition Technology. Londres: Ada Lovelace Institute (encuesta representativa junto a YouGov, n = 4.109 adultos del Reino Unido)."
 image: "img/reconocimiento-facial-donde-dice-basta-la-ciudadania.jpg"
-image_alt: "Fotografía editorial en luz natural de una vereda de barrio al mediodía, donde vecinos adultos caminan con bolsas de compras frente a un almacén y una escuela primaria, conversando con calma mientras una cámara discreta en lo alto de un poste queda desenfocada en el fondo."
+image_alt: "Fotografía editorial en luz natural de una esquina de barrio al mediodía frente a un almacén tradicional con toldo azul y vereda arbolada, donde vecinas caminan con bolsas de tela mientras una cámara de seguridad urbana en lo alto de un poste observa la cuadra."
 has_widget: true
 nano_banana_style: "editorial-35mm"
 nano_banana_prompt: "Editorial 35mm photograph shot on Kodak Portra 400, crisp late-morning natural sunlight on a calm Argentine neighborhood street. Middle-aged neighbors with cloth grocery bags and a parent holding a child's hand walk past a traditional corner shop and a school entrance in warm, natural conversation, while a small street camera mounted high on a corner pole sits softly out of focus in the upper background. Warm cream, deep ocean blue, muted terracotta, and olive green tones, authentic film grain, shallow depth of field. No sci-fi overlays, no facial scan grids, no holograms, no text."
@@ -29,11 +29,11 @@ Con el reconocimiento facial pasa algo muy parecido, solo que en silencio y sin 
 
 Una amplia encuesta representativa realizada a **4.109 personas adultas** en el Reino Unido puso números concretos a lo que mucha gente intuye en la calle: cuánto se sabe realmente sobre el reconocimiento facial y en qué lugares cotidianos parece aceptable o inaceptable.
 
-El primer hallazgo llama a frenar y explicar mejor: aunque el **48 %** de los encuestados dijo tener alguna noción básica sobre qué es el reconocimiento facial, apenas el **5 %** afirmó conocer en profundidad cómo funciona realmente. Es decir, se está instalando una tecnología muy invasiva en espacios compartidos mientras la gran mayoría de la población casi no recibió información clara sobre qué hace con su rostro.
+El primer hallazgo llama a frenar y explicar mejor: apenas el **5 %** de las personas encuestadas afirmó conocer en profundidad cómo funciona realmente el reconocimiento facial. Es decir, se está instalando una tecnología muy invasiva en espacios compartidos mientras la gran mayoría de la población casi no recibió información clara sobre qué hace con su rostro.
 
 A pesar de esa falta de difusión técnica, la ciudadanía trazó fronteras muy nítidas. Cuando las cámaras biométricas salen del terreno excepcional y se meten en la vida diaria o en el negocio privado, el rechazo es abrumador: el **77 %** se manifestó incómodo con el uso de reconocimiento facial en **comercios y tiendas** para rastrear clientes, y el **76 %** expresó incomodidad frente a departamentos de recursos humanos que lo usen en **procesos de selección laboral**.
 
-El rechazo también fue mayoritario en lugares donde circulamos por derecho o donde hay menores: el **67 %** se opuso a instalar reconocimiento facial en **escuelas**, y el **61 %** rechazó su uso en el **transporte público**. En cambio, la postura frente a la policía fue condicional, nunca un cheque en blanco: el **70 %** consideró admisible su uso en investigaciones criminales puntuales y el **49 %** apoyó un uso policial cotidiano *únicamente* si existen garantías legales y regulación estricta. Además, el **70 %** respaldó que las empresas frenen la venta de esta tecnología a escuelas y fuerzas policiales hasta que haya debate público y reglas claras.
+El rechazo también fue mayoritario en lugares donde circulamos por derecho o donde hay menores: el **67 %** se opuso a instalar reconocimiento facial en **escuelas**, y el **61 %** rechazó su uso en el **transporte público**. En cambio, la postura frente a la policía fue condicional, nunca un cheque en blanco: el **70 %** consideró admisible su uso en investigaciones criminales puntuales y el **49 %** apoyó un uso policial cotidiano *únicamente* si existen garantías legales y regulación estricta. Además, el **70 %** respaldó que las empresas frenen la venta de esta tecnología a escuelas (y un **50 %** también a fuerzas policiales) hasta que haya debate público y reglas claras.
 
 ## [widget] Dónde aprueba y dónde dice «basta» la ciudadanía
 
@@ -128,7 +128,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy te propongo pensar en una escena de todos
 
 [pausa 0.6s] Mirá lo que apareció. Primero, apenas un cinco por ciento de la gente dice saber en profundidad cómo funciona esta tecnología. [pausa 0.6s] Pero, aun así, la ciudadanía tiene muy claro dónde decir basta. [pausa 0.7s] El setenta y siete por ciento se siente incómodo con cámaras de reconocimiento facial en comercios para rastrear clientes. [pausa 0.5s] El setenta y seis por ciento las rechaza en búsquedas laborales. [pausa 0.5s] El sesenta y siete por ciento dice no en las escuelas, y el sesenta y uno por ciento se opone en el transporte público.
 
-[pausa 0.8s] Incluso frente a la policía, no hay un cheque en blanco: casi la mitad solo aceptaría su uso cotidiano si existen leyes estrictas y controles reales, y siete de cada diez personas apoyan pausar su venta hasta que haya reglas claras.
+[pausa 0.8s] Incluso frente a la policía, no hay un cheque en blanco: casi la mitad solo aceptaría su uso cotidiano si existen leyes estrictas y controles reales, y siete de cada diez personas apoyan pausar su venta a escuelas hasta que haya reglas claras.
 
 [pausa 0.7s] Tu cara no es una clave que puedas cambiar si se filtra. [pausa 0.5s] Poder caminar por el barrio sin que te fichen es parte de nuestra libertad cotidiana. [pausa 0.6s] Si querés ver el gráfico completo y leer la nota entera, te espero en profevale punto com punto ar, barra artículos. [pausa 0.5s] Nos escuchamos pronto.
 
@@ -143,7 +143,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy te propongo pensar en una escena de todos
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **¿Reconocimiento facial en el súper y la escuela?**
   - `6–18 s`: **77 % lo rechaza en tiendas · 67 % en escuelas**
-  - `19–30 s`: **70 % pide pausar su venta hasta tener leyes claras**
+  - `19–30 s`: **70 % pide pausar su venta a escuelas hasta tener leyes claras**
   - `35–45 s`: **Tu rostro no es una contraseña · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Aceptarías que te escaneen la cara para entrar al súper o a la escuela? Cuando se encuestó a más de cuatro mil cien adultos sobre el tema, la ciudadanía marcó un límite clarísimo: el setenta y siete por ciento rechaza el reconocimiento facial en comercios, el setenta y seis por ciento en selección laboral, el sesenta y siete por ciento en escuelas y el sesenta y uno por ciento en el transporte público. Además, siete de cada diez personas piden pausar su venta hasta que existan leyes y controles estrictos. Tu rostro no es una contraseña que podés cambiar si se filtra. Leé la nota completa en profevale punto com punto ar."
+  "¿Aceptarías que te escaneen la cara para entrar al súper o a la escuela? Cuando se encuestó a más de cuatro mil cien adultos sobre el tema, la ciudadanía marcó un límite clarísimo: el setenta y siete por ciento rechaza el reconocimiento facial en comercios, el setenta y seis por ciento en selección laboral, el sesenta y siete por ciento en escuelas y el sesenta y uno por ciento en el transporte público. Además, siete de cada diez personas piden pausar su venta a escuelas hasta que existan leyes y controles estrictos. Tu rostro no es una contraseña que podés cambiar si se filtra. Leé la nota completa en profevale punto com punto ar."
