@@ -2,7 +2,7 @@
 title: "Por qué una máquina demasiado complaciente puede debilitar el pensamiento propio de los jóvenes"
 slug: "empatia-artificial-adulacion-autonomia-pensamiento-jovenes"
 date: "2026-12-01"
-status: "draft"
+status: "published"
 article_id: "ART-007"
 category: "infancias-y-educacion"
 tags: ["autonomía cognitiva", "adolescentes", "empatía artificial", "educación", "pensamiento crítico"]

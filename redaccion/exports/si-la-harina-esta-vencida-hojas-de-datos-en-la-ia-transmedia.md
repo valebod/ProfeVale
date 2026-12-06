@@ -14,7 +14,7 @@
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm photograph shot on Kodak Portra 400, soft warm morning window light in a real Argentine home kitchen. Two middle-aged adults stand at a wooden kitchen counter thoughtfully checking the label on a paper bag of flour and a handwritten recipe notebook before kneading bread dough, surrounded by ceramic bowls and linen cloth. Natural film grain, shallow depth of field, warm cream, deep ocean blue, and muted terracotta tones. No glowing screens, no futuristic elements, no text.
+Authentic 35mm documentary still-life photograph shot on Kodak Portra 400 in soft warm morning window light inside a real Argentine home kitchen. On a worn wooden kitchen counter rest an open kraft paper bag of flour with a plain paper label, an open handwritten recipe notebook, a wooden rolling pin, ceramic bowls, and a folded linen kitchen towel, with a light dusting of flour on the wood. No people, natural film grain, shallow depth of field, warm cream, deep ocean blue, and muted terracotta tones. No glowing screens, no futuristic elements, no readable text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -34,7 +34,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero empezar desde la cocina de casa. [
 - **Gancho (0–3 s):** "Si la harina está vencida, por más moderno que sea el horno, el pan sale mal. Con la IA pasa exactamente igual."
 - **Dirección visual / B-roll:**
   - **0–3 s:** Plano cerrado de Profe Vale mirando la etiqueta de un paquete de harina sobre una mesada de madera con luz natural.
-  - **3–18 s:** Fotografía editorial en 35mm de dos adultos revisando ingredientes y un cuaderno de recetas antes de amasar, con paneo suave.
+  - **3–18 s:** Fotografía editorial en 35 mm de una mesada de cocina iluminada por la mañana con bolsa de harina rotulada, cuaderno de recetas y cuencos listos para amasar, con paneo suave.
   - **18–32 s:** Corte a Profe Vale enumerando tres preguntas de una Hoja de Datos: "¿De dónde salieron?", "¿Hubo consentimiento?", "¿Para qué NO deben usarse?".
   - **32–45 s:** Placa en crema `#FAF7F2` y azul `#005388` con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**

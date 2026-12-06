@@ -36,7 +36,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Si sos docente —o tenés un maestro querido
 - **Gancho (0–3 s):** "Si sos docente, no tenés que correr detrás de la última app de IA: mirá lo que prioriza la UNESCO."
 - **Dirección visual / B-roll:**
   - **0–3 s:** Profe Vale a cámara sosteniendo una brújula pequeña o dibujando un mapa simple en un cuaderno docente.
-  - **3–18 s:** Ilustración en claymation de la nota (dos docentes observando un mapa de cinco caminos con una brújula de madera) con acercamiento lento.
+  - **3–18 s:** Fotografía editorial 35 mm de la nota (tres docentes dialogando alrededor de una mesa de madera en una escuela luminosa) con acercamiento lento.
   - **18–33 s:** Placa gráfica limpia con el orden de la UNESCO: `1. Persona y vínculo` (azul), `2. Ética y privacidad` (naranja), `3. Herramienta y pedagogía` (verde).
   - **33–45 s:** Profe Vale cerrando a cámara en luz cálida, invitando a guardar y compartir el video en el grupo de colegas de la escuela.
 - **Textos en pantalla (overlays):**

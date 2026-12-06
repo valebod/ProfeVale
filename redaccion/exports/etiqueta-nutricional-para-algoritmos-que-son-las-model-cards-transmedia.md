@@ -9,12 +9,12 @@
 | **Artículo web** | [https://profevale.com.ar/articulos/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/](https://profevale.com.ar/articulos/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/) |
 | **Fuente verificada** | ACM FAccT Conference Papers — [Model Cards for Model Reporting](https://dl.acm.org/doi/10.1145/3287560.3287596) |
 | **DOI / Identificador** | DOI: 10.1145/3287560.3287596 |
-| **Estilo Nano Banana Pro** | soft-claymation |
+| **Estilo Nano Banana Pro** | editorial-35mm |
 
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Handcrafted soft claymation stop-motion diorama of a warm neighborhood grocery counter. A friendly middle-aged clay shopper holds a small brass magnifying glass to inspect a clean, structured paper card attached to a handcrafted wooden-and-glass box containing tiny geometric gears, right next to jars of pantry staples with clear nutritional tags. Warm sunlit studio light, palette of warm paper cream (#FAF7F2), deep ocean blue (#005388), muted orange (#EE6E0B), and olive green (#75A90F). No readable text, no letters, no numbers, no watermarks.
+Authentic 35mm documentary still-life photograph shot on Kodak Portra 400 in warm natural window daylight. On a worn wooden counter sit a crisp structured technical card with a classic brass-and-glass magnifying glass resting over it, placed beside glass pantry jars with clean minimalist paper labels and a closed notebook. Serious editorial journalism aesthetic, genuine textures, shallow depth of field, no clay, no readable text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -27,7 +27,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Cuando vas al supermercado y agarrás un prod
 
 [pausa 0.6s] Allí debería figurar quién lo creó, para qué sirve y, sobre todo, para qué está contraindicado; con qué datos se entrenó; qué riesgos éticos tiene; y algo fundamental: cómo rinde por separado en distintos grupos de personas.
 
-[pausa 0.8s] Porque un promedio general puede engañarnos. [pausa 0.5s] Si un programa acierta nueve de cada diez veces en promedio, pero falla seguido con adultos mayores o con ciertos acentos, la cifra global esconde una injusticia. [pausa 0.7s] Esta lógica ya se probó en ejemplos bien concretos, como un detector de rostros sonrientes o un filtro de comentarios tóxicos.
+[pausa 0.8s] Porque un promedio general puede engañarnos. [pausa 0.5s] Imaginemos que un programa acierta nueve de cada diez veces en promedio, pero falla seguido con adultos mayores o con ciertos acentos: la cifra global esconde una injusticia. [pausa 0.7s] Esta lógica ya se probó en ejemplos bien concretos, como un detector de rostros sonrientes o un filtro de comentarios tóxicos.
 
 [pausa 0.8s] Nombrar los límites con honestidad es la primera forma de cuidado. [pausa 0.6s] Exigir estas etiquetas claras nos devuelve criterio y libertad. [pausa 0.6s] Si querés ver los bloques completos y explorar la guía interactiva, te espero en profevale punto com punto ar, barra artículos. [pausa 0.5s] Hasta la próxima.
 
@@ -36,7 +36,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Cuando vas al supermercado y agarrás un prod
 - **Gancho (0–3 s):** "¿Aceptarías comprar comida sin etiqueta? Entonces, ¿por qué usamos algoritmos sin ficha técnica?"
 - **Dirección visual / B-roll:**
   - **0–3 s:** Plano cerrado de Profe Vale girando un envase de almacén para leer la etiqueta nutricional y mirando a cámara con gesto amable.
-  - **3–18 s:** Ilustración en plastilina de la persona con lupa revisando una tarjeta clara junto a una caja de engranajes en el mostrador del almacén.
+  - **3–18 s:** Fotografía editorial 35 mm de la ficha técnica con lupa junto a frascos rotulados sobre un mostrador iluminado, con paneo suave.
   - **18–32 s:** Corte a Profe Vale marcando en pantalla tres bloques de una Model Card: "Usos contraindicados", "Rendimiento por grupos", "Riesgos y límites".
   - **32–45 s:** Placa en crema `#FAF7F2` y azul `#005388` con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**

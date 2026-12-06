@@ -1,6 +1,6 @@
 ---
 article_id: "ART-016"
-status: "draft"
+status: "published"
 title: "Etiqueta nutricional para algoritmos: qué son las 'Model Cards' y por qué deberíamos exigirlas"
 slug: "etiqueta-nutricional-para-algoritmos-que-son-las-model-cards"
 date: "2026-12-04"
@@ -13,10 +13,10 @@ source_doi: "10.1145/3287560.3287596"
 source_title: "Model Cards for Model Reporting"
 source_citation: "Mitchell, M., Wu, S., Zaldivar, A., Barnes, P., Vasserman, L., Hutchinson, B., Spitzer, E., Raji, I. D., & Gebru, T. (2019). Model Cards for Model Reporting. Proceedings of the Conference on Fairness, Accountability, and Transparency (FAT* '19), 220–229. DOI: 10.1145/3287560.3287596."
 image: "img/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards.jpg"
-image_alt: "Ilustración artesanal en plastilina de una góndola cálida de almacén de barrio donde una persona adulta sostiene con una lupa una tarjeta informativa clara y colorida adherida a una caja de madera con pequeños engranajes, comparándola con un rótulo de alimentos."
+image_alt: "Fotografía editorial en 35 mm de un mostrador de madera iluminado por luz natural: una ficha técnica estructurada impresa en papel grueso con una lupa de latón apoyada encima, junto a frascos de vidrio con rótulos simples y un cuaderno cerrado."
 has_widget: true
-nano_banana_style: "soft-claymation"
-nano_banana_prompt: "Handcrafted soft claymation stop-motion diorama of a warm neighborhood grocery counter. A friendly middle-aged clay shopper holds a small brass magnifying glass to inspect a clean, structured paper card attached to a handcrafted wooden-and-glass box containing tiny geometric gears, right next to jars of pantry staples with clear nutritional tags. Warm sunlit studio light, palette of warm paper cream (#FAF7F2), deep ocean blue (#005388), muted orange (#EE6E0B), and olive green (#75A90F). No readable text, no letters, no numbers, no watermarks."
+nano_banana_style: "editorial-35mm"
+nano_banana_prompt: "Authentic 35mm documentary still-life photograph shot on Kodak Portra 400 in warm natural window daylight. On a worn wooden counter sit a crisp structured technical card with a classic brass-and-glass magnifying glass resting over it, placed beside glass pantry jars with clean minimalist paper labels and a closed notebook. Serious editorial journalism aesthetic, genuine textures, shallow depth of field, no clay, no readable text, no logos."
 ---
 
 ## [hook] Si no comprás comida sin mirar la etiqueta, ¿por qué aceptaríamos algoritmos sin ficha técnica?
@@ -123,7 +123,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Cuando vas al supermercado y agarrás un prod
 
 [pausa 0.6s] Allí debería figurar quién lo creó, para qué sirve y, sobre todo, para qué está contraindicado; con qué datos se entrenó; qué riesgos éticos tiene; y algo fundamental: cómo rinde por separado en distintos grupos de personas.
 
-[pausa 0.8s] Porque un promedio general puede engañarnos. [pausa 0.5s] Si un programa acierta nueve de cada diez veces en promedio, pero falla seguido con adultos mayores o con ciertos acentos, la cifra global esconde una injusticia. [pausa 0.7s] Esta lógica ya se probó en ejemplos bien concretos, como un detector de rostros sonrientes o un filtro de comentarios tóxicos.
+[pausa 0.8s] Porque un promedio general puede engañarnos. [pausa 0.5s] Imaginemos que un programa acierta nueve de cada diez veces en promedio, pero falla seguido con adultos mayores o con ciertos acentos: la cifra global esconde una injusticia. [pausa 0.7s] Esta lógica ya se probó en ejemplos bien concretos, como un detector de rostros sonrientes o un filtro de comentarios tóxicos.
 
 [pausa 0.8s] Nombrar los límites con honestidad es la primera forma de cuidado. [pausa 0.6s] Exigir estas etiquetas claras nos devuelve criterio y libertad. [pausa 0.6s] Si querés ver los bloques completos y explorar la guía interactiva, te espero en profevale punto com punto ar, barra artículos. [pausa 0.5s] Hasta la próxima.
 
@@ -132,7 +132,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Cuando vas al supermercado y agarrás un prod
 - **Gancho (0–3 s):** "¿Aceptarías comprar comida sin etiqueta? Entonces, ¿por qué usamos algoritmos sin ficha técnica?"
 - **Dirección visual / B-roll:**
   - **0–3 s:** Plano cerrado de Profe Vale girando un envase de almacén para leer la etiqueta nutricional y mirando a cámara con gesto amable.
-  - **3–18 s:** Ilustración en plastilina de la persona con lupa revisando una tarjeta clara junto a una caja de engranajes en el mostrador del almacén.
+  - **3–18 s:** Fotografía editorial 35 mm de la ficha técnica con lupa junto a frascos rotulados sobre un mostrador iluminado, con paneo suave.
   - **18–32 s:** Corte a Profe Vale marcando en pantalla tres bloques de una Model Card: "Usos contraindicados", "Rendimiento por grupos", "Riesgos y límites".
   - **32–45 s:** Placa en crema `#FAF7F2` y azul `#005388` con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**

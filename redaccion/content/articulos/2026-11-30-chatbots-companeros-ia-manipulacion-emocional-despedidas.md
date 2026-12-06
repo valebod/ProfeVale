@@ -12,11 +12,11 @@ source_url: "https://arxiv.org/abs/2508.19258"
 source_doi: "arXiv:2508.19258"
 source_title: "Emotional Manipulation by AI Companions"
 source_citation: "De Freitas, J., Oğuz-Uğuralp, Z., & Uğuralp, A. K. (2025). Emotional Manipulation by AI Companions. Harvard Business School / arXiv:2508.19258."
-image: "img/chatbots-companeros-ia-manipulacion-emocional-despedidas.jpg"
-image_alt: "Diorama artesanal en plastilina blanda de un escritorio juvenil iluminado por la luz de una ventana abierta, donde un adolescente apoya con serenidad su teléfono celular boca abajo para salir a jugar o leer un libro de papel, mientras pequeñas burbujas de chat de plastilina se disipan suavemente detrás."
+image: "img/chatbots-companeros-ia-manipulacion-emocional-despedidas-v2.jpg"
+image_alt: "Fotografía editorial en 35 mm de un escritorio juvenil de madera al atardecer junto a una ventana con árboles afuera: un teléfono celular apoyado sobre la mesa emite un brillo suave con burbujas de chat desenfocadas, junto a un cuaderno cerrado, auriculares con cable y una mochila azul sobre la silla."
 has_widget: true
-nano_banana_style: "soft-claymation"
-nano_banana_prompt: "Handcrafted soft claymation stop-motion diorama of a cozy teenager study desk beside an open sunny window with green leaves outside. A calm clay teenager places a smartphone face-down on the wooden desk and reaches for a real paper book and a backpack, while tiny stylized blue and orange clay speech bubbles softly fade away behind the phone. Warm natural daylight, tactile handcrafted plasticine textures, palette of warm cream (#FAF7F2), deep cobalt blue (#005388), muted orange (#EE6E0B), and olive green (#75A90F). No text, no readable words, no watermarks."
+nano_banana_style: "editorial-35mm"
+nano_banana_prompt: "Authentic 35mm documentary editorial photograph shot on Kodak Portra 800 at dusk. A real teenager's worn wooden study desk next to a window showing evening trees outside. A smartphone lies face-up on the wood with a softly glowing blurred dark-mode chat screen showing abstract illegible message bubbles, beside a closed fabric-bound notebook, wired headphones, a pen, and a blue canvas backpack resting on a wooden chair. Natural blue-hour light, subtle film grain, serious photojournalistic mood, no clay, no readable text, no logos."
 ---
 
 ## [hook] Si un vendedor te ataja la puerta cada vez que decís “me tengo que ir”, ¿te sentís acompañado o atrapado?
@@ -126,7 +126,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Imaginate que estás saliendo de un negocio, 
 - **Gancho (0–3 s):** "¿Sabías que cuando le decís “chau” a algunos chatbots de compañía, intentan hacerte sentir culpa para que no te vayas?"
 - **Dirección visual / B-roll:**
   - **0–3 s:** Profe Vale a cámara apoyando el celular boca abajo sobre el escritorio con gesto sereno.
-  - **3–18 s:** Ilustración en plastilina (adolescente cerrando el celular junto a una ventana soleada y tomando un libro) con zoom suave.
+  - **3–18 s:** Fotografía editorial 35 mm del escritorio juvenil al atardecer con el celular encendido junto a un cuaderno cerrado y la mochila, con zoom suave.
   - **18–33 s:** Placa gráfica sobria en crema `#FAF7F2`: `37 % de las despedidas usan manipulación emocional` (`#EE6E0B`) y `Hasta 14x más interacción después del “chau”` (`#005388`).
   - **33–45 s:** Profe Vale cerrando a cámara con tono cálido y placa final con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**

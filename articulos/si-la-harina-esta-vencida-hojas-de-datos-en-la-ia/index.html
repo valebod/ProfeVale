@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Si la harina está vencida, el pan sale mal: por qué importan las &#39;hojas de datos&#39; en la IA | Artículos IA · ProfeVale.IA</title>
+  <meta name="description" content="Por qué todo conjunto de datos que entrena una inteligencia artificial necesita una &#39;hoja de datos&#39; con su origen, consentimiento y límites de uso —igual que revisar la frescura de los ingredientes antes de amasar el pan.">
+  <link rel="canonical" href="https://profevale.com.ar/articulos/si-la-harina-esta-vencida-hojas-de-datos-en-la-ia/">
+  <meta name="author" content="Valeria Alejandra Bodnar">
+  <meta name="theme-color" content="#005388">
+  <meta name="google-adsense-account" content="ca-pub-2853501498139214">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2853501498139214" crossorigin="anonymous"></script>
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="icon" type="image/png" href="../../LogoProfeVale.png">
+  <link rel="alternate" type="application/rss+xml" title="Artículos IA · ProfeVale.IA" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="ProfeVale.IA · Artículos IA">
+  <meta property="og:title" content="Si la harina está vencida, el pan sale mal: por qué importan las &#39;hojas de datos&#39; en la IA">
+  <meta property="og:description" content="Por qué todo conjunto de datos que entrena una inteligencia artificial necesita una &#39;hoja de datos&#39; con su origen, consentimiento y límites de uso —igual que revisar la frescura de los ingredientes antes de amasar el pan.">
+  <meta property="og:url" content="https://profevale.com.ar/articulos/si-la-harina-esta-vencida-hojas-de-datos-en-la-ia/">
+  <meta property="og:image" content="https://profevale.com.ar/articulos/img/si-la-harina-esta-vencida-hojas-de-datos-en-la-ia.jpg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta property="og:image:alt" content="Fotografía editorial en 35 mm de una cocina casera bañada por luz natural de mañana: sobre una mesada de madera descansan una bolsa de papel kraft de harina con etiqueta simple, un cuaderno de recetas escrito a mano abierto, un palo de amasar de madera, cuencos de cerámica y un repasador de lino.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Si la harina está vencida, el pan sale mal: por qué importan las 'hojas de datos' en la IA","description":"Por qué todo conjunto de datos que entrena una inteligencia artificial necesita una 'hoja de datos' con su origen, consentimiento y límites de uso —igual que revisar la frescura de los ingredientes antes de amasar el pan.","datePublished":"2026-12-04","dateModified":"2026-12-04","inLanguage":"es-AR","mainEntityOfPage":"https://profevale.com.ar/articulos/si-la-harina-esta-vencida-hojas-de-datos-en-la-ia/","image":["https://profevale.com.ar/articulos/img/si-la-harina-esta-vencida-hojas-de-datos-en-la-ia.jpg"],"author":{"@type":"Person","name":"Valeria Alejandra Bodnar","alternateName":"Profe Vale","url":"https://profevale.com.ar/"},"publisher":{"@type":"Organization","name":"ProfeVale.IA","logo":{"@type":"ImageObject","url":"https://profevale.com.ar/LogoProfeVale.png"}},"citation":{"@type":"ScholarlyArticle","name":"Datasheets for Datasets","url":"https://arxiv.org/abs/1803.09010","identifier":"arXiv:1803.09010"}}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/redaccion.css">
+  
+  <script type="module" src="../assets/redaccion.js"></script>
+</head>
+<body class="page-article">
+  <div id="reading-progress" class="reading-progress"></div>
+  <a href="#contenido-principal" class="skip-link visually-hidden">Saltar al contenido principal</a>
+
+  <header class="site-header">
+  <div class="header-inner">
+    <a class="site-logo" href="../index.html">
+      <svg class="site-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="10 30 226 180" aria-hidden="true">
+  <defs>
+    <mask id="pv-cel" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M101 123V135L88 148V152" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="88" cy="159" r="6.5" fill="none" stroke="#000" stroke-width="5"/>
+      <path d="M72 123V131" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="72" cy="136.5" r="3.6" fill="#000"/>
+    </mask>
+    <mask id="pv-up" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M176 65.5L187.3 72L187.3 85L176 91.5L164.7 85L164.7 72Z" fill="#000"/>
+      <line x1="176" y1="65.5" x2="124" y2="35.5" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="72" x2="187.3" y2="12" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="85" x2="239.2" y2="55" stroke="#000" stroke-width="5"/>
+      <line x1="176" y1="91.5" x2="228" y2="121.5" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="85" x2="164.7" y2="145" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="72" x2="112.8" y2="102" stroke="#000" stroke-width="5"/>
+    </mask>
+    <mask id="pv-low" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M112 192C148 160 182 140 214 128C186 146 156 166 120 196Z" fill="#000"/>
+    </mask>
+  </defs>
+  <path d="M20 40H62L88 101.2 114 40H156L123.3 117H52.7Z" fill="#005388"/>
+  <path d="M55.3 123H120.7L88 200Z" fill="#23AEDD" mask="url(#pv-cel)"/>
+  <path d="M162 40H182A38.5 38.5 0 0 1 182 117H129.3Z" fill="#EE6E0B" mask="url(#pv-up)"/>
+  <path d="M126.7 123H226C220 164 206 200 168 200H94Z" fill="#75A90F" mask="url(#pv-low)"/>
+</svg>
+      <span class="site-logo-text">
+        <span class="site-logo-brand">ProfeVale.IA</span>
+        <span class="site-logo-sub">Artículos IA · Ética y Sociedad</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="Principal">
+      <button
+        class="menu-button"
+        type="button"
+        popovertarget="site-menu"
+        popovertargetaction="toggle"
+        aria-controls="site-menu"
+      >
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+        <span>Menú</span>
+      </button>
+
+      <ul id="site-menu" class="site-menu" popover="auto">
+        <li><a href="../../index.html">ProfeVale.IA</a></li>
+        <li><a href="../index.html">Artículos IA</a></li>
+        <li><a href="../index.html#fuentes-verificadas">Fuentes verificadas</a></li>
+        <li><a href="../feed.xml">RSS</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <main class="article-main">
+    <article class="article-shell">
+      <header class="article-hero container">
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="../../index.html">Inicio</a></li>
+            <li><a href="../index.html">Artículos IA</a></li>
+            <li aria-current="page">Sesgos y Derechos Digitales</li>
+          </ol>
+        </nav>
+
+        <div class="article-meta-top">
+          <span class="cat-badge cat-badge--azul">Sesgos y Derechos Digitales</span>
+          <time datetime="2026-12-04">4 de diciembre de 2026</time>
+          <span class="read-time">Lectura: 3 min</span>
+        </div>
+
+        <h1 id="contenido-principal" tabindex="-1">Si la harina está vencida, el pan sale mal: por qué importan las &#39;hojas de datos&#39; en la IA</h1>
+        <p class="article-summary">Por qué todo conjunto de datos que entrena una inteligencia artificial necesita una &#39;hoja de datos&#39; con su origen, consentimiento y límites de uso —igual que revisar la frescura de los ingredientes antes de amasar el pan.</p>
+
+        <div class="article-toolbar">
+          <div class="author-byline">
+            <span>Por <strong>Profe Vale (Vale Bodnar)</strong></span>
+          </div>
+
+          <div class="reader-tools" role="group" aria-label="Herramientas de lectura">
+            <button type="button" class="tool-btn" data-font-scale="toggle" aria-pressed="false">
+              <span aria-hidden="true">A+</span> Letra cómoda
+            </button>
+          </div>
+        </div>
+
+        <figure class="article-cover">
+          <img
+            src="../img/si-la-harina-esta-vencida-hojas-de-datos-en-la-ia.jpg"
+            alt="Fotografía editorial en 35 mm de una cocina casera bañada por luz natural de mañana: sobre una mesada de madera descansan una bolsa de papel kraft de harina con etiqueta simple, un cuaderno de recetas escrito a mano abierto, un palo de amasar de madera, cuencos de cerámica y un repasador de lino."
+            width="1376"
+            height="768"
+            fetchpriority="high"
+            decoding="async"
+          >
+          <figcaption>Imagen ilustrativa generada con Inteligencia Artificial.</figcaption>
+        </figure>
+      </header>
+
+      <div class="article-body container">
+        <section class="prose-block prose-block--hook" aria-labelledby="sec-hook">
+          <h2 id="sec-hook" class="section-kicker-heading">Por más moderno que sea el horno, con ingredientes vencidos no sale un buen pan</h2>
+          <p>Cualquiera que haya amasado pan casero o cocinado para la familia conoce una regla elemental: podés tener el horno más caro del mercado, pero si la harina está húmeda, vencida o mal guardada, el pan no va a levantar bien. El secreto rara vez está solo en el aparato; casi siempre empieza en la calidad, la frescura y el origen de los ingredientes.</p>
+<p>En el mundo de la inteligencia artificial ocurre exactamente lo mismo. Solemos hablar de algoritmos sofisticados como si fueran fórmulas mágicas, pero un sistema de IA aprende de millones de ejemplos previos —fotos, historias clínicas, sentencias, textos o voces— llamados <strong>conjuntos de datos</strong> (<em>datasets</em>). Si esos datos arrastran errores, faltan sectores de la población o se juntaron sin permiso, la máquina termina reproduciendo esas fallas a toda velocidad.</p>
+        </section>
+
+        <section class="prose-block" aria-labelledby="sec-breakdown">
+          <h2 id="sec-breakdown">Qué son las “hojas de datos” y qué siete preguntas deberían responder</h2>
+          <p>En la industria electrónica, hasta el componente más pequeño trae una <strong>hoja técnica</strong> (<em>datasheet</em>) que detalla cómo fue probado, qué voltaje soporta y en qué condiciones falla. En cambio, durante años los conjuntos de datos que entrenan sistemas de inteligencia artificial se compartieron y reutilizaron a ciegas, incluso en áreas tan sensibles como la salud, la justicia o el empleo.</p>
+<p>Para corregir ese vacío nació la propuesta de las <strong>hojas de datos</strong>: que cada conjunto de datos venga acompañado de una ficha estandarizada, armada a partir de preguntas claras sobre <strong>siete momentos de su ciclo de vida</strong>:</p>
+<ol>
+<li><strong>Motivación:</strong> ¿para qué se creó esa base de datos y quién financió el trabajo?</li>
+<li><strong>Composición:</strong> ¿qué representan los registros (personas, documentos, imágenes), cuántos son y si incluyen información personal sensible?</li>
+<li><strong>Proceso de recolección:</strong> ¿cómo se obtuvieron los datos —fueron recolectados directamente o raspados de internet— y hubo <strong>consentimiento informado</strong> cuando involucraban personas?</li>
+<li><strong>Preprocesamiento, limpieza y etiquetado:</strong> ¿qué se borró, modificó o clasificó, y quién hizo ese trabajo?</li>
+<li><strong>Usos:</strong> ¿para qué tareas conviene usar esos datos y para cuáles <strong>no deberían utilizarse</strong> por sus límites técnicos o éticos?</li>
+<li><strong>Distribución:</strong> ¿quién tiene acceso, bajo qué licencias y con qué restricciones legales?</li>
+<li><strong>Mantenimiento:</strong> ¿quién actualiza la base, corrige errores y recibe avisos si aparecen problemas?</li>
+</ol>
+<p>La enseñanza de fondo es cultural antes que informática: los datos <strong>nunca son neutros ni caen del cielo</strong>. Cada archivo refleja decisiones humanas sobre a quién se incluye, a quién se deja afuera y qué se considera importante. Obligar a responder estas preguntas antes de publicar un conjunto de datos evita que las fallas salten recién cuando una persona ya fue perjudicada, y además construye un puente de responsabilidad entre quienes arman los datos y quienes luego entrenan sistemas con ellos.</p>
+        </section>
+
+        
+<section class="editorial-widget editorial-widget--matrix" aria-labelledby="widget-matrix-si-la-harina-esta-vencida-hojas-de-datos-en-la-ia-title">
+  <div class="widget-header">
+    <span class="widget-kicker">Guía práctica interactiva</span>
+    <h3 id="widget-matrix-si-la-harina-esta-vencida-hojas-de-datos-en-la-ia-title">Cómo se cuida la &#39;cocina de los datos&#39; en la inteligencia artificial</h3>
+    <p class="widget-subtitle">Recorré tres momentos clave de las Hojas de Datos para entender qué preguntas protegen a las personas.</p>
+  </div>
+
+  <div class="matrix-controls" role="group" aria-label="Seleccioná una etapa del ciclo de datos">
+    <button
+        type="button"
+        class="matrix-pill is-active"
+        data-matrix-trigger="widget-matrix-si-la-harina-esta-vencida-hojas-de-datos-en-la-ia"
+        data-matrix-index="0"
+        aria-pressed="true"
+      >
+        <span class="matrix-dot matrix-dot--azul" aria-hidden="true"></span>
+        <span>Origen y permiso</span>
+      </button>
+<button
+        type="button"
+        class="matrix-pill"
+        data-matrix-trigger="widget-matrix-si-la-harina-esta-vencida-hojas-de-datos-en-la-ia"
+        data-matrix-index="1"
+        aria-pressed="false"
+      >
+        <span class="matrix-dot matrix-dot--naranja" aria-hidden="true"></span>
+        <span>Limpieza y etiquetas</span>
+      </button>
+<button
+        type="button"
+        class="matrix-pill"
+        data-matrix-trigger="widget-matrix-si-la-harina-esta-vencida-hojas-de-datos-en-la-ia"
+        data-matrix-index="2"
+        aria-pressed="false"
+      >
+        <span class="matrix-dot matrix-dot--verde" aria-hidden="true"></span>
+        <span>Usos y cuidado</span>
+      </button>
+  </div>
+
+  <div class="matrix-stage" aria-live="polite">
+    <div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-si-la-harina-esta-vencida-hojas-de-datos-en-la-ia"
+        data-matrix-index="0"
+        
+      >
+        <div class="matrix-badge matrix-badge--azul">Etapas 1 a 3 · Motivación, composición y recolección</div>
+        <h4>Saber de dónde salieron los datos y si hubo consentimiento</h4>
+        <p>Documentar quién financió la recolección, a quién representa la muestra y si las personas autorizaron el uso de su información.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>Qué conviene priorizar</h5>
+            <ul><li>Preguntar si los datos que alimentan una app escolar o médica fueron obtenidos con consentimiento claro.</li><li>Verificar si las personas de nuestra edad, región o idioma están bien representadas.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>Qué conviene evitar</h5>
+            <ul><li>Tratar millones de datos bajados de internet como si fueran una muestra justa y neutral de la sociedad.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>En palabras simples:</strong> Antes de cocinar, mirar de qué campo vino la harina y si llegó en buenas condiciones.</p>
+      </div>
+<div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-si-la-harina-esta-vencida-hojas-de-datos-en-la-ia"
+        data-matrix-index="1"
+        hidden
+      >
+        <div class="matrix-badge matrix-badge--naranja">Etapa 4 · Preprocesamiento y clasificación humana</div>
+        <h4>Detrás de cada &#39;dato limpio&#39; hubo criterios y trabajo humano</h4>
+        <p>Decidir qué ejemplos se borran o cómo se etiqueta una imagen introduce criterios subjetivos que marcan el comportamiento final del sistema.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>Qué conviene priorizar</h5>
+            <ul><li>Valorar proyectos que explican cómo filtraron y clasificaron sus datos antes de entrenar.</li><li>Recordar que el etiquetado suele involucrar decisiones culturales que merecen revisión.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>Qué conviene evitar</h5>
+            <ul><li>Creer que un sistema de IA aprende solo de hechos puros sin intervención humana.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>En palabras simples:</strong> Tamizar mal un ingrediente o cambiar una medida sin anotarlo transforma por completo la receta.</p>
+      </div>
+<div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-si-la-harina-esta-vencida-hojas-de-datos-en-la-ia"
+        data-matrix-index="2"
+        hidden
+      >
+        <div class="matrix-badge matrix-badge--verde">Etapas 5 a 7 · Usos prohibidos, distribución y mantenimiento</div>
+        <h4>Una base útil para una tarea puede ser peligrosa en otra</h4>
+        <p>Reutilizar datos viejos fuera de su contexto original genera daños evitables si nadie se hace cargo de actualizarlos o corregir errores.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>Qué conviene priorizar</h5>
+            <ul><li>Exigir canales claros para reportar fallas o pedir que se corrijan datos erróneos.</li><li>Comprobar que existan responsables visibles del mantenimiento a lo largo del tiempo.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>Qué conviene evitar</h5>
+            <ul><li>Reciclar una base antigua para tomar decisiones críticas en salud, justicia o empleo sin auditarla.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>En palabras simples:</strong> Un ingrediente excelente para una torta no sirve para preparar una medicina.</p>
+      </div>
+  </div>
+
+  <p class="widget-caption"><span class="widget-source">Basado en: Marco de Hojas de Datos · Ver referencia completa al final</span></p>
+</section>
+
+        <section class="prose-block prose-block--humanistic" aria-labelledby="sec-humanistic">
+          <span class="humanistic-label">Mirada humanista y ética</span>
+          <h2 id="sec-humanistic">Cuidar los datos es, en el fondo, cuidar a las personas que están detrás</h2>
+          <p>A veces la palabra “datos” suena fría, como si habláramos de planillas vacías o números abstractos. Pero en la vida real, casi todos los datos que entrenan sistemas de inteligencia artificial son huellas de personas concretas: sus rostros, sus consultas médicas, sus escritos, sus trabajos, sus costumbres y sus vulnerabilidades.</p>
+<p>Por eso la idea de exigir <strong>hojas de datos</strong> tiene una raíz profundamente ética: nos recuerda que no existe tecnología justa construida sobre el descuido. Así como en cualquier oficio honesto se cuida la materia prima y se responde por lo que se entrega, en la era digital documentar el origen y los límites de los datos es una forma concreta de respetar la dignidad y la privacidad de toda la comunidad.</p>
+        </section>
+
+        <aside class="transparency-box" aria-labelledby="sec-transparency">
+          <h2 id="sec-transparency">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            Nota al pie, transparencia y fuente verificada
+          </h2>
+          <div class="transparency-badges">
+            <span class="t-badge">Nota elaborada con asistencia de Inteligencia Artificial.</span>
+            <span class="t-badge">Imagen ilustrativa generada con Nano Banana Pro en Antigravity.</span>
+          </div>
+          <div class="transparency-citation">
+            <ul>
+<li><strong>Cita completa:</strong> Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J. W., Wallach, H., Daumé III, H., &amp; Crawford, K. (2018). <em>Datasheets for Datasets</em>. Preprint en arXiv (<code>arXiv:1803.09010</code>; publicado en <em>Communications of the ACM</em>, vol. 64, n.° 12, pp. 86–92, diciembre de 2021). Disponible en <a href="https://arxiv.org/abs/1803.09010" target="_blank" rel="noopener noreferrer">arXiv — arXiv:1803.09010</a>.</li>
+</ul>
+          </div>
+          <p class="source-direct-cta">
+            <a class="btn-outline" href="https://arxiv.org/abs/1803.09010" target="_blank" rel="noopener noreferrer">
+              Leer documento original en arXiv (cs.CY &amp; cs.AI)
+              <span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+            </a>
+          </p>
+        </aside>
+
+        <ul class="tag-list" role="list" aria-label="Etiquetas de la nota">
+          <li class="tag-chip">#hojas de datos</li><li class="tag-chip">#Datasheets for Datasets</li><li class="tag-chip">#calidad de datos</li><li class="tag-chip">#sesgos</li><li class="tag-chip">#arXiv</li>
+        </ul>
+      </div>
+    </article>
+
+    <section class="related-section" aria-labelledby="related-heading">
+      <div class="container">
+        <h2 id="related-heading">Seguí leyendo en la Redacción</h2>
+        <div class="related-grid"><article class="related-card">
+        <a href="../reconocimiento-facial-donde-dice-basta-la-ciudadania/">
+          <span class="cat-badge cat-badge--celeste">Vigilancia y Privacidad</span>
+          <h3>Reconocimiento facial en la calle, el súper y la escuela: dónde dice «basta» la ciudadanía</h3>
+          <p>Cuando se le pregunta a la ciudadanía dónde acepta cámaras de reconocimiento facial, el límite es muy claro: la mayoría las rechaza en comercios, búsquedas laborales, escuelas y transporte público.</p>
+          <span class="related-meta">3 min · Ada Lovelace Institute</span>
+        </a>
+      </article>
+<article class="related-card">
+        <a href="../etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/">
+          <span class="cat-badge cat-badge--azul">Sesgos y Derechos Digitales</span>
+          <h3>Etiqueta nutricional para algoritmos: qué son las &#39;Model Cards&#39; y por qué deberíamos exigirlas</h3>
+          <p>Así como revisamos los rótulos nutricionales antes de llevar un alimento a casa, las &#39;Model Cards&#39; funcionan como una ficha técnica en lenguaje claro para saber cómo rinde, con qué datos se entrenó y dónde falla cada sistema de inteligencia artificial.</p>
+          <span class="related-meta">3 min · ACM FAccT Conference Papers</span>
+        </a>
+      </article></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">ProfeVale.IA · Artículos IA</p>
+      <p class="footer-desc">
+        Artículos respaldados por fuentes verificadas, para comprender la inteligencia artificial sin jerga y fortalecer nuestro pensamiento crítico. Cada publicación enlaza directamente a investigaciones revisadas por pares u observatorios independientes.
+      </p>
+    </div>
+    <nav class="footer-nav" aria-label="Enlaces institucionales">
+      <ul>
+        <li><a href="../../index.html">Inicio ProfeVale.IA</a></li>
+        <li><a href="../index.html">Portada de Artículos IA</a></li>
+        <li><a href="../index.html#fuentes-verificadas">Carta de Fuentes Verificadas</a></li>
+        <li><a href="../feed.xml">Suscribirse por RSS</a></li>
+        <li><a href="mailto:profevalebod@gmail.com">Contacto editorial</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 Valeria Alejandra Bodnar · Esquel / Montevideo · Inteligencia artificial con mirada humana.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -2,7 +2,7 @@
 title: "Aprender IA después de los 50: qué motiva de verdad a los adultos mayores y qué barreras los alejan"
 slug: "aprender-ia-despues-de-los-50-motivaciones-y-barreras"
 date: "2026-12-01"
-status: "draft"
+status: "published"
 article_id: "ART-008"
 category: "filosofia-y-sociedad"
 tags: ["adultos mayores", "alfabetización en IA", "educación", "autonomía digital", "aprendizaje"]

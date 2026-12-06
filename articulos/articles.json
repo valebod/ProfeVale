@@ -1,8 +1,321 @@
 {
-  "generated_at": "2026-12-03T18:20:57.049Z",
+  "generated_at": "2026-12-06T21:53:44.043Z",
   "site": "https://profevale.com.ar/articulos/",
-  "count": 7,
+  "count": 20,
   "articles": [
+    {
+      "title": "Reconocimiento facial en la calle, el súper y la escuela: dónde dice «basta» la ciudadanía",
+      "slug": "reconocimiento-facial-donde-dice-basta-la-ciudadania",
+      "url": "https://profevale.com.ar/articulos/reconocimiento-facial-donde-dice-basta-la-ciudadania/",
+      "date": "2026-12-05",
+      "category": "vigilancia-y-privacidad",
+      "tags": [
+        "reconocimiento facial",
+        "privacidad",
+        "espacio público",
+        "escuelas",
+        "Ada Lovelace Institute"
+      ],
+      "read_time": "3 min",
+      "summary": "Cuando se le pregunta a la ciudadanía dónde acepta cámaras de reconocimiento facial, el límite es muy claro: la mayoría las rechaza en comercios, búsquedas laborales, escuelas y transporte público.",
+      "source_org": "Ada Lovelace Institute",
+      "source_url": "https://www.adalovelaceinstitute.org/report/beyond-face-value-public-attitudes-to-facial-recognition-technology/",
+      "source_doi": "watchdog:adalovelace-beyond-face-value-2019",
+      "image": "https://profevale.com.ar/articulos/img/reconocimiento-facial-donde-dice-basta-la-ciudadania.jpg",
+      "has_widget": true,
+      "widget_type": "chartjs",
+      "has_interactive_chart": true,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Etiqueta nutricional para algoritmos: qué son las 'Model Cards' y por qué deberíamos exigirlas",
+      "slug": "etiqueta-nutricional-para-algoritmos-que-son-las-model-cards",
+      "url": "https://profevale.com.ar/articulos/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/",
+      "date": "2026-12-04",
+      "category": "sesgos-y-derechos",
+      "tags": [
+        "Model Cards",
+        "transparencia",
+        "derechos digitales",
+        "sesgos",
+        "ACM FAccT"
+      ],
+      "read_time": "3 min",
+      "summary": "Así como revisamos los rótulos nutricionales antes de llevar un alimento a casa, las 'Model Cards' funcionan como una ficha técnica en lenguaje claro para saber cómo rinde, con qué datos se entrenó y dónde falla cada sistema de inteligencia artificial.",
+      "source_org": "ACM FAccT Conference Papers",
+      "source_url": "https://dl.acm.org/doi/10.1145/3287560.3287596",
+      "source_doi": "10.1145/3287560.3287596",
+      "image": "https://profevale.com.ar/articulos/img/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "¿Qué tan transparentes son las grandes empresas de IA? La radiografía del índice de Stanford",
+      "slug": "que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford",
+      "url": "https://profevale.com.ar/articulos/que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford/",
+      "date": "2026-12-04",
+      "category": "sesgos-y-derechos",
+      "tags": [
+        "transparencia",
+        "modelos fundacionales",
+        "derechos de autor",
+        "trabajo de datos",
+        "Stanford HAI"
+      ],
+      "read_time": "3 min",
+      "summary": "Al evaluar a 10 grandes desarrolladores de inteligencia artificial en 100 indicadores de transparencia, el promedio fue apenas 37 sobre 100 y ninguna empresa informó con claridad sobre autores ni derechos de autor de los datos que usó para entrenar.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2310.12941",
+      "source_doi": "arXiv:2310.12941",
+      "image": "https://profevale.com.ar/articulos/img/que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford.jpg",
+      "has_widget": true,
+      "widget_type": "chartjs",
+      "has_interactive_chart": true,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Si la harina está vencida, el pan sale mal: por qué importan las 'hojas de datos' en la IA",
+      "slug": "si-la-harina-esta-vencida-hojas-de-datos-en-la-ia",
+      "url": "https://profevale.com.ar/articulos/si-la-harina-esta-vencida-hojas-de-datos-en-la-ia/",
+      "date": "2026-12-04",
+      "category": "sesgos-y-derechos",
+      "tags": [
+        "hojas de datos",
+        "Datasheets for Datasets",
+        "calidad de datos",
+        "sesgos",
+        "arXiv"
+      ],
+      "read_time": "3 min",
+      "summary": "Por qué todo conjunto de datos que entrena una inteligencia artificial necesita una 'hoja de datos' con su origen, consentimiento y límites de uso —igual que revisar la frescura de los ingredientes antes de amasar el pan.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/1803.09010",
+      "source_doi": "arXiv:1803.09010",
+      "image": "https://profevale.com.ar/articulos/img/si-la-harina-esta-vencida-hojas-de-datos-en-la-ia.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Cuando un algoritmo filtra tu currículum: qué esconden las herramientas automáticas de selección laboral",
+      "slug": "cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral",
+      "url": "https://profevale.com.ar/articulos/cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral/",
+      "date": "2026-12-03",
+      "category": "trabajo-y-dignidad",
+      "tags": [
+        "selección laboral",
+        "currículum",
+        "sesgos",
+        "dignidad humana",
+        "Rerum Novarum",
+        "ACM FAccT"
+      ],
+      "read_time": "3 min",
+      "summary": "Cada vez más empresas usan software automático para filtrar currículums y entrevistas, pero un análisis sobre 18 proveedores mostró por qué sus promesas de 'cero sesgos' son difíciles de verificar y pueden repetir viejas injusticias.",
+      "source_org": "ACM FAccT Conference Papers",
+      "source_url": "https://dl.acm.org/doi/10.1145/3351095.3372828",
+      "source_doi": "10.1145/3351095.3372828",
+      "image": "https://profevale.com.ar/articulos/img/cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Loros estocásticos: por qué un texto impecable de la IA no significa que la máquina 'entienda'",
+      "slug": "loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe",
+      "url": "https://profevale.com.ar/articulos/loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe/",
+      "date": "2026-12-03",
+      "category": "sesgos-y-derechos",
+      "tags": [
+        "modelos de lenguaje",
+        "loros estocásticos",
+        "sesgos",
+        "ambiente",
+        "ACM FAccT"
+      ],
+      "read_time": "3 min",
+      "summary": "Por qué los grandes modelos de lenguaje redactan con fluidez sin comprender el mundo, de dónde nace la metáfora de los 'loros estocásticos' y qué costos ambientales y culturales esconde la carrera por sistemas cada vez más grandes.",
+      "source_org": "ACM FAccT Conference Papers",
+      "source_url": "https://dl.acm.org/doi/10.1145/3442188.3445922",
+      "source_doi": "10.1145/3442188.3445922",
+      "image": "https://profevale.com.ar/articulos/img/loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe-v2.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "¿Por qué los asistentes de voz casi siempre tienen voz femenina y responden con sumisión?",
+      "slug": "por-que-asistentes-de-voz-tienen-voz-femenina-y-responden-con-sumision",
+      "url": "https://profevale.com.ar/articulos/por-que-asistentes-de-voz-tienen-voz-femenina-y-responden-con-sumision/",
+      "date": "2026-12-03",
+      "category": "sesgos-y-derechos",
+      "tags": [
+        "sesgos de género",
+        "asistentes de voz",
+        "UNESCO",
+        "derechos digitales",
+        "educación"
+      ],
+      "read_time": "3 min",
+      "summary": "Por qué la mayoría de los asistentes de voz nacieron con voz femenina por defecto y respuestas dóciles frente a insultos, cómo eso refuerza viejos estereotipos dentro de casa y qué propuso la UNESCO para cambiarlo.",
+      "source_org": "UNESCO Digital Ethics & AI Guidelines",
+      "source_url": "https://unesdoc.unesco.org/ark:/48223/pf0000367416",
+      "source_doi": "watchdog:unesco-id-blush-2019",
+      "image": "https://profevale.com.ar/articulos/img/por-que-asistentes-de-voz-tienen-voz-femenina-y-responden-con-sumision.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "La Constitución global de la ética en IA: qué firmaron 193 países en la UNESCO y por qué importa",
+      "slug": "constitucion-global-etica-ia-unesco-193-paises",
+      "url": "https://profevale.com.ar/articulos/constitucion-global-etica-ia-unesco-193-paises/",
+      "date": "2026-12-02",
+      "category": "filosofia-y-sociedad",
+      "tags": [
+        "UNESCO",
+        "ética IA",
+        "derechos humanos",
+        "privacidad",
+        "ambiente"
+      ],
+      "read_time": "3 min",
+      "summary": "Ciento noventa y tres países aprobaron en la UNESCO la primera norma mundial sobre ética de la IA: 4 valores, 10 principios, 11 áreas de acción y un límite tajante contra la vigilancia masiva y la puntuación social.",
+      "source_org": "UNESCO Digital Ethics & AI Guidelines",
+      "source_url": "https://unesdoc.unesco.org/ark:/48223/pf0000381137",
+      "source_doi": "watchdog:unesco-recommendation-ai-ethics-2021",
+      "image": "https://profevale.com.ar/articulos/img/constitucion-global-etica-ia-unesco-193-paises.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Qué debería enseñar la escuela sobre IA: las 12 competencias clave para estudiantes según la UNESCO",
+      "slug": "que-deberia-ensenar-la-escuela-sobre-ia-12-competencias-estudiantes-unesco",
+      "url": "https://profevale.com.ar/articulos/que-deberia-ensenar-la-escuela-sobre-ia-12-competencias-estudiantes-unesco/",
+      "date": "2026-12-02",
+      "category": "infancias-y-educacion",
+      "tags": [
+        "estudiantes",
+        "UNESCO",
+        "escuela",
+        "ciudadanía digital",
+        "pensamiento crítico"
+      ],
+      "read_time": "3 min",
+      "summary": "Más allá de manejar una app, la escuela necesita formar criterio propio: 12 competencias en 4 áreas y 3 niveles —Comprender, Aplicar y Crear— propuestas por la UNESCO para pasar de usuarios en piloto automático a ciudadanos críticos.",
+      "source_org": "UNESCO Digital Ethics & AI Guidelines",
+      "source_url": "https://unesdoc.unesco.org/ark:/48223/pf0000391105",
+      "source_doi": "10.54675/JKJB9835",
+      "image": "https://profevale.com.ar/articulos/img/que-deberia-ensenar-la-escuela-sobre-ia-12-competencias-estudiantes-unesco.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Qué necesita saber un docente hoy sobre IA: las 15 competencias que propone la UNESCO",
+      "slug": "que-necesita-saber-un-docente-sobre-ia-15-competencias-unesco",
+      "url": "https://profevale.com.ar/articulos/que-necesita-saber-un-docente-sobre-ia-15-competencias-unesco/",
+      "date": "2026-12-02",
+      "category": "infancias-y-educacion",
+      "tags": [
+        "docentes",
+        "UNESCO",
+        "competencias IA",
+        "pedagogía",
+        "ética educativa"
+      ],
+      "read_time": "3 min",
+      "summary": "Antes que correr detrás de la última aplicación de moda, formarse en IA como docente empieza por la mirada humana y la ética: 15 competencias en 5 dimensiones y 3 niveles propuestas por la UNESCO.",
+      "source_org": "UNESCO Digital Ethics & AI Guidelines",
+      "source_url": "https://unesdoc.unesco.org/ark:/48223/pf0000391104",
+      "source_doi": "10.54675/ZJTE2084",
+      "image": "https://profevale.com.ar/articulos/img/que-necesita-saber-un-docente-sobre-ia-15-competencias-unesco.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Alfabetización en IA generativa para adultos mayores: de la desconfianza al criterio propio",
+      "slug": "alfabetizacion-ia-generativa-adultos-mayores-criterio-propio",
+      "url": "https://profevale.com.ar/articulos/alfabetizacion-ia-generativa-adultos-mayores-criterio-propio/",
+      "date": "2026-12-01",
+      "category": "filosofia-y-sociedad",
+      "tags": [
+        "adultos mayores",
+        "alfabetización digital",
+        "IA generativa",
+        "autonomía",
+        "arXiv"
+      ],
+      "read_time": "3 min",
+      "summary": "Después de los 65 años sobra curiosidad para aprender sobre inteligencia artificial, pero construir confianza real exige espacios continuos que hablen claro sobre privacidad, seguridad, estafas y límites.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2506.06225",
+      "source_doi": "arXiv:2506.06225",
+      "image": "https://profevale.com.ar/articulos/img/alfabetizacion-ia-generativa-adultos-mayores-criterio-propio.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Aprender IA después de los 50: qué motiva de verdad a los adultos mayores y qué barreras los alejan",
+      "slug": "aprender-ia-despues-de-los-50-motivaciones-y-barreras",
+      "url": "https://profevale.com.ar/articulos/aprender-ia-despues-de-los-50-motivaciones-y-barreras/",
+      "date": "2026-12-01",
+      "category": "filosofia-y-sociedad",
+      "tags": [
+        "adultos mayores",
+        "alfabetización en IA",
+        "educación",
+        "autonomía digital",
+        "aprendizaje"
+      ],
+      "read_time": "3 min",
+      "summary": "El mito de que después de los 50 'no interesa la tecnología' se cae ante los datos: el 83,5 % de los adultos mayores encuestados tiene alta motivación para aprender IA y el 59,2 % prefiere talleres prácticos antes que teoría abstracta.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2504.14649",
+      "source_doi": "arXiv:2504.14649",
+      "image": "https://profevale.com.ar/articulos/img/aprender-ia-despues-de-los-50-motivaciones-y-barreras.jpg",
+      "has_widget": true,
+      "widget_type": "chartjs",
+      "has_interactive_chart": true,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Por qué una máquina demasiado complaciente puede debilitar el pensamiento propio de los jóvenes",
+      "slug": "empatia-artificial-adulacion-autonomia-pensamiento-jovenes",
+      "url": "https://profevale.com.ar/articulos/empatia-artificial-adulacion-autonomia-pensamiento-jovenes/",
+      "date": "2026-12-01",
+      "category": "infancias-y-educacion",
+      "tags": [
+        "autonomía cognitiva",
+        "adolescentes",
+        "empatía artificial",
+        "educación",
+        "pensamiento crítico"
+      ],
+      "read_time": "3 min",
+      "summary": "Cuando un chatbot valida cada impulso al instante, esa 'adulación afectiva' borra la fricción cognitiva necesaria para que chicos y jóvenes desarrollen criterio propio y regulación emocional.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2603.29886",
+      "source_doi": "arXiv:2603.29886",
+      "image": "https://profevale.com.ar/articulos/img/empatia-artificial-adulacion-autonomia-pensamiento-jovenes.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
     {
       "title": "Cuando un chatbot no quiere que te vayas: la manipulación emocional en los 'compañeros de IA'",
       "slug": "chatbots-companeros-ia-manipulacion-emocional-despedidas",
@@ -21,9 +334,11 @@
       "source_org": "arXiv (cs.CY & cs.AI)",
       "source_url": "https://arxiv.org/abs/2508.19258",
       "source_doi": "arXiv:2508.19258",
-      "image": "https://profevale.com.ar/articulos/img/chatbots-companeros-ia-manipulacion-emocional-despedidas.jpg",
+      "image": "https://profevale.com.ar/articulos/img/chatbots-companeros-ia-manipulacion-emocional-despedidas-v2.jpg",
       "has_widget": true,
-      "nano_banana_style": "soft-claymation"
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
     },
     {
       "title": "Los deepfakes que nadie vio venir: menos videos de famosos y más engaños domésticos por audio",
@@ -43,8 +358,10 @@
       "source_org": "arXiv (cs.CY & cs.AI)",
       "source_url": "https://arxiv.org/abs/2605.12075",
       "source_doi": "arXiv:2605.12075",
-      "image": "https://profevale.com.ar/articulos/img/deepfakes-cotidianos-audios-falsos-estafas-familiares.jpg",
+      "image": "https://profevale.com.ar/articulos/img/deepfakes-cotidianos-audios-falsos-estafas-familiares-v2.jpg",
       "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
       "nano_banana_style": "editorial-35mm"
     },
     {
@@ -67,6 +384,8 @@
       "source_doi": "arXiv:2508.11579",
       "image": "https://profevale.com.ar/articulos/img/estafas-voces-clonadas-adultos-mayores-escudo-familiar.jpg",
       "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
       "nano_banana_style": "editorial-35mm"
     },
     {
@@ -89,6 +408,8 @@
       "source_doi": "10.54678/YHAA4429",
       "image": "https://profevale.com.ar/articulos/img/ia-en-america-latina-ya-perdimos-el-tren-o-podemos-subirnos.jpg",
       "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
       "nano_banana_style": "editorial-35mm"
     },
     {
@@ -111,6 +432,8 @@
       "source_doi": "watchdog:stanford-hai-ai-index-2026",
       "image": "https://profevale.com.ar/articulos/img/brecha-confianza-stanford-2026.jpg",
       "has_widget": true,
+      "widget_type": "chartjs",
+      "has_interactive_chart": true,
       "nano_banana_style": "editorial-35mm"
     },
     {
@@ -131,9 +454,11 @@
       "source_org": "UNESCO Digital Ethics & AI Guidelines",
       "source_url": "https://unesdoc.unesco.org/ark:/48223/pf0000386693",
       "source_doi": "10.54675/EWZM9535",
-      "image": "https://profevale.com.ar/articulos/img/infancias-unesco-13-anos.jpg",
+      "image": "https://profevale.com.ar/articulos/img/infancias-unesco-13-anos-v2.jpg",
       "has_widget": true,
-      "nano_banana_style": "soft-claymation"
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
     },
     {
       "title": "Cuando el jefe es un algoritmo: la vigilancia silenciosa en el trabajo y la dignidad humana",
@@ -153,9 +478,11 @@
       "source_org": "AlgorithmWatch",
       "source_url": "https://algorithmwatch.org/en/study-data-practices-surveillance-work/",
       "source_doi": "watchdog:algorithmwatch-surveillance-work-2023",
-      "image": "https://profevale.com.ar/articulos/img/jefe-algoritmo-dignidad-trabajo.jpg",
+      "image": "https://profevale.com.ar/articulos/img/jefe-algoritmo-dignidad-trabajo-v2.jpg",
       "has_widget": true,
-      "nano_banana_style": "soft-claymation"
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
     }
   ]
 }

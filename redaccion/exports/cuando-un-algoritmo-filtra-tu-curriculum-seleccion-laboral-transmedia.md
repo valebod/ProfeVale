@@ -14,7 +14,7 @@
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm photograph shot on Kodak Portra 400, warm natural daylight through large windows of a modest neighborhood office. A relatable 50-year-old job applicant and an attentive human interviewer seated across a wooden table with a printed resume, a fountain pen, and two ceramic coffee mugs, engaged in respectful face-to-face conversation. Natural film grain, shallow depth of field, warm cream, deep ocean blue, and muted terracotta tones. No glowing screens, no sci-fi interfaces, no text.
+Editorial 35mm documentary photograph shot on Kodak Portra 400, warm natural daylight through large windows of a modest neighborhood office. A relatable 50-year-old job applicant and an attentive human interviewer seated across a wooden table with a printed resume, a fountain pen, and two ceramic coffee mugs, engaged in respectful face-to-face conversation. Authentic natural skin texture with visible pores and subtle wrinkles, unretouched ordinary everyday clothing, natural film grain, shallow depth of field, warm cream, deep ocean blue, and muted terracotta tones. No glowing screens, no sci-fi interfaces, no text, no watermarks.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)

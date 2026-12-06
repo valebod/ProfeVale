@@ -155,19 +155,59 @@ export async function validateAllArticles() {
       }
     }
 
-    // 10. Validación de widget interactivo si está declarado
+    // 10. Validación estricta de widget interactivo si está declarado
     let widgetData = null;
+    const SUPPORTED_WIDGET_TYPES = new Set(["chartjs", "interactive-matrix", "bar-comparison"]);
     if (sections.widget) {
       try {
         widgetData = extractJsonFence(sections.widget.content);
         if (!widgetData || !widgetData.type) {
           errors.push("La sección [widget] está presente pero no contiene un bloque ```json válido con propiedad 'type'.");
+        } else if (!SUPPORTED_WIDGET_TYPES.has(widgetData.type)) {
+          errors.push(`Tipo de widget no soportado: "${widgetData.type}". Permitidos: ${[...SUPPORTED_WIDGET_TYPES].join(", ")}.`);
+        } else if (widgetData.type === "chartjs") {
+          const labels = widgetData.chart?.data?.labels;
+          const datasets = widgetData.chart?.data?.datasets;
+          if (!widgetData.chart?.type || !Array.isArray(labels) || labels.length === 0 || !Array.isArray(datasets) || datasets.length === 0) {
+            errors.push("El widget 'chartjs' debe incluir chart.type, chart.data.labels y chart.data.datasets con datos reales.");
+          }
+        } else if (widgetData.type === "interactive-matrix" || widgetData.type === "bar-comparison") {
+          if (!Array.isArray(widgetData.items) || widgetData.items.length === 0) {
+            errors.push(`El widget '${widgetData.type}' debe incluir una lista no vacía en 'items'.`);
+          }
         }
       } catch (err) {
         errors.push(`JSON inválido en sección [widget]: ${err.message}`);
       }
     } else if (frontmatter.has_widget === true) {
       errors.push("frontmatter indica has_widget: true pero falta la sección ## [widget].");
+    }
+
+    // 10b. Coherencia de promesas visuales: no anunciar "gráfico interactivo" sin chartjs real
+    const allCopyText = [
+      frontmatter.title || "",
+      frontmatter.summary || "",
+      sections.hook?.content || "",
+      sections.breakdown?.content || "",
+      sections.humanistic?.content || "",
+      sections.elevenlabs?.content || "",
+      sections.reel?.content || ""
+    ]
+      .join(" ")
+      .toLowerCase();
+    if (/gr[áa]fico\s+interactivo/.test(allCopyText) && widgetData?.type !== "chartjs") {
+      errors.push('El artículo o sus guiones mencionan "gráfico interactivo", pero no incluye un widget tipo "chartjs".');
+    }
+
+    // 10c. Verificar existencia de imagen en artículos publicados
+    const articleStatus = String(frontmatter.status || "published").toLowerCase();
+    if ((articleStatus === "published" || articleStatus === "publicado") && frontmatter.image) {
+      const imgAbsPath = path.resolve(ROOT, "..", "articulos", frontmatter.image);
+      try {
+        await fs.access(imgAbsPath);
+      } catch {
+        errors.push(`Imagen de portada inexistente para artículo publicado: "${frontmatter.image}".`);
+      }
     }
 
     // 11. Control anti-clickbait / anti-sensacionalismo

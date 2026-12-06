@@ -283,6 +283,7 @@ function renderArticlePage(item, allItems, config) {
             fetchpriority="high"
             decoding="async"
           >
+          <figcaption>Imagen ilustrativa generada con Inteligencia Artificial.</figcaption>
         </figure>
       </header>
 
@@ -390,7 +391,7 @@ function renderIndexPage(sortedItems, config) {
         <div class="news-card-meta">
           <span class="cat-badge cat-badge--${escapeHtml(cat.accent)}">${escapeHtml(cat.label)}</span>
           <span class="source-tag">${escapeHtml(item.matchedSource.name)}</span>
-          ${item.widgetData && ["chartjs", "bar-comparison"].includes(item.widgetData.type) ? '<span class="widget-pill">Con gráfico interactivo</span>' : item.widgetData ? '<span class="widget-pill">Con guía para explorar</span>' : ""}
+          ${item.widgetData?.type === "chartjs" ? '<span class="widget-pill">Con gráfico interactivo</span>' : ""}
         </div>
         <h3><a href="./${escapeHtml(fm.slug)}/">${escapeHtml(fm.title)}</a></h3>
         <p>${escapeHtml(fm.summary)}</p>
@@ -635,6 +636,8 @@ async function main() {
       source_doi: item.frontmatter.source_doi,
       image: `${config.site.baseUrl}${config.site.sectionPath}/${item.frontmatter.image}`,
       has_widget: Boolean(item.widgetData),
+      widget_type: item.widgetData?.type || null,
+      has_interactive_chart: item.widgetData?.type === "chartjs",
       nano_banana_style: item.frontmatter.nano_banana_style
     }))
   };

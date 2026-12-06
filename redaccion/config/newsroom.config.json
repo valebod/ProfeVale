@@ -36,14 +36,21 @@
       "Imagen ilustrativa generada con Nano Banana Pro en Antigravity."
     ],
     "allowedVisualStyles": [
-      "editorial-35mm",
-      "soft-claymation"
+      "editorial-35mm"
     ],
     "visualDirection": {
       "primaryStyle": "editorial-35mm",
-      "primaryRule": "Dar prioridad a fotografía editorial realista 35 mm (luz natural, personas y escenas cotidianas auténticas, sin clichés futuristas) en aproximadamente el 80 % de los artículos.",
-      "secondaryStyle": "soft-claymation",
-      "secondaryRule": "Reservar plastilina / soft-claymation únicamente para representar metáforas visuales o situaciones conceptuales originales que no existirían en una foto real."
+      "primaryRule": "Usar exclusivamente fotografía editorial realista 35 mm o representaciones visuales realistas y sobrias de objetos, entornos o escenas representativas del artículo. No incluir personas salvo cuando sea indispensable; si aparecen, variar personajes, no retratar personas reales y asegurar textura de piel natural con poros reales e iluminación auténtica.",
+      "aiDisclosure": "Aclarar siempre de forma visible debajo de cada imagen de portada y en la nota al pie que la imagen fue generada con Inteligencia Artificial.",
+      "blockedStyles": [
+        "soft-claymation",
+        "plastilina",
+        "claymation"
+      ]
+    },
+    "factCheckBeforePublish": {
+      "required": true,
+      "rule": "Antes de pasar cualquier artículo a publicado, realizar una verificación final completa contrastando datos, cifras, porcentajes, fechas, instituciones, widgets y especialmente ejemplos cotidianos o analogías contra la fuente verificada original para evitar alucinaciones. Verificar también que toda promesa visual (como 'Con gráfico interactivo') corresponda a un gráfico real renderizado."
     },
     "attributionStyle": {
       "rule": "Priorizar la explicación directa del hecho con voz propia de Profe Vale, sin hacer hincapié constante en quién escribió el estudio ni nombrar investigadores o títulos de papers en el cuerpo, widget o guiones.",

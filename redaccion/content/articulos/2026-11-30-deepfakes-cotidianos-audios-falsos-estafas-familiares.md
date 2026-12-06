@@ -12,11 +12,11 @@ source_url: "https://arxiv.org/abs/2605.12075"
 source_doi: "arXiv:2605.12075"
 source_title: "The Deepfakes We Missed: We Built Detectors for a Threat That Didn't Arrive"
 source_citation: "Raza, S. (2026). The Deepfakes We Missed: We Built Detectors for a Threat That Didn't Arrive. Vector Institute for Artificial Intelligence. arXiv:2605.12075."
-image: "img/deepfakes-cotidianos-audios-falsos-estafas-familiares.jpg"
-image_alt: "Fotografía editorial en 35 mm de una mujer mayor de unos sesenta años con anteojos de lectura sentada en una cocina luminosa, sosteniendo un teléfono celular con expresión atenta junto a un mate humeante y una libreta con teléfonos familiares anotados a mano."
+image: "img/deepfakes-cotidianos-audios-falsos-estafas-familiares-v2.jpg"
+image_alt: "Fotografía editorial en 35 mm de una mesa de madera iluminada por la luz de la mañana, con un teléfono celular mostrando una onda de audio minimalista junto a un tubo de teléfono fijo negro, anteojos de lectura, una lapicera y una libreta espiralada."
 has_widget: true
 nano_banana_style: "editorial-35mm"
-nano_banana_prompt: "Editorial 35mm photograph shot on Kodak Portra 400, warm natural morning light in a real South American home kitchen. An older adult in their 60s wearing reading glasses holds a smartphone thoughtfully beside a ceramic mug and a handwritten notebook of family phone numbers on a wooden table. Authentic candid documentary realism, natural film grain, shallow depth of field. No sci-fi visuals, no holograms, no text."
+nano_banana_prompt: "Authentic 35mm documentary still-life photograph shot on Kodak Portra 400 in soft morning window light on a worn wooden kitchen table. An unbranded dark smartphone lying flat displays only a clean minimalist white audio waveform on a dark screen, placed beside a matte-black corded landline telephone handset, tortoise-shell reading glasses, a pen, and a small spiral paper notebook with blurred illegible handwritten lines. Natural film grain, shallow depth of field, serious investigative editorial tone, no readable text, no logos."
 ---
 
 ## [hook] Pusimos la alarma en la puerta principal y nos entraron por la ventana de la cocina
@@ -124,7 +124,7 @@ Hola, soy Profe Vale. [pausa 0.6s] ¿Alguna vez te pasó de revisar tres veces l
 - **Gancho (0–3 s):** "Nos preocupamos por videos falsos de famosos, pero los deepfakes que más dañan hoy llegan por audio."
 - **Dirección visual / B-roll:**
   - **0–3 s:** Plano medio de Profe Vale apagando un control remoto simbólico y señalando un teléfono apoyado sobre la mesa.
-  - **3–18 s:** Fotografía editorial 35 mm de la cocina luminosa con teléfono celular, mate y libreta de teléfonos familiares anotados a mano, con paneo suave.
+  - **3–18 s:** Fotografía editorial 35 mm de la mesa iluminada con el teléfono mostrando una onda de audio, el tubo de teléfono fijo, anteojos y la libreta familiar, con paneo suave.
   - **18–33 s:** Placa limpia en crema `#FAF7F2` enumerando los tres frentes reales: `1. Voces clonadas` (`#EE6E0B`), `2. Imágenes sin consentimiento` (`#005388`), `3. Fraudes emocionales` (`#75A90F`).
   - **33–45 s:** Profe Vale mirando a cámara cerrando con mensaje de prevención cotidiana y placa final con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**

@@ -1,6 +1,6 @@
 ---
 article_id: "ART-009"
-status: "draft"
+status: "published"
 title: "Alfabetización en IA generativa para adultos mayores: de la desconfianza al criterio propio"
 slug: "alfabetizacion-ia-generativa-adultos-mayores-criterio-propio"
 date: "2026-12-01"

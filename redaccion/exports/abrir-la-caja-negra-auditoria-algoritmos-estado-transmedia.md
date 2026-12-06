@@ -9,12 +9,12 @@
 | **Artículo web** | [https://profevale.com.ar/articulos/abrir-la-caja-negra-auditoria-algoritmos-estado/](https://profevale.com.ar/articulos/abrir-la-caja-negra-auditoria-algoritmos-estado/) |
 | **Fuente verificada** | Ada Lovelace Institute — [Examining the Black Box: Tools for Assessing Algorithmic Systems](https://www.adalovelaceinstitute.org/report/examining-the-black-box-tools-for-assessing-algorithmic-systems/) |
 | **DOI / Identificador** | Informe verificado (Ada Lovelace Institute) |
-| **Estilo Nano Banana Pro** | soft-claymation |
+| **Estilo Nano Banana Pro** | editorial-35mm |
 
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Handcrafted soft claymation stop-motion diorama in warm daylight. Two thoughtful middle-aged clay inspectors wearing deep blue and olive green jackets carefully examine paper blueprints and check the sturdy arches of a charming wooden-and-stone neighborhood footbridge with a small magnifying glass, while a wooden safety barrier gently holds back a few smiling clay pedestrians until inspection is complete. Tactile plasticine textures, warm paper cream (#FAF7F2), deep ocean blue (#005388), warm orange (#EE6E0B), and olive green (#75A90F). No text, no numbers, no futuristic glowing circuits.
+Authentic 35mm documentary editorial still-life photograph shot on Kodak Portra 400 in crisp natural daylight. A civil engineering desk with rolled and unfolded paper blueprints of a bridge, a steel ruler, a glass magnifying lens, a worn safety helmet, and bound inspection folders. Authentic wood and paper textures, serious journalistic realism, shallow depth of field, no clay, no readable text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
