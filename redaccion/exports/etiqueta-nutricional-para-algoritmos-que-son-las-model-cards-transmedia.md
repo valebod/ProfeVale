@@ -27,7 +27,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Cuando vas al supermercado y agarrás un prod
 
 [pausa 0.6s] Allí debería figurar quién lo creó, para qué sirve y, sobre todo, para qué está contraindicado; con qué datos se entrenó; qué riesgos éticos tiene; y algo fundamental: cómo rinde por separado en distintos grupos de personas.
 
-[pausa 0.8s] Porque un promedio general puede engañarnos. [pausa 0.5s] Si un programa acierta nueve de cada diez veces en promedio, pero falla seguido con adultos mayores o con ciertos acentos, la cifra global esconde una injusticia. [pausa 0.7s] Esta lógica ya se probó en ejemplos bien concretos, como un detector de rostros sonrientes o un filtro de comentarios tóxicos.
+[pausa 0.8s] Porque un promedio general puede engañarnos. [pausa 0.5s] Imaginemos que un programa acierta nueve de cada diez veces en promedio, pero falla seguido con adultos mayores o con ciertos acentos: la cifra global esconde una injusticia. [pausa 0.7s] Esta lógica ya se probó en ejemplos bien concretos, como un detector de rostros sonrientes o un filtro de comentarios tóxicos.
 
 [pausa 0.8s] Nombrar los límites con honestidad es la primera forma de cuidado. [pausa 0.6s] Exigir estas etiquetas claras nos devuelve criterio y libertad. [pausa 0.6s] Si querés ver los bloques completos y explorar la guía interactiva, te espero en profevale punto com punto ar, barra artículos. [pausa 0.5s] Hasta la próxima.
 

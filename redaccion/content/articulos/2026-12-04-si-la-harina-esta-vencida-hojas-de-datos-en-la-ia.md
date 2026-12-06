@@ -1,6 +1,6 @@
 ---
 article_id: "ART-017"
-status: "draft"
+status: "published"
 title: "Si la harina está vencida, el pan sale mal: por qué importan las 'hojas de datos' en la IA"
 slug: "si-la-harina-esta-vencida-hojas-de-datos-en-la-ia"
 date: "2026-12-04"
@@ -13,10 +13,10 @@ source_doi: "arXiv:1803.09010"
 source_title: "Datasheets for Datasets"
 source_citation: "Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J. W., Wallach, H., Daumé III, H., & Crawford, K. (2018). Datasheets for Datasets. arXiv:1803.09010 (publicado luego en Communications of the ACM, 64(12), 86–92, 2021)."
 image: "img/si-la-harina-esta-vencida-hojas-de-datos-en-la-ia.jpg"
-image_alt: "Fotografía editorial en 35mm de una cocina casera bañada por luz natural de mañana, donde una mujer y un hombre adultos revisan con atención la etiqueta de un frasco de harina y un cuaderno de recetas abierto sobre una mesada de madera antes de amasar pan."
+image_alt: "Fotografía editorial en 35 mm de una cocina casera bañada por luz natural de mañana: sobre una mesada de madera descansan una bolsa de papel kraft de harina con etiqueta simple, un cuaderno de recetas escrito a mano abierto, un palo de amasar de madera, cuencos de cerámica y un repasador de lino."
 has_widget: true
 nano_banana_style: "editorial-35mm"
-nano_banana_prompt: "Editorial 35mm photograph shot on Kodak Portra 400, soft warm morning window light in a real Argentine home kitchen. Two middle-aged adults stand at a wooden kitchen counter thoughtfully checking the label on a paper bag of flour and a handwritten recipe notebook before kneading bread dough, surrounded by ceramic bowls and linen cloth. Natural film grain, shallow depth of field, warm cream, deep ocean blue, and muted terracotta tones. No glowing screens, no futuristic elements, no text."
+nano_banana_prompt: "Authentic 35mm documentary still-life photograph shot on Kodak Portra 400 in soft warm morning window light inside a real Argentine home kitchen. On a worn wooden kitchen counter rest an open kraft paper bag of flour with a plain paper label, an open handwritten recipe notebook, a wooden rolling pin, ceramic bowls, and a folded linen kitchen towel, with a light dusting of flour on the wood. No people, natural film grain, shallow depth of field, warm cream, deep ocean blue, and muted terracotta tones. No glowing screens, no futuristic elements, no readable text, no logos."
 ---
 
 ## [hook] Por más moderno que sea el horno, con ingredientes vencidos no sale un buen pan
@@ -129,7 +129,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero empezar desde la cocina de casa. [
 - **Gancho (0–3 s):** "Si la harina está vencida, por más moderno que sea el horno, el pan sale mal. Con la IA pasa exactamente igual."
 - **Dirección visual / B-roll:**
   - **0–3 s:** Plano cerrado de Profe Vale mirando la etiqueta de un paquete de harina sobre una mesada de madera con luz natural.
-  - **3–18 s:** Fotografía editorial en 35mm de dos adultos revisando ingredientes y un cuaderno de recetas antes de amasar, con paneo suave.
+  - **3–18 s:** Fotografía editorial en 35 mm de una mesada de cocina iluminada por la mañana con bolsa de harina rotulada, cuaderno de recetas y cuencos listos para amasar, con paneo suave.
   - **18–32 s:** Corte a Profe Vale enumerando tres preguntas de una Hoja de Datos: "¿De dónde salieron?", "¿Hubo consentimiento?", "¿Para qué NO deben usarse?".
   - **32–45 s:** Placa en crema `#FAF7F2` y azul `#005388` con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**

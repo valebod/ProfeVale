@@ -7,7 +7,47 @@
     <atom:link href="https://profevale.com.ar/articulos/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgación crítica y pedagógica sobre ética en Inteligencia Artificial, derechos digitales y sociedad por Profe Vale.</description>
     <language>es-ar</language>
-    <lastBuildDate>Thu, 03 Dec 2026 19:28:31 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:14:12 GMT</lastBuildDate>
+    <item>
+      <title>Reconocimiento facial en la calle, el súper y la escuela: dónde dice «basta» la ciudadanía</title>
+      <link>https://profevale.com.ar/articulos/reconocimiento-facial-donde-dice-basta-la-ciudadania/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/reconocimiento-facial-donde-dice-basta-la-ciudadania/</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Cuando se le pregunta a la ciudadanía dónde acepta cámaras de reconocimiento facial, el límite es muy claro: la mayoría las rechaza en comercios, búsquedas laborales, escuelas y transporte público. — Fuente verificada: Ada Lovelace Institute (watchdog:adalovelace-beyond-face-value-2019).</description>
+      <category>vigilancia-y-privacidad</category>
+    </item>
+    <item>
+      <title>Etiqueta nutricional para algoritmos: qué son las &#39;Model Cards&#39; y por qué deberíamos exigirlas</title>
+      <link>https://profevale.com.ar/articulos/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Así como revisamos los rótulos nutricionales antes de llevar un alimento a casa, las &#39;Model Cards&#39; funcionan como una ficha técnica en lenguaje claro para saber cómo rinde, con qué datos se entrenó y dónde falla cada sistema de inteligencia artificial. — Fuente verificada: ACM FAccT Conference Papers (10.1145/3287560.3287596).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>¿Qué tan transparentes son las grandes empresas de IA? La radiografía del índice de Stanford</title>
+      <link>https://profevale.com.ar/articulos/que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford/</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Al evaluar a 10 grandes desarrolladores de inteligencia artificial en 100 indicadores de transparencia, el promedio fue apenas 37 sobre 100 y ninguna empresa informó con claridad sobre autores ni derechos de autor de los datos que usó para entrenar. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2310.12941).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>Si la harina está vencida, el pan sale mal: por qué importan las &#39;hojas de datos&#39; en la IA</title>
+      <link>https://profevale.com.ar/articulos/si-la-harina-esta-vencida-hojas-de-datos-en-la-ia/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/si-la-harina-esta-vencida-hojas-de-datos-en-la-ia/</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Por qué todo conjunto de datos que entrena una inteligencia artificial necesita una &#39;hoja de datos&#39; con su origen, consentimiento y límites de uso —igual que revisar la frescura de los ingredientes antes de amasar el pan. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:1803.09010).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>Cuando un algoritmo filtra tu currículum: qué esconden las herramientas automáticas de selección laboral</title>
+      <link>https://profevale.com.ar/articulos/cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Cada vez más empresas usan software automático para filtrar currículums y entrevistas, pero un análisis sobre 18 proveedores mostró por qué sus promesas de &#39;cero sesgos&#39; son difíciles de verificar y pueden repetir viejas injusticias. — Fuente verificada: ACM FAccT Conference Papers (10.1145/3351095.3372828).</description>
+      <category>trabajo-y-dignidad</category>
+    </item>
     <item>
       <title>Loros estocásticos: por qué un texto impecable de la IA no significa que la máquina &#39;entienda&#39;</title>
       <link>https://profevale.com.ar/articulos/loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe/</link>

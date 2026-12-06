@@ -1,6 +1,6 @@
 ---
 article_id: "ART-015"
-status: "draft"
+status: "published"
 title: "Cuando un algoritmo filtra tu currículum: qué esconden las herramientas automáticas de selección laboral"
 slug: "cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral"
 date: "2026-12-03"
@@ -13,10 +13,10 @@ source_doi: "10.1145/3351095.3372828"
 source_title: "Mitigating Bias in Algorithmic Hiring: Evaluating Claims and Practices"
 source_citation: "Raghavan, M., Barocas, S., Kleinberg, J., & Levy, K. (2020). Mitigating Bias in Algorithmic Hiring: Evaluating Claims and Practices. Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency (FAT* '20), 469–481. DOI: 10.1145/3351095.3372828."
 image: "img/cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral.jpg"
-image_alt: "Fotografía editorial en 35mm de una oficina luminosa donde dos personas adultas —una postulante de unos cincuenta años y un entrevistador— conversan cara a cara sobre una mesa de madera con un currículum impreso, cuadernos y café, en un clima de escucha respetuosa."
+image_alt: "Fotografía editorial en 35mm de una oficina luminosa donde dos personas adultas —un postulante de unos cincuenta años y una entrevistadora— conversan cara a cara sobre una mesa de madera con un currículum impreso, una lapicera y dos tazas de café, en un clima de escucha respetuosa."
 has_widget: true
 nano_banana_style: "editorial-35mm"
-nano_banana_prompt: "Editorial 35mm photograph shot on Kodak Portra 400, warm natural daylight through large windows of a modest neighborhood office. A relatable 50-year-old job applicant and an attentive human interviewer seated across a wooden table with a printed resume, a fountain pen, and two ceramic coffee mugs, engaged in respectful face-to-face conversation. Natural film grain, shallow depth of field, warm cream, deep ocean blue, and muted terracotta tones. No glowing screens, no sci-fi interfaces, no text."
+nano_banana_prompt: "Editorial 35mm documentary photograph shot on Kodak Portra 400, warm natural daylight through large windows of a modest neighborhood office. A relatable 50-year-old job applicant and an attentive human interviewer seated across a wooden table with a printed resume, a fountain pen, and two ceramic coffee mugs, engaged in respectful face-to-face conversation. Authentic natural skin texture with visible pores and subtle wrinkles, unretouched ordinary everyday clothing, natural film grain, shallow depth of field, warm cream, deep ocean blue, and muted terracotta tones. No glowing screens, no sci-fi interfaces, no text, no watermarks."
 ---
 
 ## [hook] Antes de que alguien lea tu nombre, un filtro silencioso ya decidió si pasás

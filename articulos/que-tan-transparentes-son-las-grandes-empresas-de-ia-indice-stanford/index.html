@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¿Qué tan transparentes son las grandes empresas de IA? La radiografía del índice de Stanford | Artículos IA · ProfeVale.IA</title>
+  <meta name="description" content="Al evaluar a 10 grandes desarrolladores de inteligencia artificial en 100 indicadores de transparencia, el promedio fue apenas 37 sobre 100 y ninguna empresa informó con claridad sobre autores ni derechos de autor de los datos que usó para entrenar.">
+  <link rel="canonical" href="https://profevale.com.ar/articulos/que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford/">
+  <meta name="author" content="Valeria Alejandra Bodnar">
+  <meta name="theme-color" content="#005388">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="icon" type="image/png" href="../../LogoProfeVale.png">
+  <link rel="alternate" type="application/rss+xml" title="Artículos IA · ProfeVale.IA" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="ProfeVale.IA · Artículos IA">
+  <meta property="og:title" content="¿Qué tan transparentes son las grandes empresas de IA? La radiografía del índice de Stanford">
+  <meta property="og:description" content="Al evaluar a 10 grandes desarrolladores de inteligencia artificial en 100 indicadores de transparencia, el promedio fue apenas 37 sobre 100 y ninguna empresa informó con claridad sobre autores ni derechos de autor de los datos que usó para entrenar.">
+  <meta property="og:url" content="https://profevale.com.ar/articulos/que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford/">
+  <meta property="og:image" content="https://profevale.com.ar/articulos/img/que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford.jpg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta property="og:image:alt" content="Fotografía editorial en 35 mm de un escritorio de madera junto a una ventana luminosa: informes impresos apilados con señaladores de papel, anteojos de lectura y una pluma encima, una computadora portátil cerrada y una taza de té en cerámica.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"¿Qué tan transparentes son las grandes empresas de IA? La radiografía del índice de Stanford","description":"Al evaluar a 10 grandes desarrolladores de inteligencia artificial en 100 indicadores de transparencia, el promedio fue apenas 37 sobre 100 y ninguna empresa informó con claridad sobre autores ni derechos de autor de los datos que usó para entrenar.","datePublished":"2026-12-04","dateModified":"2026-12-04","inLanguage":"es-AR","mainEntityOfPage":"https://profevale.com.ar/articulos/que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford/","image":["https://profevale.com.ar/articulos/img/que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford.jpg"],"author":{"@type":"Person","name":"Valeria Alejandra Bodnar","alternateName":"Profe Vale","url":"https://profevale.com.ar/"},"publisher":{"@type":"Organization","name":"ProfeVale.IA","logo":{"@type":"ImageObject","url":"https://profevale.com.ar/LogoProfeVale.png"}},"citation":{"@type":"ScholarlyArticle","name":"The Foundation Model Transparency Index","url":"https://arxiv.org/abs/2310.12941","identifier":"arXiv:2310.12941"}}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/redaccion.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js" defer></script>
+  <script type="module" src="../assets/redaccion.js"></script>
+</head>
+<body class="page-article">
+  <div id="reading-progress" class="reading-progress"></div>
+  <a href="#contenido-principal" class="skip-link visually-hidden">Saltar al contenido principal</a>
+
+  <header class="site-header">
+  <div class="header-inner">
+    <a class="site-logo" href="../index.html">
+      <svg class="site-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="10 30 226 180" aria-hidden="true">
+  <defs>
+    <mask id="pv-cel" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M101 123V135L88 148V152" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="88" cy="159" r="6.5" fill="none" stroke="#000" stroke-width="5"/>
+      <path d="M72 123V131" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="72" cy="136.5" r="3.6" fill="#000"/>
+    </mask>
+    <mask id="pv-up" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M176 65.5L187.3 72L187.3 85L176 91.5L164.7 85L164.7 72Z" fill="#000"/>
+      <line x1="176" y1="65.5" x2="124" y2="35.5" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="72" x2="187.3" y2="12" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="85" x2="239.2" y2="55" stroke="#000" stroke-width="5"/>
+      <line x1="176" y1="91.5" x2="228" y2="121.5" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="85" x2="164.7" y2="145" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="72" x2="112.8" y2="102" stroke="#000" stroke-width="5"/>
+    </mask>
+    <mask id="pv-low" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M112 192C148 160 182 140 214 128C186 146 156 166 120 196Z" fill="#000"/>
+    </mask>
+  </defs>
+  <path d="M20 40H62L88 101.2 114 40H156L123.3 117H52.7Z" fill="#005388"/>
+  <path d="M55.3 123H120.7L88 200Z" fill="#23AEDD" mask="url(#pv-cel)"/>
+  <path d="M162 40H182A38.5 38.5 0 0 1 182 117H129.3Z" fill="#EE6E0B" mask="url(#pv-up)"/>
+  <path d="M126.7 123H226C220 164 206 200 168 200H94Z" fill="#75A90F" mask="url(#pv-low)"/>
+</svg>
+      <span class="site-logo-text">
+        <span class="site-logo-brand">ProfeVale.IA</span>
+        <span class="site-logo-sub">Artículos IA · Ética y Sociedad</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="Principal">
+      <button
+        class="menu-button"
+        type="button"
+        popovertarget="site-menu"
+        popovertargetaction="toggle"
+        aria-controls="site-menu"
+      >
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+        <span>Menú</span>
+      </button>
+
+      <ul id="site-menu" class="site-menu" popover="auto">
+        <li><a href="../../index.html">ProfeVale.IA</a></li>
+        <li><a href="../index.html">Artículos IA</a></li>
+        <li><a href="../index.html#fuentes-verificadas">Fuentes verificadas</a></li>
+        <li><a href="../feed.xml">RSS</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <main class="article-main">
+    <article class="article-shell">
+      <header class="article-hero container">
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="../../index.html">Inicio</a></li>
+            <li><a href="../index.html">Artículos IA</a></li>
+            <li aria-current="page">Sesgos y Derechos Digitales</li>
+          </ol>
+        </nav>
+
+        <div class="article-meta-top">
+          <span class="cat-badge cat-badge--azul">Sesgos y Derechos Digitales</span>
+          <time datetime="2026-12-04">4 de diciembre de 2026</time>
+          <span class="read-time">Lectura: 3 min</span>
+        </div>
+
+        <h1 id="contenido-principal" tabindex="-1">¿Qué tan transparentes son las grandes empresas de IA? La radiografía del índice de Stanford</h1>
+        <p class="article-summary">Al evaluar a 10 grandes desarrolladores de inteligencia artificial en 100 indicadores de transparencia, el promedio fue apenas 37 sobre 100 y ninguna empresa informó con claridad sobre autores ni derechos de autor de los datos que usó para entrenar.</p>
+
+        <div class="article-toolbar">
+          <div class="author-byline">
+            <span>Por <strong>Profe Vale (Vale Bodnar)</strong></span>
+          </div>
+
+          <div class="reader-tools" role="group" aria-label="Herramientas de lectura">
+            <button type="button" class="tool-btn" data-font-scale="toggle" aria-pressed="false">
+              <span aria-hidden="true">A+</span> Letra cómoda
+            </button>
+          </div>
+        </div>
+
+        <figure class="article-cover">
+          <img
+            src="../img/que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford.jpg"
+            alt="Fotografía editorial en 35 mm de un escritorio de madera junto a una ventana luminosa: informes impresos apilados con señaladores de papel, anteojos de lectura y una pluma encima, una computadora portátil cerrada y una taza de té en cerámica."
+            width="1376"
+            height="768"
+            fetchpriority="high"
+            decoding="async"
+          >
+          <figcaption>Imagen ilustrativa generada con Inteligencia Artificial.</figcaption>
+        </figure>
+      </header>
+
+      <div class="article-body container">
+        <section class="prose-block prose-block--hook" aria-labelledby="sec-hook">
+          <h2 id="sec-hook" class="section-kicker-heading">Ir a comer a un restaurante famoso y recibir un menú con más de la mitad de las páginas en blanco</h2>
+          <p>Imaginá entrar a un restaurante muy concurrido donde toda la ciudad almuerza cada día. Antes de pedir, preguntás algo lógico: <em>¿de dónde vienen los ingredientes, quién los preparó en la cocina y qué pasa si alguien tiene una alergia?</em> El mozo sonríe, te entrega una carpeta elegante y, al abrirla, descubrís que seis de cada diez hojas están en blanco. Te dicen que la receta es espectacular, pero te piden que comas a ciegas.</p>
+<p>Algo muy parecido ocurre hoy con los llamados <strong>modelos fundacionales</strong> —los grandes sistemas de inteligencia artificial que están detrás de los chatbots, buscadores y asistentes más usados del planeta. Una evaluación independiente impulsada desde la Universidad de Stanford decidió ponerles una lupa y medir, con números concretos, cuánto nos cuentan realmente las grandes empresas tecnológicas.</p>
+        </section>
+
+        <section class="prose-block" aria-labelledby="sec-breakdown">
+          <h2 id="sec-breakdown">Cien indicadores bajo la lupa: qué esconden y qué muestran las grandes empresas de IA</h2>
+          <p>El índice de transparencia de Stanford evaluó a <strong>10 grandes desarrolladores de inteligencia artificial</strong> analizando sus modelos insignia —como Llama 2 de Meta, GPT-4 de OpenAI, PaLM 2 de Google, Claude 2 de Anthropic y Titan Text de Amazon— mediante <strong>100 indicadores concretos</strong> divididos en tres grandes tramos de la vida de un modelo:</p>
+<ul>
+<li><strong>Aguas arriba (32 indicadores):</strong> los ingredientes con los que se construye la IA —origen de los datos, derechos de autor, <strong>condiciones laborales y salarios de quienes etiquetan información</strong>, cómputo y energía utilizados.</li>
+<li><strong>El modelo en sí:</strong> su arquitectura, tamaño, capacidades reales y evaluaciones de riesgo.</li>
+<li><strong>Aguas abajo:</strong> cómo se distribuye, qué reglas de uso aplica, en qué países impacta y cómo se protegen quienes interactúan con él.</li>
+</ul>
+<p>Los resultados de aquella primera radiografía fueron elocuentes: el <strong>promedio general de las 10 empresas fue apenas 37 puntos sobre 100</strong>. Incluso el modelo mejor calificado, <strong>Llama 2 de Meta</strong>, alcanzó <strong>54 sobre 100</strong> (apenas por encima de la mitad), seguido por <strong>GPT-4 de OpenAI</strong> con <strong>48</strong>, <strong>PaLM 2 de Google</strong> con <strong>40</strong>, <strong>Claude 2 de Anthropic</strong> con <strong>36</strong> y <strong>Amazon Titan Text</strong> con <strong>12 puntos</strong>.</p>
+<p>El punto más oscuro estuvo justamente en el origen de los ingredientes: los <strong>32 indicadores aguas arriba</strong> obtuvieron los peores puntajes de todo el índice. Tres compañías (Amazon, AI21 Labs e Inflection) sacaron <strong>cero puntos</strong> en ese bloque completo, y <strong>las diez empresas evaluadas obtuvieron cero</strong> en los indicadores sobre creadores de los datos, estado de derechos de autor y medidas frente al uso de obras protegidas.</p>
+<p>Sin embargo, esta radiografía cierra con una noticia esperanzadora y práctica: <strong>82 de los 100 indicadores fueron cumplidos al menos por alguna de las empresas</strong>. Eso demuestra que la opacidad no es un límite técnico inevitable, sino una decisión comercial que puede y debe cambiar si la sociedad exige reglas claras.</p>
+        </section>
+
+        
+<section class="editorial-widget" aria-labelledby="widget-chart-que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford-title">
+  <div class="widget-header">
+    <span class="widget-kicker">Visualización interactiva de datos verificados</span>
+    <h3 id="widget-chart-que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford-title">Qué tan transparentes son los grandes modelos de IA (sobre 100 indicadores)</h3>
+    <p class="widget-subtitle">Puntajes iniciales sobre 100 indicadores de transparencia evaluados por Stanford.</p>
+  </div>
+
+  <figure class="widget-figure">
+    <div class="chart-canvas-wrap">
+      <canvas id="widget-chart-que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford" role="img" aria-label="Gráfico de barras horizontales con los puntajes sobre 100 del índice de transparencia de Stanford: Meta Llama 2 con 54, OpenAI GPT-4 con 48, Google PaLM 2 con 40, promedio de los 10 desarrolladores con 37, Anthropic Claude 2 con 36 y Amazon Titan Text con 12, frente a 82 indicadores alcanzados por al menos una empresa."></canvas>
+    </div>
+    <figcaption class="widget-caption">
+      El promedio de los 10 desarrolladores evaluados fue 37/100, aunque 82 de los 100 indicadores ya fueron cumplidos por al menos una empresa.
+       <span class="widget-source">Fuente: Índice de Transparencia de Modelos · Stanford (2023) · Ver referencia completa al final</span>
+    </figcaption>
+  </figure>
+
+  <script type="application/json" class="pv-chart-data" data-target="widget-chart-que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford">{"type":"bar","data":{"labels":["Techo viable (al menos 1 empresa)","Meta · Llama 2","OpenAI · GPT-4","Google · PaLM 2","Promedio (10 desarrolladores)","Anthropic · Claude 2","Amazon · Titan Text"],"datasets":[{"label":"Indicadores cumplidos (sobre 100)","data":[82,54,48,40,37,36,12],"backgroundColor":["#75A90F","#005388","#23AEDD","#23AEDD","#4F5F6E","#EE6E0B","#B91C1C"],"borderRadius":8,"maxBarThickness":40}]},"options":{"indexAxis":"y","responsive":true,"maintainAspectRatio":false,"plugins":{"legend":{"display":false}},"scales":{"x":{"beginAtZero":true,"max":100,"ticks":{"color":"#13263A"},"grid":{"color":"#E5DFD5"}},"y":{"ticks":{"color":"#13263A"},"grid":{"display":false}}}}}</script>
+
+  <details class="widget-accessible-table">
+    <summary>Ver los mismos datos en tabla accesible</summary>
+    <div class="table-scroll">
+      <table>
+        <caption>Qué tan transparentes son los grandes modelos de IA (sobre 100 indicadores)</caption>
+        <thead><tr><th scope="col">Modelo / Referencia evaluada</th><th scope="col">Puntaje (de 100)</th><th scope="col">Lectura clave</th></tr></thead>
+        <tbody>
+          <tr>
+        <th scope="row">Indicadores cumplidos por al menos 1 empresa</th>
+        <td>82 / 100</td><td>Demuestra que mayor transparencia es viable</td>
+      </tr>
+<tr>
+        <th scope="row">Meta · Llama 2</th>
+        <td>54 / 100</td><td>Puntaje más alto del índice inicial</td>
+      </tr>
+<tr>
+        <th scope="row">OpenAI · GPT-4</th>
+        <td>48 / 100</td><td>Por debajo de la mitad de los indicadores</td>
+      </tr>
+<tr>
+        <th scope="row">Google · PaLM 2</th>
+        <td>40 / 100</td><td>Transparencia parcial</td>
+      </tr>
+<tr>
+        <th scope="row">Promedio de los 10 desarrolladores</th>
+        <td>37 / 100</td><td>Opacidad generalizada en la industria</td>
+      </tr>
+<tr>
+        <th scope="row">Anthropic · Claude 2</th>
+        <td>36 / 100</td><td>Cercano al promedio del sector</td>
+      </tr>
+<tr>
+        <th scope="row">Amazon · Amazon Titan Text</th>
+        <td>12 / 100</td><td>Cero puntos en los 32 indicadores de origen</td>
+      </tr>
+        </tbody>
+      </table>
+    </div>
+  </details>
+</section>
+
+        <section class="prose-block prose-block--humanistic" aria-labelledby="sec-humanistic">
+          <span class="humanistic-label">Mirada humanista y ética</span>
+          <h2 id="sec-humanistic">Sin luz en la cocina, no hay confianza democrática posible</h2>
+          <p>La transparencia no es un capricho académico ni una traba para la innovación: es el cimiento de cualquier convivencia sana. Cuando una tecnología ingresa en nuestras escuelas, redacciones, consultorios y organismos públicos, la ciudadanía tiene derecho a saber de dónde salieron los textos e imágenes con que fue entrenada, si se respetó el trabajo de autores y etiquetadores, y qué riesgos fueron evaluados.</p>
+<p>El índice de Stanford nos regala una lección ciudadana muy alentadora: no estamos pidiendo imposibles. Si 82 de cada 100 prácticas de transparencia ya existen hoy en algún lugar de la industria, entonces exigir claridad no frena el futuro; al contrario, asegura que ese futuro se construya con reglas limpias y respeto por las personas.</p>
+        </section>
+
+        <aside class="transparency-box" aria-labelledby="sec-transparency">
+          <h2 id="sec-transparency">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            Nota al pie, transparencia y fuente verificada
+          </h2>
+          <div class="transparency-badges">
+            <span class="t-badge">Nota elaborada con asistencia de Inteligencia Artificial.</span>
+            <span class="t-badge">Imagen ilustrativa generada con Nano Banana Pro en Antigravity.</span>
+          </div>
+          <div class="transparency-citation">
+            <ul>
+<li><strong>Cita completa:</strong> Bommasani, R., Klyman, K., Longpre, S., Kapoor, S., Maslej, N., Xiong, B., Zhang, D., &amp; Liang, P. (2023). <em>The Foundation Model Transparency Index</em>. Stanford Center for Research on Foundation Models (CRFM) / Stanford HAI, MIT &amp; Princeton. Disponible en <a href="https://arxiv.org/abs/2310.12941" target="_blank" rel="noopener noreferrer">arXiv — arXiv:2310.12941</a>.</li>
+</ul>
+          </div>
+          <p class="source-direct-cta">
+            <a class="btn-outline" href="https://arxiv.org/abs/2310.12941" target="_blank" rel="noopener noreferrer">
+              Leer documento original en arXiv (cs.CY &amp; cs.AI)
+              <span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+            </a>
+          </p>
+        </aside>
+
+        <ul class="tag-list" role="list" aria-label="Etiquetas de la nota">
+          <li class="tag-chip">#transparencia</li><li class="tag-chip">#modelos fundacionales</li><li class="tag-chip">#derechos de autor</li><li class="tag-chip">#trabajo de datos</li><li class="tag-chip">#Stanford HAI</li>
+        </ul>
+      </div>
+    </article>
+
+    <section class="related-section" aria-labelledby="related-heading">
+      <div class="container">
+        <h2 id="related-heading">Seguí leyendo en la Redacción</h2>
+        <div class="related-grid"><article class="related-card">
+        <a href="../reconocimiento-facial-donde-dice-basta-la-ciudadania/">
+          <span class="cat-badge cat-badge--celeste">Vigilancia y Privacidad</span>
+          <h3>Reconocimiento facial en la calle, el súper y la escuela: dónde dice «basta» la ciudadanía</h3>
+          <p>Cuando se le pregunta a la ciudadanía dónde acepta cámaras de reconocimiento facial, el límite es muy claro: la mayoría las rechaza en comercios, búsquedas laborales, escuelas y transporte público.</p>
+          <span class="related-meta">3 min · Ada Lovelace Institute</span>
+        </a>
+      </article>
+<article class="related-card">
+        <a href="../etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/">
+          <span class="cat-badge cat-badge--azul">Sesgos y Derechos Digitales</span>
+          <h3>Etiqueta nutricional para algoritmos: qué son las &#39;Model Cards&#39; y por qué deberíamos exigirlas</h3>
+          <p>Así como revisamos los rótulos nutricionales antes de llevar un alimento a casa, las &#39;Model Cards&#39; funcionan como una ficha técnica en lenguaje claro para saber cómo rinde, con qué datos se entrenó y dónde falla cada sistema de inteligencia artificial.</p>
+          <span class="related-meta">3 min · ACM FAccT Conference Papers</span>
+        </a>
+      </article></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">ProfeVale.IA · Artículos IA</p>
+      <p class="footer-desc">
+        Artículos respaldados por fuentes verificadas, para comprender la inteligencia artificial sin jerga y fortalecer nuestro pensamiento crítico. Cada publicación enlaza directamente a investigaciones revisadas por pares u observatorios independientes.
+      </p>
+    </div>
+    <nav class="footer-nav" aria-label="Enlaces institucionales">
+      <ul>
+        <li><a href="../../index.html">Inicio ProfeVale.IA</a></li>
+        <li><a href="../index.html">Portada de Artículos IA</a></li>
+        <li><a href="../index.html#fuentes-verificadas">Carta de Fuentes Verificadas</a></li>
+        <li><a href="../feed.xml">Suscribirse por RSS</a></li>
+        <li><a href="mailto:profevalebod@gmail.com">Contacto editorial</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 Valeria Alejandra Bodnar · Esquel / Montevideo · Inteligencia artificial con mirada humana.</p>
+  </div>
+</footer>
+</body>
+</html>

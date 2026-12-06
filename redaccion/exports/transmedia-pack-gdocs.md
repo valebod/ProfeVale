@@ -2,7 +2,7 @@
 
 **Autora y dirección editorial:** Valeria Alejandra Bodnar (Profe Vale)  
 **Sitio web:** [https://profevale.com.ar/articulos/](https://profevale.com.ar/articulos/)  
-**Edición generada:** 2026-12-03  
+**Edición generada:** 2026-12-06  
 **Artículos incluidos:** 34 (100% verificados contra la lista blanca académica y de observatorios)
 
 Este documento reúne los guiones listos para locución en ElevenLabs (2 minutos con pausas y pronunciación), los guiones de Social Reel de 45 segundos (gancho visual de 3 segundos, b-roll y textos en pantalla) y los prompts de Nano Banana Pro para cada nota publicada.
@@ -713,7 +713,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy te propongo pensar en una escena de todos
 
 [pausa 0.6s] Mirá lo que apareció. Primero, apenas un cinco por ciento de la gente dice saber en profundidad cómo funciona esta tecnología. [pausa 0.6s] Pero, aun así, la ciudadanía tiene muy claro dónde decir basta. [pausa 0.7s] El setenta y siete por ciento se siente incómodo con cámaras de reconocimiento facial en comercios para rastrear clientes. [pausa 0.5s] El setenta y seis por ciento las rechaza en búsquedas laborales. [pausa 0.5s] El sesenta y siete por ciento dice no en las escuelas, y el sesenta y uno por ciento se opone en el transporte público.
 
-[pausa 0.8s] Incluso frente a la policía, no hay un cheque en blanco: casi la mitad solo aceptaría su uso cotidiano si existen leyes estrictas y controles reales, y siete de cada diez personas apoyan pausar su venta hasta que haya reglas claras.
+[pausa 0.8s] Incluso frente a la policía, no hay un cheque en blanco: casi la mitad solo aceptaría su uso cotidiano si existen leyes estrictas y controles reales, y siete de cada diez personas apoyan pausar su venta a escuelas hasta que haya reglas claras.
 
 [pausa 0.7s] Tu cara no es una clave que puedas cambiar si se filtra. [pausa 0.5s] Poder caminar por el barrio sin que te fichen es parte de nuestra libertad cotidiana. [pausa 0.6s] Si querés ver el gráfico completo y leer la nota entera, te espero en profevale punto com punto ar, barra artículos. [pausa 0.5s] Nos escuchamos pronto.
 
@@ -728,10 +728,10 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy te propongo pensar en una escena de todos
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **¿Reconocimiento facial en el súper y la escuela?**
   - `6–18 s`: **77 % lo rechaza en tiendas · 67 % en escuelas**
-  - `19–30 s`: **70 % pide pausar su venta hasta tener leyes claras**
+  - `19–30 s`: **70 % pide pausar su venta a escuelas hasta tener leyes claras**
   - `35–45 s`: **Tu rostro no es una contraseña · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
-  "¿Aceptarías que te escaneen la cara para entrar al súper o a la escuela? Cuando se encuestó a más de cuatro mil cien adultos sobre el tema, la ciudadanía marcó un límite clarísimo: el setenta y siete por ciento rechaza el reconocimiento facial en comercios, el setenta y seis por ciento en selección laboral, el sesenta y siete por ciento en escuelas y el sesenta y uno por ciento en el transporte público. Además, siete de cada diez personas piden pausar su venta hasta que existan leyes y controles estrictos. Tu rostro no es una contraseña que podés cambiar si se filtra. Leé la nota completa en profevale punto com punto ar."
+  "¿Aceptarías que te escaneen la cara para entrar al súper o a la escuela? Cuando se encuestó a más de cuatro mil cien adultos sobre el tema, la ciudadanía marcó un límite clarísimo: el setenta y siete por ciento rechaza el reconocimiento facial en comercios, el setenta y seis por ciento en selección laboral, el sesenta y siete por ciento en escuelas y el sesenta y uno por ciento en el transporte público. Además, siete de cada diez personas piden pausar su venta a escuelas hasta que existan leyes y controles estrictos. Tu rostro no es una contraseña que podés cambiar si se filtra. Leé la nota completa en profevale punto com punto ar."
 
 ---
 
@@ -762,7 +762,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Cuando vas al supermercado y agarrás un prod
 
 [pausa 0.6s] Allí debería figurar quién lo creó, para qué sirve y, sobre todo, para qué está contraindicado; con qué datos se entrenó; qué riesgos éticos tiene; y algo fundamental: cómo rinde por separado en distintos grupos de personas.
 
-[pausa 0.8s] Porque un promedio general puede engañarnos. [pausa 0.5s] Si un programa acierta nueve de cada diez veces en promedio, pero falla seguido con adultos mayores o con ciertos acentos, la cifra global esconde una injusticia. [pausa 0.7s] Esta lógica ya se probó en ejemplos bien concretos, como un detector de rostros sonrientes o un filtro de comentarios tóxicos.
+[pausa 0.8s] Porque un promedio general puede engañarnos. [pausa 0.5s] Imaginemos que un programa acierta nueve de cada diez veces en promedio, pero falla seguido con adultos mayores o con ciertos acentos: la cifra global esconde una injusticia. [pausa 0.7s] Esta lógica ya se probó en ejemplos bien concretos, como un detector de rostros sonrientes o un filtro de comentarios tóxicos.
 
 [pausa 0.8s] Nombrar los límites con honestidad es la primera forma de cuidado. [pausa 0.6s] Exigir estas etiquetas claras nos devuelve criterio y libertad. [pausa 0.6s] Si querés ver los bloques completos y explorar la guía interactiva, te espero en profevale punto com punto ar, barra artículos. [pausa 0.5s] Hasta la próxima.
 
@@ -845,7 +845,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Imaginá ir a comer a un restaurante donde al
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm photograph shot on Kodak Portra 400, soft warm morning window light in a real Argentine home kitchen. Two middle-aged adults stand at a wooden kitchen counter thoughtfully checking the label on a paper bag of flour and a handwritten recipe notebook before kneading bread dough, surrounded by ceramic bowls and linen cloth. Natural film grain, shallow depth of field, warm cream, deep ocean blue, and muted terracotta tones. No glowing screens, no futuristic elements, no text.
+Authentic 35mm documentary still-life photograph shot on Kodak Portra 400 in soft warm morning window light inside a real Argentine home kitchen. On a worn wooden kitchen counter rest an open kraft paper bag of flour with a plain paper label, an open handwritten recipe notebook, a wooden rolling pin, ceramic bowls, and a folded linen kitchen towel, with a light dusting of flour on the wood. No people, natural film grain, shallow depth of field, warm cream, deep ocean blue, and muted terracotta tones. No glowing screens, no futuristic elements, no readable text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -865,7 +865,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero empezar desde la cocina de casa. [
 - **Gancho (0–3 s):** "Si la harina está vencida, por más moderno que sea el horno, el pan sale mal. Con la IA pasa exactamente igual."
 - **Dirección visual / B-roll:**
   - **0–3 s:** Plano cerrado de Profe Vale mirando la etiqueta de un paquete de harina sobre una mesada de madera con luz natural.
-  - **3–18 s:** Fotografía editorial en 35mm de dos adultos revisando ingredientes y un cuaderno de recetas antes de amasar, con paneo suave.
+  - **3–18 s:** Fotografía editorial en 35 mm de una mesada de cocina iluminada por la mañana con bolsa de harina rotulada, cuaderno de recetas y cuencos listos para amasar, con paneo suave.
   - **18–32 s:** Corte a Profe Vale enumerando tres preguntas de una Hoja de Datos: "¿De dónde salieron?", "¿Hubo consentimiento?", "¿Para qué NO deben usarse?".
   - **32–45 s:** Placa en crema `#FAF7F2` y azul `#005388` con `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
@@ -892,7 +892,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero empezar desde la cocina de casa. [
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm photograph shot on Kodak Portra 400, warm natural daylight through large windows of a modest neighborhood office. A relatable 50-year-old job applicant and an attentive human interviewer seated across a wooden table with a printed resume, a fountain pen, and two ceramic coffee mugs, engaged in respectful face-to-face conversation. Natural film grain, shallow depth of field, warm cream, deep ocean blue, and muted terracotta tones. No glowing screens, no sci-fi interfaces, no text.
+Editorial 35mm documentary photograph shot on Kodak Portra 400, warm natural daylight through large windows of a modest neighborhood office. A relatable 50-year-old job applicant and an attentive human interviewer seated across a wooden table with a printed resume, a fountain pen, and two ceramic coffee mugs, engaged in respectful face-to-face conversation. Authentic natural skin texture with visible pores and subtle wrinkles, unretouched ordinary everyday clothing, natural film grain, shallow depth of field, warm cream, deep ocean blue, and muted terracotta tones. No glowing screens, no sci-fi interfaces, no text, no watermarks.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
