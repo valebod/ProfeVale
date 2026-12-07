@@ -1,6 +1,6 @@
 ---
 article_id: "ART-024"
-status: "draft"
+status: "published"
 title: "¿La IA salvará al planeta o profundiza la crisis climática? Lo que mide el índice SustAIn"
 slug: "ia-y-crisis-climatica-que-mide-indice-sustain"
 date: "2026-12-06"
@@ -13,10 +13,10 @@ source_doi: "watchdog:algorithmwatch-sustain-index"
 source_title: "SustAIn: The Sustainability Index for Artificial Intelligence"
 source_citation: "Rohde, F., Wagner, J., Meyer, A., Reinhard, P., Voss, M., Petschow, U., & Mollen, A. (2021–2023). SustAIn: The Sustainability Index for Artificial Intelligence (SCAIS Framework). Berlín: AlgorithmWatch, Institute for Ecological Economy Research (IÖW) y DAI-Labor (TU Berlin), con financiamiento del Ministerio Federal de Medio Ambiente de Alemania (BMUV)."
 image: "img/ia-y-crisis-climatica-que-mide-indice-sustain.jpg"
-image_alt: "Fotografía editorial en 35 mm al atardecer mostrando torres de tendido eléctrico atravesando un paisaje rural abierto con pastizales y cielo cálido."
+image_alt: "Fotografía editorial en 35 mm a la luz suave de la mañana mostrando paneles solares y una pequeña estación transformadora rodeados de pastizales silvestres y colinas verdes con aerogeneradores a lo lejos."
 has_widget: true
 nano_banana_style: "editorial-35mm"
-nano_banana_prompt: "Editorial 35mm landscape photograph shot on Kodak Portra 400 at golden hour. High-voltage power transmission lines stretching across a wide natural countryside landscape with soft grass, distant hills, and warm twilight clouds, evoking the real physical energy footprint behind digital infrastructure. Natural film grain, quiet documentary framing. No sci-fi effects, no text."
+nano_banana_prompt: "Authentic 35mm documentary landscape photograph shot on Kodak Portra 400 in crisp soft morning daylight. Ground-mounted solar panels and a modest industrial electrical transformer station nestled beside wild green meadow grass, wildflowers, and gentle rolling hills with distant white wind turbines under a calm pale morning sky. Serious journalistic environmental realism illustrating the physical energy infrastructure behind sustainability claims. Natural film grain, muted greens, slate blue, and soft cream tones. No sci-fi effects, no glowing graphics, no text, no logos."
 ---
 
 ## [hook] Si te venden una heladera “ecológica” pero nunca te muestran cuánto gasta de luz, ¿le creerías?

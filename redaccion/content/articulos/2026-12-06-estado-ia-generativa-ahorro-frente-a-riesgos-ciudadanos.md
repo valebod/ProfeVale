@@ -1,6 +1,6 @@
 ---
 article_id: "ART-022"
-status: "draft"
+status: "published"
 title: "Cuando el Estado adopta modelos de IA generativa: promesas de ahorro frente a riesgos ciudadanos"
 slug: "estado-ia-generativa-ahorro-frente-a-riesgos-ciudadanos"
 date: "2026-12-06"
@@ -13,7 +13,7 @@ source_doi: "watchdog:adalovelace-foundation-models-public-sector-2023"
 source_title: "Foundation Models in the Public Sector"
 source_citation: "Davies, M., & Jones, E. (2023). Foundation Models in the Public Sector. Evidence Review. Londres: Ada Lovelace Institute."
 image: "img/estado-ia-generativa-ahorro-frente-a-riesgos-ciudadanos.jpg"
-image_alt: "Fotografía editorial en 35 mm de una vecina mayor conversando cara a cara con una empleada administrativa en una oficina pública luminosa con carpetas de papel y atención personalizada."
+image_alt: "Fotografía editorial en 35 mm de una vecina mayor conversando cara a cara con un empleado administrativo en una oficina pública luminosa con carpetas de papel y atención personalizada."
 has_widget: true
 nano_banana_style: "editorial-35mm"
 nano_banana_prompt: "Editorial 35mm documentary photograph shot on Kodak Portra 400, soft natural daylight inside a calm neighborhood civic office. An older citizen in her 60s speaking face-to-face across a wooden desk with a helpful public servant holding paper folders, emphasizing warm human public service. Authentic film grain, shallow depth of field, warm neutral palette. No sci-fi graphics, no text."

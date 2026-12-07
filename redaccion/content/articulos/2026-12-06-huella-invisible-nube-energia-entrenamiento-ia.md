@@ -1,6 +1,6 @@
 ---
 article_id: "ART-023"
-status: "draft"
+status: "published"
 title: "La huella invisible de la nube: cuánta energía consume entrenar la inteligencia artificial"
 slug: "huella-invisible-nube-energia-entrenamiento-ia"
 date: "2026-12-06"
@@ -13,7 +13,7 @@ source_doi: "arXiv:1906.02243"
 source_title: "Energy and Policy Considerations for Deep Learning in NLP"
 source_citation: "Strubell, E., Ganesh, A., & McCallum, A. (2019). Energy and Policy Considerations for Deep Learning in NLP. Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics (ACL 2019). arXiv:1906.02243."
 image: "img/huella-invisible-nube-energia-entrenamiento-ia.jpg"
-image_alt: "Fotografía editorial en luz natural del atardecer mostrando cables eléctricos y una subestación sobria bajo un cielo con nubes reales en las afueras de una ciudad, contrastando con árboles verdes y una vivienda sencilla en primer plano."
+image_alt: "Fotografía editorial en 35 mm con luz cálida de tarde que muestra una vivienda sencilla de ladrillos entre praderas y árboles verdes en primer plano, con torres de tendido eléctrico y un edificio sobrio de centro de datos al fondo bajo un cielo azul con nubes blancas reales."
 has_widget: true
 nano_banana_style: "editorial-35mm"
 nano_banana_prompt: "Editorial 35mm photograph shot on Kodak Portra 400, golden late-afternoon light looking across a quiet suburban meadow with green trees and a modest brick home toward distant power lines and a clean modern industrial data-center building beneath real sunlit white clouds in a deep blue sky. Subtle visual contrast between the poetic idea of clouds and real physical electrical infrastructure. Natural film grain, warm cream, deep ocean blue, muted terracotta, and olive green palette. No futuristic neon, no glowing servers, no text."
