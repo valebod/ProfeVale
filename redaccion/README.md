@@ -65,8 +65,11 @@ ProfeVale/
    gdocs mutate import-md redaccion/exports/transmedia-pack-gdocs.md --title "ProfeVale.IA · Guiones Transmedia (Ética e IA)"
    ```
 
-## Despliegue en Cloudflare Pages
+## Despliegue y publicación automática en la nube (GitHub Actions + Cloudflare Pages)
 
-- **Build command:** `node redaccion/scripts/validate.mjs && node redaccion/scripts/build.mjs`
+- **Workflow programado:** `.github/workflows/publish-scheduled.yml` ejecuta `node redaccion/scripts/publish-scheduled.mjs` cada hora entre las 08:15 y las 20:15 (AR/UY), valida con `validate.mjs`, compila con `build.mjs` y hace `git push` a `main` para disparar Cloudflare Pages aun con la computadora apagada.
+- **Modo sin secretos (listo para usar):** publica automáticamente artículos revisados con `status: "scheduled"` (y fecha/hora cumplida en `publish_at` o `date`) que ya tengan su imagen realista en `articulos/img/`.
+- **Modo conectado a Google Sheets (opcional):** agregando el secret `GOOGLE_SERVICE_ACCOUNT_JSON` en GitHub (cuenta de servicio compartida como editora en la planilla de Control Editorial), lee `Autorizado`/`Pausar`/`Revisar`/`Archivar` en vivo y actualiza `Estado = Publicado` y `URL publicada` automáticamente tras cada publicación.
+- **Build command (Cloudflare Pages):** `node redaccion/scripts/validate.mjs && node redaccion/scripts/build.mjs`
 - **Build output directory:** `.` (raíz del repositorio `ProfeVale`)
 - **Node version:** `20` o `22` (cero `npm install` necesario).

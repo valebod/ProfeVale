@@ -199,14 +199,14 @@ export async function validateAllArticles() {
       errors.push('El artículo o sus guiones mencionan "gráfico interactivo", pero no incluye un widget tipo "chartjs".');
     }
 
-    // 10c. Verificar existencia de imagen en artículos publicados
+    // 10c. Verificar existencia de imagen en artículos publicados o programados para la nube
     const articleStatus = String(frontmatter.status || "published").toLowerCase();
-    if ((articleStatus === "published" || articleStatus === "publicado") && frontmatter.image) {
+    if ((articleStatus === "published" || articleStatus === "publicado" || articleStatus === "scheduled") && frontmatter.image) {
       const imgAbsPath = path.resolve(ROOT, "..", "articulos", frontmatter.image);
       try {
         await fs.access(imgAbsPath);
       } catch {
-        errors.push(`Imagen de portada inexistente para artículo publicado: "${frontmatter.image}".`);
+        errors.push(`Imagen de portada inexistente para artículo (${articleStatus}): "${frontmatter.image}".`);
       }
     }
 
