@@ -14,7 +14,7 @@
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm photograph shot on Kodak Portra 400, soft morning window light inside a calm, welcoming neighborhood doctor's office. A compassionate doctor in her 40s listens attentively face-to-face to a relatable 60-year-old patient across a wooden desk with a classic paper medical folder, a stethoscope, and a modest smartwatch resting quietly to the side. Natural film grain, shallow depth of field, warm cream, deep ocean blue, muted olive green, and subtle terracotta accents. No glowing medical HUDs, no floating data charts, no text.
+Authentic 35mm documentary editorial still-life photograph shot on Kodak Portra 400 in soft morning window daylight inside a calm neighborhood doctor's office. On a warm aged wooden desk rest a classic manila paper medical chart folder, a brushed stainless-steel stethoscope, a fountain pen, and a modest black smartwatch resting quietly beside a matte dark smartphone with its screen turned off. Authentic wood, paper, and metal textures, serious journalistic realism, shallow depth of field, warm cream, deep ocean blue, muted olive green, and subtle terracotta accents. No glowing screens, no floating graphics, no readable text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)

@@ -1,6 +1,6 @@
 ---
 article_id: "ART-020"
-status: "draft"
+status: "published"
 title: "Abrir la caja negra: cómo se audita un algoritmo antes de que afecte derechos en el Estado"
 slug: "abrir-la-caja-negra-auditoria-algoritmos-estado"
 date: "2026-12-05"

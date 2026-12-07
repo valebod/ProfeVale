@@ -1,6 +1,6 @@
 ---
 article_id: "ART-021"
-status: "draft"
+status: "published"
 title: "Tu historia clínica en tiempos de IA: dónde termina el cuidado médico y empieza la datificación"
 slug: "historia-clinica-ia-cuidado-medico-y-datificacion"
 date: "2026-12-05"
@@ -13,10 +13,10 @@ source_doi: "watchdog:adalovelace-data-will-see-you-now-2020"
 source_title: "The Data Will See You Now: Datafication and the Boundaries of Health"
 source_citation: "Ada Lovelace Institute. (2020). The Data Will See You Now: Datafication and the Boundaries of Health. Londres: Ada Lovelace Institute."
 image: "img/historia-clinica-ia-cuidado-medico-y-datificacion.jpg"
-image_alt: "Fotografía editorial en luz cálida de consultorio de barrio donde una médica conversa cara a cara con un paciente adulto mayor junto a una carpeta clínica de papel, un estetoscopio sobre el escritorio de madera y un reloj inteligente apoyado a un costado."
+image_alt: "Fotografía editorial en 35 mm de un escritorio de madera de consultorio médico iluminado con luz natural de mañana, donde conviven una carpeta clínica de papel, un estetoscopio metálico, una lapicera y un reloj inteligente apoyado junto a un teléfono apagado."
 has_widget: true
 nano_banana_style: "editorial-35mm"
-nano_banana_prompt: "Editorial 35mm photograph shot on Kodak Portra 400, soft morning window light inside a calm, welcoming neighborhood doctor's office. A compassionate doctor in her 40s listens attentively face-to-face to a relatable 60-year-old patient across a wooden desk with a classic paper medical folder, a stethoscope, and a modest smartwatch resting quietly to the side. Natural film grain, shallow depth of field, warm cream, deep ocean blue, muted olive green, and subtle terracotta accents. No glowing medical HUDs, no floating data charts, no text."
+nano_banana_prompt: "Authentic 35mm documentary editorial still-life photograph shot on Kodak Portra 400 in soft morning window daylight inside a calm neighborhood doctor's office. On a warm aged wooden desk rest a classic manila paper medical chart folder, a brushed stainless-steel stethoscope, a fountain pen, and a modest black smartwatch resting quietly beside a matte dark smartphone with its screen turned off. Authentic wood, paper, and metal textures, serious journalistic realism, shallow depth of field, warm cream, deep ocean blue, muted olive green, and subtle terracotta accents. No glowing screens, no floating graphics, no readable text, no logos."
 ---
 
 ## [hook] Tu carpeta médica bajo llave… y el reloj que cuenta tu pulso a desconocidos

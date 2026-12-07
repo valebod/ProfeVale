@@ -2,7 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://profevale.com.ar/</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://profevale.com.ar/cooperacion</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://profevale.com.ar/articulos/</loc><lastmod>2026-12-06</lastmod><changefreq>daily</changefreq><priority>0.95</priority></url>
+  <url><loc>https://profevale.com.ar/articulos/</loc><lastmod>2026-12-07</lastmod><changefreq>daily</changefreq><priority>0.95</priority></url>
+  <url><loc>https://profevale.com.ar/articulos/estado-ia-generativa-ahorro-frente-a-riesgos-ciudadanos/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://profevale.com.ar/articulos/huella-invisible-nube-energia-entrenamiento-ia/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://profevale.com.ar/articulos/ia-y-crisis-climatica-que-mide-indice-sustain/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://profevale.com.ar/articulos/abrir-la-caja-negra-auditoria-algoritmos-estado/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://profevale.com.ar/articulos/historia-clinica-ia-cuidado-medico-y-datificacion/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://profevale.com.ar/articulos/reconocimiento-facial-donde-dice-basta-la-ciudadania/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://profevale.com.ar/articulos/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://profevale.com.ar/articulos/que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>

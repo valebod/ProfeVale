@@ -14,7 +14,7 @@
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm landscape photograph shot on Kodak Portra 400 at golden hour. High-voltage power transmission lines stretching across a wide natural countryside landscape with soft grass, distant hills, and warm twilight clouds, evoking the real physical energy footprint behind digital infrastructure. Natural film grain, quiet documentary framing. No sci-fi effects, no text.
+Authentic 35mm documentary landscape photograph shot on Kodak Portra 400 in crisp soft morning daylight. Ground-mounted solar panels and a modest industrial electrical transformer station nestled beside wild green meadow grass, wildflowers, and gentle rolling hills with distant white wind turbines under a calm pale morning sky. Serious journalistic environmental realism illustrating the physical energy infrastructure behind sustainability claims. Natural film grain, muted greens, slate blue, and soft cream tones. No sci-fi effects, no glowing graphics, no text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)

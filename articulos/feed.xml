@@ -7,7 +7,47 @@
     <atom:link href="https://profevale.com.ar/articulos/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgación crítica y pedagógica sobre ética en Inteligencia Artificial, derechos digitales y sociedad por Profe Vale.</description>
     <language>es-ar</language>
-    <lastBuildDate>Sun, 06 Dec 2026 21:49:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:04:22 GMT</lastBuildDate>
+    <item>
+      <title>Cuando el Estado adopta modelos de IA generativa: promesas de ahorro frente a riesgos ciudadanos</title>
+      <link>https://profevale.com.ar/articulos/estado-ia-generativa-ahorro-frente-a-riesgos-ciudadanos/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/estado-ia-generativa-ahorro-frente-a-riesgos-ciudadanos/</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Mientras muchos organismos públicos ya prueban o usan de manera informal herramientas de IA generativa para ahorrar tiempo, crecen las alertas sobre errores, sesgos y la importancia de no borrar nunca el control humano ni el derecho a reclamo. — Fuente verificada: Ada Lovelace Institute (watchdog:adalovelace-foundation-models-public-sector-2023).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>La huella invisible de la nube: cuánta energía consume entrenar la inteligencia artificial</title>
+      <link>https://profevale.com.ar/articulos/huella-invisible-nube-energia-entrenamiento-ia/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/huella-invisible-nube-energia-entrenamiento-ia/</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <description>La «nube» de la inteligencia artificial no flota en el aire: entrenar y ajustar un solo modelo grande de lenguaje puede emitir casi cinco veces el CO2 de toda la vida útil de un auto. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:1906.02243).</description>
+      <category>filosofia-y-sociedad</category>
+    </item>
+    <item>
+      <title>¿La IA salvará al planeta o profundiza la crisis climática? Lo que mide el índice SustAIn</title>
+      <link>https://profevale.com.ar/articulos/ia-y-crisis-climatica-que-mide-indice-sustain/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/ia-y-crisis-climatica-que-mide-indice-sustain/</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Detrás de las promesas de «IA verde», el índice SustAIn propone 19 criterios y 67 indicadores concretos para evaluar si un sistema de inteligencia artificial realmente cuida el ambiente, el trabajo humano y la justicia social. — Fuente verificada: AlgorithmWatch (watchdog:algorithmwatch-sustain-index).</description>
+      <category>filosofia-y-sociedad</category>
+    </item>
+    <item>
+      <title>Abrir la caja negra: cómo se audita un algoritmo antes de que afecte derechos en el Estado</title>
+      <link>https://profevale.com.ar/articulos/abrir-la-caja-negra-auditoria-algoritmos-estado/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/abrir-la-caja-negra-auditoria-algoritmos-estado/</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+      <description>No todas las revisiones de algoritmos son iguales: cuáles son las cuatro herramientas clave para inspeccionar sistemas automáticos antes y después de usarlos en el Estado, y por qué la ética voluntaria no alcanza. — Fuente verificada: Ada Lovelace Institute (watchdog:adalovelace-examining-black-box-2020).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>Tu historia clínica en tiempos de IA: dónde termina el cuidado médico y empieza la datificación</title>
+      <link>https://profevale.com.ar/articulos/historia-clinica-ia-cuidado-medico-y-datificacion/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/historia-clinica-ia-cuidado-medico-y-datificacion/</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Relojes inteligentes, apps de bienestar e inteligencia artificial están borrando la frontera entre el cuidado clínico regulado y la explotación comercial de los datos más íntimos de tu cuerpo. — Fuente verificada: Ada Lovelace Institute (watchdog:adalovelace-data-will-see-you-now-2020).</description>
+      <category>vigilancia-y-privacidad</category>
+    </item>
     <item>
       <title>Reconocimiento facial en la calle, el súper y la escuela: dónde dice «basta» la ciudadanía</title>
       <link>https://profevale.com.ar/articulos/reconocimiento-facial-donde-dice-basta-la-ciudadania/</link>

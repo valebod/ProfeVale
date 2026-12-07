@@ -2,7 +2,7 @@
 
 **Autora y dirección editorial:** Valeria Alejandra Bodnar (Profe Vale)  
 **Sitio web:** [https://profevale.com.ar/articulos/](https://profevale.com.ar/articulos/)  
-**Edición generada:** 2026-12-06  
+**Edición generada:** 2026-12-07  
 **Artículos incluidos:** 34 (100% verificados contra la lista blanca académica y de observatorios)
 
 Este documento reúne los guiones listos para locución en ElevenLabs (2 minutos con pausas y pronunciación), los guiones de Social Reel de 45 segundos (gancho visual de 3 segundos, b-roll y textos en pantalla) y los prompts de Nano Banana Pro para cada nota publicada.
@@ -557,7 +557,7 @@ Hola, soy Profe Vale. [pausa 0.6s] ¿Alguna vez te pusiste a pensar por qué le 
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm landscape photograph shot on Kodak Portra 400 at golden hour. High-voltage power transmission lines stretching across a wide natural countryside landscape with soft grass, distant hills, and warm twilight clouds, evoking the real physical energy footprint behind digital infrastructure. Natural film grain, quiet documentary framing. No sci-fi effects, no text.
+Authentic 35mm documentary landscape photograph shot on Kodak Portra 400 in crisp soft morning daylight. Ground-mounted solar panels and a modest industrial electrical transformer station nestled beside wild green meadow grass, wildflowers, and gentle rolling hills with distant white wind turbines under a calm pale morning sky. Serious journalistic environmental realism illustrating the physical energy infrastructure behind sustainability claims. Natural film grain, muted greens, slate blue, and soft cream tones. No sci-fi effects, no glowing graphics, no text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -653,7 +653,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Pensá un segundo en un puente nuevo sobre un
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm photograph shot on Kodak Portra 400, soft morning window light inside a calm, welcoming neighborhood doctor's office. A compassionate doctor in her 40s listens attentively face-to-face to a relatable 60-year-old patient across a wooden desk with a classic paper medical folder, a stethoscope, and a modest smartwatch resting quietly to the side. Natural film grain, shallow depth of field, warm cream, deep ocean blue, muted olive green, and subtle terracotta accents. No glowing medical HUDs, no floating data charts, no text.
+Authentic 35mm documentary editorial still-life photograph shot on Kodak Portra 400 in soft morning window daylight inside a calm neighborhood doctor's office. On a warm aged wooden desk rest a classic manila paper medical chart folder, a brushed stainless-steel stethoscope, a fountain pen, and a modest black smartwatch resting quietly beside a matte dark smartphone with its screen turned off. Authentic wood, paper, and metal textures, serious journalistic realism, shallow depth of field, warm cream, deep ocean blue, muted olive green, and subtle terracotta accents. No glowing screens, no floating graphics, no readable text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
