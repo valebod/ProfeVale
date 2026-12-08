@@ -1,6 +1,6 @@
 ---
 article_id: "ART-029"
-status: "draft"
+status: "published"
 title: "Patrones oscuros y adicción algorítmica: por qué cuesta tanto soltar el celular de noche"
 slug: "patrones-oscuros-adiccion-algoritmica-celular"
 date: "2026-12-08"

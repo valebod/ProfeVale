@@ -14,7 +14,7 @@
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm documentary photograph shot on Kodak Portra 400 inside a real logistics warehouse with tall cardboard shelves and warm light streaming from high windows. A thoughtful warehouse worker in his 40s pausing beside a wooden pallet holding a handheld scanner at his side, human and dignified portrait. Natural film grain, shallow depth of field. No holograms, no text.
+Authentic 35mm documentary editorial still-life photograph shot on Kodak Portra 400 inside a real logistics warehouse with tall cardboard shelves softly blurred in the background and warm natural light streaming from high windows. On a sturdy wooden pallet sit a worn stainless-steel thermos and mate gourd, a pair of canvas work gloves, and a resting handheld barcode scanner with its screen off. Natural film grain, shallow depth of field, warm cream (#FAF7F2), deep ocean blue (#005388), muted terracotta orange (#EE6E0B), and olive green (#75A90F) accents. Serious humanist documentary realism, no people, no holograms, no readable text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)

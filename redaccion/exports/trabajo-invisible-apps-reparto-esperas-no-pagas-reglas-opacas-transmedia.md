@@ -14,7 +14,7 @@
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Warm editorial 35mm film photograph at golden late afternoon on a neighborhood street corner. A middle-aged food delivery courier in a deep ocean blue jacket rests beside a parked bicycle with a muted orange insulated delivery backpack under the shade of an olive-green street tree, looking patiently at a smartphone screen while waiting for an order. Soft natural golden light, authentic documentary feel, gentle 35mm analog grain, shallow depth of field, warm cream highlights (#FAF7F2), deep ocean blue (#005388), muted orange (#EE6E0B), olive green (#75A90F). Dignified, empathetic portrait. No text, no brand logos, no watermarks.
+Warm editorial 35mm film photograph at golden late afternoon on a neighborhood street corner. A middle-aged South American food delivery courier in a deep ocean blue jacket rests beside a parked bicycle with a muted orange insulated delivery backpack under the shade of an olive-green street tree, looking patiently at a smartphone screen while waiting for an order. Genuine natural skin texture with visible pores and fine lines, authentic candid documentary photography, soft natural golden light, gentle 35mm analog grain, shallow depth of field, warm cream highlights (#FAF7F2), deep ocean blue (#005388), muted orange (#EE6E0B), olive green (#75A90F). Dignified, empathetic portrait. No text, no brand logos, no watermarks.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)

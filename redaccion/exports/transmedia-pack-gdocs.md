@@ -2,7 +2,7 @@
 
 **Autora y dirección editorial:** Valeria Alejandra Bodnar (Profe Vale)  
 **Sitio web:** [https://profevale.com.ar/articulos/](https://profevale.com.ar/articulos/)  
-**Edición generada:** 2026-12-07  
+**Edición generada:** 2026-12-08  
 **Artículos incluidos:** 34 (100% verificados contra la lista blanca académica y de observatorios)
 
 Este documento reúne los guiones listos para locución en ElevenLabs (2 minutos con pausas y pronunciación), los guiones de Social Reel de 45 segundos (gancho visual de 3 segundos, b-roll y textos en pantalla) y los prompts de Nano Banana Pro para cada nota publicada.
@@ -265,7 +265,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Te propongo pensar en una escena muy cotidian
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Warm editorial 35mm film photograph at golden late afternoon on a neighborhood street corner. A middle-aged food delivery courier in a deep ocean blue jacket rests beside a parked bicycle with a muted orange insulated delivery backpack under the shade of an olive-green street tree, looking patiently at a smartphone screen while waiting for an order. Soft natural golden light, authentic documentary feel, gentle 35mm analog grain, shallow depth of field, warm cream highlights (#FAF7F2), deep ocean blue (#005388), muted orange (#EE6E0B), olive green (#75A90F). Dignified, empathetic portrait. No text, no brand logos, no watermarks.
+Warm editorial 35mm film photograph at golden late afternoon on a neighborhood street corner. A middle-aged South American food delivery courier in a deep ocean blue jacket rests beside a parked bicycle with a muted orange insulated delivery backpack under the shade of an olive-green street tree, looking patiently at a smartphone screen while waiting for an order. Genuine natural skin texture with visible pores and fine lines, authentic candid documentary photography, soft natural golden light, gentle 35mm analog grain, shallow depth of field, warm cream highlights (#FAF7F2), deep ocean blue (#005388), muted orange (#EE6E0B), olive green (#75A90F). Dignified, empathetic portrait. No text, no brand logos, no watermarks.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -314,7 +314,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Seguro alguna vez pediste comida por una apli
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Warm editorial 35mm film photograph inside a calm, sunlit civic office. A compassionate middle-aged public caseworker in a deep ocean blue blazer leans forward listening attentively across a wooden desk to a mother holding a manila folder of paper documents, sharing genuine eye contact and respect, while an office computer monitor sits turned off to the side. Soft natural window light, gentle analog film grain, warm paper cream (#FAF7F2), deep ocean blue (#005388), muted terracotta orange (#EE6E0B), and olive green indoor plant (#75A90F). Dignified humanist documentary style. No text, no logos, no watermarks.
+Warm editorial 35mm film photograph shot on Kodak Portra 400 inside a calm, sunlit civic public office, still-life composition with no people. On a wooden desk sit neatly stacked manila case folders tied with natural cotton ribbon, plain paper forms with a subtle geometric ink stamp without readable text, a classic pen, a deep ocean blue folder tab (#005388), a small terracotta ceramic tray (#EE6E0B), and a turned-off matte black computer monitor set to the side in soft background blur, near an olive-green indoor plant by a window (#75A90F) and warm cream walls (#FAF7F2). Authentic documentary realism, subtle analog film grain, shallow depth of field. No readable text, no logos, no watermarks.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -336,7 +336,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Imaginá que atravesás un momento difícil, 
 - **Gancho (0-3 s):** "¿Qué pasa cuando el Estado usa un algoritmo secreto para decidir quién merece una ayuda social?"
 - **Dirección visual / B-roll:**
   - **0-3 s:** Profe Vale sostiene una carpeta de trámites en papel frente a cámara con tono cálido y firme.
-  - **3-18 s:** Fotografía editorial 35 mm de la nota (trabajadora social escuchando cara a cara a una madre mientras el monitor permanece apagado) con movimiento lento.
+  - **3-18 s:** Fotografía editorial 35 mm de la nota (escritorio de oficina pública con carpetas de trámites en papel y monitor apagado a un costado) con movimiento lento.
   - **18-33 s:** Plano medio de Profe Vale señalando los 3 casos europeos: "Países Bajos: frenado por la justicia", "Polonia: desmantelado", "Austria: alerta por sesgos".
   - **33-45 s:** Placa de cierre sobria en crema `#FAF7F2` y azul `#005388` con `Derechos con escucha humana · profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
@@ -363,7 +363,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Imaginá que atravesás un momento difícil, 
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Warm editorial 35mm film photograph inside a sunlit neighborhood cafe. A thoughtful 60-year-old woman in a deep ocean blue knit sweater sits at a wooden table with an open printed newspaper, reading glasses, and a paper notebook with handwritten checkmarks, looking calmly and critically at a smartphone resting beside a ceramic coffee cup. Soft natural window light, subtle analog grain, shallow depth of field, warm cream highlights (#FAF7F2), deep blue (#005388), warm terracotta accents (#EE6E0B), olive foliage outside window (#75A90F). Authentic documentary style. No text, no logos, no watermarks.
+Warm editorial 35mm film photograph shot on Kodak Portra 400 inside a sunlit neighborhood cafe, still-life composition with no people. On a wooden table sit an open printed newspaper, a plain civic voting booklet without readable text, tortoiseshell reading glasses resting on a paper notebook with handwritten checkmarks, a ceramic coffee cup, and a smartphone showing a softly blurred generic chat screen. Soft natural window light, subtle analog grain, shallow depth of field, warm cream highlights (#FAF7F2), deep ocean blue cloth accent (#005388), warm terracotta ceramic tones (#EE6E0B), olive foliage outside window (#75A90F). Authentic documentary style. No readable text, no logos, no watermarks.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -385,7 +385,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Pensá en esto: si un vecino te contara quié
 - **Gancho (0-3 s):** "¿Le preguntarías a un chatbot por quién votar si falla una de cada tres veces?"
 - **Dirección visual / B-roll:**
   - **0-3 s:** Profe Vale deja el celular boca abajo sobre la mesa y abre una libreta y un diario impreso, mirando a cámara.
-  - **3-18 s:** Fotografía editorial 35 mm de la nota (adulta leyendo el diario y mirando con criterio crítico su celular en un café) con zoom lento.
+  - **3-18 s:** Fotografía editorial 35 mm de la nota (mesa de café con diario impreso, libreta de notas, anteojos y celular) con zoom lento.
   - **18-33 s:** Plano medio de Profe Vale mostrando 3 pasos claros de verificación: "Fuente oficial", "Chequear el medio citado", "No reenviar sin confirmar".
   - **33-45 s:** Placa limpia en crema `#FAF7F2` y azul `#005388` con `Voto informado entre personas · profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
@@ -412,7 +412,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Pensá en esto: si un vecino te contara quié
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm documentary photograph shot on Kodak Portra 400 inside a real logistics warehouse with tall cardboard shelves and warm light streaming from high windows. A thoughtful warehouse worker in his 40s pausing beside a wooden pallet holding a handheld scanner at his side, human and dignified portrait. Natural film grain, shallow depth of field. No holograms, no text.
+Authentic 35mm documentary editorial still-life photograph shot on Kodak Portra 400 inside a real logistics warehouse with tall cardboard shelves softly blurred in the background and warm natural light streaming from high windows. On a sturdy wooden pallet sit a worn stainless-steel thermos and mate gourd, a pair of canvas work gloves, and a resting handheld barcode scanner with its screen off. Natural film grain, shallow depth of field, warm cream (#FAF7F2), deep ocean blue (#005388), muted terracotta orange (#EE6E0B), and olive green (#75A90F) accents. Serious humanist documentary realism, no people, no holograms, no readable text, no logos.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)

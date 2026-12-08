@@ -14,7 +14,7 @@
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Warm editorial 35mm film photograph inside a calm, sunlit civic office. A compassionate middle-aged public caseworker in a deep ocean blue blazer leans forward listening attentively across a wooden desk to a mother holding a manila folder of paper documents, sharing genuine eye contact and respect, while an office computer monitor sits turned off to the side. Soft natural window light, gentle analog film grain, warm paper cream (#FAF7F2), deep ocean blue (#005388), muted terracotta orange (#EE6E0B), and olive green indoor plant (#75A90F). Dignified humanist documentary style. No text, no logos, no watermarks.
+Warm editorial 35mm film photograph shot on Kodak Portra 400 inside a calm, sunlit civic public office, still-life composition with no people. On a wooden desk sit neatly stacked manila case folders tied with natural cotton ribbon, plain paper forms with a subtle geometric ink stamp without readable text, a classic pen, a deep ocean blue folder tab (#005388), a small terracotta ceramic tray (#EE6E0B), and a turned-off matte black computer monitor set to the side in soft background blur, near an olive-green indoor plant by a window (#75A90F) and warm cream walls (#FAF7F2). Authentic documentary realism, subtle analog film grain, shallow depth of field. No readable text, no logos, no watermarks.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -36,7 +36,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Imaginá que atravesás un momento difícil, 
 - **Gancho (0-3 s):** "¿Qué pasa cuando el Estado usa un algoritmo secreto para decidir quién merece una ayuda social?"
 - **Dirección visual / B-roll:**
   - **0-3 s:** Profe Vale sostiene una carpeta de trámites en papel frente a cámara con tono cálido y firme.
-  - **3-18 s:** Fotografía editorial 35 mm de la nota (trabajadora social escuchando cara a cara a una madre mientras el monitor permanece apagado) con movimiento lento.
+  - **3-18 s:** Fotografía editorial 35 mm de la nota (escritorio de oficina pública con carpetas de trámites en papel y monitor apagado a un costado) con movimiento lento.
   - **18-33 s:** Plano medio de Profe Vale señalando los 3 casos europeos: "Países Bajos: frenado por la justicia", "Polonia: desmantelado", "Austria: alerta por sesgos".
   - **33-45 s:** Placa de cierre sobria en crema `#FAF7F2` y azul `#005388` con `Derechos con escucha humana · profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
