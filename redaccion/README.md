@@ -83,3 +83,5 @@ ProfeVale/
 - **Build command (Cloudflare Pages):** `node redaccion/scripts/validate.mjs && node redaccion/scripts/build.mjs`
 - **Build output directory:** `.` (raíz del repositorio `ProfeVale`)
 - **Node version:** `20` o `22` (cero `npm install` necesario).
+
+> Reglas completas de verificación para agentes (Antigravity y otros): `.agent/rules/verificacion-articulos.md`.

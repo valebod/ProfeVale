@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:08:27.918Z",
+  "generated_at": "2026-12-09T13:05:21.726Z",
   "site": "https://profevale.com.ar/articulos/",
   "count": 32,
   "articles": [
@@ -91,7 +91,7 @@
         "arXiv"
       ],
       "read_time": "3 min",
-      "summary": "Detrás de cada pedido de comida por aplicación hay una carga oculta: entre el 25% y el 30% del turno se va en esperas no pagas, pantallas agotadoras y algoritmos opacos que trasladan todo el riesgo al repartidor.",
+      "summary": "Detrás de cada pedido de comida por aplicación hay una carga oculta: los propios repartidores estiman que entre el 25% y el 30% de su tiempo activo en la app se va en esperas no pagas, pantallas agotadoras y algoritmos opacos que trasladan todo el riesgo al repartidor.",
       "source_org": "arXiv (cs.CY & cs.AI)",
       "source_url": "https://arxiv.org/abs/2504.17697",
       "source_doi": "arXiv:2504.17697",
@@ -239,7 +239,7 @@
         "ética IA"
       ],
       "read_time": "3 min",
-      "summary": "Detrás de las promesas de «IA verde», el índice SustAIn propone 19 criterios y 67 indicadores concretos para evaluar si un sistema de inteligencia artificial realmente cuida el ambiente, el trabajo humano y la justicia social.",
+      "summary": "Detrás de las promesas de «IA verde», el índice SustAIn propone criterios e indicadores concretos para evaluar si un sistema de inteligencia artificial realmente cuida el ambiente, el trabajo humano y la justicia social.",
       "source_org": "AlgorithmWatch",
       "source_url": "https://algorithmwatch.org/en/sustain/",
       "source_doi": "watchdog:algorithmwatch-sustain-index",

@@ -11,7 +11,7 @@ summary: "Por qué las grandes plataformas combinan algoritmos de recomendación
 source_url: "https://arxiv.org/abs/2505.00054"
 source_doi: "arXiv:2505.00054"
 source_title: "Algorithmic Addiction by Design: Big Tech's Leverage of Dark Patterns to Maintain Market Dominance and its Challenge for Content Moderation"
-source_citation: "Nie, M. (2025). Algorithmic Addiction by Design: Big Tech's Leverage of Dark Patterns to Maintain Market Dominance and its Challenge for Content Moderation. arXiv:2505.00054 (presentado en COMPASS / ICWSM)."
+source_citation: "Nie, M. (2025). Algorithmic Addiction by Design: Big Tech's Leverage of Dark Patterns to Maintain Market Dominance and its Challenge for Content Moderation. arXiv:2505.00054."
 image: "img/patrones-oscuros-adiccion-algoritmica-celular.jpg"
 image_alt: "Fotografía editorial en 35 mm de una mesa de luz de madera por la noche iluminada por una lámpara cálida: un teléfono celular apoyado boca abajo junto a un libro de papel abierto, anteojos de lectura y una taza de cerámica."
 has_widget: true
@@ -113,7 +113,7 @@ Cuidar nuestros límites frente a las pantallas —y exigir reglas transparentes
 
 - **Nota elaborada con asistencia de Inteligencia Artificial.**
 - **Imagen ilustrativa generada con Nano Banana Pro en Antigravity.**
-- **Cita completa:** Nie, M. (2025). *Algorithmic Addiction by Design: Big Tech's Leverage of Dark Patterns to Maintain Market Dominance and its Challenge for Content Moderation*. Presentado en COMPASS / ICWSM. Disponible en [arXiv (arXiv:2505.00054)](https://arxiv.org/abs/2505.00054).
+- **Cita completa:** Nie, M. (2025). *Algorithmic Addiction by Design: Big Tech's Leverage of Dark Patterns to Maintain Market Dominance and its Challenge for Content Moderation*. Disponible en [arXiv (arXiv:2505.00054)](https://arxiv.org/abs/2505.00054).
 
 ## [elevenlabs] Guion de Podcast / Voz para ElevenLabs (~2 minutos)
 
