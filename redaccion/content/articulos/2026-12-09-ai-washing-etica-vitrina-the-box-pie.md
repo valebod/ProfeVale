@@ -1,6 +1,6 @@
 ---
 article_id: "ART-032"
-status: "draft"
+status: "published"
 title: "AI-Washing y ética de vitrina: cómo distinguir un compromiso real de una campaña de marketing"
 slug: "ai-washing-etica-vitrina-the-box-pie"
 date: "2026-12-09"
@@ -13,10 +13,10 @@ source_doi: "watchdog:aiethicslab-box-pie-model"
 source_title: "The Box & PiE Model: Operationalizing AI Ethics Beyond Ethics Washing (Dynamics of AI Principles)"
 source_citation: "Canca, C. & AI Ethics Lab. Dynamics of AI Principles ('The Box') & Puzzle-solving in Ethics (PiE) Model. AI Ethics Lab. Disponible en https://aiethicslab.com/big-picture/."
 image: "img/ai-washing-etica-vitrina-the-box-pie.jpg"
-image_alt: "Fotografía editorial en película 35 mm de una mesa de trabajo luminosa: tres personas de distintas edades y disciplinas arman juntas un rompecabezas de piezas de madera coloreadas sobre planos y libretas, bajo luz natural de ventana."
+image_alt: "Fotografía editorial en película 35 mm de un banco de trabajo de roble iluminado por luz natural de ventana: tres piezas de rompecabezas de madera maciza en azul profundo, naranja terracota y verde oliva encastradas entre sí, junto a cuadernos de lino sin texto, bocetos geométricos, un lápiz de dibujo, un calibre de latón y una taza de cerámica."
 has_widget: true
 nano_banana_style: "editorial-35mm"
-nano_banana_prompt: "Warm editorial 35mm documentary photograph of a sunlit studio table viewed from a slight overhead angle. Three multidisciplinary colleagues—a philosopher, a software engineer, and an educator in their 40s and 50s—collaboratively fit tactile wooden puzzle pieces together over hand-drawn diagrams and notebooks, symbolizing collaborative ethical problem-solving. Authentic natural window light, subtle Kodak Portra 400 film grain, warm cream (#FAF7F2), deep ocean blue (#005388), warm orange (#EE6E0B), olive green (#75A90F). No text, no logos, no watermarks."
+nano_banana_prompt: "Warm editorial 35mm documentary still-life photograph shot on Kodak Portra 400 inside a sunlit design studio, viewed from a slight overhead three-quarter angle. On a natural oak workbench rest three interlocking handcrafted matte wooden puzzle blocks in deep ocean blue (#005388), warm terracotta orange (#EE6E0B), and olive green (#75A90F), alongside unbleached linen notebooks, clean hand-drawn geometric sketches without text, a wooden drafting pencil, a brass caliper, and a stoneware mug under soft afternoon window light. No people, no text, no logos, no watermarks."
 ---
 
 ## [hook] Si un restaurante cuelga un cartel que dice «cocina impecable», pero nunca te deja ver ni la habilitación ni las fechas de vencimiento, ¿le creés?
@@ -132,7 +132,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Pensá en esto: si entrás a un comercio que 
 - **Gancho (0–3 s):** "¿Cómo saber si una empresa hace «IA ética» de verdad o solo te vende marketing?"
 - **Dirección visual / B-roll:**
   - **0–3 s:** Profe Vale a cámara sosteniendo un folleto brillante y dándolo vuelta para mirar si tiene letra chica atrás.
-  - **3–18 s:** Fotografía editorial 35 mm del equipo interdisciplinario armando piezas de madera de un rompecabezas sobre planos en una mesa luminosa.
+  - **3–18 s:** Fotografía editorial 35 mm de tres piezas de rompecabezas de madera en azul, naranja y verde encastradas sobre un banco de trabajo junto a cuadernos y bocetos geométricos bajo luz natural.
   - **18–34 s:** Placa gráfica limpia con los 3 pilares de *The Box* en colores ProfeVale: `1. Autonomía` (celeste), `2. Daño y beneficio` (naranja), `3. Justicia y reclamo` (verde).
   - **34–45 s:** Profe Vale cerrando a cámara invitando a guardar las tres preguntas como filtro crítico cotidiano.
 - **Textos en pantalla (overlays):**

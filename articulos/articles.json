@@ -1,8 +1,32 @@
 {
-  "generated_at": "2026-12-09T12:04:24.043Z",
+  "generated_at": "2026-12-09T16:03:36.958Z",
   "site": "https://profevale.com.ar/articulos/",
-  "count": 32,
+  "count": 33,
   "articles": [
+    {
+      "title": "AI-Washing y ética de vitrina: cómo distinguir un compromiso real de una campaña de marketing",
+      "slug": "ai-washing-etica-vitrina-the-box-pie",
+      "url": "https://profevale.com.ar/articulos/ai-washing-etica-vitrina-the-box-pie/",
+      "date": "2026-12-09",
+      "category": "filosofia-y-sociedad",
+      "tags": [
+        "ética en IA",
+        "ethics washing",
+        "AI Ethics Lab",
+        "transparencia",
+        "pensamiento crítico"
+      ],
+      "read_time": "3 min",
+      "summary": "Cómo distinguir entre la ética de vitrina y un compromiso real en inteligencia artificial: tres pilares concretos —autonomía, daño y beneficio, y justicia— para evaluar cualquier sistema más allá del marketing.",
+      "source_org": "AI Ethics Lab",
+      "source_url": "https://aiethicslab.com/big-picture/",
+      "source_doi": "watchdog:aiethicslab-box-pie-model",
+      "image": "https://profevale.com.ar/articulos/img/ai-washing-etica-vitrina-the-box-pie.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
     {
       "title": "Derechos de autor e ilustradores frente a la IA generativa: ¿inspiración humana o copia masiva?",
       "slug": "derechos-autor-ilustradores-rastreadores-ia",

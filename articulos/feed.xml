@@ -7,7 +7,15 @@
     <atom:link href="https://profevale.com.ar/articulos/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgación crítica y pedagógica sobre ética en Inteligencia Artificial, derechos digitales y sociedad por Profe Vale.</description>
     <language>es-ar</language>
-    <lastBuildDate>Wed, 09 Dec 2026 12:04:24 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:03:36 GMT</lastBuildDate>
+    <item>
+      <title>AI-Washing y ética de vitrina: cómo distinguir un compromiso real de una campaña de marketing</title>
+      <link>https://profevale.com.ar/articulos/ai-washing-etica-vitrina-the-box-pie/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/ai-washing-etica-vitrina-the-box-pie/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Cómo distinguir entre la ética de vitrina y un compromiso real en inteligencia artificial: tres pilares concretos —autonomía, daño y beneficio, y justicia— para evaluar cualquier sistema más allá del marketing. — Fuente verificada: AI Ethics Lab (watchdog:aiethicslab-box-pie-model).</description>
+      <category>filosofia-y-sociedad</category>
+    </item>
     <item>
       <title>Derechos de autor e ilustradores frente a la IA generativa: ¿inspiración humana o copia masiva?</title>
       <link>https://profevale.com.ar/articulos/derechos-autor-ilustradores-rastreadores-ia/</link>

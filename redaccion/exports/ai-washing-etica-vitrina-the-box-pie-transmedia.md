@@ -14,7 +14,7 @@
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Warm editorial 35mm documentary photograph of a sunlit studio table viewed from a slight overhead angle. Three multidisciplinary colleagues—a philosopher, a software engineer, and an educator in their 40s and 50s—collaboratively fit tactile wooden puzzle pieces together over hand-drawn diagrams and notebooks, symbolizing collaborative ethical problem-solving. Authentic natural window light, subtle Kodak Portra 400 film grain, warm cream (#FAF7F2), deep ocean blue (#005388), warm orange (#EE6E0B), olive green (#75A90F). No text, no logos, no watermarks.
+Warm editorial 35mm documentary still-life photograph shot on Kodak Portra 400 inside a sunlit design studio, viewed from a slight overhead three-quarter angle. On a natural oak workbench rest three interlocking handcrafted matte wooden puzzle blocks in deep ocean blue (#005388), warm terracotta orange (#EE6E0B), and olive green (#75A90F), alongside unbleached linen notebooks, clean hand-drawn geometric sketches without text, a wooden drafting pencil, a brass caliper, and a stoneware mug under soft afternoon window light. No people, no text, no logos, no watermarks.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -36,7 +36,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Pensá en esto: si entrás a un comercio que 
 - **Gancho (0–3 s):** "¿Cómo saber si una empresa hace «IA ética» de verdad o solo te vende marketing?"
 - **Dirección visual / B-roll:**
   - **0–3 s:** Profe Vale a cámara sosteniendo un folleto brillante y dándolo vuelta para mirar si tiene letra chica atrás.
-  - **3–18 s:** Fotografía editorial 35 mm del equipo interdisciplinario armando piezas de madera de un rompecabezas sobre planos en una mesa luminosa.
+  - **3–18 s:** Fotografía editorial 35 mm de tres piezas de rompecabezas de madera en azul, naranja y verde encastradas sobre un banco de trabajo junto a cuadernos y bocetos geométricos bajo luz natural.
   - **18–34 s:** Placa gráfica limpia con los 3 pilares de *The Box* en colores ProfeVale: `1. Autonomía` (celeste), `2. Daño y beneficio` (naranja), `3. Justicia y reclamo` (verde).
   - **34–45 s:** Profe Vale cerrando a cámara invitando a guardar las tres preguntas como filtro crítico cotidiano.
 - **Textos en pantalla (overlays):**
