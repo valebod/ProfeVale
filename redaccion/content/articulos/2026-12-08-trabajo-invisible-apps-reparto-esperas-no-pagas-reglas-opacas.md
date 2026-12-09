@@ -7,7 +7,7 @@ date: "2026-12-08"
 category: "trabajo-y-dignidad"
 tags: ["trabajo", "apps de reparto", "trabajo invisible", "Sur Global", "dignidad humana", "Rerum Novarum", "arXiv"]
 read_time: "3 min"
-summary: "Detrás de cada pedido de comida por aplicación hay una carga oculta: entre el 25% y el 30% del turno se va en esperas no pagas, pantallas agotadoras y algoritmos opacos que trasladan todo el riesgo al repartidor."
+summary: "Detrás de cada pedido de comida por aplicación hay una carga oculta: los propios repartidores estiman que entre el 25% y el 30% de su tiempo activo en la app se va en esperas no pagas, pantallas agotadoras y algoritmos opacos que trasladan todo el riesgo al repartidor."
 source_url: "https://arxiv.org/abs/2504.17697"
 source_doi: "arXiv:2504.17697"
 source_title: "'The Boring and the Tedious': Invisible Labour in India's Gig-Economy"
@@ -29,7 +29,7 @@ Ese “detrás de escena” salió a la luz al escuchar de cerca la experiencia 
 
 Al conversar en profundidad con repartidores de grandes plataformas de comida a domicilio en Hyderabad —como Swiggy y Zomato—, aparece una contradicción cotidiana: el sector ofrece un sustento vital a muchas familias de sectores vulnerables, pero al mismo tiempo encierra a quienes trabajan allí en rutinas agotadoras e invisibles.
 
-El primer problema concreto apunta al **tiempo de espera no pago**. Una parte sustancial de la jornada —estimada en torno al **25% al 30% del turno**— se va esperando: aguardando que un restaurante termine de cocinar un pedido atrasado, esperando entre una asignación y otra o quedando quieto en la calle por saturación de pedidos en el algoritmo. Sin embargo, el sistema solo paga el traslado efectivo, dejando todo ese tiempo muerto a cargo del bolsillo y del cansancio del trabajador.
+El primer problema concreto apunta al **tiempo de espera no pago**. Según lo que contaron 14 repartidores entrevistados, una parte sustancial de su tiempo activo en la plataforma —que ellos estiman en torno al **25% al 30%**— se va esperando: aguardando que un restaurante termine de cocinar un pedido atrasado, esperando entre una asignación y otra o quedando quieto en la calle por saturación de pedidos en el algoritmo. Sin embargo, el sistema solo paga el traslado efectivo, dejando todo ese tiempo muerto a cargo del bolsillo y del cansancio del trabajador.
 
 El segundo eje es lo que se conoce como **“incomodidad digital”** (*digital discomfort*). Lejos de ser una ayuda liviana, la propia aplicación exige una atención agotadora y repetitiva: saltar sin parar entre el mapa de navegación y la app de entregas, tocar confirmaciones redundantes una y otra vez y lidiar con notificaciones diseñadas como un juego de incentivos que empuja a mantenerse en alerta constante. Pensalo como manejar un remis mientras un jefe invisible te cambia las reglas de la tarifa a mitad del viaje y te obliga a tocar cinco botones en cada semáforo para demostrar que seguís ahí.
 
@@ -48,7 +48,7 @@ Frente a algoritmos opacos que aplican penalidades automáticas sin explicar por
     {
       "label": "Esperas no pagas",
       "tone": "naranja",
-      "status": "Tiempo invisible · ~25% a 30% del turno",
+      "status": "Tiempo invisible · ~25% a 30% del tiempo activo (estimación de los repartidores)",
       "heading": "Estar a disposición en la esquina también es trabajar",
       "summary": "Demoras en restaurantes y baches entre pedidos consumen casi un tercio de la jornada, pero ese tiempo queda fuera del pago y corre por cuenta del repartidor.",
       "doList": [
@@ -130,7 +130,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Seguro alguna vez pediste comida por una apli
   - **33-45 s:** Placa limpia en crema `#FAF7F2` y naranja `#EE6E0B` con el cierre «Dignidad detrás de cada pedido» y `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
   - `0-3 s`: **El trabajo invisible de las apps**
-  - `8-18 s`: **~25%–30% del turno en esperas no pagas**
+  - `8-18 s`: **~25%–30% del tiempo en la app: esperas no pagas**
   - `20-33 s`: **Pantallas con fricción · Reglas opacas · Todo el riesgo al trabajador**
   - `35-45 s`: **Dignidad detrás de cada pedido · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**

@@ -7,7 +7,7 @@ date: "2026-12-06"
 category: "filosofia-y-sociedad"
 tags: ["sostenibilidad", "clima", "AlgorithmWatch", "SustAIn", "greenwashing", "ética IA"]
 read_time: "3 min"
-summary: "Detrás de las promesas de «IA verde», el índice SustAIn propone 19 criterios y 67 indicadores concretos para evaluar si un sistema de inteligencia artificial realmente cuida el ambiente, el trabajo humano y la justicia social."
+summary: "Detrás de las promesas de «IA verde», el índice SustAIn propone criterios e indicadores concretos para evaluar si un sistema de inteligencia artificial realmente cuida el ambiente, el trabajo humano y la justicia social."
 source_url: "https://algorithmwatch.org/en/sustain/"
 source_doi: "watchdog:algorithmwatch-sustain-index"
 source_title: "SustAIn: The Sustainability Index for Artificial Intelligence"
@@ -27,7 +27,7 @@ Para correr ese velo y desarmar el marketing verde vacío —eso que hoy se cono
 
 ## [breakdown] Qué mide el índice SustAIn, en palabras simples
 
-El punto de partida es una crítica muy clara: muchos códigos de “ética en IA” de las grandes tecnológicas se quedan en buenas intenciones cosméticas, pero ignoran el impacto material y social completo de lo que construyen. Como respuesta, el índice **SustAIn** reúne un mapa público con **19 criterios y 67 indicadores concretos** alineados con los Objetivos de Desarrollo Sostenible de la ONU y los límites ecológicos del planeta.
+El punto de partida es una crítica muy clara: muchos códigos de “ética en IA” de las grandes tecnológicas se quedan en buenas intenciones cosméticas, pero ignoran el impacto material y social completo de lo que construyen. Como respuesta, el índice **SustAIn** reúne un conjunto público de **criterios e indicadores concretos** alineados con los Objetivos de Desarrollo Sostenible de la ONU y los límites ecológicos del planeta.
 
 Pensalo como revisar la receta entera de una comida, no solo la foto linda del plato terminado. SustAIn evalúa un sistema de IA a lo largo de **todo su ciclo de vida**: desde la extracción de minerales para fabricar chips y el consumo eléctrico de los centros de datos, hasta la forma en que se entrenan los modelos, cómo se usan en la vida diaria y qué pasa cuando se descartan.
 
@@ -47,7 +47,7 @@ Además de estos criterios, SustAIn publicó una **herramienta abierta de autoev
   "title": "Cómo desarmar el marketing verde en inteligencia artificial según SustAIn",
   "subtitle": "Explorá las tres dimensiones que conviene revisar a lo largo de todo el ciclo de vida de un sistema de IA.",
   "controlsLabel": "Seleccioná un pilar de sostenibilidad",
-  "sourceNote": "Índice SustAIn · 19 criterios y 67 indicadores de sostenibilidad (referencia al final)",
+  "sourceNote": "Índice SustAIn · criterios de sostenibilidad para la IA (referencia al final)",
   "items": [
     {
       "label": "Pilar ambiental",
@@ -135,7 +135,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Cuando comprás una heladera o un lavarropas,
   - **33-45 s:** Placa de cierre limpia en crema `#FAF7F2` y verde `#75A90F` con `Índice SustAIn · profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
   - `0-3 s`: **¿IA ecológica o marketing verde?**
-  - `8-18 s`: **Índice SustAIn: 19 criterios y 67 indicadores**
+  - `8-18 s`: **Índice SustAIn: criterios para medir la IA**
   - `20-33 s`: **1. Ambiente y energía · 2. Derechos y trabajo · 3. Economía sin monopolios**
   - `35-45 s`: **Cuidar la casa común · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
