@@ -1,6 +1,6 @@
 ---
 article_id: "ART-033"
-status: "draft"
+status: "published"
 title: "Seguridad escolar sin vigilancia facial: cómo cuidar las aulas sin fichar el rostro de los chicos"
 slug: "seguridad-escolar-sin-vigilancia-facial"
 date: "2026-12-09"
@@ -13,10 +13,10 @@ source_doi: "arXiv:2608.05115"
 source_title: "Robust and Efficient Motion Reasoning for Privacy-Aware Classroom Incident Recognition"
 source_citation: "Parmar, P., Lan, L., Yang, H., Yi, C., & Tay, C. P. (2026). Robust and Efficient Motion Reasoning for Privacy-Aware Classroom Incident Recognition. Institute of High Performance Computing, A*STAR, Singapore. arXiv:2608.05115."
 image: "img/seguridad-escolar-sin-vigilancia-facial.jpg"
-image_alt: "Fotografía editorial en 35 mm de un pasillo escolar soleado con mochilas, bancos de madera y una docente saludando con calidez a familias en la puerta del aula."
+image_alt: "Fotografía editorial en 35 mm de un pasillo escolar soleado con paredes crema, un banco de madera con dos mochilas de lona —una azul profundo y otra naranja terracota— junto a un cuaderno de lino, sombras de ventanas sobre el piso y la puerta abierta de un aula luminosa con pupitres y plantas."
 has_widget: true
 nano_banana_style: "editorial-35mm"
-nano_banana_prompt: "Editorial 35mm documentary photograph shot on Kodak Portra 400, warm morning sunlight streaming through tall windows into a welcoming neighborhood school hallway. Wooden benches, colorful student backpacks, and a smiling teacher greeting students naturally at a classroom doorway—capturing human trust and care without surveillance cameras. Authentic film grain, shallow depth of field. No text."
+nano_banana_prompt: "Warm editorial 35mm documentary still-life photograph shot on Kodak Portra 400 inside a sunlit neighborhood school hallway and open wooden classroom doorway. On an oak hallway bench sit two everyday canvas student backpacks (deep ocean blue #005388 and muted terracotta orange #EE6E0B) beside a plain linen notebook. Through the open doorway in soft background focus sit sunlit wooden desks, chairs, and an olive-green indoor plant (#75A90F) by a window, against warm cream walls (#FAF7F2). Calm geometric window-frame shadows across the tiled floor. Authentic analog film grain, shallow depth of field. No people, no security cameras, no readable text, no logos, no watermarks."
 ---
 
 ## [hook] Para saber si alguien se tropezó o se lastimó en el patio escolar, ¿hace falta fichar el rostro de cada chico?
@@ -121,7 +121,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Te hago una pregunta que aparece cada vez má
 
 [pausa 0.8s] Pensalo como un teatro de sombras detrás de una sábana. [pausa 0.5s] Aunque no veas la cara ni sepas el nombre de nadie, te das cuenta enseguida si alguien está tranquilo o si ocurrió una caída o un empujón brusco. [pausa 0.6s] Esa misma idea permite diseñar sistemas que descartan por completo los rostros, la ropa y cualquier dato biométrico, y analizan únicamente la dirección, velocidad y aceleración de posturas abstractas.
 
-[pausa 0.8s] Además, ese razonamiento puede comprimirse en un modelo liviano que supera a sistemas mucho más pesados usando **menos de una décima parte del costo de cómputo**, sin necesidad de exponer grabaciones reales de menores. [pausa 0.7s] Esto desarma una excusa muy repetida: cuidar nunca exige renunciar a la privacidad infantil. [pausa 0.6s] Y recordemos siempre lo más importante: ninguna tecnología reemplaza la presencia cálida de docentes y adultos cuidando la escuela.
+[pausa 0.8s] Además, ese razonamiento puede comprimirse en un modelo liviano que supera a sistemas mucho más pesados usando menos de una décima parte del costo de cómputo, sin necesidad de exponer grabaciones reales de menores. [pausa 0.7s] Esto desarma una excusa muy repetida: cuidar nunca exige renunciar a la privacidad infantil. [pausa 0.6s] Y recordemos siempre lo más importante: ninguna tecnología reemplaza la presencia cálida de docentes y adultos cuidando la escuela.
 
 [pausa 0.7s] En profevale punto com punto ar, barra artículos, tenés la nota completa y un cuadro comparativo interactivo para llevar este debate a tu escuela o tu familia. [pausa 0.5s] Te espero allá.
 

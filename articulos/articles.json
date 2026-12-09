@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T16:03:36.958Z",
+  "generated_at": "2026-12-09T22:32:14.668Z",
   "site": "https://profevale.com.ar/articulos/",
-  "count": 33,
+  "count": 34,
   "articles": [
     {
       "title": "AI-Washing y ética de vitrina: cómo distinguir un compromiso real de una campaña de marketing",
@@ -46,6 +46,30 @@
       "source_url": "https://arxiv.org/abs/2411.15091",
       "source_doi": "arXiv:2411.15091",
       "image": "https://profevale.com.ar/articulos/img/derechos-autor-ilustradores-rastreadores-ia.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Seguridad escolar sin vigilancia facial: cómo cuidar las aulas sin fichar el rostro de los chicos",
+      "slug": "seguridad-escolar-sin-vigilancia-facial",
+      "url": "https://profevale.com.ar/articulos/seguridad-escolar-sin-vigilancia-facial/",
+      "date": "2026-12-09",
+      "category": "infancias-y-educacion",
+      "tags": [
+        "escuela",
+        "privacidad infantil",
+        "vigilancia",
+        "infancias",
+        "seguridad escolar"
+      ],
+      "read_time": "3 min",
+      "summary": "Cuidar la seguridad en las aulas no exige instalar cámaras de reconocimiento facial: hoy existen sistemas livianos capaces de detectar caídas o incidentes analizando únicamente trayectorias de movimiento y posturas abstractas, sin grabar ni identificar el rostro de los chicos.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2608.05115",
+      "source_doi": "arXiv:2608.05115",
+      "image": "https://profevale.com.ar/articulos/img/seguridad-escolar-sin-vigilancia-facial.jpg",
       "has_widget": true,
       "widget_type": "interactive-matrix",
       "has_interactive_chart": false,
