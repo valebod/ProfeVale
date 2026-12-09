@@ -7,7 +7,15 @@
     <atom:link href="https://profevale.com.ar/articulos/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgación crítica y pedagógica sobre ética en Inteligencia Artificial, derechos digitales y sociedad por Profe Vale.</description>
     <language>es-ar</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:06:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:04:24 GMT</lastBuildDate>
+    <item>
+      <title>Derechos de autor e ilustradores frente a la IA generativa: ¿inspiración humana o copia masiva?</title>
+      <link>https://profevale.com.ar/articulos/derechos-autor-ilustradores-rastreadores-ia/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/derechos-autor-ilustradores-rastreadores-ia/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Aunque la gran mayoría de los artistas profesionales quiere proteger sus obras de los rastreadores de IA, una encuesta a 203 creadores demuestra que las barreras técnicas, las plataformas cerradas y los acuerdos voluntarios sin control les quitan poder real. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2411.15091).</description>
+      <category>trabajo-y-dignidad</category>
+    </item>
     <item>
       <title>Patrones oscuros y adicción algorítmica: por qué cuesta tanto soltar el celular de noche</title>
       <link>https://profevale.com.ar/articulos/patrones-oscuros-adiccion-algoritmica-celular/</link>
@@ -15,6 +23,14 @@
       <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
       <description>Por qué las grandes plataformas combinan algoritmos de recomendación con patrones oscuros —como el scroll infinito, la reproducción automática y las notificaciones— para retener nuestra atención y consolidar su dominio de mercado. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2505.00054).</description>
       <category>vigilancia-y-privacidad</category>
+    </item>
+    <item>
+      <title>Sesgos ocultos en la medicina algorítmica: por qué elegir mal qué medir perjudica a los pacientes</title>
+      <link>https://profevale.com.ar/articulos/sesgo-especificacion-medicina-algoritmica/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/sesgo-especificacion-medicina-algoritmica/</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Muchos algoritmos médicos fallan no solo por datos incompletos, sino por el sesgo de especificación: miden lo que ocurrió en el pasado —como el gasto en consultas— en lugar de lo que el paciente realmente necesita para ser cuidado a tiempo. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2308.02081).</description>
+      <category>sesgos-y-derechos</category>
     </item>
     <item>
       <title>El trabajo invisible detrás de las apps de reparto: esperas no pagas y reglas que nadie explica</title>

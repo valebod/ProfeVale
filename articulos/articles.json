@@ -1,8 +1,32 @@
 {
-  "generated_at": "2026-12-08T20:06:18.250Z",
+  "generated_at": "2026-12-09T12:04:24.043Z",
   "site": "https://profevale.com.ar/articulos/",
-  "count": 30,
+  "count": 32,
   "articles": [
+    {
+      "title": "Derechos de autor e ilustradores frente a la IA generativa: ¿inspiración humana o copia masiva?",
+      "slug": "derechos-autor-ilustradores-rastreadores-ia",
+      "url": "https://profevale.com.ar/articulos/derechos-autor-ilustradores-rastreadores-ia/",
+      "date": "2026-12-09",
+      "category": "trabajo-y-dignidad",
+      "tags": [
+        "derechos de autor",
+        "artistas",
+        "oficio creativo",
+        "robots.txt",
+        "IA generativa"
+      ],
+      "read_time": "3 min",
+      "summary": "Aunque la gran mayoría de los artistas profesionales quiere proteger sus obras de los rastreadores de IA, una encuesta a 203 creadores demuestra que las barreras técnicas, las plataformas cerradas y los acuerdos voluntarios sin control les quitan poder real.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2411.15091",
+      "source_doi": "arXiv:2411.15091",
+      "image": "https://profevale.com.ar/articulos/img/derechos-autor-ilustradores-rastreadores-ia.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
     {
       "title": "Patrones oscuros y adicción algorítmica: por qué cuesta tanto soltar el celular de noche",
       "slug": "patrones-oscuros-adiccion-algoritmica-celular",
@@ -24,6 +48,30 @@
       "image": "https://profevale.com.ar/articulos/img/patrones-oscuros-adiccion-algoritmica-celular.jpg",
       "has_widget": true,
       "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Sesgos ocultos en la medicina algorítmica: por qué elegir mal qué medir perjudica a los pacientes",
+      "slug": "sesgo-especificacion-medicina-algoritmica",
+      "url": "https://profevale.com.ar/articulos/sesgo-especificacion-medicina-algoritmica/",
+      "date": "2026-12-08",
+      "category": "sesgos-y-derechos",
+      "tags": [
+        "salud",
+        "sesgos algorítmicos",
+        "medicina",
+        "equidad",
+        "evaluación"
+      ],
+      "read_time": "3 min",
+      "summary": "Muchos algoritmos médicos fallan no solo por datos incompletos, sino por el sesgo de especificación: miden lo que ocurrió en el pasado —como el gasto en consultas— en lugar de lo que el paciente realmente necesita para ser cuidado a tiempo.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2308.02081",
+      "source_doi": "arXiv:2308.02081",
+      "image": "https://profevale.com.ar/articulos/img/sesgo-especificacion-medicina-algoritmica.jpg",
+      "has_widget": false,
+      "widget_type": null,
       "has_interactive_chart": false,
       "nano_banana_style": "editorial-35mm"
     },

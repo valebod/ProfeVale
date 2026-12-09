@@ -1,6 +1,6 @@
 ---
 article_id: "ART-030"
-status: "draft"
+status: "published"
 title: "Sesgos ocultos en la medicina algorítmica: por qué elegir mal qué medir perjudica a los pacientes"
 slug: "sesgo-especificacion-medicina-algoritmica"
 date: "2026-12-08"
