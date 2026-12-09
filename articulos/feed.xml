@@ -7,7 +7,63 @@
     <atom:link href="https://profevale.com.ar/articulos/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgación crítica y pedagógica sobre ética en Inteligencia Artificial, derechos digitales y sociedad por Profe Vale.</description>
     <language>es-ar</language>
-    <lastBuildDate>Mon, 07 Dec 2026 18:07:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:08:27 GMT</lastBuildDate>
+    <item>
+      <title>Derechos de autor e ilustradores frente a la IA generativa: ¿inspiración humana o copia masiva?</title>
+      <link>https://profevale.com.ar/articulos/derechos-autor-ilustradores-rastreadores-ia/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/derechos-autor-ilustradores-rastreadores-ia/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Aunque la gran mayoría de los artistas profesionales quiere proteger sus obras de los rastreadores de IA, una encuesta a 203 creadores demuestra que las barreras técnicas, las plataformas cerradas y los acuerdos voluntarios sin control les quitan poder real. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2411.15091).</description>
+      <category>trabajo-y-dignidad</category>
+    </item>
+    <item>
+      <title>Patrones oscuros y adicción algorítmica: por qué cuesta tanto soltar el celular de noche</title>
+      <link>https://profevale.com.ar/articulos/patrones-oscuros-adiccion-algoritmica-celular/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/patrones-oscuros-adiccion-algoritmica-celular/</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Por qué las grandes plataformas combinan algoritmos de recomendación con patrones oscuros —como el scroll infinito, la reproducción automática y las notificaciones— para retener nuestra atención y consolidar su dominio de mercado. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2505.00054).</description>
+      <category>vigilancia-y-privacidad</category>
+    </item>
+    <item>
+      <title>Sesgos ocultos en la medicina algorítmica: por qué elegir mal qué medir perjudica a los pacientes</title>
+      <link>https://profevale.com.ar/articulos/sesgo-especificacion-medicina-algoritmica/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/sesgo-especificacion-medicina-algoritmica/</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Muchos algoritmos médicos fallan no solo por datos incompletos, sino por el sesgo de especificación: miden lo que ocurrió en el pasado —como el gasto en consultas— en lugar de lo que el paciente realmente necesita para ser cuidado a tiempo. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2308.02081).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>El trabajo invisible detrás de las apps de reparto: esperas no pagas y reglas que nadie explica</title>
+      <link>https://profevale.com.ar/articulos/trabajo-invisible-apps-reparto-esperas-no-pagas-reglas-opacas/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/trabajo-invisible-apps-reparto-esperas-no-pagas-reglas-opacas/</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Detrás de cada pedido de comida por aplicación hay una carga oculta: entre el 25% y el 30% del turno se va en esperas no pagas, pantallas agotadoras y algoritmos opacos que trasladan todo el riesgo al repartidor. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2504.17697).</description>
+      <category>trabajo-y-dignidad</category>
+    </item>
+    <item>
+      <title>Cuando un algoritmo evalúa ayudas sociales: el peligro de confundir pobreza con sospecha</title>
+      <link>https://profevale.com.ar/articulos/algoritmos-en-ayudas-sociales-confundir-pobreza-con-sospecha/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/algoritmos-en-ayudas-sociales-confundir-pobreza-con-sospecha/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Más de 100 sistemas automatizados relevados en 16 países europeos muestran el riesgo de delegar ayudas sociales en algoritmos opacos: en Países Bajos, Polonia y Austria terminaron estigmatizando a familias vulnerables, madres solas y personas con discapacidad. — Fuente verificada: AlgorithmWatch (watchdog:algorithmwatch-automating-society).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>Chatbots y elecciones: qué pasa cuando la ciudadanía le pregunta a la IA por quién votar</title>
+      <link>https://profevale.com.ar/articulos/chatbots-y-elecciones-que-pasa-al-preguntar-ia-por-quien-votar/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/chatbots-y-elecciones-que-pasa-al-preguntar-ia-por-quien-votar/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Al poner a prueba chatbots con inteligencia artificial en elecciones reales de Suiza y Alemania, cerca de un tercio de las respuestas tuvo errores graves: fechas mal dadas, candidatos retirados y hasta escándalos inventados. — Fuente verificada: AlgorithmWatch (watchdog:algorithmwatch-ai-elections).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>Trabajar bajo cuotas automáticas en un depósito: qué revelan las voces de quienes viven el &#39;juego laboral&#39;</title>
+      <link>https://profevale.com.ar/articulos/cuotas-automaticas-depositos-juego-laboral-algoritmico/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/cuotas-automaticas-depositos-juego-laboral-algoritmico/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <description>En los grandes centros logísticos, escáneres portátiles y cuotas automáticas convierten el esfuerzo físico en puntaje segundo a segundo. Cómo viven esta presión los trabajadores y qué estrategias crean para cuidar su salud y autonomía. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2508.09438).</description>
+      <category>trabajo-y-dignidad</category>
+    </item>
     <item>
       <title>Cuando el Estado adopta modelos de IA generativa: promesas de ahorro frente a riesgos ciudadanos</title>
       <link>https://profevale.com.ar/articulos/estado-ia-generativa-ahorro-frente-a-riesgos-ciudadanos/</link>

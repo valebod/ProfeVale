@@ -1,6 +1,6 @@
 ---
 article_id: "ART-025"
-status: "draft"
+status: "published"
 title: "Chatbots y elecciones: qué pasa cuando la ciudadanía le pregunta a la IA por quién votar"
 slug: "chatbots-y-elecciones-que-pasa-al-preguntar-ia-por-quien-votar"
 date: "2026-12-07"
@@ -13,10 +13,10 @@ source_doi: "watchdog:algorithmwatch-ai-elections"
 source_title: "AI & Elections Monitoring: Chatbots and Political Information"
 source_citation: "AlgorithmWatch & AI Forensics (2023–2024). AI & Elections Monitoring: Generative AI Chatbots and Electoral Information (estudios sobre Bing Chat / Copilot en las elecciones federales de Suiza, regionales de Baviera y Hesse 2023, y monitoreo electoral europeo 2024). Berlín y Zúrich: AlgorithmWatch."
 image: "img/chatbots-y-elecciones-que-pasa-al-preguntar-ia-por-quien-votar.jpg"
-image_alt: "Fotografía editorial en película de 35 mm de un adulto mayor sentado en la mesa de un café de barrio con un diario impreso abierto y una libreta con anotaciones, mientras mira con expresión atenta y crítica la pantalla de su teléfono junto a un pocillo de café."
+image_alt: "Fotografía editorial en película de 35 mm de una mesa de madera iluminada por luz natural en un café de barrio, con un diario impreso abierto, una guía electoral en papel, anteojos de lectura sobre una libreta con anotaciones y un teléfono móvil junto a un pocillo de café."
 has_widget: true
 nano_banana_style: "editorial-35mm"
-nano_banana_prompt: "Warm editorial 35mm film photograph inside a sunlit neighborhood cafe. A thoughtful 60-year-old woman in a deep ocean blue knit sweater sits at a wooden table with an open printed newspaper, reading glasses, and a paper notebook with handwritten checkmarks, looking calmly and critically at a smartphone resting beside a ceramic coffee cup. Soft natural window light, subtle analog grain, shallow depth of field, warm cream highlights (#FAF7F2), deep blue (#005388), warm terracotta accents (#EE6E0B), olive foliage outside window (#75A90F). Authentic documentary style. No text, no logos, no watermarks."
+nano_banana_prompt: "Warm editorial 35mm film photograph shot on Kodak Portra 400 inside a sunlit neighborhood cafe, still-life composition with no people. On a wooden table sit an open printed newspaper, a plain civic voting booklet without readable text, tortoiseshell reading glasses resting on a paper notebook with handwritten checkmarks, a ceramic coffee cup, and a smartphone showing a softly blurred generic chat screen. Soft natural window light, subtle analog grain, shallow depth of field, warm cream highlights (#FAF7F2), deep ocean blue cloth accent (#005388), warm terracotta ceramic tones (#EE6E0B), olive foliage outside window (#75A90F). Authentic documentary style. No readable text, no logos, no watermarks."
 ---
 
 ## [hook] ¿Le pedirías a un vecino que a veces inventa chismes que te resuma quién se presenta a votar el domingo?
@@ -126,7 +126,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Pensá en esto: si un vecino te contara quié
 - **Gancho (0-3 s):** "¿Le preguntarías a un chatbot por quién votar si falla una de cada tres veces?"
 - **Dirección visual / B-roll:**
   - **0-3 s:** Profe Vale deja el celular boca abajo sobre la mesa y abre una libreta y un diario impreso, mirando a cámara.
-  - **3-18 s:** Fotografía editorial 35 mm de la nota (adulta leyendo el diario y mirando con criterio crítico su celular en un café) con zoom lento.
+  - **3-18 s:** Fotografía editorial 35 mm de la nota (mesa de café con diario impreso, libreta de notas, anteojos y celular) con zoom lento.
   - **18-33 s:** Plano medio de Profe Vale mostrando 3 pasos claros de verificación: "Fuente oficial", "Chequear el medio citado", "No reenviar sin confirmar".
   - **33-45 s:** Placa limpia en crema `#FAF7F2` y azul `#005388` con `Voto informado entre personas · profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**

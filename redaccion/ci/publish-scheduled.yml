@@ -1,0 +1,104 @@
+name: ProfeVale · Publicación Automática de Artículos IA
+
+on:
+  schedule:
+    # Cada hora de 08:15 a 20:15 hora Argentina/Uruguay (UTC-3 = 11:15 a 23:15 UTC)
+    - cron: "15 11-23 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Simular sin publicar ni hacer push (dry-run)"
+        type: boolean
+        default: false
+      force_window:
+        description: "Ignorar ventana horaria 08:00-20:00 AR/UY"
+        type: boolean
+        default: true
+      max_per_run:
+        description: "Máximo de artículos a publicar en esta ejecución"
+        type: string
+        default: "1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profevale-articulos-publish
+  cancel-in-progress: false
+
+jobs:
+  publish-scheduled:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Evaluar cola programada y preparar publicaciones
+        id: publish
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+        run: |
+          ARGS="--report=/tmp/profevale-publish-report.json"
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.force_window }}" = "true" ]; then
+            ARGS="$ARGS --force"
+          fi
+          if [ -n "${{ inputs.max_per_run }}" ]; then
+            ARGS="$ARGS --max-per-run=${{ inputs.max_per_run }}"
+          fi
+          node redaccion/scripts/publish-scheduled.mjs $ARGS
+          HAS_CHANGES=$(node -e '
+            const r = JSON.parse(require("fs").readFileSync("/tmp/profevale-publish-report.json","utf8"));
+            const count = (r.published?.length || 0) + (r.archived?.length || 0);
+            console.log(!r.dry_run && count > 0 ? "true" : "false");
+          ')
+          echo "has_changes=$HAS_CHANGES" >> "$GITHUB_OUTPUT"
+
+      - name: Validar reglas editoriales, fuentes e imágenes
+        run: node redaccion/scripts/validate.mjs
+
+      - name: Compilar sitio estático y paquete transmedia
+        if: steps.publish.outputs.has_changes == 'true'
+        run: |
+          node redaccion/scripts/build.mjs
+          node redaccion/scripts/export-transmedia.mjs
+
+      - name: Commit y push a main (despliega automáticamente en Cloudflare Pages)
+        if: steps.publish.outputs.has_changes == 'true'
+        run: |
+          git config user.name "profevale-newsroom-bot"
+          git config user.email "profevalebod@gmail.com"
+          COMMIT_MSG=$(node -e '
+            const r = JSON.parse(require("fs").readFileSync("/tmp/profevale-publish-report.json","utf8"));
+            const pubIds = (r.published || []).map((x) => x.article_id || x.slug);
+            const archIds = (r.archived || []).map((x) => x.article_id || x.slug);
+            const parts = [];
+            if (pubIds.length) parts.push("publica " + pubIds.join(", "));
+            if (archIds.length) parts.push("archiva " + archIds.join(", "));
+            console.log("feat(articulos-ia): " + (parts.join(" y ") || "actualiza publicación programada"));
+          ')
+          for p in articulos redaccion/content redaccion/exports redaccion/archivo sitemap.xml _redirects; do
+            if [ -e "$p" ]; then
+              git add "$p"
+            fi
+          done
+          if ! git diff --staged --quiet; then
+            git commit -m "$COMMIT_MSG"
+            git pull --rebase origin main
+            git push origin main
+          fi
+
+      - name: Sincronizar estado Publicado en Google Sheets (si está configurado)
+        if: steps.publish.outputs.has_changes == 'true'
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+        run: node redaccion/scripts/publish-scheduled.mjs --sync-sheets-only=/tmp/profevale-publish-report.json

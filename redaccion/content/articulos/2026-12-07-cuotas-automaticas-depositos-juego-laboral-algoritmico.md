@@ -1,6 +1,6 @@
 ---
 article_id: "ART-027"
-status: "draft"
+status: "published"
 title: "Trabajar bajo cuotas automáticas en un depósito: qué revelan las voces de quienes viven el 'juego laboral'"
 slug: "cuotas-automaticas-depositos-juego-laboral-algoritmico"
 date: "2026-12-07"
@@ -13,10 +13,10 @@ source_doi: "arXiv:2508.09438"
 source_title: "Fulfillment of the Work Games: Warehouse Workers' Experiences with Algorithmic Management"
 source_citation: "Cheon, E., & Erickson, I. (2025). Fulfillment of the Work Games: Warehouse Workers' Experiences with Algorithmic Management. Proceedings of the ACM on Human-Computer Interaction (CSCW) / arXiv preprint arXiv:2508.09438."
 image: "img/cuotas-automaticas-depositos-juego-laboral-algoritmico.jpg"
-image_alt: "Fotografía editorial en 35 mm de un trabajador de logística de unos cuarenta años haciendo una pausa reflexiva junto a estanterías de cajas de cartón en un depósito iluminado con luz natural."
+image_alt: "Fotografía editorial en película de 35 mm de un espacio de pausa en un depósito laboral con estanterías de cajas de cartón al fondo: sobre una tarima de madera descansan un termo metálico con mate, un escáner portátil apagado y un par de guantes de trabajo iluminados con luz cálida de ventana."
 has_widget: true
 nano_banana_style: "editorial-35mm"
-nano_banana_prompt: "Editorial 35mm documentary photograph shot on Kodak Portra 400 inside a real logistics warehouse with tall cardboard shelves and warm light streaming from high windows. A thoughtful warehouse worker in his 40s pausing beside a wooden pallet holding a handheld scanner at his side, human and dignified portrait. Natural film grain, shallow depth of field. No holograms, no text."
+nano_banana_prompt: "Authentic 35mm documentary editorial still-life photograph shot on Kodak Portra 400 inside a real logistics warehouse with tall cardboard shelves softly blurred in the background and warm natural light streaming from high windows. On a sturdy wooden pallet sit a worn stainless-steel thermos and mate gourd, a pair of canvas work gloves, and a resting handheld barcode scanner with its screen off. Natural film grain, shallow depth of field, warm cream (#FAF7F2), deep ocean blue (#005388), muted terracotta orange (#EE6E0B), and olive green (#75A90F) accents. Serious humanist documentary realism, no people, no holograms, no readable text, no logos."
 ---
 
 ## [hook] ¿Qué sentís cuando un paquete llega al día siguiente a tu puerta y detrás hubo alguien corriendo contra un reloj que nunca se cansa?

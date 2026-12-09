@@ -27,7 +27,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Pensá un segundo en la vidriera de un artesa
 
 [pausa 0.8s] Aparecen tres trabas muy concretas. [pausa 0.5s] Primero, la barrera técnica: aunque la gran mayoría de los artistas quiere bloquear el uso no autorizado de sus obras, el **cincuenta y nueve por ciento nunca había oído hablar de robots punto te equis te**, el archivo técnico que supuestamente sirve para decir «no pasen». [pausa 0.7s] Segundo, la falta de control: muchas plataformas donde publican sus portfolios directamente no les dejan activar ese bloqueo. [pausa 0.7s] Y tercero, que varios rastreadores ligados a la inteligencia artificial simplemente ignoran esas señales voluntarias.
 
-[pausa 0.8s] Detrás de cada ilustración o texto hay años de aprendizaje y el trabajo real de una persona. [pausa 0.6s] La tecnología justa no se construye pidiéndole al creador que levante murallas informáticas solo, sino con consentimiento claro, transparencia y respeto por el oficio humano. [pausa 0.7s] En profevale punto com punto ar, barra artículos, tenés el análisis completo y un mapa interactivo con las tres claves de este problema. [pausa 0.5s] Te espero allá.
+[pausa 0.8s] Detrás de cada ilustración o texto hay años de aprendizaje y el trabajo real de una persona. [pausa 0.6s] La tecnología justa no se construye pidiéndole al creador que levante murallas informáticas solo, sino con consentimiento claro, transparencia y respeto por el oficio humano. [pausa 0.7s] En profevale punto com punto ar, barra artículos, tenés el análisis completo y una guía interactiva con las tres claves de este problema. [pausa 0.5s] Te espero allá.
 
 ### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
 

@@ -1,6 +1,6 @@
 ---
 article_id: "ART-028"
-status: "draft"
+status: "published"
 title: "El trabajo invisible detrás de las apps de reparto: esperas no pagas y reglas que nadie explica"
 slug: "trabajo-invisible-apps-reparto-esperas-no-pagas-reglas-opacas"
 date: "2026-12-08"
@@ -13,10 +13,10 @@ source_doi: "arXiv:2504.17697"
 source_title: "'The Boring and the Tedious': Invisible Labour in India's Gig-Economy"
 source_citation: "Suvarnapathaki, P., Shah, V., Negi, S., & Rangaswamy, N. (2025). 'The Boring and the Tedious': Invisible Labour in India's Gig-Economy. International Institute of Information Technology (IIIT), Hyderabad. arXiv:2504.17697."
 image: "img/trabajo-invisible-apps-reparto-esperas-no-pagas-reglas-opacas.jpg"
-image_alt: "Fotografía editorial en película de 35 mm al atardecer en una esquina de barrio: un repartidor adulto con mochila térmica descansa apoyado junto a su bicicleta bajo la sombra de un árbol, mirando su teléfono con gesto de espera paciente mientras pasan vecinos caminando."
+image_alt: "Fotografía editorial en película de 35 mm al atardecer en una esquina de barrio: un repartidor adulto con campera azul descansa sentado en el cordón de la vereda bajo la sombra de un árbol, mirando su teléfono con gesto paciente junto a su bicicleta con mochila térmica naranja."
 has_widget: true
 nano_banana_style: "editorial-35mm"
-nano_banana_prompt: "Warm editorial 35mm film photograph at golden late afternoon on a neighborhood street corner. A middle-aged food delivery courier in a deep ocean blue jacket rests beside a parked bicycle with a muted orange insulated delivery backpack under the shade of an olive-green street tree, looking patiently at a smartphone screen while waiting for an order. Soft natural golden light, authentic documentary feel, gentle 35mm analog grain, shallow depth of field, warm cream highlights (#FAF7F2), deep ocean blue (#005388), muted orange (#EE6E0B), olive green (#75A90F). Dignified, empathetic portrait. No text, no brand logos, no watermarks."
+nano_banana_prompt: "Warm editorial 35mm film photograph at golden late afternoon on a neighborhood street corner. A middle-aged South American food delivery courier in a deep ocean blue jacket rests beside a parked bicycle with a muted orange insulated delivery backpack under the shade of an olive-green street tree, looking patiently at a smartphone screen while waiting for an order. Genuine natural skin texture with visible pores and fine lines, authentic candid documentary photography, soft natural golden light, gentle 35mm analog grain, shallow depth of field, warm cream highlights (#FAF7F2), deep ocean blue (#005388), muted orange (#EE6E0B), olive green (#75A90F). Dignified, empathetic portrait. No text, no brand logos, no watermarks."
 ---
 
 ## [hook] Cuando esperás un pedido en casa, ¿pensaste alguna vez quién paga los veinte minutos que el repartidor estuvo parado en la puerta del restaurante?
