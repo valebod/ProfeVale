@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:04:24.043Z",
+  "generated_at": "2026-12-09T12:08:27.918Z",
   "site": "https://profevale.com.ar/articulos/",
   "count": 32,
   "articles": [
@@ -720,10 +720,10 @@
         "Stanford HAI"
       ],
       "read_time": "3 min",
-      "summary": "Hay una distancia de 50 puntos entre el optimismo de quienes diseñan la IA y la cautela de la ciudadanía, mientras el 80 % de los estudiantes ya la usa sin reglas claras en las escuelas.",
+      "summary": "Hay una distancia de 50 puntos entre el optimismo de quienes diseñan la IA y la cautela de la ciudadanía, mientras 4 de cada 5 estudiantes de EE. UU. ya la usan y casi ningún docente siente que las reglas de su escuela sean claras.",
       "source_org": "Stanford HAI",
       "source_url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
-      "source_doi": "10.48550/arXiv.2606.15708",
+      "source_doi": "watchdog:stanford-hai-ai-index-2026",
       "image": "https://profevale.com.ar/articulos/img/brecha-confianza-stanford-2026.jpg",
       "has_widget": true,
       "widget_type": "chartjs",
