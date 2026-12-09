@@ -13,10 +13,10 @@ source_doi: "arXiv:2608.05115"
 source_title: "Robust and Efficient Motion Reasoning for Privacy-Aware Classroom Incident Recognition"
 source_citation: "Parmar, P., Lan, L., Yang, H., Yi, C., & Tay, C. P. (2026). Robust and Efficient Motion Reasoning for Privacy-Aware Classroom Incident Recognition. Institute of High Performance Computing, A*STAR, Singapore. arXiv:2608.05115."
 image: "img/seguridad-escolar-sin-vigilancia-facial.jpg"
-image_alt: "Fotografía editorial en 35 mm de un pasillo escolar soleado con paredes crema, bancos de madera con mochilas escolares en azul profundo, terracota y verde oliva, sombras de ventanas sobre el piso y la puerta abierta hacia un aula ordenada con pupitres y una planta junto a la ventana."
+image_alt: "Fotografía editorial en película de 35 mm de un pasillo escolar soleado junto a la puerta abierta de un aula: sobre un banco de madera descansan dos mochilas escolares de lona en azul profundo y naranja terracota, un cuaderno abierto con lápices de colores y una maceta con planta verde."
 has_widget: true
 nano_banana_style: "editorial-35mm"
-nano_banana_prompt: "Warm editorial 35mm documentary still-life photograph shot on Kodak Portra 400 inside a sunlit neighborhood school hallway and open wooden classroom doorway. On an oak hallway bench sit two everyday canvas student backpacks (deep ocean blue #005388 and muted terracotta orange #EE6E0B) beside a plain linen notebook. Through the open doorway in soft background focus sit sunlit wooden desks, chairs, and an olive-green indoor plant (#75A90F) by a window, against warm cream walls (#FAF7F2). Calm geometric window-frame shadows across the tiled floor. Authentic analog film grain, shallow depth of field. No people, no security cameras, no readable text, no logos, no watermarks."
+nano_banana_prompt: "Editorial 35mm documentary still-life photograph shot on Kodak Portra 400, warm morning sunlight streaming through tall windows into a welcoming neighborhood school hallway just before class. Along a sunlit wooden bench against a warm cream wall (#FAF7F2) sit two canvas student backpacks in deep ocean blue (#005388) and muted terracotta orange (#EE6E0B), an open paper notebook with colored pencils, and a small potted olive-green plant (#75A90F) beside an open wooden classroom doorway. No surveillance cameras, no people, no screens, no readable text, no logos."
 ---
 
 ## [hook] Para saber si alguien se tropezó o se lastimó en el patio escolar, ¿hace falta fichar el rostro de cada chico?
