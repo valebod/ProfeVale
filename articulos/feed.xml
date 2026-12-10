@@ -7,7 +7,7 @@
     <atom:link href="https://profevale.com.ar/articulos/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgación crítica y pedagógica sobre ética en Inteligencia Artificial, derechos digitales y sociedad por Profe Vale.</description>
     <language>es-ar</language>
-    <lastBuildDate>Thu, 10 Dec 2026 20:23:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:26:51 GMT</lastBuildDate>
     <item>
       <title>Cuando el poder consulta a un chatbot: el riesgo invisible de redactar leyes con inteligencia artificial</title>
       <link>https://profevale.com.ar/articulos/chatbots-decisiones-gobierno-sesgo-silencioso/</link>
@@ -31,6 +31,14 @@
       <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
       <description>Una investigación participativa con jóvenes de 14 a 24 años revela una mezcla de entusiasmo y cansancio: valoran sus comunidades digitales, pero reclaman diseño seguro desde la raíz en lugar de prohibiciones simplistas. — Fuente verificada: Ada Lovelace Institute (watchdog:adalovelace-i-love-it-but-i-hate-it-2026).</description>
       <category>infancias-y-educacion</category>
+    </item>
+    <item>
+      <title>Salud digital y adultos mayores: por qué el verdadero obstáculo no es tener celular, sino el diseño que excluye</title>
+      <link>https://profevale.com.ar/articulos/salud-digital-adultos-mayores-usabilidad-y-diseno/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/salud-digital-adultos-mayores-usabilidad-y-diseno/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Muchos adultos mayores tienen teléfono e internet, pero quedan afuera de turnos médicos y aplicaciones de salud por pantallas confusas y letras diminutas. Diseñar junto a ellos devuelve autonomía y equidad. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2601.17012).</description>
+      <category>filosofia-y-sociedad</category>
     </item>
     <item>
       <title>AI-Washing y ética de vitrina: cómo distinguir un compromiso real de una campaña de marketing</title>

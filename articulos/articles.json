@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T20:23:01.246Z",
+  "generated_at": "2026-12-10T21:26:51.458Z",
   "site": "https://profevale.com.ar/articulos/",
-  "count": 37,
+  "count": 38,
   "articles": [
     {
       "title": "Cuando el poder consulta a un chatbot: el riesgo invisible de redactar leyes con inteligencia artificial",
@@ -72,6 +72,30 @@
       "source_url": "https://www.adalovelaceinstitute.org/report/i-love-it-but-i-hate-it/",
       "source_doi": "watchdog:adalovelace-i-love-it-but-i-hate-it-2026",
       "image": "https://profevale.com.ar/articulos/img/jovenes-crecer-entorno-digital-lo-amo-pero-lo-odio.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Salud digital y adultos mayores: por qué el verdadero obstáculo no es tener celular, sino el diseño que excluye",
+      "slug": "salud-digital-adultos-mayores-usabilidad-y-diseno",
+      "url": "https://profevale.com.ar/articulos/salud-digital-adultos-mayores-usabilidad-y-diseno/",
+      "date": "2026-12-10",
+      "category": "filosofia-y-sociedad",
+      "tags": [
+        "adultos mayores",
+        "salud digital",
+        "accesibilidad",
+        "diseño humano",
+        "autonomía"
+      ],
+      "read_time": "3 min",
+      "summary": "Muchos adultos mayores tienen teléfono e internet, pero quedan afuera de turnos médicos y aplicaciones de salud por pantallas confusas y letras diminutas. Diseñar junto a ellos devuelve autonomía y equidad.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2601.17012",
+      "source_doi": "arXiv:2601.17012",
+      "image": "https://profevale.com.ar/articulos/img/salud-digital-adultos-mayores-usabilidad-y-diseno.jpg",
       "has_widget": true,
       "widget_type": "interactive-matrix",
       "has_interactive_chart": false,

@@ -1,6 +1,6 @@
 ---
 article_id: "ART-038"
-status: "draft"
+status: "published"
 title: "Salud digital y adultos mayores: por qué el verdadero obstáculo no es tener celular, sino el diseño que excluye"
 slug: "salud-digital-adultos-mayores-usabilidad-y-diseno"
 date: "2026-12-10"
@@ -13,7 +13,7 @@ source_doi: "arXiv:2601.17012"
 source_title: "The Digital Divide in Geriatric Care: Why Usability, Not Access, is the Real Problem"
 source_citation: "Ine, C. (2026). The Digital Divide in Geriatric Care: Why Usability, Not Access, is the Real Problem. arXiv:2601.17012."
 image: "img/salud-digital-adultos-mayores-usabilidad-y-diseno.jpg"
-image_alt: "Fotografía editorial en película de 35 mm de una mesa de cocina luminosa con una libreta grande de números telefónicos escritos a mano, anteojos de lectura, una taza de té humeante, un pastillero semanal y un teléfono inteligente con pantalla apagada."
+image_alt: "Fotografía editorial en película de 35 mm de una mesa de cocina luminosa con una libreta abierta y una lapicera, anteojos de lectura, una taza de cerámica terracota, un pastillero semanal azul, una planta verde y un teléfono inteligente con pantalla apagada."
 has_widget: true
 nano_banana_style: "editorial-35mm"
 nano_banana_prompt: "Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a sunny kitchen wooden table, no people. Sitting neatly are a large-print paper address notebook with a ballpoint pen, tortoiseshell reading glasses, a warm terracotta ceramic teacup (#EE6E0B), a blue weekly pill organizer (#005388), and a modern smartphone resting calmly beside a small green houseplant (#75A90F) in soft morning cream light (#FAF7F2). Authentic documentary film grain, shallow depth of field, no readable text, no logos."
