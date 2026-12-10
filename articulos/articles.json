@@ -1,8 +1,57 @@
 {
-  "generated_at": "2026-12-09T23:11:44.378Z",
+  "generated_at": "2026-12-10T14:04:56.291Z",
   "site": "https://profevale.com.ar/articulos/",
-  "count": 34,
+  "count": 36,
   "articles": [
+    {
+      "title": "Cuando el poder consulta a un chatbot: el riesgo invisible de redactar leyes con inteligencia artificial",
+      "slug": "chatbots-decisiones-gobierno-sesgo-silencioso",
+      "url": "https://profevale.com.ar/articulos/chatbots-decisiones-gobierno-sesgo-silencioso/",
+      "date": "2026-12-10",
+      "category": "sesgos-y-derechos",
+      "tags": [
+        "democracia",
+        "gobierno",
+        "chatbots",
+        "transparencia",
+        "políticas públicas"
+      ],
+      "read_time": "3 min",
+      "summary": "Cuando funcionarios y legisladores usan chatbots de inteligencia artificial para resumir informes o redactar borradores de políticas públicas, los sesgos y omisiones de modelos privados pueden filtrarse en decisiones que afectan a toda la ciudadanía.",
+      "source_org": "AlgorithmWatch",
+      "source_url": "https://algorithmwatch.org/en/could-ai-chatbots-influence-governments/",
+      "source_doi": "watchdog:algorithmwatch-chatbots-governments-2026",
+      "image": "https://profevale.com.ar/articulos/img/chatbots-decisiones-gobierno-sesgo-silencioso.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "«Lo amo, pero lo odio»: qué dicen jóvenes de 14 a 24 años sobre crecer rodeados de algoritmos e IA",
+      "slug": "jovenes-crecer-entorno-digital-lo-amo-pero-lo-odio",
+      "url": "https://profevale.com.ar/articulos/jovenes-crecer-entorno-digital-lo-amo-pero-lo-odio/",
+      "date": "2026-12-10",
+      "category": "infancias-y-educacion",
+      "tags": [
+        "juventud",
+        "infancias",
+        "redes sociales",
+        "educación",
+        "seguridad digital",
+        "inteligencia artificial"
+      ],
+      "read_time": "3 min",
+      "summary": "Una investigación participativa con jóvenes de 14 a 24 años revela una mezcla de entusiasmo y cansancio: valoran sus comunidades digitales, pero reclaman diseño seguro desde la raíz en lugar de prohibiciones simplistas.",
+      "source_org": "Ada Lovelace Institute",
+      "source_url": "https://www.adalovelaceinstitute.org/report/i-love-it-but-i-hate-it/",
+      "source_doi": "watchdog:adalovelace-i-love-it-but-i-hate-it-2026",
+      "image": "https://profevale.com.ar/articulos/img/jovenes-crecer-entorno-digital-lo-amo-pero-lo-odio.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
     {
       "title": "AI-Washing y ética de vitrina: cómo distinguir un compromiso real de una campaña de marketing",
       "slug": "ai-washing-etica-vitrina-the-box-pie",

@@ -2,12 +2,208 @@
 
 **Autora y dirección editorial:** Valeria Alejandra Bodnar (Profe Vale)  
 **Sitio web:** [https://profevale.com.ar/articulos/](https://profevale.com.ar/articulos/)  
-**Edición generada:** 2026-12-09  
-**Artículos incluidos:** 34 (100% verificados contra la lista blanca académica y de observatorios)
+**Edición generada:** 2026-12-10  
+**Artículos incluidos:** 38 (100% verificados contra la lista blanca académica y de observatorios)
 
 Este documento reúne los guiones listos para locución en ElevenLabs (2 minutos con pausas y pronunciación), los guiones de Social Reel de 45 segundos (gancho visual de 3 segundos, b-roll y textos en pantalla) y los prompts de Nano Banana Pro para cada nota publicada.
 
 ---
+## Cuando el poder consulta a un chatbot: el riesgo invisible de redactar leyes con inteligencia artificial
+
+| Campo | Detalle |
+| --- | --- |
+| **Fecha de publicación** | 2026-12-10 |
+| **Categoría** | sesgos-y-derechos |
+| **Artículo web** | [https://profevale.com.ar/articulos/chatbots-decisiones-gobierno-sesgo-silencioso/](https://profevale.com.ar/articulos/chatbots-decisiones-gobierno-sesgo-silencioso/) |
+| **Fuente verificada** | AlgorithmWatch — [Could AI Chatbots influence a Government's Decisions?](https://algorithmwatch.org/en/could-ai-chatbots-influence-governments/) |
+| **DOI / Identificador** | Informe verificado (AlgorithmWatch) |
+| **Estilo Nano Banana Pro** | editorial-35mm |
+
+### Prompt sugerido para Nano Banana Pro (Antigravity)
+
+```text
+Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 inside a bright civic study or public office, no people. On a warm oak desk sit stacked paper policy folders tied with deep ocean blue ribbon (#005388), a fountain pen resting on a lined notepad, tortoiseshell reading glasses, a ceramic mug in terracotta orange (#EE6E0B), and a laptop screen softly out of focus in warm cream daylight (#FAF7F2) filtering through tall wooden windows with olive-green trees outside (#75A90F). Authentic documentary grain, no readable text, no logos, no watermarks.
+```
+
+### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
+
+[tono claro, cercano y reflexivo, ritmo pausado]
+
+Hola, soy Profe Vale. [pausa 0.6s] Muchas veces hablamos de cómo la inteligencia artificial puede confundir a un votante antes de ir a las urnas. [pausa 0.5s] Pero hoy te propongo mirar el otro lado del mostrador: ¿qué pasa cuando quienes ya están en el gobierno usan chatbots comerciales para resumir informes o redactar borradores de políticas públicas?
+
+[pausa 0.8s] Una investigación publicada en 2026 analizó qué está ocurriendo en países como Alemania, Suiza y el Reino Unido. [pausa 0.6s] Allí, varios funcionarios celebran usar chatbots para ahorrar tiempo, pero cuando se pide información pública sobre cómo controlan los riesgos, las respuestas son vagas o incompletas.
+
+[pausa 0.8s] El peligro no es solamente que la máquina invente un dato falso, algo que cualquiera puede notar si chequea un poco. [pausa 0.6s] El problema más profundo es el encuadre silencioso. [pausa 0.5s] Un chatbot tiende a redactar con un tono prolijo y supuestamente neutral, pero en el camino puede priorizar la eficiencia por encima de la equidad, o dejar afuera argumentos que incomodan, reflejando los criterios de la empresa privada que lo entrenó.
+
+[pausa 0.8s] Muchas guías oficiales responden diciendo: «bueno, alcanza con que una persona revise el texto al final». [pausa 0.5s] Pero si alguien usa una herramienta justamente porque está apurado, mirar por arriba no detecta qué mirada quedó afuera.
+
+[pausa 0.8s] Por eso, la transparencia democrática exige reglas claras: saber cuándo se usan estas herramientas en el Estado, no delegarles el criterio político y recordar siempre que gobernar es dar la cara por las decisiones que afectan a toda la comunidad. [pausa 0.6s] En profevale punto com punto ar, barra artículos, tenés la nota completa y un cuadro comparativo para seguir pensando este tema. [pausa 0.5s] Te espero allá.
+
+### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
+
+- **Gancho (0–3 s):** "¿Sabías que políticos y funcionarios ya usan chatbots para preparar leyes y políticas públicas?"
+- **Dirección visual / B-roll:**
+  - **0–3 s:** Profe Vale a cámara junto a una pila de carpetas de papel, haciendo gesto de pausa con la mano.
+  - **3–18 s:** Fotografía editorial 35 mm del escritorio público con expedientes, anteojos y portátil desenfocada al fondo.
+  - **18–34 s:** Placa limpia en colores ProfeVale con 3 alertas: `Sesgo de encuadre` (naranja), `Revisión superficial no alcanza` (azul), `Transparencia pública` (verde).
+  - **34–45 s:** Profe Vale cerrando a cámara con foco en la responsabilidad democrática.
+- **Textos en pantalla (overlays):**
+  - `0–3 s`: **¿Leyes pensadas con chatbots?**
+  - `7–17 s`: **El riesgo silencioso: qué argumentos quedan afuera**
+  - `18–33 s`: **Encuadre privado · Control débil · Falta transparencia**
+  - `35–45 s`: **Decisiones públicas con luz propia · profevale.com.ar/articulos**
+- **Guion hablado (45 segundos):**
+  "¿Sabías que cada vez más funcionarios usan chatbots comerciales para resumir informes o preparar políticas públicas? Una investigación europea de 2026 encendió una alerta clave: el riesgo no es solo un dato falso, sino el encuadre silencioso. Cuando una IA resume un conflicto con tono prolijo, puede dejar afuera voces importantes e importar criterios privados a decisiones que afectan a todo un país. Decir «lo revisa una persona» no alcanza si no hay transparencia ni control real. En democracia, quien firma una norma debe responder con criterio humano. Leé la nota completa en profevale punto com punto ar."
+
+---
+
+## ¿Puede una IA corregir exámenes escolares? Qué descubrieron 19 docentes al probarla en el aula
+
+| Campo | Detalle |
+| --- | --- |
+| **Fecha de publicación** | 2026-12-10 |
+| **Categoría** | infancias-y-educacion |
+| **Artículo web** | [https://profevale.com.ar/articulos/ia-para-corregir-examenes-escolares-mirada-docente/](https://profevale.com.ar/articulos/ia-para-corregir-examenes-escolares-mirada-docente/) |
+| **Fuente verificada** | arXiv (cs.CY & cs.AI) — [Implementation Considerations for Automated AI Grading of Student Work](https://arxiv.org/abs/2506.07955) |
+| **DOI / Identificador** | arXiv:2506.07955 |
+| **Estilo Nano Banana Pro** | editorial-35mm |
+
+### Prompt sugerido para Nano Banana Pro (Antigravity)
+
+```text
+Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a warm wooden teacher desk beside a sunlit classroom window, no people. Neatly stacked handwritten paper student essays with subtle pencil margins, a deep ocean blue fountain pen (#005388) and a terracotta orange pen (#EE6E0B), tortoiseshell reading glasses, an open clothbound grade notebook, and a small potted green plant (#75A90F) on warm cream daylight (#FAF7F2). Authentic film grain, shallow depth of field, no readable text, no logos.
+```
+
+### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
+
+[tono cercano, docente y comprensivo, ritmo sereno]
+
+Hola, soy Profe Vale. [pausa 0.6s] Si alguna vez te tocó corregir cuarenta evaluaciones un domingo a la noche, sabés perfectamente lo tentador que suena escuchar: «esta aplicación corrige exámenes con inteligencia artificial en dos minutos». [pausa 0.6s] Pero, ¿qué pasa de verdad cuando esa idea entra al aula?
+
+[pausa 0.8s] Una investigación de 2025 probó una plataforma de corrección asistida en un piloto de co-diseño con 19 docentes escolares, mirando registros de uso, encuestas y entrevistas a maestros y estudiantes. [pausa 0.6s] Lo que apareció es una lección muy sensata y muy humana.
+
+[pausa 0.7s] Por un lado, los docentes valoraron que la inteligencia artificial armara borradores rápidos de devoluciones narrativas: comentarios orientadores para ayudar al alumno a mejorar un trabajo mientras todavía está a tiempo. [pausa 0.6s] Los propios chicos también agradecieron recibir pistas ágiles para corregir errores antes de la entrega final.
+
+[pausa 0.8s] Pero apenas se hablaba de poner una nota numérica automática, apareció el freno. [pausa 0.5s] Los maestros desconfiaron de las calificaciones cerradas por una máquina y exigieron supervisión humana obligatoria. [pausa 0.5s] Y los estudiantes pensaron igual: aceptan una sugerencia rápida, pero no quieren que una IA decida su nota sin la mirada de su profe.
+
+[pausa 0.8s] Porque evaluar no es pasar un escáner: es conocer la historia, el esfuerzo y las dudas reales de cada chico. [pausa 0.6s] La herramienta puede acompañar como asistente de borrador, pero el criterio pedagógico y la nota final son siempre humanos. [pausa 0.6s] Encontrá la guía completa para escuelas y docentes en profevale punto com punto ar, barra artículos. [pausa 0.5s] Hasta el próximo encuentro.
+
+### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
+
+- **Gancho (0–3 s):** "¿Dejarías que una inteligencia artificial le ponga la nota final a tus alumnos o a tus hijos?"
+- **Dirección visual / B-roll:**
+  - **0–3 s:** Profe Vale a cámara junto a una pila de cuadernos y una lapicera en la mano.
+  - **3–18 s:** Fotografía editorial 35 mm del escritorio docente con evaluaciones en papel, lapiceras y anteojos bajo luz natural.
+  - **18–34 s:** Placa en 2 columnas ProfeVale: `Sirve: borrador de devolución formativa` (verde) vs. `No sirve: nota automática sin docente` (naranja).
+  - **34–45 s:** Profe Vale cerrando a cámara destacando que evaluar es un acto humano.
+- **Textos en pantalla (overlays):**
+  - `0–3 s`: **¿IA corrigiendo exámenes?**
+  - `8–17 s`: **Piloto con 19 docentes escolares**
+  - `18–33 s`: **Sí a borradores de feedback · NO a notas automáticas**
+  - `35–45 s`: **Criterio docente irrenunciable · profevale.com.ar/articulos**
+- **Guion hablado (45 segundos):**
+  "¿Dejarías que una inteligencia artificial corrija sola un examen escolar? En un piloto con 19 docentes, maestros y alumnos mostraron dónde está el límite sano. La IA puede ayudar a armar borradores rápidos de comentarios formativos para que el chico mejore a tiempo su trabajo. Pero cuando intentó poner calificaciones numéricas automáticas, tanto docentes como estudiantes dijeron que no. Evaluar es leer el esfuerzo, el contexto y la originalidad de una persona, algo que ninguna máquina conoce. La tecnología como auxiliar, el criterio siempre humano. Leé la nota completa en profevale punto com punto ar."
+
+---
+
+## «Lo amo, pero lo odio»: qué dicen jóvenes de 14 a 24 años sobre crecer rodeados de algoritmos e IA
+
+| Campo | Detalle |
+| --- | --- |
+| **Fecha de publicación** | 2026-12-10 |
+| **Categoría** | infancias-y-educacion |
+| **Artículo web** | [https://profevale.com.ar/articulos/jovenes-crecer-entorno-digital-lo-amo-pero-lo-odio/](https://profevale.com.ar/articulos/jovenes-crecer-entorno-digital-lo-amo-pero-lo-odio/) |
+| **Fuente verificada** | Ada Lovelace Institute — ['I love it, but I hate it' – Young people's experiences and expectations of growing up digital](https://www.adalovelaceinstitute.org/report/i-love-it-but-i-hate-it/) |
+| **DOI / Identificador** | Informe verificado (Ada Lovelace Institute) |
+| **Estilo Nano Banana Pro** | editorial-35mm |
+
+### Prompt sugerido para Nano Banana Pro (Antigravity)
+
+```text
+Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a sunlit wooden bench in a quiet neighborhood courtyard, no people. Resting on the bench are wired over-ear headphones, a canvas backpack in deep ocean blue (#005388), a paper sketchbook with subtle pencil lines, a terracotta ceramic water bottle (#EE6E0B), and a smartphone placed face-down, surrounded by warm cream sunlight (#FAF7F2) and olive-green leaves (#75A90F). Authentic film grain, shallow depth of field, no readable text, no logos.
+```
+
+### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
+
+[tono cálido, empático y conversacional, pensado para familias y docentes]
+
+Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero compartirte una frase que resume mejor que mil discursos lo que sienten hoy los adolescentes y jóvenes frente a las pantallas y la inteligencia artificial: «lo amo, pero lo odio».
+
+[pausa 0.8s] Ese fue justamente el título de una investigación participativa publicada en mayo de 2026 con chicos y jóvenes de 14 a 24 años en el Reino Unido. [pausa 0.6s] En lugar de mirarlos desde afuera, se sentaron a escuchar qué viven cada día.
+
+[pausa 0.7s] Lo que contaron sorprende por su lucidez. [pausa 0.5s] Por un lado, valoran muchísimo los espacios digitales para encontrarse con amigos, aprender y expresarse. [pausa 0.6s] Pero al mismo tiempo están agotados. Sienten que entraron demasiado rápido a un mundo digital sin barandas, donde de muy chicos se cruzaron con contenidos violentos o tóxicos y donde todo parece diseñado para exprimir su atención y sus datos.
+
+[pausa 0.8s] También marcaron una contradicción muy nuestra: los adultos les decimos «larguen el celular», mientras la escuela, las notas y hasta los primeros trabajos exigen estar conectados todo el día. [pausa 0.6s] Y frente a la inteligencia artificial, piden algo muy concreto: que las empresas prueben la seguridad de sus sistemas antes de lanzarlos, en vez de descargar toda la responsabilidad sobre las familias.
+
+[pausa 0.8s] Escuchar a los jóvenes nos ayuda a correr el eje: menos sermón y más diseño seguro, más reglas claras y más lugares reales en el barrio para encontrarse cara a cara. [pausa 0.6s] Te invito a leer la nota completa en profevale punto com punto ar, barra artículos. [pausa 0.5s] Nos escuchamos pronto.
+
+### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
+
+- **Gancho (0–3 s):** "«Lo amo, pero lo odio»: así describen los jóvenes de 14 a 24 años crecer entre algoritmos e IA."
+- **Dirección visual / B-roll:**
+  - **0–3 s:** Profe Vale a cámara con tono cercano, señalando la frase en pantalla.
+  - **3–18 s:** Fotografía editorial 35 mm de un banco escolar luminoso con auriculares con cable, cuaderno y celular boca abajo.
+  - **18–34 s:** Placa en 3 tarjetas con colores ProfeVale: `Comunidad y expresión` (verde), `Cansancio y riesgos tempranos` (naranja), `Exigen diseño seguro` (azul).
+  - **34–45 s:** Profe Vale cerrando a cámara invitando a escuchar y cuidar sin sermones.
+- **Textos en pantalla (overlays):**
+  - `0–3 s`: **«Lo amo, pero lo odio» · Voces de 14 a 24 años**
+  - `8–17 s`: **Piden seguridad desde el diseño, no solo prohibiciones**
+  - `18–33 s`: **Vínculos reales · Cuidado adulto · Reglas a las plataformas**
+  - `35–45 s`: **Acompañar sin soltarles la mano · profevale.com.ar/articulos**
+- **Guion hablado (45 segundos):**
+  "«Lo amo, pero lo odio». Así definieron jóvenes de entre 14 y 24 años lo que significa crecer hoy rodeados de redes, algoritmos e inteligencia artificial. Un estudio de mayo de 2026 muestra que no son ingenuos: valoran sus comunidades online, pero sienten el desgaste de haber quedado expuestos demasiado temprano a entornos comerciales sin barandas. Y dejan un mensaje claro para los adultos: prohibir por decreto no alcanza si no exigimos plataformas seguras desde el diseño y espacios reales para encontrarse. Leé la nota completa en profevale punto com punto ar."
+
+---
+
+## Salud digital y adultos mayores: por qué el verdadero obstáculo no es tener celular, sino el diseño que excluye
+
+| Campo | Detalle |
+| --- | --- |
+| **Fecha de publicación** | 2026-12-10 |
+| **Categoría** | filosofia-y-sociedad |
+| **Artículo web** | [https://profevale.com.ar/articulos/salud-digital-adultos-mayores-usabilidad-y-diseno/](https://profevale.com.ar/articulos/salud-digital-adultos-mayores-usabilidad-y-diseno/) |
+| **Fuente verificada** | arXiv (cs.CY & cs.AI) — [The Digital Divide in Geriatric Care: Why Usability, Not Access, is the Real Problem](https://arxiv.org/abs/2601.17012) |
+| **DOI / Identificador** | arXiv:2601.17012 |
+| **Estilo Nano Banana Pro** | editorial-35mm |
+
+### Prompt sugerido para Nano Banana Pro (Antigravity)
+
+```text
+Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a sunny kitchen wooden table, no people. Sitting neatly are a large-print paper address notebook with a ballpoint pen, tortoiseshell reading glasses, a warm terracotta ceramic teacup (#EE6E0B), a blue weekly pill organizer (#005388), and a modern smartphone resting calmly beside a small green houseplant (#75A90F) in soft morning cream light (#FAF7F2). Authentic documentary film grain, shallow depth of field, no readable text, no logos.
+```
+
+### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
+
+[tono cálido, respetuoso y cercano, pensado para familias y adultos mayores]
+
+Hola, soy Profe Vale. [pausa 0.6s] Seguro viste esta escena más de una vez: alguien mayor en tu familia tiene teléfono, tiene internet y quiere hacer un trámite médico por su cuenta, pero abre la aplicación de la clínica, se pierde entre letras chiquitas y botones confusos, y termina cerrando el celular con bronca diciendo «yo para esto ya no sirvo».
+
+[pausa 0.8s] Bueno, un estudio publicado en enero de 2026 sobre salud digital viene a sacar esa culpa de encima. [pausa 0.6s] La investigación muestra que hoy el problema principal para las personas mayores ya no es la falta de acceso a un aparato, sino una brecha de usabilidad: aplicaciones pensadas sin tener en cuenta la vida real de quien las usa.
+
+[pausa 0.7s] Muchas plataformas médicas se diseñan imaginando a alguien joven, con vista perfecta y tiempo de sobra. [pausa 0.5s] No contemplan contrastes claros, tamaños cómodos para dedos con menos precisión ni pasos simples que eviten marearse en la pantalla.
+
+[pausa 0.8s] Pero cuando las herramientas se construyen escuchando y probando junto a adultos mayores y cuidadores —diseñando con ellos y no solo para ellos—, el resultado cambia por completo. [pausa 0.6s] Con pantallas limpias, lenguaje sencillo, apoyo visual o sonoro y la opción de sumar a un familiar de confianza sin perder autonomía, las personas mayores usan la salud digital con comodidad y seguridad.
+
+[pausa 0.8s] Y un detalle fundamental: siempre debe quedar abierta una puerta telefónica o presencial humana. [pausa 0.6s] La tecnología tiene que adaptarse a la edad, nunca excluir por ella. [pausa 0.6s] Leé la nota completa en profevale punto com punto ar, barra artículos. [pausa 0.5s] Te mando un abrazo grande.
+
+### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
+
+- **Gancho (0–3 s):** "¿Por qué a nuestros padres y abuelos les cuesta sacar un turno médico en el celular? No es torpeza."
+- **Dirección visual / B-roll:**
+  - **0–3 s:** Profe Vale a cámara negando suavemente con el dedo, con tono cercano.
+  - **3–18 s:** Fotografía editorial 35 mm de la mesa de cocina con libreta grande de teléfonos, anteojos, taza y celular.
+  - **18–34 s:** Placa ProfeVale con 3 claves de diseño amigable: `Alto contraste y letras claras` (azul), `Pocos pasos sin apuro` (naranja), `Siempre opción humana` (verde).
+  - **34–45 s:** Profe Vale cerrando a cámara recordando que el diseño debe adaptarse a las personas.
+- **Textos en pantalla (overlays):**
+  - `0–3 s`: **No es falta de ganas: es mal diseño**
+  - `8–17 s`: **Brecha de usabilidad en salud digital (2026)**
+  - `18–33 s`: **Contraste claro · Pocos pasos · Diseñar CON adultos mayores**
+  - `35–45 s`: **Autonomía a toda edad · profevale.com.ar/articulos**
+- **Guion hablado (45 segundos):**
+  "Cuando un adulto mayor no puede sacar un turno médico en el celular, solemos decir que no sabe usar la tecnología. Pero una investigación de 2026 sobre salud digital muestra otra verdad: el problema ya no es tener teléfono, sino aplicaciones mal diseñadas. Letras diminutas, menús escondidos y pantallas confusas dejan afuera a quienes más necesitan autonomía. Cuando se diseña con las personas mayores —con buen contraste, pocos pasos y opción de atención humana—, la tecnología sí acompaña. El mundo digital debe adaptarse a la vida, no al revés. Leé la nota en profevale punto com punto ar."
+
+---
+
 ## AI-Washing y ética de vitrina: cómo distinguir un compromiso real de una campaña de marketing
 
 | Campo | Detalle |

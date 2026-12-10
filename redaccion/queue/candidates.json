@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-10T12:04:57.935Z",
+  "whitelist_count": 7,
+  "fetch_report": [
+    {
+      "source": "AlgorithmWatch",
+      "url": "https://algorithmwatch.org/en/feed/",
+      "status": "error",
+      "error": "fetch failed"
+    },
+    {
+      "source": "Ada Lovelace Institute",
+      "url": "https://www.adalovelaceinstitute.org/feed/",
+      "status": "error",
+      "error": "fetch failed"
+    },
+    {
+      "source": "UNESCO Digital Ethics & AI Guidelines",
+      "url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics",
+      "status": "manual-index",
+      "note": "Revisar publicaciones oficiales en UNESDOC / UNESCO AI Ethics."
+    },
+    {
+      "source": "arXiv (cs.CY & cs.AI)",
+      "url": "https://export.arxiv.org/api/query?search_query=cat:cs.CY+AND+(ethics+OR+fairness+OR+children+OR+labor+OR+surveillance)&sortBy=submittedDate&sortOrder=descending&max_results=12",
+      "status": "error",
+      "error": "fetch failed"
+    },
+    {
+      "source": "arXiv (cs.CY & cs.AI)",
+      "url": "https://export.arxiv.org/api/query?search_query=cat:cs.AI+AND+(ethics+OR+education+OR+dignity+OR+accountability)&sortBy=submittedDate&sortOrder=descending&max_results=8",
+      "status": "error",
+      "error": "fetch failed"
+    },
+    {
+      "source": "ACM FAccT Conference Papers",
+      "url": "https://api.crossref.org/works?query=ACM+FAccT+fairness+accountability+transparency&filter=prefix:10.1145&sort=published&order=desc&rows=10",
+      "status": "error",
+      "error": "fetch failed"
+    },
+    {
+      "source": "Stanford HAI",
+      "url": "https://hai.stanford.edu/news/rss.xml",
+      "status": "error",
+      "error": "fetch failed"
+    },
+    {
+      "source": "AI Ethics Lab",
+      "url": "https://aiethicslab.com/feed/",
+      "status": "error",
+      "error": "fetch failed"
+    }
+  ],
+  "candidates": []
+}
