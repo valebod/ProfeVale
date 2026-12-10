@@ -1,6 +1,6 @@
 ---
 article_id: "ART-037"
-status: "draft"
+status: "published"
 title: "¿Puede una IA corregir exámenes escolares? Qué descubrieron 19 docentes al probarla en el aula"
 slug: "ia-para-corregir-examenes-escolares-mirada-docente"
 date: "2026-12-10"

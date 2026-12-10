@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¿Puede una IA corregir exámenes escolares? Qué descubrieron 19 docentes al probarla en el aula | Artículos IA · ProfeVale.IA</title>
+  <meta name="description" content="En una experiencia piloto con 19 docentes escolares, los maestros valoraron la rapidez de la IA para redactar comentarios orientadores, pero desconfiaron de las notas puestas por máquinas y exigieron mantener el criterio humano.">
+  <link rel="canonical" href="https://profevale.com.ar/articulos/ia-para-corregir-examenes-escolares-mirada-docente/">
+  <meta name="author" content="Valeria Alejandra Bodnar">
+  <meta name="theme-color" content="#005388">
+  <meta name="google-adsense-account" content="ca-pub-2853501498139214">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2853501498139214" crossorigin="anonymous"></script>
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="icon" type="image/png" href="../../LogoProfeVale.png">
+  <link rel="alternate" type="application/rss+xml" title="Artículos IA · ProfeVale.IA" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="ProfeVale.IA · Artículos IA">
+  <meta property="og:title" content="¿Puede una IA corregir exámenes escolares? Qué descubrieron 19 docentes al probarla en el aula">
+  <meta property="og:description" content="En una experiencia piloto con 19 docentes escolares, los maestros valoraron la rapidez de la IA para redactar comentarios orientadores, pero desconfiaron de las notas puestas por máquinas y exigieron mantener el criterio humano.">
+  <meta property="og:url" content="https://profevale.com.ar/articulos/ia-para-corregir-examenes-escolares-mirada-docente/">
+  <meta property="og:image" content="https://profevale.com.ar/articulos/img/ia-para-corregir-examenes-escolares-mirada-docente.jpg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta property="og:image:alt" content="Fotografía editorial en película de 35 mm del escritorio de un docente en un aula soleada, con pruebas escritas a mano en papel, una lapicera roja junto a una azul, anteojos de lectura, una taza de cerámica y una libreta de notas abierta.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"¿Puede una IA corregir exámenes escolares? Qué descubrieron 19 docentes al probarla en el aula","description":"En una experiencia piloto con 19 docentes escolares, los maestros valoraron la rapidez de la IA para redactar comentarios orientadores, pero desconfiaron de las notas puestas por máquinas y exigieron mantener el criterio humano.","datePublished":"2026-12-10","dateModified":"2026-12-10","inLanguage":"es-AR","mainEntityOfPage":"https://profevale.com.ar/articulos/ia-para-corregir-examenes-escolares-mirada-docente/","image":["https://profevale.com.ar/articulos/img/ia-para-corregir-examenes-escolares-mirada-docente.jpg"],"author":{"@type":"Person","name":"Valeria Alejandra Bodnar","alternateName":"Profe Vale","url":"https://profevale.com.ar/"},"publisher":{"@type":"Organization","name":"ProfeVale.IA","logo":{"@type":"ImageObject","url":"https://profevale.com.ar/LogoProfeVale.png"}},"citation":{"@type":"ScholarlyArticle","name":"Implementation Considerations for Automated AI Grading of Student Work","url":"https://arxiv.org/abs/2506.07955","identifier":"arXiv:2506.07955"}}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/redaccion.css">
+  
+  <script type="module" src="../assets/redaccion.js"></script>
+</head>
+<body class="page-article">
+  <div id="reading-progress" class="reading-progress"></div>
+  <a href="#contenido-principal" class="skip-link visually-hidden">Saltar al contenido principal</a>
+
+  <header class="site-header">
+  <div class="header-inner">
+    <a class="site-logo" href="../index.html">
+      <svg class="site-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="10 30 226 180" aria-hidden="true">
+  <defs>
+    <mask id="pv-cel" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M101 123V135L88 148V152" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="88" cy="159" r="6.5" fill="none" stroke="#000" stroke-width="5"/>
+      <path d="M72 123V131" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="72" cy="136.5" r="3.6" fill="#000"/>
+    </mask>
+    <mask id="pv-up" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M176 65.5L187.3 72L187.3 85L176 91.5L164.7 85L164.7 72Z" fill="#000"/>
+      <line x1="176" y1="65.5" x2="124" y2="35.5" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="72" x2="187.3" y2="12" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="85" x2="239.2" y2="55" stroke="#000" stroke-width="5"/>
+      <line x1="176" y1="91.5" x2="228" y2="121.5" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="85" x2="164.7" y2="145" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="72" x2="112.8" y2="102" stroke="#000" stroke-width="5"/>
+    </mask>
+    <mask id="pv-low" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M112 192C148 160 182 140 214 128C186 146 156 166 120 196Z" fill="#000"/>
+    </mask>
+  </defs>
+  <path d="M20 40H62L88 101.2 114 40H156L123.3 117H52.7Z" fill="#005388"/>
+  <path d="M55.3 123H120.7L88 200Z" fill="#23AEDD" mask="url(#pv-cel)"/>
+  <path d="M162 40H182A38.5 38.5 0 0 1 182 117H129.3Z" fill="#EE6E0B" mask="url(#pv-up)"/>
+  <path d="M126.7 123H226C220 164 206 200 168 200H94Z" fill="#75A90F" mask="url(#pv-low)"/>
+</svg>
+      <span class="site-logo-text">
+        <span class="site-logo-brand">ProfeVale.IA</span>
+        <span class="site-logo-sub">Artículos IA · Ética y Sociedad</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="Principal">
+      <button
+        class="menu-button"
+        type="button"
+        popovertarget="site-menu"
+        popovertargetaction="toggle"
+        aria-controls="site-menu"
+      >
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+        <span>Menú</span>
+      </button>
+
+      <ul id="site-menu" class="site-menu" popover="auto">
+        <li><a href="../../index.html">ProfeVale.IA</a></li>
+        <li><a href="../index.html">Artículos IA</a></li>
+        <li><a href="../index.html#fuentes-verificadas">Fuentes verificadas</a></li>
+        <li><a href="../feed.xml">RSS</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <main class="article-main">
+    <article class="article-shell">
+      <header class="article-hero container">
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="../../index.html">Inicio</a></li>
+            <li><a href="../index.html">Artículos IA</a></li>
+            <li aria-current="page">Infancias y Educación</li>
+          </ol>
+        </nav>
+
+        <div class="article-meta-top">
+          <span class="cat-badge cat-badge--verde">Infancias y Educación</span>
+          <time datetime="2026-12-10">10 de diciembre de 2026</time>
+          <span class="read-time">Lectura: 3 min</span>
+        </div>
+
+        <h1 id="contenido-principal" tabindex="-1">¿Puede una IA corregir exámenes escolares? Qué descubrieron 19 docentes al probarla en el aula</h1>
+        <p class="article-summary">En una experiencia piloto con 19 docentes escolares, los maestros valoraron la rapidez de la IA para redactar comentarios orientadores, pero desconfiaron de las notas puestas por máquinas y exigieron mantener el criterio humano.</p>
+
+        <div class="article-toolbar">
+          <div class="author-byline">
+            <span>Por <strong>Profe Vale (Vale Bodnar)</strong></span>
+          </div>
+
+          <div class="reader-tools" role="group" aria-label="Herramientas de lectura">
+            <button type="button" class="tool-btn" data-font-scale="toggle" aria-pressed="false">
+              <span aria-hidden="true">A+</span> Letra cómoda
+            </button>
+          </div>
+        </div>
+
+        <figure class="article-cover">
+          <img
+            src="../img/ia-para-corregir-examenes-escolares-mirada-docente.jpg"
+            alt="Fotografía editorial en película de 35 mm del escritorio de un docente en un aula soleada, con pruebas escritas a mano en papel, una lapicera roja junto a una azul, anteojos de lectura, una taza de cerámica y una libreta de notas abierta."
+            width="1376"
+            height="768"
+            fetchpriority="high"
+            decoding="async"
+          >
+          <figcaption>Imagen ilustrativa generada con Inteligencia Artificial.</figcaption>
+        </figure>
+      </header>
+
+      <div class="article-body container">
+        <section class="prose-block prose-block--hook" aria-labelledby="sec-hook">
+          <h2 id="sec-hook" class="section-kicker-heading">Cuando el domingo a la noche quedan cuarenta exámenes por corregir, ¿le confiarías la nota final a una máquina?</h2>
+          <p>Cualquier docente conoce esa escena: una pila de trabajos sobre la mesa del comedor, el reloj corriendo y la certeza de que cada alumno merece algo más que un número frío en el margen. En medio de esa sobrecarga real, muchas plataformas prometen hoy «corregir exámenes automáticamente con inteligencia artificial en segundos».</p>
+<p>La tentación es comprensible, pero la pregunta pedagógica es profunda: <strong>¿ayuda la IA a dar mejores devoluciones, o termina rompiendo el vínculo educativo cuando pretende poner notas?</strong> Una experiencia piloto con docentes de primaria y secundaria ofrece pistas concretas desde adentro del aula.</p>
+        </section>
+
+        <section class="prose-block" aria-labelledby="sec-breakdown">
+          <h2 id="sec-breakdown">Qué pasa cuando maestros y estudiantes prueban corrección asistida por IA</h2>
+          <p>Para evitar promesas de laboratorio desconectadas de la escuela real, se realizó un piloto de co-diseño con <strong>19 docentes de nivel escolar</strong> utilizando una plataforma de evaluación asistida por inteligencia artificial. Se analizaron registros de uso, encuestas y entrevistas tanto a maestros como a estudiantes.</p>
+<p>Los resultados trazaron una frontera muy clara entre <strong>devolución formativa</strong> y <strong>calificación</strong>:</p>
+<ul>
+<li><strong>Sí como borrador de comentarios:</strong> los docentes valoraron la rapidez de la herramienta para redactar <strong>devoluciones narrativas personalizadas</strong> basadas en rúbricas. Ese borrador rápido ayudaba a señalar fortalezas y sugerencias concretas mientras los chicos todavía estaban trabajando el tema, ahorrando tiempo mecánico sin perder riqueza pedagógica.</li>
+<li><strong>Desconfianza frente a la nota automática:</strong> a la hora de asignar puntajes numéricos o calificaciones cerradas, los maestros desconfiaron profundamente de la automatización. Señalaron que una máquina no conoce el recorrido particular de cada estudiante, su esfuerzo previo ni los matices de una respuesta original, y exigieron <strong>supervisión humana obligatoria</strong>.</li>
+<li><strong>La mirada de los alumnos:</strong> los estudiantes agradecieron recibir comentarios rápidos que les servían para revisar y mejorar sus borradores, pero también se mostraron escépticos frente a la idea de ser calificados únicamente por un algoritmo sin intervención de su profe.</li>
+</ul>
+<p>La conclusión pedagógica es valiosa para cualquier escuela: cuando una herramienta se diseña centrada en el docente, puede aliviar la carga repetitiva de escribir sugerencias iniciales; cuando pretende reemplazar el juicio humano, pierde confianza y sentido educativo.</p>
+        </section>
+
+        
+<section class="editorial-widget editorial-widget--matrix" aria-labelledby="widget-matrix-ia-para-corregir-examenes-escolares-mirada-docente-title">
+  <div class="widget-header">
+    <span class="widget-kicker">Guía práctica interactiva</span>
+    <h3 id="widget-matrix-ia-para-corregir-examenes-escolares-mirada-docente-title">El mapa docente frente a la corrección asistida por IA</h3>
+    <p class="widget-subtitle">Tocá cada etapa de la evaluación para distinguir qué tareas pueden recibir apoyo técnico y cuáles pertenecen al criterio irrenunciable del maestro.</p>
+  </div>
+
+  <div class="matrix-controls" role="group" aria-label="Elegí una etapa de evaluación">
+    <button
+        type="button"
+        class="matrix-pill is-active"
+        data-matrix-trigger="widget-matrix-ia-para-corregir-examenes-escolares-mirada-docente"
+        data-matrix-index="0"
+        aria-pressed="true"
+      >
+        <span class="matrix-dot matrix-dot--verde" aria-hidden="true"></span>
+        <span>Devolución formativa</span>
+      </button>
+<button
+        type="button"
+        class="matrix-pill"
+        data-matrix-trigger="widget-matrix-ia-para-corregir-examenes-escolares-mirada-docente"
+        data-matrix-index="1"
+        aria-pressed="false"
+      >
+        <span class="matrix-dot matrix-dot--naranja" aria-hidden="true"></span>
+        <span>Nota final</span>
+      </button>
+<button
+        type="button"
+        class="matrix-pill"
+        data-matrix-trigger="widget-matrix-ia-para-corregir-examenes-escolares-mirada-docente"
+        data-matrix-index="2"
+        aria-pressed="false"
+      >
+        <span class="matrix-dot matrix-dot--azul" aria-hidden="true"></span>
+        <span>Rúbricas y tiempo</span>
+      </button>
+  </div>
+
+  <div class="matrix-stage" aria-live="polite">
+    <div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-ia-para-corregir-examenes-escolares-mirada-docente"
+        data-matrix-index="0"
+        
+      >
+        <div class="matrix-badge matrix-badge--verde">Aporte útil · Siempre revisado por el docente</div>
+        <h4>Borradores rápidos para orientar mejoras a tiempo</h4>
+        <p>En el piloto, docentes y estudiantes valoraron comentarios descriptivos ágiles durante el proceso, útiles para revisar borradores antes de la entrega final.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>Qué conviene priorizar</h5>
+            <ul><li>Leer, corregir y adaptar cada comentario automático con la voz y el criterio propio del docente.</li><li>Usar las devoluciones como disparador de diálogo en clase, nunca como sentencia cerrada.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>Qué conviene evitar</h5>
+            <ul><li>Copiar y pegar respuestas automáticas sin haber leído el trabajo real del estudiante.</li><li>Subir trabajos con nombres o datos personales de menores a plataformas sin respaldo institucional.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>En palabras simples:</strong> Como un pizarrón auxiliar donde anotar ideas preliminares antes de conversar cara a cara con cada alumno.</p>
+      </div>
+<div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-ia-para-corregir-examenes-escolares-mirada-docente"
+        data-matrix-index="1"
+        hidden
+      >
+        <div class="matrix-badge matrix-badge--naranja">Límite rojo · Calificación exclusivamente humana</div>
+        <h4>La calificación nunca debería quedar en piloto automático</h4>
+        <p>Tanto docentes como estudiantes desconfiaron de las notas generadas solo por IA: evaluar es interpretar procesos, contextos y esfuerzos.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>Qué conviene priorizar</h5>
+            <ul><li>Reservar siempre la decisión de aprobar, calificar y ponderar criterios exclusivamente para el docente.</li><li>Explicar claramente a alumnos y familias cómo se evalúa y qué herramientas se usan.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>Qué conviene evitar</h5>
+            <ul><li>Aceptar puntajes numéricos automáticos sin revisión completa del examen.</li><li>Penalizar respuestas creativas o distintas simplemente porque se apartan de un patrón estándar.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>En palabras simples:</strong> Un termómetro mide grados, pero no puede decidir qué necesita un paciente; en el aula pasa lo mismo con una nota.</p>
+      </div>
+<div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-ia-para-corregir-examenes-escolares-mirada-docente"
+        data-matrix-index="2"
+        hidden
+      >
+        <div class="matrix-badge matrix-badge--azul">Condición previa · Agencia pedagógica</div>
+        <h4>La tecnología al servicio del proyecto escolar, no al revés</h4>
+        <p>Las herramientas educativas confiables nacen escuchando a los maestros en el aula real, cuidando su autonomía profesional.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>Qué conviene priorizar</h5>
+            <ul><li>Acordar pautas comunes en cada escuela sobre privacidad, transparencia y criterios de evaluación.</li><li>Priorizar políticas que mejoren las condiciones de trabajo docente antes que soluciones mágicas.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>Qué conviene evitar</h5>
+            <ul><li>Comprar plataformas cerradas que imponen cómo enseñar y qué medir.</li><li>Suponer que más velocidad de corrección equivale automáticamente a mejor aprendizaje.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>En palabras simples:</strong> El martillo ayuda al carpintero, pero jamás decide la forma ni la nobleza de la mesa.</p>
+      </div>
+  </div>
+
+  <p class="widget-caption"><span class="widget-source">Basado en: Piloto escolar de co-diseño con 19 docentes (2025) · Referencia completa al pie</span></p>
+</section>
+
+        <section class="prose-block prose-block--humanistic" aria-labelledby="sec-humanistic">
+          <span class="humanistic-label">Mirada humanista y ética</span>
+          <h2 id="sec-humanistic">Corregir también es mirar a los ojos a quien aprende</h2>
+          <p>Evaluar nunca fue contar aciertos en una planilla: es leer entre líneas dónde se trabó un chico, descubrir un chispazo de comprensión en un párrafo desordenado y acompañarlo para que siga intentando. Ese gesto mezcla oficio, memoria compartida y afecto pedagógico que ninguna máquina posee.</p>
+<p>Si la inteligencia artificial puede ahorrar horas de escritura repetitiva para devolverle al maestro tiempo de escucha real en el aula, bienvenida sea como auxiliar bajo llave humana. Pero si busca convertir la educación en una cinta transportadora de puntajes automáticos, conviene decirlo con claridad: en la escuela, la última palabra sobre el aprendizaje siempre la tiene el docente.</p>
+        </section>
+
+        <aside class="transparency-box" aria-labelledby="sec-transparency">
+          <h2 id="sec-transparency">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            Nota al pie, transparencia y fuente verificada
+          </h2>
+          <div class="transparency-badges">
+            <span class="t-badge">Nota elaborada con asistencia de Inteligencia Artificial.</span>
+            <span class="t-badge">Imagen ilustrativa generada con Nano Banana Pro en Antigravity.</span>
+          </div>
+          <div class="transparency-citation">
+            <ul>
+<li><strong>Cita completa:</strong> Tian, Z., Liu, A., Esbenshade, L., Sarkar, S., Zhang, Z., He, K., &amp; Sun, M. (2025). <em>Implementation Considerations for Automated AI Grading of Student Work</em>. University of Washington &amp; Hensun Innovation. Disponible en <a href="https://arxiv.org/abs/2506.07955" target="_blank" rel="noopener noreferrer">arXiv (arXiv:2506.07955)</a>.</li>
+</ul>
+          </div>
+          <p class="source-direct-cta">
+            <a class="btn-outline" href="https://arxiv.org/abs/2506.07955" target="_blank" rel="noopener noreferrer">
+              Leer documento original en arXiv (cs.CY &amp; cs.AI)
+              <span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+            </a>
+          </p>
+        </aside>
+
+        <ul class="tag-list" role="list" aria-label="Etiquetas de la nota">
+          <li class="tag-chip">#docentes</li><li class="tag-chip">#evaluación</li><li class="tag-chip">#escuela</li><li class="tag-chip">#corrección</li><li class="tag-chip">#pedagogía</li><li class="tag-chip">#IA en el aula</li>
+        </ul>
+      </div>
+    </article>
+
+    <section class="related-section" aria-labelledby="related-heading">
+      <div class="container">
+        <h2 id="related-heading">Seguí leyendo en la Redacción</h2>
+        <div class="related-grid"><article class="related-card">
+        <a href="../chatbots-decisiones-gobierno-sesgo-silencioso/">
+          <span class="cat-badge cat-badge--azul">Sesgos y Derechos Digitales</span>
+          <h3>Cuando el poder consulta a un chatbot: el riesgo invisible de redactar leyes con inteligencia artificial</h3>
+          <p>Cuando funcionarios y legisladores usan chatbots de inteligencia artificial para resumir informes o redactar borradores de políticas públicas, los sesgos y omisiones de modelos privados pueden filtrarse en decisiones que afectan a toda la ciudadanía.</p>
+          <span class="related-meta">3 min · AlgorithmWatch</span>
+        </a>
+      </article>
+<article class="related-card">
+        <a href="../jovenes-crecer-entorno-digital-lo-amo-pero-lo-odio/">
+          <span class="cat-badge cat-badge--verde">Infancias y Educación</span>
+          <h3>«Lo amo, pero lo odio»: qué dicen jóvenes de 14 a 24 años sobre crecer rodeados de algoritmos e IA</h3>
+          <p>Una investigación participativa con jóvenes de 14 a 24 años revela una mezcla de entusiasmo y cansancio: valoran sus comunidades digitales, pero reclaman diseño seguro desde la raíz en lugar de prohibiciones simplistas.</p>
+          <span class="related-meta">3 min · Ada Lovelace Institute</span>
+        </a>
+      </article></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">ProfeVale.IA · Artículos IA</p>
+      <p class="footer-desc">
+        Artículos respaldados por fuentes verificadas, para comprender la inteligencia artificial sin jerga y fortalecer nuestro pensamiento crítico. Cada publicación enlaza directamente a investigaciones revisadas por pares u observatorios independientes.
+      </p>
+    </div>
+    <nav class="footer-nav" aria-label="Enlaces institucionales">
+      <ul>
+        <li><a href="../../index.html">Inicio ProfeVale.IA</a></li>
+        <li><a href="../index.html">Portada de Artículos IA</a></li>
+        <li><a href="../index.html#fuentes-verificadas">Carta de Fuentes Verificadas</a></li>
+        <li><a href="../feed.xml">Suscribirse por RSS</a></li>
+        <li><a href="mailto:profevalebod@gmail.com">Contacto editorial</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 Valeria Alejandra Bodnar · Esquel / Montevideo · Inteligencia artificial con mirada humana.</p>
+  </div>
+</footer>
+</body>
+</html>

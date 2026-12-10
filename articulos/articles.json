@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T14:04:56.291Z",
+  "generated_at": "2026-12-10T20:23:01.246Z",
   "site": "https://profevale.com.ar/articulos/",
-  "count": 36,
+  "count": 37,
   "articles": [
     {
       "title": "Cuando el poder consulta a un chatbot: el riesgo invisible de redactar leyes con inteligencia artificial",
@@ -22,6 +22,31 @@
       "source_url": "https://algorithmwatch.org/en/could-ai-chatbots-influence-governments/",
       "source_doi": "watchdog:algorithmwatch-chatbots-governments-2026",
       "image": "https://profevale.com.ar/articulos/img/chatbots-decisiones-gobierno-sesgo-silencioso.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "¿Puede una IA corregir exámenes escolares? Qué descubrieron 19 docentes al probarla en el aula",
+      "slug": "ia-para-corregir-examenes-escolares-mirada-docente",
+      "url": "https://profevale.com.ar/articulos/ia-para-corregir-examenes-escolares-mirada-docente/",
+      "date": "2026-12-10",
+      "category": "infancias-y-educacion",
+      "tags": [
+        "docentes",
+        "evaluación",
+        "escuela",
+        "corrección",
+        "pedagogía",
+        "IA en el aula"
+      ],
+      "read_time": "3 min",
+      "summary": "En una experiencia piloto con 19 docentes escolares, los maestros valoraron la rapidez de la IA para redactar comentarios orientadores, pero desconfiaron de las notas puestas por máquinas y exigieron mantener el criterio humano.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2506.07955",
+      "source_doi": "arXiv:2506.07955",
+      "image": "https://profevale.com.ar/articulos/img/ia-para-corregir-examenes-escolares-mirada-docente.jpg",
       "has_widget": true,
       "widget_type": "interactive-matrix",
       "has_interactive_chart": false,

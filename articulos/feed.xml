@@ -7,7 +7,7 @@
     <atom:link href="https://profevale.com.ar/articulos/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgación crítica y pedagógica sobre ética en Inteligencia Artificial, derechos digitales y sociedad por Profe Vale.</description>
     <language>es-ar</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:04:56 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:23:01 GMT</lastBuildDate>
     <item>
       <title>Cuando el poder consulta a un chatbot: el riesgo invisible de redactar leyes con inteligencia artificial</title>
       <link>https://profevale.com.ar/articulos/chatbots-decisiones-gobierno-sesgo-silencioso/</link>
@@ -15,6 +15,14 @@
       <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
       <description>Cuando funcionarios y legisladores usan chatbots de inteligencia artificial para resumir informes o redactar borradores de políticas públicas, los sesgos y omisiones de modelos privados pueden filtrarse en decisiones que afectan a toda la ciudadanía. — Fuente verificada: AlgorithmWatch (watchdog:algorithmwatch-chatbots-governments-2026).</description>
       <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>¿Puede una IA corregir exámenes escolares? Qué descubrieron 19 docentes al probarla en el aula</title>
+      <link>https://profevale.com.ar/articulos/ia-para-corregir-examenes-escolares-mirada-docente/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/ia-para-corregir-examenes-escolares-mirada-docente/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description>En una experiencia piloto con 19 docentes escolares, los maestros valoraron la rapidez de la IA para redactar comentarios orientadores, pero desconfiaron de las notas puestas por máquinas y exigieron mantener el criterio humano. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2506.07955).</description>
+      <category>infancias-y-educacion</category>
     </item>
     <item>
       <title>«Lo amo, pero lo odio»: qué dicen jóvenes de 14 a 24 años sobre crecer rodeados de algoritmos e IA</title>
