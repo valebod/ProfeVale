@@ -2,12 +2,204 @@
 
 **Autora y dirección editorial:** Valeria Alejandra Bodnar (Profe Vale)  
 **Sitio web:** [https://profevale.com.ar/articulos/](https://profevale.com.ar/articulos/)  
-**Edición generada:** 2026-12-10  
-**Artículos incluidos:** 38 (100% verificados contra la lista blanca académica y de observatorios)
+**Edición generada:** 2026-12-11  
+**Artículos incluidos:** 42 (100% verificados contra la lista blanca académica y de observatorios)
 
 Este documento reúne los guiones listos para locución en ElevenLabs (2 minutos con pausas y pronunciación), los guiones de Social Reel de 45 segundos (gancho visual de 3 segundos, b-roll y textos en pantalla) y los prompts de Nano Banana Pro para cada nota publicada.
 
 ---
+## El engaño detrás de «Aceptar todo»: por qué los carteles de privacidad están pensados para que te rindas
+
+| Campo | Detalle |
+| --- | --- |
+| **Fecha de publicación** | 2026-12-11 |
+| **Categoría** | vigilancia-y-privacidad |
+| **Artículo web** | [https://profevale.com.ar/articulos/carteles-privacidad-aceptar-todo-diseno-manipulador/](https://profevale.com.ar/articulos/carteles-privacidad-aceptar-todo-diseno-manipulador/) |
+| **Fuente verificada** | arXiv (cs.CY & cs.AI) — [UsersFirst: A User-Centric Threat Modeling Framework for Privacy Notice and Choice](https://arxiv.org/abs/2612.12437) |
+| **DOI / Identificador** | arXiv:2612.12437 |
+| **Estilo Nano Banana Pro** | editorial-35mm |
+
+### Prompt sugerido para Nano Banana Pro (Antigravity)
+
+```text
+Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a sunlit oak cafe table, no people. Sitting neatly are an open clothbound notebook, a classic brass magnifying glass, tortoiseshell reading glasses, an antique key tied with deep ocean blue ribbon (#005388), a warm terracotta ceramic teacup (#EE6E0B), and soft green foliage outside the window (#75A90F) in warm cream daylight (#FAF7F2). Authentic film grain, shallow depth of field, no readable text, no logos.
+```
+
+### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
+
+[tono cálido, cercano y claro, ritmo pausado]
+
+Hola, soy Profe Vale. [pausa 0.6s] Contame si no te pasó alguna vez: entrás rápido a una página web para leer una noticia o hacer un trámite, y te tapa toda la pantalla un cartel pidiendo aceptar cookies y privacidad. [pausa 0.5s] Tenés un botón gigante y brillante que dice «Aceptar todo», y al lado, en letra chiquita y gris, algo así como «Configurar opciones». [pausa 0.5s] Si entrás a configurar, aparecen diez casillas que hay que apagar una por una. Al final, por apuro o cansancio, apretás «Aceptar todo».
+
+[pausa 0.8s] Bueno, una propuesta académica publicada en diciembre de 2026 pone nombre y apellido a ese problema. [pausa 0.6s] Aunque muchas leyes dicen que los avisos de privacidad tienen que ser claros y sin engaños, los métodos técnicos para auditar aplicaciones casi nunca miraban cómo sufre una persona común frente a esas pantallas.
+
+[pausa 0.8s] Este nuevo marco de evaluación propone empezar al revés: ponerse en el lugar del usuario real y revisar cuatro fallas concretas. [pausa 0.6s] Primero, si la opción para decidir está escondida o cuesta usarla en el celular. [pausa 0.5s] Segundo, si el texto está escrito en un idioma legal imposible de entender. [pausa 0.5s] Tercero, si te dan alternativas reales para decir que no sin romper la página. [pausa 0.5s] Y cuarto, si usan colores, tamaños o frases manipuladoras para empujarte a entregar tus datos por cansancio.
+
+[pausa 0.8s] El mensaje de fondo es muy liberador: cuando te cansás de esos carteles, el problema no sos vos ni tu falta de paciencia. [pausa 0.6s] El problema es un diseño armado para que te rindas. [pausa 0.6s] En profevale punto com punto ar, barra artículos, tenés la nota completa y una guía práctica para reconocer estas cuatro trampas en cualquier aplicación. [pausa 0.5s] Te espero allá.
+
+### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
+
+- **Gancho (0–3 s):** "¿Alguna vez apretaste «Aceptar todo» por puro cansancio? No es distracción tuya: es diseño pensado para que te rindas."
+- **Dirección visual / B-roll:**
+  - **0–3 s:** Profe Vale a cámara mirando el celular con gesto de sorpresa frente a una ventana emergente.
+  - **3–18 s:** Fotografía editorial 35 mm de la mesa con lupa de lectura, libreta, llave azul y taza terracota.
+  - **18–34 s:** Placa limpia en colores ProfeVale con las 4 fallas: `Opciones escondidas` (azul), `Texto confuso` (naranja), `Sin un No simple` (verde), `Botones manipuladores` (celeste).
+  - **34–45 s:** Profe Vale cerrando a cámara con recomendación práctica.
+- **Textos en pantalla (overlays):**
+  - `0–3 s`: **La trampa de «Aceptar todo»**
+  - `7–17 s`: **Diseños armados para agotarte**
+  - `18–33 s`: **Escondido · Opaco · Falsa opción · Manipulador**
+  - `35–45 s`: **Consentimiento cansado no es libre · profevale.com.ar/articulos**
+- **Guion hablado (45 segundos):**
+  "¿Te pasó entrar a una web y rendirte apretando «Aceptar todo» porque rechazar las cookies llevaba cinco clics? Un marco de investigación publicado en diciembre de 2026 analiza exactamente eso: cómo los carteles de privacidad fallan frente a las personas reales. Identifica cuatro trampas: opciones escondidas, textos legales imposibles de entender, falta de un botón simple para decir que no y diseños visuales manipuladores. Cuando te agotás frente a la pantalla, no es culpa tuya: es consentimiento por cansancio. Conocé tus derechos digitales en profevale punto com punto ar."
+
+---
+
+## Currículums escritos con IA y filtros automáticos: cuando todos suenan igual y el ranking se desordena
+
+| Campo | Detalle |
+| --- | --- |
+| **Fecha de publicación** | 2026-12-11 |
+| **Categoría** | trabajo-y-dignidad |
+| **Artículo web** | [https://profevale.com.ar/articulos/curriculums-con-ia-desorden-ranking-laboral/](https://profevale.com.ar/articulos/curriculums-con-ia-desorden-ranking-laboral/) |
+| **Fuente verificada** | arXiv (cs.CY & cs.AI) — [Resume optimization with large language models disrupts candidate rankings in recruitment](https://arxiv.org/abs/2612.05930) |
+| **DOI / Identificador** | arXiv:2612.05930 |
+| **Estilo Nano Banana Pro** | editorial-35mm |
+
+### Prompt sugerido para Nano Banana Pro (Antigravity)
+
+```text
+Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a warm wooden study desk beside a sunlit window, no people. Printed paper resumes neatly arranged with a deep ocean blue fountain pen (#005388), tortoiseshell reading glasses, a warm terracotta ceramic coffee mug (#EE6E0B), a small green desk plant (#75A90F), and soft morning cream light (#FAF7F2). Authentic documentary film grain, shallow depth of field, no readable text, no logos.
+```
+
+### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
+
+[tono cálido, cercano y claro, ritmo pausado]
+
+Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero charlar sobre algo que está pasando cada vez más seguido cuando alguien busca trabajo. [pausa 0.5s] Seguramente escuchaste que muchas empresas usan programas automáticos para leer cientos de currículums y elegir cuáles se parecen más al aviso. [pausa 0.5s] Y del otro lado, mucha gente le pide a un asistente de inteligencia artificial que le reescriba el currículum para gustarle a ese filtro.
+
+[pausa 0.8s] Una investigación publicada en diciembre de 2026 probó qué ocurre cuando esas dos prácticas se chocan. [pausa 0.6s] El resultado es para pensar. [pausa 0.5s] Con una sola ronda de reescritura automática, más del cincuenta por ciento de los cinco mejores candidatos de una búsqueda cambia de lugar en el ranking. [pausa 0.6s] Personas con experiencia sólida quedan abajo solo porque otro texto usó palabras más parecidas al aviso.
+
+[pausa 0.8s] Pero hay un dato todavía más delicado. [pausa 0.5s] Al comparar los currículums reescritos contra los originales, entre el treinta y siete y el setenta y cuatro por ciento de las frases reescritas incluían afirmaciones sin respaldo en la historia real del postulante. [pausa 0.6s] Sin que nadie se lo pida de forma explícita, la máquina tiende a inflar habilidades y a volver todos los currículums parecidos entre sí. E incluso cuando un filtro borra esas exageraciones, más de un tercio de los mejores candidatos originales sigue quedando afuera de los primeros puestos.
+
+[pausa 0.8s] ¿Qué nos deja esto a quienes buscan trabajo y a quienes enseñan o acompañan a jóvenes? [pausa 0.6s] Que la tecnología puede servir para ordenar fechas o corregir una falta de ortografía, pero nunca para inventar un personaje. [pausa 0.6s] Tu historia verdadera, contada con palabras claras y honestas, sigue siendo lo único que podés sostener cuando llegás a una entrevista cara a cara.
+
+[pausa 0.8s] En profevale punto com punto ar, barra artículos, tenés la nota completa y un cuadro comparativo para revisar tu currículum con criterio propio. [pausa 0.5s] Te espero allá.
+
+### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
+
+- **Gancho (0–3 s):** "¿Usaste IA para mejorar tu currículum? Mirá lo que pasa cuando todos hacen lo mismo."
+- **Dirección visual / B-roll:**
+  - **0–3 s:** Profe Vale sosteniendo dos currículums impresos idénticos frente a cámara.
+  - **3–18 s:** Fotografía editorial 35 mm de un escritorio luminoso con currículums impresos, lapicera azul y taza terracota.
+  - **18–34 s:** Placa limpia con colores ProfeVale mostrando 3 datos clave: `+50 % del top 5 cambia` (naranja), `37 %–74 % frases sin sustento` (azul), `Tu voz real vale más` (verde).
+  - **34–45 s:** Profe Vale cerrando a cámara con tono cálido y firme.
+- **Textos en pantalla (overlays):**
+  - `0–3 s`: **¿IA en tu currículum?**
+  - `7–17 s`: **Una pasada cambia +50 % del ranking**
+  - `18–33 s`: **37 % a 74 % de frases sin respaldo**
+  - `35–45 s`: **Ordená tus ideas, no inventes tu historia · profevale.com.ar/articulos**
+- **Guion hablado (45 segundos):**
+  "¿Sabías que si todos le piden a la IA que reescriba su currículum, los filtros automáticos de empleo se desordenan por completo? Un estudio de diciembre de 2026 comprobó que basta una sola reescritura automática para desplazar a más de la mitad de los cinco primeros candidatos. Además, entre el 37 % y el 74 % de las frases generadas agregaban datos que no estaban en el currículum original. Usar IA para ordenar y corregir ayuda; dejar que infle tu historia termina igualando a todos y rompiendo la confianza. Contá tu recorrido con voz propia. Nota completa en profevale punto com punto ar."
+
+---
+
+## Guías de IA para escuelas escritas sin madres, padres ni estudiantes: qué revelan 36 documentos oficiales
+
+| Campo | Detalle |
+| --- | --- |
+| **Fecha de publicación** | 2026-12-11 |
+| **Categoría** | infancias-y-educacion |
+| **Artículo web** | [https://profevale.com.ar/articulos/guias-ia-escuelas-sin-familias-ni-estudiantes/](https://profevale.com.ar/articulos/guias-ia-escuelas-sin-familias-ni-estudiantes/) |
+| **Fuente verificada** | arXiv (cs.CY & cs.AI) — [U.S. State Guidance on AI in K-12 Education: A Comparative Content and Citation Analysis](https://arxiv.org/abs/2611.06762) |
+| **DOI / Identificador** | arXiv:2611.06762 |
+| **Estilo Nano Banana Pro** | editorial-35mm |
+
+### Prompt sugerido para Nano Banana Pro (Antigravity)
+
+```text
+Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a warm wooden classroom table beside a bright school window, no people. Neatly stacked school notebooks, colored pencils, a wooden ruler, a deep ocean blue ring-bound policy binder (#005388), a terracotta ceramic cup (#EE6E0B), and green tree leaves visible outside (#75A90F) in warm cream daylight (#FAF7F2). Authentic documentary film grain, shallow depth of field, no readable text, no logos.
+```
+
+### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
+
+[tono cálido, cercano y docente, ritmo pausado]
+
+Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero invitarte a mirar cómo se están escribiendo las reglas sobre inteligencia artificial para las escuelas. [pausa 0.5s] En muchos lugares del mundo, ministerios y distritos educativos salieron a publicar guías oficiales para responder rápido a la llegada de los chatbots a las aulas.
+
+[pausa 0.8s] Una investigación publicada en noviembre de 2026 analizó treinta y seis documentos oficiales de distintos estados y territorios educativos para ver qué dicen y, sobre todo, quiénes los escribieron. [pausa 0.6s] Los números muestran algo muy interesante. [pausa 0.5s] El noventa y siete por ciento habla de privacidad de datos, el noventa y siete por ciento aborda la integridad académica y el ochenta y seis por ciento menciona equidad y preparación laboral.
+
+[pausa 0.8s] Sin embargo, cuando los investigadores miraron debajo de la superficie, aparecieron tres problemas claros. [pausa 0.5s] Primero, muchas guías no explican de dónde sale el presupuesto ni cómo se capacita en la práctica a los docentes. [pausa 0.5s] Segundo, muchos textos fueron copiados casi palabra por palabra de plantillas externas, sin adaptarse a cada comunidad. [pausa 0.6s] Y tercero, el dato más llamativo: en ninguno de esos estados participaron madres o padres como coautores, y solo cinco incluyeron la mirada de estudiantes.
+
+[pausa 0.8s] Ese espejo nos sirve muchísimo acá. [pausa 0.6s] Las mejores normas escolares no salen de copiar un manual lejano a puertas cerradas, sino de sentar a la misma mesa a docentes, familias y chicos para construir acuerdos claros, humanos y revisables cada año. [pausa 0.6s] En profevale punto com punto ar, barra artículos, tenés la nota completa y una guía práctica para conversar en tu escuela. [pausa 0.5s] Te espero allá.
+
+### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
+
+- **Gancho (0–3 s):** "¿Sabés quiénes faltaron cuando se escribieron las guías escolares sobre IA? Las familias y los propios chicos."
+- **Dirección visual / B-roll:**
+  - **0–3 s:** Profe Vale a cámara en un aula o biblioteca con un cuaderno en la mano.
+  - **3–18 s:** Fotografía editorial 35 mm de mesa escolar con cuadernos, lápices de colores y carpeta azul.
+  - **18–34 s:** Placa limpia en colores ProfeVale con 3 cifras: `36 guías oficiales analizadas` (azul), `97 % habla de privacidad y copia` (verde), `0 con familias · Solo 5 con alumnos` (naranja).
+  - **34–45 s:** Profe Vale cerrando a cámara invitando al diálogo entre escuela y casa.
+- **Textos en pantalla (overlays):**
+  - `0–3 s`: **¿Reglas escolares sin familias?**
+  - `7–17 s`: **36 guías oficiales bajo la lupa**
+  - `18–33 s`: **0 incluyeron madres y padres · Solo 5 a estudiantes**
+  - `35–45 s`: **Acuerdos vivos con toda la comunidad · profevale.com.ar/articulos**
+- **Guion hablado (45 segundos):**
+  "¿Te imaginás armar el reglamento escolar sobre inteligencia artificial sin invitar a las familias ni escuchar a los estudiantes? Un estudio de noviembre de 2026 revisó 36 guías educativas oficiales y descubrió que casi todas repiten lo mismo —un 97 % habla de privacidad y de copias— y muchas están copiadas de plantillas externas sin plan de capacitación docente. Pero lo más fuerte es quién faltó en la mesa: ningún estado incluyó a madres o padres como coautores, y apenas cinco sumaron a estudiantes. La escuela necesita acuerdos vivos, pensados junto a toda la comunidad. Leé la nota completa en profevale punto com punto ar."
+
+---
+
+## El primer empleo frente a la IA generativa: qué muestran diez años de datos sobre los trabajadores jóvenes
+
+| Campo | Detalle |
+| --- | --- |
+| **Fecha de publicación** | 2026-12-11 |
+| **Categoría** | trabajo-y-dignidad |
+| **Artículo web** | [https://profevale.com.ar/articulos/primer-empleo-joven-ocupaciones-expuestas-ia/](https://profevale.com.ar/articulos/primer-empleo-joven-ocupaciones-expuestas-ia/) |
+| **Fuente verificada** | arXiv (cs.CY & cs.AI) — [Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015–2026](https://arxiv.org/abs/2612.08082) |
+| **DOI / Identificador** | arXiv:2612.08082 |
+| **Estilo Nano Banana Pro** | editorial-35mm |
+
+### Prompt sugerido para Nano Banana Pro (Antigravity)
+
+```text
+Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a warm wooden worktable inside a sunlit home office, no people. An open spiral notebook with handwritten pencil notes, a deep ocean blue project folder (#005388), a mechanical pencil, a terracotta ceramic mug (#EE6E0B), a compact keyboard, and a small potted green fern (#75A90F) bathed in warm cream daylight (#FAF7F2). Authentic film grain, shallow depth of field, no readable text, no logos.
+```
+
+### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
+
+[tono cercano, sereno y reflexivo, ritmo pausado]
+
+Hola, soy Profe Vale. [pausa 0.6s] Cuando charlo con madres, padres o docentes, una de las preocupaciones que más aparece es el futuro laboral de los chicos y jóvenes. [pausa 0.5s] Muchas veces los titulares oscilan entre dos extremos: o dicen que la inteligencia artificial no cambia nada, o prometen que va a dejar sin trabajo a toda una generación.
+
+[pausa 0.8s] Una investigación publicada en diciembre de 2026 nos ayuda a mirar este tema con los pies en la tierra. [pausa 0.6s] Analizó ciento cuarenta y un relevamientos mensuales de encuestas oficiales de empleo entre 2015 y octubre de 2026, comparando a jóvenes de veintidós a veinticinco años con adultos de treinta y cinco a cuarenta y nueve.
+
+[pausa 0.8s] ¿Qué encontró? [pausa 0.5s] En las ocupaciones más expuestas a la inteligencia artificial generativa, la proporción relativa de empleo joven bajó alrededor de un nueve por ciento en comparación con el período previo al auge de los chatbots, con mayor concentración entre fines de 2025 y octubre de 2026. [pausa 0.6s] Al mismo tiempo, el estudio aclara con honestidad que casi el treinta y ocho por ciento de esa brecha se explica porque creció la presencia de adultos con más experiencia en esos sectores, y que la caída es más moderada que lo que anunciaban algunos informes privados.
+
+[pausa 0.8s] La lección más importante no es para asustarse, sino para actuar a tiempo. [pausa 0.6s] Las tareas iniciales —hacer borradores, resumir documentos o revisar datos simples— eran el primer escalón donde los jóvenes aprendían un oficio. [pausa 0.5s] Si las empresas eliminan esos puestos, corren el riesgo de romper la escalera de aprendizaje.
+
+[pausa 0.8s] Por eso, desde la escuela y las familias, lo mejor que podemos darles es criterio crítico, lectura profunda, capacidad de diálogo y experiencia humana real. [pausa 0.6s] En profevale punto com punto ar, barra artículos, tenés la nota completa y un cuadro comparativo para conversar este tema en casa o en el aula. [pausa 0.5s] Te espero allá.
+
+### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
+
+- **Gancho (0–3 s):** "¿La IA le está cerrando la puerta del primer empleo a los jóvenes? Mirá lo que dicen los datos reales."
+- **Dirección visual / B-roll:**
+  - **0–3 s:** Profe Vale a cámara junto a un cuaderno de apuntes y una taza, gesto cercano.
+  - **3–18 s:** Fotografía editorial 35 mm de un escritorio de estudio luminoso con cuaderno abierto, carpeta azul y lápices.
+  - **18–34 s:** Placa limpia en colores ProfeVale con 3 claves: `141 meses de datos (2015–2026)` (azul), `-9 % relativo en 22–25 años` (naranja), `Cuidar el aprendizaje del oficio` (verde).
+  - **34–45 s:** Profe Vale cerrando a cámara con foco en mentoría y criterio humano.
+- **Textos en pantalla (overlays):**
+  - `0–3 s`: **¿Qué pasa con el primer empleo?**
+  - `7–17 s`: **-9 % relativo en rubros muy expuestos**
+  - `18–33 s`: **Sin pánico, pero sin romper la escalera**
+  - `35–45 s`: **Formación y criterio propio · profevale.com.ar/articulos**
+- **Guion hablado (45 segundos):**
+  "¿La inteligencia artificial ya está afectando el primer empleo de los jóvenes? Un estudio de diciembre de 2026 revisó más de diez años de encuestas laborales oficiales, hasta octubre de 2026. Encontró una caída relativa del nueve por ciento en trabajadores de 22 a 25 años en ocupaciones muy expuestas a la IA generativa, comparados con adultos de 35 a 49. No es un apocalipsis repentino, pero sí una alerta clara: si se automatizan las tareas iniciales donde antes se aprendía el oficio, las empresas tienen que cuidar los espacios de mentoría y las escuelas reforzar el criterio propio. Leé la nota completa en profevale punto com punto ar."
+
+---
+
 ## Cuando el poder consulta a un chatbot: el riesgo invisible de redactar leyes con inteligencia artificial
 
 | Campo | Detalle |

@@ -7,7 +7,31 @@
     <atom:link href="https://profevale.com.ar/articulos/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgación crítica y pedagógica sobre ética en Inteligencia Artificial, derechos digitales y sociedad por Profe Vale.</description>
     <language>es-ar</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:26:51 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:05:09 GMT</lastBuildDate>
+    <item>
+      <title>El engaño detrás de «Aceptar todo»: por qué los carteles de privacidad están pensados para que te rindas</title>
+      <link>https://profevale.com.ar/articulos/carteles-privacidad-aceptar-todo-diseno-manipulador/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/carteles-privacidad-aceptar-todo-diseno-manipulador/</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Muchos avisos de privacidad cumplen formalmente con la ley, pero esconden opciones o cansan al usuario hasta obligarlo a aceptar todo. Un nuevo marco de evaluación analiza esas cuatro trampas desde la experiencia real de las personas. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.12437).</description>
+      <category>vigilancia-y-privacidad</category>
+    </item>
+    <item>
+      <title>Currículums escritos con IA y filtros automáticos: cuando todos suenan igual y el ranking se desordena</title>
+      <link>https://profevale.com.ar/articulos/curriculums-con-ia-desorden-ranking-laboral/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/curriculums-con-ia-desorden-ranking-laboral/</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Cuando quienes buscan empleo usan modelos de lenguaje para reescribir su currículum y las empresas filtran por similitud automática, más del 50 % de los primeros puestos cambia de lugar y aparecen frases sin respaldo. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.05930).</description>
+      <category>trabajo-y-dignidad</category>
+    </item>
+    <item>
+      <title>El primer empleo frente a la IA generativa: qué muestran diez años de datos sobre los trabajadores jóvenes</title>
+      <link>https://profevale.com.ar/articulos/primer-empleo-joven-ocupaciones-expuestas-ia/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/primer-empleo-joven-ocupaciones-expuestas-ia/</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Un análisis sobre más de diez años de encuestas laborales muestra una caída del 9 % en la proporción de jóvenes de 22 a 25 años en ocupaciones muy expuestas a la IA generativa, invitando a cuidar las puertas de entrada al oficio. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.08082).</description>
+      <category>trabajo-y-dignidad</category>
+    </item>
     <item>
       <title>Cuando el poder consulta a un chatbot: el riesgo invisible de redactar leyes con inteligencia artificial</title>
       <link>https://profevale.com.ar/articulos/chatbots-decisiones-gobierno-sesgo-silencioso/</link>

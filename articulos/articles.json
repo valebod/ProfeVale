@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-10T21:26:51.458Z",
+  "generated_at": "2026-12-11T18:05:09.935Z",
   "site": "https://profevale.com.ar/articulos/",
-  "count": 38,
+  "count": 41,
   "articles": [
+    {
+      "title": "El engaño detrás de «Aceptar todo»: por qué los carteles de privacidad están pensados para que te rindas",
+      "slug": "carteles-privacidad-aceptar-todo-diseno-manipulador",
+      "url": "https://profevale.com.ar/articulos/carteles-privacidad-aceptar-todo-diseno-manipulador/",
+      "date": "2026-12-11",
+      "category": "vigilancia-y-privacidad",
+      "tags": [
+        "privacidad",
+        "cookies",
+        "consentimiento",
+        "patrones oscuros",
+        "derechos digitales"
+      ],
+      "read_time": "3 min",
+      "summary": "Muchos avisos de privacidad cumplen formalmente con la ley, pero esconden opciones o cansan al usuario hasta obligarlo a aceptar todo. Un nuevo marco de evaluación analiza esas cuatro trampas desde la experiencia real de las personas.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2612.12437",
+      "source_doi": "arXiv:2612.12437",
+      "image": "https://profevale.com.ar/articulos/img/carteles-privacidad-aceptar-todo-diseno-manipulador.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Currículums escritos con IA y filtros automáticos: cuando todos suenan igual y el ranking se desordena",
+      "slug": "curriculums-con-ia-desorden-ranking-laboral",
+      "url": "https://profevale.com.ar/articulos/curriculums-con-ia-desorden-ranking-laboral/",
+      "date": "2026-12-11",
+      "category": "trabajo-y-dignidad",
+      "tags": [
+        "empleo",
+        "currículum",
+        "selección laboral",
+        "inteligencia artificial",
+        "dignidad humana"
+      ],
+      "read_time": "3 min",
+      "summary": "Cuando quienes buscan empleo usan modelos de lenguaje para reescribir su currículum y las empresas filtran por similitud automática, más del 50 % de los primeros puestos cambia de lugar y aparecen frases sin respaldo.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2612.05930",
+      "source_doi": "arXiv:2612.05930",
+      "image": "https://profevale.com.ar/articulos/img/curriculums-con-ia-desorden-ranking-laboral.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "El primer empleo frente a la IA generativa: qué muestran diez años de datos sobre los trabajadores jóvenes",
+      "slug": "primer-empleo-joven-ocupaciones-expuestas-ia",
+      "url": "https://profevale.com.ar/articulos/primer-empleo-joven-ocupaciones-expuestas-ia/",
+      "date": "2026-12-11",
+      "category": "trabajo-y-dignidad",
+      "tags": [
+        "juventud",
+        "primer empleo",
+        "trabajo",
+        "IA generativa",
+        "formación"
+      ],
+      "read_time": "3 min",
+      "summary": "Un análisis sobre más de diez años de encuestas laborales muestra una caída del 9 % en la proporción de jóvenes de 22 a 25 años en ocupaciones muy expuestas a la IA generativa, invitando a cuidar las puertas de entrada al oficio.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2612.08082",
+      "source_doi": "arXiv:2612.08082",
+      "image": "https://profevale.com.ar/articulos/img/primer-empleo-joven-ocupaciones-expuestas-ia.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
     {
       "title": "Cuando el poder consulta a un chatbot: el riesgo invisible de redactar leyes con inteligencia artificial",
       "slug": "chatbots-decisiones-gobierno-sesgo-silencioso",
