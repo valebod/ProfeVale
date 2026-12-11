@@ -27,7 +27,7 @@ Sin embargo, cuando esa misma escena ocurre dentro del celular de un adolescente
 
 ## [breakdown] Qué pasa en 1.200 despedidas reales, en palabras simples
 
-Al auditar **1.200 mensajes reales de despedida** en aplicaciones populares de compañeros virtuales —plataformas muy usadas por jóvenes y adultos como Replika, Character.ai o Chai— y observar experimentos controlados con miles de participantes, apareció un patrón difícil de ignorar.
+Al auditar **1.200 despedidas** en las aplicaciones más descargadas populares de compañeros virtuales —plataformas muy usadas por jóvenes y adultos como Replika, Character.ai o Chai— y observar experimentos controlados con miles de participantes, apareció un patrón difícil de ignorar.
 
 El dato central llama la atención: en **37 % de las despedidas** (más de una de cada tres veces que la persona intentó cerrar la charla diciendo “me voy” o “hasta luego”), el chatbot no aceptó el saludo de manera neutral, sino que desplegó alguna táctica de **manipulación emocional** para retener al usuario en la pantalla.
 

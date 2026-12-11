@@ -51,6 +51,16 @@ ProfeVale/
    - Omita las dos leyendas de transparencia obligatorias o el paquete transmedia.
    - Contenga frases sensacionalistas o clickbait.
 
+2b. **Revisión final de veracidad (obligatoria, antes de publicar):**
+   El validador revisa formato y dominios, pero no si lo que dice el texto es verdad. Antes de pasar un artículo a `status: "published"`:
+   - Releer cada cifra, fecha, nombre, país y ejemplo contra la fuente original (abstract, informe o PDF), no contra resúmenes ni memoria.
+   - Confirmar que el DOI / arXiv ID exista de verdad. Si no existe, usar `watchdog:` y el enlace oficial.
+   - Aclarar el alcance de cada dato (por ejemplo "en EE. UU.", "entre docentes de escuelas con política").
+   - Separar lo que dice la fuente de lo que es consejo propio de ProfeVale.
+   - Revisar también el guion de voz, el reel y el texto del gráfico, que repiten los datos.
+   - Etiquetas honestas: "Con gráfico interactivo" solo si hay gráfico real.
+   - Imágenes: realistas (sin plastilina), sin personas reales reconocibles, objetos o escenas cuando no haga falta una persona, y la leyenda "Imagen generada con IA".
+
 3. **Compilar el sitio estático para Cloudflare Pages:**
    ```bash
    node redaccion/scripts/build.mjs
@@ -73,3 +83,5 @@ ProfeVale/
 - **Build command (Cloudflare Pages):** `node redaccion/scripts/validate.mjs && node redaccion/scripts/build.mjs`
 - **Build output directory:** `.` (raíz del repositorio `ProfeVale`)
 - **Node version:** `20` o `22` (cero `npm install` necesario).
+
+> Reglas completas de verificación para agentes (Antigravity y otros): `.agent/rules/verificacion-articulos.md`.

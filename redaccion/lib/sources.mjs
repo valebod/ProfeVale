@@ -54,7 +54,7 @@ export function validateSourceIdentifier(identifier, matchedSource) {
   if (
     isWatchdogId &&
     matchedSource &&
-    (matchedSource.type === "research-watchdog" || matchedSource.type === "intergovernmental-guideline")
+    (matchedSource.type === "research-watchdog" || matchedSource.type === "intergovernmental-guideline" || matchedSource.type === "academic-institute")
   ) {
     return {
       valid: true,

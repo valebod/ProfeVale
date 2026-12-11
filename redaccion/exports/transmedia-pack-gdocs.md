@@ -680,7 +680,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Seguro alguna vez pediste comida por una apli
   - **33-45 s:** Placa limpia en crema `#FAF7F2` y naranja `#EE6E0B` con el cierre «Dignidad detrás de cada pedido» y `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
   - `0-3 s`: **El trabajo invisible de las apps**
-  - `8-18 s`: **~25%–30% del turno en esperas no pagas**
+  - `8-18 s`: **~25%–30% del tiempo en la app: esperas no pagas**
   - `20-33 s`: **Pantallas con fricción · Reglas opacas · Todo el riesgo al trabajador**
   - `35-45 s`: **Dignidad detrás de cada pedido · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
@@ -972,7 +972,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Cuando comprás una heladera o un lavarropas,
   - **33-45 s:** Placa de cierre limpia en crema `#FAF7F2` y verde `#75A90F` con `Índice SustAIn · profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
   - `0-3 s`: **¿IA ecológica o marketing verde?**
-  - `8-18 s`: **Índice SustAIn: 19 criterios y 67 indicadores**
+  - `8-18 s`: **Índice SustAIn: criterios para medir la IA**
   - `20-33 s`: **1. Ambiente y energía · 2. Derechos y trabajo · 3. Economía sin monopolios**
   - `35-45 s`: **Cuidar la casa común · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
@@ -1099,9 +1099,9 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy te propongo pensar en una escena de todos
 
 [pausa 0.8s] Bueno, eso mismo se investigó en una gran encuesta representativa a más de cuatro mil cien adultos en el Reino Unido, para saber qué piensa realmente la ciudadanía sobre el reconocimiento facial.
 
-[pausa 0.6s] Mirá lo que apareció. Primero, apenas un cinco por ciento de la gente dice saber en profundidad cómo funciona esta tecnología. [pausa 0.6s] Pero, aun así, la ciudadanía tiene muy claro dónde decir basta. [pausa 0.7s] El setenta y siete por ciento se siente incómodo con cámaras de reconocimiento facial en comercios para rastrear clientes. [pausa 0.5s] El setenta y seis por ciento las rechaza en búsquedas laborales. [pausa 0.5s] El sesenta y siete por ciento dice no en las escuelas, y el sesenta y uno por ciento se opone en el transporte público.
+[pausa 0.6s] Mirá lo que apareció. La ciudadanía tiene muy claro dónde decir basta. [pausa 0.7s] El setenta y siete por ciento se siente incómodo con cámaras de reconocimiento facial en comercios para rastrear clientes. [pausa 0.5s] El setenta y seis por ciento las rechaza en búsquedas laborales. [pausa 0.5s] El sesenta y siete por ciento dice no en las escuelas, y el sesenta y uno por ciento se opone en el transporte público.
 
-[pausa 0.8s] Incluso frente a la policía, no hay un cheque en blanco: casi la mitad solo aceptaría su uso cotidiano si existen leyes estrictas y controles reales, y siete de cada diez personas apoyan pausar su venta a escuelas hasta que haya reglas claras.
+[pausa 0.8s] Incluso frente a la policía, no hay un cheque en blanco: casi la mitad solo aceptaría su uso cotidiano si existen leyes estrictas y controles reales, y siete de cada diez personas apoyan pausar su venta a escuelas hasta que haya más consulta pública.
 
 [pausa 0.7s] Tu cara no es una clave que puedas cambiar si se filtra. [pausa 0.5s] Poder caminar por el barrio sin que te fichen es parte de nuestra libertad cotidiana. [pausa 0.6s] Si querés ver el gráfico completo y leer la nota entera, te espero en profevale punto com punto ar, barra artículos. [pausa 0.5s] Nos escuchamos pronto.
 
@@ -1109,14 +1109,14 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy te propongo pensar en una escena de todos
 
 - **Gancho (0–3 s):** "¿Aceptarías que te escaneen la cara para entrar al súper o a la escuela?"
 - **Dirección visual / B-roll:**
-  - **0–3 s:** Plano medio de Profe Vale mirando a cámara en un ambiente luminoso con cuaderno y taza de mate o café.
+  - **0–3 s:** Plano medio de Profe Vale mirando a cámara en un ambiente luminoso con cuaderno y taza de café.
   - **3–18 s:** Gráfico animado simple sobre fondo crema `#FAF7F2` mostrando las barras rojas y naranjas: `77 % comercios`, `76 % RR. HH.`, `67 % escuelas`, `61 % transporte`.
-  - **18–32 s:** B-roll cotidiano de vecinos caminando tranquilos por una vereda de barrio y frente de escuela; corte a tarjeta en celeste `#23AEDD`: "Solo el 5 % sabe en detalle cómo funciona".
+  - **18–32 s:** B-roll cotidiano de vecinos caminando tranquilos por una vereda de barrio y frente de escuela; corte a tarjeta en celeste `#23AEDD`: "55 % pide límites al uso policial".
   - **32–45 s:** Vuelta a Profe Vale cerrando con tono sereno y cercano, invitando a opinar en comentarios.
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **¿Reconocimiento facial en el súper y la escuela?**
   - `6–18 s`: **77 % lo rechaza en tiendas · 67 % en escuelas**
-  - `19–30 s`: **70 % pide pausar su venta a escuelas hasta tener leyes claras**
+  - `19–30 s`: **70 % apoya pausar su venta a escuelas**
   - `35–45 s`: **Tu rostro no es una contraseña · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
   "¿Aceptarías que te escaneen la cara para entrar al súper o a la escuela? Cuando se encuestó a más de cuatro mil cien adultos sobre el tema, la ciudadanía marcó un límite clarísimo: el setenta y siete por ciento rechaza el reconocimiento facial en comercios, el setenta y seis por ciento en selección laboral, el sesenta y siete por ciento en escuelas y el sesenta y uno por ciento en el transporte público. Además, siete de cada diez personas piden pausar su venta a escuelas hasta que existan leyes y controles estrictos. Tu rostro no es una contraseña que podés cambiar si se filtra. Leé la nota completa en profevale punto com punto ar."
@@ -1579,7 +1579,7 @@ Warm editorial 35mm film photograph bathed in natural afternoon window light ins
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
 
-[tono cálido, cercano y respetuoso, ritmo pausado ideal para escuchar con mate o café]
+[tono cálido, cercano y respetuoso, ritmo pausado ideal para escuchar con un café]
 
 Hola, soy Profe Vale. [pausa 0.6s] ¿Alguna vez escuchaste en una reunión familiar esa frase de “dejá, esto de la inteligencia artificial es cosa de los chicos”? [pausa 0.7s] Hoy quiero contarte por qué esa idea se queda muy corta, y qué pasa de verdad cuando las personas mayores se acercan a estas herramientas.
 
@@ -1873,7 +1873,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero responder una pregunta que aparece
 
 [pausa 0.8s] Lo primero que hay que decir con honestidad es que la tecnología nueva no achica las brechas por arte de magia. [pausa 0.5s] Es como asfaltar una ruta entre dos pueblos: si uno tiene camiones y talleres, despega; si el otro tiene cortes de luz y falta de capacitación, puede quedar todavía más atrás.
 
-[pausa 0.8s] Pero acá viene la parte esperanzadora, que ya se ve en diagnósticos realizados en países como Chile, Colombia, México y Ecuador. [pausa 0.6s] América Latina no necesita gastar fortunas en fabricar el modelo más gigante del planeta para aprovechar la IA. [pausa 0.5s] Lo que sí necesitamos son decisiones concretas: invertir primero en capacidades humanas que no vencen —como el pensamiento crítico y la formación docente—, asegurar electricidad e internet confiables, adaptar herramientas a nuestro idioma y a nuestras PyMEs, y cuidar con redes de reconversión a los trabajadores durante la transición.
+[pausa 0.8s] Pero acá viene la parte esperanzadora, que ya se ve en diagnósticos de la UNESCO en países de la región, como Chile. [pausa 0.6s] América Latina no necesita gastar fortunas en fabricar el modelo más gigante del planeta para aprovechar la IA. [pausa 0.5s] Lo que sí necesitamos son decisiones concretas: invertir primero en capacidades humanas que no vencen —como el pensamiento crítico y la formación docente—, asegurar electricidad e internet confiables, adaptar herramientas a nuestro idioma y a nuestras PyMEs, y cuidar con redes de reconversión a los trabajadores durante la transición.
 
 [pausa 0.8s] Todavía podemos subirnos al tren, pero eligiendo a dónde queremos ir: una tecnología al servicio de la educación, del trabajo digno y de nuestra gente. [pausa 0.6s] Te dejé la nota completa y una guía interactiva con los siete pilares en profevale punto com punto ar, barra artículos. [pausa 0.5s] Nos escuchamos muy pronto.
 
@@ -1903,7 +1903,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero responder una pregunta que aparece
 | **Categoría** | sesgos-y-derechos |
 | **Artículo web** | [https://profevale.com.ar/articulos/brecha-confianza-ia-trabajo-escuela-stanford-2026/](https://profevale.com.ar/articulos/brecha-confianza-ia-trabajo-escuela-stanford-2026/) |
 | **Fuente verificada** | Stanford HAI — [Artificial Intelligence Index Report 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report) |
-| **DOI / Identificador** | DOI: 10.48550/arXiv.2606.15708 |
+| **DOI / Identificador** | Informe verificado (Stanford HAI) |
 | **Estilo Nano Banana Pro** | editorial-35mm |
 
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
@@ -1920,7 +1920,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy te propongo empezar con una imagen bien d
 
 [pausa 0.8s] Bueno, esa misma escena se repite hoy con la inteligencia artificial. [pausa 0.6s] Mirá este dato que me dejó pensando: el setenta y tres por ciento de los expertos en IA cree que estas herramientas van a mejorar mucho nuestro trabajo. [pausa 0.5s] Pero cuando les preguntan a las personas de a pie, solo el veintitrés por ciento coincide. [pausa 0.8s] ¡Cincuenta puntos de distancia mirando exactamente lo mismo!
 
-[pausa 0.7s] Y en la escuela pasa algo parecido. Ocho de cada diez estudiantes ya usan inteligencia artificial generativa para sus tareas. [pausa 0.5s] Sin embargo, solo la mitad de las escuelas tiene normas escritas, y apenas un seis por ciento de los docentes siente que esas reglas son claras. [pausa 0.8s] Es como abrir una avenida rapidísima en la puerta del colegio antes de pintar la senda peatonal.
+[pausa 0.7s] Y en la escuela pasa algo parecido. En Estados Unidos, ocho de cada diez estudiantes ya usan inteligencia artificial generativa para sus tareas. [pausa 0.5s] Sin embargo, solo la mitad de las escuelas tiene normas escritas, y dentro de esas escuelas apenas un seis por ciento de los docentes siente que las reglas son claras. [pausa 0.8s] Es como abrir una avenida rapidísima en la puerta del colegio antes de pintar la senda peatonal.
 
 [pausa 0.7s] Además, los incidentes documentados por fallas de inteligencia artificial subieron a trescientos sesenta y dos casos, mientras las empresas muestran menos información sobre cómo entrenan sus modelos. [pausa 0.8s] Por eso, si a veces sentís curiosidad pero también cierta cautela, no es que te hayas quedado atrás. [pausa 0.5s] Es sentido común saludable.
 
@@ -1932,12 +1932,12 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy te propongo empezar con una imagen bien d
 - **Dirección visual / B-roll:**
   - **0–3 s:** Plano medio de Profe Vale mirando a cámara en escritorio cálido con luz natural y un cuaderno abierto.
   - **3–15 s:** Plano detalle de manos comparando dos tarjetas en papel (73 % vs. 23 %) o gráfico animado simple sobre fondo crema `#FAF7F2` con acento azul `#005388` y naranja `#EE6E0B`.
-  - **15–30 s:** B-roll suave de aula o mesa de estudio con libros, lápices y una tableta; corte a pizarra con las cifras "80 % estudiantes · 6 % docentes con reglas claras".
+  - **15–30 s:** B-roll suave de aula o mesa de estudio con libros, lápices y una tableta; corte a pizarra con las cifras "4 de cada 5 estudiantes (EE. UU.) · 6 % docentes ven reglas claras".
   - **30–45 s:** Vuelta a Profe Vale cerrando con sonrisa serena y gesto de invitación a conversar en comentarios.
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **50 puntos de distancia en la IA**
   - `8–16 s`: **73 % expertos vs. 23 % público general**
-  - `17–29 s`: **80 % estudiantes usan IA · Solo 6 % docentes tienen reglas claras**
+  - `17–29 s`: **4 de cada 5 estudiantes usan IA (EE. UU.) · Solo 6 % de docentes ve reglas claras**
   - `35–45 s`: **Dudar no es atraso: es criterio · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
   "¿Por qué los creadores de la IA festejan mientras en la calle y la escuela dudamos? Los datos globales muestran una brecha enorme: el setenta y tres por ciento de los expertos cree que la IA mejorará nuestro trabajo, pero solo el veintitrés por ciento del público confía en eso. Y en educación el contraste impresiona todavía más: ocho de cada diez estudiantes ya la usan, pero apenas un seis por ciento de los docentes tiene reglas claras en su escuela. Mientras tanto, subieron los incidentes documentados y bajó la transparencia. Dudar no es quedarse atrás: es pedir reglas claras antes de cruzar la calle. Leé la nota explicada en profevale punto com punto ar."

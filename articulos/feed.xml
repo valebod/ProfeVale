@@ -7,7 +7,7 @@
     <atom:link href="https://profevale.com.ar/articulos/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgación crítica y pedagógica sobre ética en Inteligencia Artificial, derechos digitales y sociedad por Profe Vale.</description>
     <language>es-ar</language>
-    <lastBuildDate>Fri, 11 Dec 2026 18:05:09 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:09:41 GMT</lastBuildDate>
     <item>
       <title>El engaño detrás de «Aceptar todo»: por qué los carteles de privacidad están pensados para que te rindas</title>
       <link>https://profevale.com.ar/articulos/carteles-privacidad-aceptar-todo-diseno-manipulador/</link>
@@ -109,7 +109,7 @@
       <link>https://profevale.com.ar/articulos/trabajo-invisible-apps-reparto-esperas-no-pagas-reglas-opacas/</link>
       <guid isPermaLink="true">https://profevale.com.ar/articulos/trabajo-invisible-apps-reparto-esperas-no-pagas-reglas-opacas/</guid>
       <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Detrás de cada pedido de comida por aplicación hay una carga oculta: entre el 25% y el 30% del turno se va en esperas no pagas, pantallas agotadoras y algoritmos opacos que trasladan todo el riesgo al repartidor. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2504.17697).</description>
+      <description>Detrás de cada pedido de comida por aplicación hay una carga oculta: los propios repartidores estiman que entre el 25% y el 30% de su tiempo activo en la app se va en esperas no pagas, pantallas agotadoras y algoritmos opacos que trasladan todo el riesgo al repartidor. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2504.17697).</description>
       <category>trabajo-y-dignidad</category>
     </item>
     <item>
@@ -157,7 +157,7 @@
       <link>https://profevale.com.ar/articulos/ia-y-crisis-climatica-que-mide-indice-sustain/</link>
       <guid isPermaLink="true">https://profevale.com.ar/articulos/ia-y-crisis-climatica-que-mide-indice-sustain/</guid>
       <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Detrás de las promesas de «IA verde», el índice SustAIn propone 19 criterios y 67 indicadores concretos para evaluar si un sistema de inteligencia artificial realmente cuida el ambiente, el trabajo humano y la justicia social. — Fuente verificada: AlgorithmWatch (watchdog:algorithmwatch-sustain-index).</description>
+      <description>Detrás de las promesas de «IA verde», el índice SustAIn propone criterios e indicadores concretos para evaluar si un sistema de inteligencia artificial realmente cuida el ambiente, el trabajo humano y la justicia social. — Fuente verificada: AlgorithmWatch (watchdog:algorithmwatch-sustain-index).</description>
       <category>filosofia-y-sociedad</category>
     </item>
     <item>
@@ -317,7 +317,7 @@
       <link>https://profevale.com.ar/articulos/brecha-confianza-ia-trabajo-escuela-stanford-2026/</link>
       <guid isPermaLink="true">https://profevale.com.ar/articulos/brecha-confianza-ia-trabajo-escuela-stanford-2026/</guid>
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Hay una distancia de 50 puntos entre el optimismo de quienes diseñan la IA y la cautela de la ciudadanía, mientras el 80 % de los estudiantes ya la usa sin reglas claras en las escuelas. — Fuente verificada: Stanford HAI (10.48550/arXiv.2606.15708).</description>
+      <description>Hay una distancia de 50 puntos entre el optimismo de quienes diseñan la IA y la cautela de la ciudadanía, mientras 4 de cada 5 estudiantes de EE. UU. ya la usan y casi ningún docente siente que las reglas de su escuela sean claras. — Fuente verificada: Stanford HAI (watchdog:stanford-hai-ai-index-2026).</description>
       <category>sesgos-y-derechos</category>
     </item>
     <item>

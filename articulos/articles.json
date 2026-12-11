@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:05:09.935Z",
+  "generated_at": "2026-12-11T18:09:41.913Z",
   "site": "https://profevale.com.ar/articulos/",
   "count": 41,
   "articles": [
@@ -309,7 +309,7 @@
         "arXiv"
       ],
       "read_time": "3 min",
-      "summary": "Detrás de cada pedido de comida por aplicación hay una carga oculta: entre el 25% y el 30% del turno se va en esperas no pagas, pantallas agotadoras y algoritmos opacos que trasladan todo el riesgo al repartidor.",
+      "summary": "Detrás de cada pedido de comida por aplicación hay una carga oculta: los propios repartidores estiman que entre el 25% y el 30% de su tiempo activo en la app se va en esperas no pagas, pantallas agotadoras y algoritmos opacos que trasladan todo el riesgo al repartidor.",
       "source_org": "arXiv (cs.CY & cs.AI)",
       "source_url": "https://arxiv.org/abs/2504.17697",
       "source_doi": "arXiv:2504.17697",
@@ -457,7 +457,7 @@
         "ética IA"
       ],
       "read_time": "3 min",
-      "summary": "Detrás de las promesas de «IA verde», el índice SustAIn propone 19 criterios y 67 indicadores concretos para evaluar si un sistema de inteligencia artificial realmente cuida el ambiente, el trabajo humano y la justicia social.",
+      "summary": "Detrás de las promesas de «IA verde», el índice SustAIn propone criterios e indicadores concretos para evaluar si un sistema de inteligencia artificial realmente cuida el ambiente, el trabajo humano y la justicia social.",
       "source_org": "AlgorithmWatch",
       "source_url": "https://algorithmwatch.org/en/sustain/",
       "source_doi": "watchdog:algorithmwatch-sustain-index",
@@ -938,10 +938,10 @@
         "Stanford HAI"
       ],
       "read_time": "3 min",
-      "summary": "Hay una distancia de 50 puntos entre el optimismo de quienes diseñan la IA y la cautela de la ciudadanía, mientras el 80 % de los estudiantes ya la usa sin reglas claras en las escuelas.",
+      "summary": "Hay una distancia de 50 puntos entre el optimismo de quienes diseñan la IA y la cautela de la ciudadanía, mientras 4 de cada 5 estudiantes de EE. UU. ya la usan y casi ningún docente siente que las reglas de su escuela sean claras.",
       "source_org": "Stanford HAI",
       "source_url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
-      "source_doi": "10.48550/arXiv.2606.15708",
+      "source_doi": "watchdog:stanford-hai-ai-index-2026",
       "image": "https://profevale.com.ar/articulos/img/brecha-confianza-stanford-2026.jpg",
       "has_widget": true,
       "widget_type": "chartjs",

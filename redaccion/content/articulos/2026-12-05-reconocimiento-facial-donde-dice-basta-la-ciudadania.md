@@ -29,11 +29,11 @@ Con el reconocimiento facial pasa algo muy parecido, solo que en silencio y sin 
 
 Una amplia encuesta representativa realizada a **4.109 personas adultas** en el Reino Unido puso números concretos a lo que mucha gente intuye en la calle: cuánto se sabe realmente sobre el reconocimiento facial y en qué lugares cotidianos parece aceptable o inaceptable.
 
-El primer hallazgo llama a frenar y explicar mejor: apenas el **5 %** de las personas encuestadas afirmó conocer en profundidad cómo funciona realmente el reconocimiento facial. Es decir, se está instalando una tecnología muy invasiva en espacios compartidos mientras la gran mayoría de la población casi no recibió información clara sobre qué hace con su rostro.
+El primer hallazgo llama a frenar y explicar mejor: se está instalando una tecnología muy invasiva en espacios compartidos mientras buena parte de la población casi no recibió información clara sobre qué hace con su rostro.
 
 A pesar de esa falta de difusión técnica, la ciudadanía trazó fronteras muy nítidas. Cuando las cámaras biométricas salen del terreno excepcional y se meten en la vida diaria o en el negocio privado, el rechazo es abrumador: el **77 %** se manifestó incómodo con el uso de reconocimiento facial en **comercios y tiendas** para rastrear clientes, y el **76 %** expresó incomodidad frente a departamentos de recursos humanos que lo usen en **procesos de selección laboral**.
 
-El rechazo también fue mayoritario en lugares donde circulamos por derecho o donde hay menores: el **67 %** se opuso a instalar reconocimiento facial en **escuelas**, y el **61 %** rechazó su uso en el **transporte público**. En cambio, la postura frente a la policía fue condicional, nunca un cheque en blanco: el **70 %** consideró admisible su uso en investigaciones criminales puntuales y el **49 %** apoyó un uso policial cotidiano *únicamente* si existen garantías legales y regulación estricta. Además, el **70 %** respaldó que las empresas frenen la venta de esta tecnología a escuelas (y un **50 %** también a fuerzas policiales) hasta que haya debate público y reglas claras.
+El rechazo también fue mayoritario en lugares donde circulamos por derecho o donde hay menores: el **67 %** se opuso a instalar reconocimiento facial en **escuelas**, y el **61 %** rechazó su uso en el **transporte público**. En cambio, la postura frente a la policía fue condicional, nunca un cheque en blanco: el **49 %** apoyó un uso policial cotidiano *únicamente* si existen garantías legales y regulación estricta. Además, el **55 %** quiere que el gobierno ponga límites al uso policial, y el **70 %** apoyó que las empresas pausen voluntariamente la venta de esta tecnología a escuelas (un **50 %**, también a la policía) hasta que haya más consulta pública.
 
 ## [widget] Dónde aprueba y dónde dice «basta» la ciudadanía
 
@@ -42,7 +42,7 @@ El rechazo también fue mayoritario en lugares donde circulamos por derecho o do
   "type": "chartjs",
   "title": "Reconocimiento facial según el lugar: dónde pone límites la ciudadanía",
   "subtitle": "Porcentajes relevados en una encuesta representativa a 4.109 personas adultas en el Reino Unido.",
-  "ariaLabel": "Gráfico de barras horizontales con resultados de opinión pública sobre reconocimiento facial: 77% incómodo en comercios, 76% incómodo en selección laboral, 67% opuesto en escuelas, 61% opuesto en transporte público, 49% apoya uso policial cotidiano solo con regulación estricta y 5% declara conocer en profundidad cómo funciona.",
+  "ariaLabel": "Gráfico de barras horizontales con resultados de opinión pública sobre reconocimiento facial: 77% incómodo en comercios, 76% incómodo en selección laboral, 67% opuesto en escuelas, 61% opuesto en transporte público, 49% apoya uso policial cotidiano solo con regulación estricta y 70% apoya pausar su venta a escuelas.",
   "caption": "Cuanto más comercial o cotidiano es el espacio, mayor es el rechazo ciudadano al escaneo biométrico del rostro.",
   "sourceNote": "Encuesta representativa en el Reino Unido (n = 4.109) · Referencia completa al final",
   "tableHeaders": ["Escenario relevado", "Porcentaje", "Lectura ciudadana"],
@@ -52,7 +52,7 @@ El rechazo también fue mayoritario en lugares donde circulamos por derecho o do
     { "label": "Oposición a su uso en escuelas", "values": ["67 %", "Protección clara de las infancias"] },
     { "label": "Oposición a su uso en transporte público", "values": ["61 %", "Defensa del anonimato cotidiano"] },
     { "label": "Apoyo a uso policial diario solo con regulación estricta", "values": ["49 %", "Aceptación condicionada a la ley"] },
-    { "label": "Personas que afirman saber mucho sobre cómo funciona", "values": ["5 %", "Brecha enorme de información"] }
+    { "label": "Apoyan que las empresas pausen la venta a escuelas", "values": ["70 %", "Pedido de consulta pública"] }
   ],
   "chart": {
     "type": "bar",
@@ -63,12 +63,12 @@ El rechazo también fue mayoritario en lugares donde circulamos por derecho o do
         "Opuestos en escuelas",
         "Opuestos en transporte",
         "Apoyo policial con ley",
-        "Saben mucho cómo funciona"
+        "Pausar ventas a escuelas"
       ],
       "datasets": [
         {
           "label": "Porcentaje (%)",
-          "data": [77, 76, 67, 61, 49, 5],
+          "data": [77, 76, 67, 61, 49, 70],
           "backgroundColor": [
             "#B91C1C",
             "#EE6E0B",
@@ -126,9 +126,9 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy te propongo pensar en una escena de todos
 
 [pausa 0.8s] Bueno, eso mismo se investigó en una gran encuesta representativa a más de cuatro mil cien adultos en el Reino Unido, para saber qué piensa realmente la ciudadanía sobre el reconocimiento facial.
 
-[pausa 0.6s] Mirá lo que apareció. Primero, apenas un cinco por ciento de la gente dice saber en profundidad cómo funciona esta tecnología. [pausa 0.6s] Pero, aun así, la ciudadanía tiene muy claro dónde decir basta. [pausa 0.7s] El setenta y siete por ciento se siente incómodo con cámaras de reconocimiento facial en comercios para rastrear clientes. [pausa 0.5s] El setenta y seis por ciento las rechaza en búsquedas laborales. [pausa 0.5s] El sesenta y siete por ciento dice no en las escuelas, y el sesenta y uno por ciento se opone en el transporte público.
+[pausa 0.6s] Mirá lo que apareció. La ciudadanía tiene muy claro dónde decir basta. [pausa 0.7s] El setenta y siete por ciento se siente incómodo con cámaras de reconocimiento facial en comercios para rastrear clientes. [pausa 0.5s] El setenta y seis por ciento las rechaza en búsquedas laborales. [pausa 0.5s] El sesenta y siete por ciento dice no en las escuelas, y el sesenta y uno por ciento se opone en el transporte público.
 
-[pausa 0.8s] Incluso frente a la policía, no hay un cheque en blanco: casi la mitad solo aceptaría su uso cotidiano si existen leyes estrictas y controles reales, y siete de cada diez personas apoyan pausar su venta a escuelas hasta que haya reglas claras.
+[pausa 0.8s] Incluso frente a la policía, no hay un cheque en blanco: casi la mitad solo aceptaría su uso cotidiano si existen leyes estrictas y controles reales, y siete de cada diez personas apoyan pausar su venta a escuelas hasta que haya más consulta pública.
 
 [pausa 0.7s] Tu cara no es una clave que puedas cambiar si se filtra. [pausa 0.5s] Poder caminar por el barrio sin que te fichen es parte de nuestra libertad cotidiana. [pausa 0.6s] Si querés ver el gráfico completo y leer la nota entera, te espero en profevale punto com punto ar, barra artículos. [pausa 0.5s] Nos escuchamos pronto.
 
@@ -136,14 +136,14 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy te propongo pensar en una escena de todos
 
 - **Gancho (0–3 s):** "¿Aceptarías que te escaneen la cara para entrar al súper o a la escuela?"
 - **Dirección visual / B-roll:**
-  - **0–3 s:** Plano medio de Profe Vale mirando a cámara en un ambiente luminoso con cuaderno y taza de mate o café.
+  - **0–3 s:** Plano medio de Profe Vale mirando a cámara en un ambiente luminoso con cuaderno y taza de café.
   - **3–18 s:** Gráfico animado simple sobre fondo crema `#FAF7F2` mostrando las barras rojas y naranjas: `77 % comercios`, `76 % RR. HH.`, `67 % escuelas`, `61 % transporte`.
-  - **18–32 s:** B-roll cotidiano de vecinos caminando tranquilos por una vereda de barrio y frente de escuela; corte a tarjeta en celeste `#23AEDD`: "Solo el 5 % sabe en detalle cómo funciona".
+  - **18–32 s:** B-roll cotidiano de vecinos caminando tranquilos por una vereda de barrio y frente de escuela; corte a tarjeta en celeste `#23AEDD`: "55 % pide límites al uso policial".
   - **32–45 s:** Vuelta a Profe Vale cerrando con tono sereno y cercano, invitando a opinar en comentarios.
 - **Textos en pantalla (overlays):**
   - `0–3 s`: **¿Reconocimiento facial en el súper y la escuela?**
   - `6–18 s`: **77 % lo rechaza en tiendas · 67 % en escuelas**
-  - `19–30 s`: **70 % pide pausar su venta a escuelas hasta tener leyes claras**
+  - `19–30 s`: **70 % apoya pausar su venta a escuelas**
   - `35–45 s`: **Tu rostro no es una contraseña · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**
   "¿Aceptarías que te escaneen la cara para entrar al súper o a la escuela? Cuando se encuestó a más de cuatro mil cien adultos sobre el tema, la ciudadanía marcó un límite clarísimo: el setenta y siete por ciento rechaza el reconocimiento facial en comercios, el setenta y seis por ciento en selección laboral, el sesenta y siete por ciento en escuelas y el sesenta y uno por ciento en el transporte público. Además, siete de cada diez personas piden pausar su venta a escuelas hasta que existan leyes y controles estrictos. Tu rostro no es una contraseña que podés cambiar si se filtra. Leé la nota completa en profevale punto com punto ar."

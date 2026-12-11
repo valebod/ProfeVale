@@ -11,7 +11,7 @@ summary: "Mientras muchos organismos públicos ya prueban o usan de manera infor
 source_url: "https://www.adalovelaceinstitute.org/evidence-review/foundation-models-public-sector/"
 source_doi: "watchdog:adalovelace-foundation-models-public-sector-2023"
 source_title: "Foundation Models in the Public Sector"
-source_citation: "Davies, M., & Jones, E. (2023). Foundation Models in the Public Sector. Evidence Review. Londres: Ada Lovelace Institute."
+source_citation: "Jones, E. et al. (2023). Foundation Models in the Public Sector. Evidence Review. Londres: Ada Lovelace Institute."
 image: "img/estado-ia-generativa-ahorro-frente-a-riesgos-ciudadanos.jpg"
 image_alt: "Fotografía editorial en 35 mm de una vecina mayor conversando cara a cara con un empleado administrativo en una oficina pública luminosa con carpetas de papel y atención personalizada."
 has_widget: true
@@ -111,7 +111,7 @@ La inteligencia artificial puede ayudar a ordenar archivos o aliviar papeleo rep
 
 - **Nota elaborada con asistencia de Inteligencia Artificial.**
 - **Imagen ilustrativa generada con Nano Banana Pro en Antigravity.**
-- **Cita completa:** Davies, M., & Jones, E. (2023). *Foundation Models in the Public Sector*. Evidence Review. Londres: Ada Lovelace Institute. Disponible en [Ada Lovelace Institute — Foundation Models in the Public Sector](https://www.adalovelaceinstitute.org/evidence-review/foundation-models-public-sector/).
+- **Cita completa:** Jones, E. et al. (2023). *Foundation Models in the Public Sector*. Evidence Review. Londres: Ada Lovelace Institute. Disponible en [Ada Lovelace Institute — Foundation Models in the Public Sector](https://www.adalovelaceinstitute.org/evidence-review/foundation-models-public-sector/).
 
 ## [elevenlabs] Guion de Podcast / Voz para ElevenLabs (~2 minutos)
 

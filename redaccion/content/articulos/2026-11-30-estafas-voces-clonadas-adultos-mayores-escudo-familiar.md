@@ -33,7 +33,7 @@ En uno de estos engaños no hay una sola víctima, sino **dos generaciones lasti
 
 Para entender por qué las defensas individuales fallan, pensá en una cerradura de barrio. Si solo le pedimos al abuelo que mire por la mirilla en medio de una emergencia inventada, la presión del momento le juega en contra. En la vida cotidiana, los adultos mayores ya confían de manera natural en su red familiar —especialmente en familiares más jóvenes— para chequear mensajes raros y despejar dudas. El problema es que casi nunca armamos ese protocolo **antes** de que suene el llamado urgente.
 
-Por eso la salida más efectiva es pasar de la desconfianza aislada a la **resiliencia intergeneracional**: acuerdos sencillos conversados en una sobremesa tranquila, como elegir una **palabra clave familiar** fuera de lo digital, adoptar el hábito automático de cortar y devolver la llamada al número agendado de siempre, y sumar educación sobre seguridad digital en las escuelas para que los más jóvenes también protejan su huella de voz y ayuden a cuidar a sus mayores.
+Por eso el estudio propone pasar de la desconfianza aislada a la **resiliencia intergeneracional**: acuerdos sencillos conversados en una sobremesa tranquila, como acordar una **palabra clave familiar** y sumar educación sobre seguridad digital en las escuelas para que los más jóvenes también protejan su huella de voz y ayuden a cuidar a sus mayores. A eso se suma un hábito que varios participantes ya usan: cortar y verificar con otra persona de la familia, por ejemplo devolviendo la llamada al número agendado de siempre.
 
 ## [widget] Escudo familiar en tres momentos clave
 
