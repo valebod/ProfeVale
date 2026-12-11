@@ -1,0 +1,89 @@
+{
+  "image_alt": "Fotografia editoriale in 35 mm nella luce morbida del mattino che mostra pannelli solari e una piccola cabina di trasformazione circondati da prati incolti e verdi colline con pale eoliche in lontananza.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Il punto di partenza è una critica molto chiara: molti codici di “etica nell'IA” delle grandi aziende tecnologiche si fermano a buone intenzioni di facciata, ma ignorano l'impatto materiale e sociale complessivo di ciò che costruiscono. In risposta, l'indice **SustAIn** raccoglie un insieme pubblico di **criteri e indicatori concreti** allineati con gli Obiettivi di Sviluppo Sostenibile dell'ONU e con i limiti ecologici del pianeta.\n\nImmaginalo come controllare l'intera ricetta di una pietanza, non solo la bella foto del piatto finito. SustAIn valuta un sistema di IA lungo **tutto il suo ciclo di vita**: dall'estrazione dei minerali per fabbricare i chip e il consumo elettrico dei data center, fino al modo in cui vengono addestrati i modelli, a come si usano nella vita quotidiana e a cosa succede quando vengono dismessi.\n\nPer ottenere questa visione d'insieme, l'indice si basa su tre grandi pilastri inseparabili:\n\n- **Sostenibilità ambientale:** misura il consumo di energia, le emissioni di gas serra e l'uso delle risorse naturali. I casi pratici analizzati in settori come energia, mobilità e commercio elettronico mostrano un rischio chiave noto come *effetto rimbalzo*: a volte un'IA fa risparmiare un po' di energia in una rete elettrica, ma il salto enorme nella potenza di calcolo necessaria per farla funzionare finisce per mangiarsi quel risparmio.\n- **Sostenibilità sociale:** osserva se il sistema rispetta i diritti umani, evita la discriminazione automatica e garantisce condizioni di lavoro dignitose a chi etichetta i dati dietro le quinte, svolgendo compiti spesso invisibili e sottopagati.\n- **Sostenibilità economica:** vigila affinché l'intelligenza artificiale non concentri ancora di più il potere economico nelle mani di poche grandi multinazionali, lasciando senza spazio piccoli progetti, cooperative o iniziative locali.\n\nOltre a questi criteri, SustAIn ha pubblicato uno **strumento aperto di autovalutazione** a semaforo, pensato affinché organizzazioni, governi e sviluppatori possano verificare i propri sistemi prima di vantarsi della loro sostenibilità.",
+      "heading": "Cosa misura l'indice SustAIn, in parole semplici"
+    },
+    "hook": {
+      "content": "Ogni volta che compriamo un elettrodomestico per casa guardiamo quell'etichetta colorata con le lettere che ci avvisa se fa risparmiare elettricità o se farà schizzare la bolletta a fine mese. Nessuno si accontenta del venditore che dice “è molto ecologico” senza mostrare nemmeno un numero. Eppure, quando si parla di intelligenza artificiale, molte aziende ci promettono che i loro sistemi salveranno il clima, ottimizzeranno i raccolti e proteggeranno il pianeta, mentre nascondono sotto il tappeto quanta energia elettrica, quanta acqua e quanto lavoro precario servano per far funzionare quelle macchine.\n\nPer togliere questo velo e smontare il marketing verde vuoto — quello che oggi si chiama *greenwashing* —, in Europa è nato **SustAIn**: il primo Indice di Sostenibilità pensato specificamente per i sistemi di intelligenza artificiale.",
+      "heading": "Se ti vendessero un frigorifero “ecologico” senza mai mostrarti quanta corrente consuma, ti fideresti?"
+    },
+    "humanistic": {
+      "content": "Dietro il dibattito tecnico su chip e server emerge una domanda profondamente umana e quotidiana: per cosa usiamo il nostro ingegno? Quando riduciamo la sostenibilità a una campagna pubblicitaria con qualche foglia verde sullo schermo, inganniamo noi stessi. Prenderci cura della casa comune significa riconoscere che viviamo su un pianeta dalle risorse limitate e in comunità fatte di persone in carne e ossa.\n\nIl valore dell'indice SustAIn sta nel restituirci una bussola sensata per il buon senso di ogni cittadino. Non propone di rifiutare la scienza né di tornare al passato, ma di porre limiti ragionevoli: usare l'intelligenza artificiale solo quando porta un bene reale, misurare con onestà quanto costa in termini di energia e di dignità umana, e ricordare che nessuna promessa di efficienza futura giustifica il trascurare l'acqua, il clima e il prossimo oggi.",
+      "heading": "Prendersi cura della casa comune comincia dal fare le domande scomode"
+    },
+    "transparency": {
+      "content": "- **Articolo redatto con l'assistenza dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro in Antigravity.**\n- **Citazione completa:** Rohde, F., Wagner, J., Meyer, A., Reinhard, P., Voss, M., Petschow, U., & Mollen, A. (2021–2023). *SustAIn: The Sustainability Index for Artificial Intelligence* (SCAIS Framework). Berlino: AlgorithmWatch, Institute for Ecological Economy Research (IÖW) e DAI-Labor (TU Berlin). Disponibile su [AlgorithmWatch — SustAIn: The Sustainability Index for Artificial Intelligence](https://algorithmwatch.org/en/sustain/).",
+      "heading": "Riferimento verificato e trasparenza"
+    }
+  },
+  "slug": "ia-y-crisis-climatica-que-mide-indice-sustain",
+  "source_hash": "21e43b2f7061e663",
+  "summary": "Dietro le promesse di una «IA verde», l'indice SustAIn propone criteri e indicatori concreti per valutare se un sistema di intelligenza artificiale si prende davvero cura dell'ambiente, del lavoro umano e della giustizia sociale.",
+  "tags": [
+    "sostenibilità",
+    "clima",
+    "AlgorithmWatch",
+    "SustAIn",
+    "greenwashing",
+    "etica IA"
+  ],
+  "title": "L'IA salverà il pianeta o aggrava la crisi climatica? Cosa misura l'indice SustAIn",
+  "widget": {
+    "controlsLabel": "Seleziona un pilastro della sostenibilità",
+    "items": [
+      {
+        "avoidList": [
+          "Credere a slogan ecologici senza misurazioni verificabili da un capo all'altro.",
+          "Immaginare che il cloud digitale sia etereo e non abbia un impatto fisico sul territorio."
+        ],
+        "doList": [
+          "Chiedersi se il problema richieda davvero un'IA enorme o se si possa risolvere con uno strumento semplice e a basso consumo.",
+          "Esigere dati pubblici su emissioni e consumo energetico dei data center."
+        ],
+        "heading": "Guardare il conto reale di elettricità, acqua e minerali",
+        "label": "Pilastro ambientale",
+        "metaphor": "Come comprare un'auto che vanta consumi bassi in autostrada ma richiede di cambiare l'intero motore ogni due mesi.",
+        "status": "Limiti planetari · Energia e ciclo di vita",
+        "summary": "Valuta l'impronta complessiva di hardware, addestramento e uso quotidiano, mettendo in guardia dall'effetto rimbalzo quando il consumo di calcolo annulla i risparmi promessi.",
+        "tone": "verde"
+      },
+      {
+        "avoidList": [
+          "Separare la tutela ambientale dalla tutela della dignità lavorativa e della coesione sociale."
+        ],
+        "doList": [
+          "Verificare chi controlla le decisioni e se esiste una chiara responsabilità umana.",
+          "Includere nel dibattito il lavoro invisibile che sostiene l'addestramento dei modelli."
+        ],
+        "heading": "Non esiste tecnologia sostenibile se ferisce le persone",
+        "label": "Pilastro sociale",
+        "metaphor": "Un frutto biologico perde il suo senso se per raccoglierlo è stato sfruttato chi ha lavorato la terra.",
+        "status": "Diritti umani · Lavoro equo e non discriminazione",
+        "summary": "Verifica la trasparenza, l'autonomia umana, l'assenza di pregiudizi discriminatori e le condizioni di lavoro di chi addestra e modera i dati.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Confondere l'innovazione tecnologica con la dipendenza assoluta da un unico grande fornitore."
+        ],
+        "doList": [
+          "Valorizzare standard aperti, verifiche indipendenti e concorrenza leale.",
+          "Sostenere appalti pubblici che richiedano criteri di sostenibilità verificati."
+        ],
+        "heading": "Evitare che poche piattaforme concentrino tutto il mercato",
+        "label": "Pilastro economico",
+        "metaphor": "Come un quartiere sano dove convivono diverse botteghe e mestieri, invece di dipendere da una sola serranda.",
+        "status": "Mercato equo · Limiti alla concentrazione",
+        "summary": "Analizza se un sistema di IA rafforza ecosistemi diversi e aperti oppure se consolida monopoli tecnologici che tagliano fuori gli attori locali.",
+        "tone": "naranja"
+      }
+    ],
+    "sourceNote": "Indice SustAIn · criteri di sostenibilità per l'IA (riferimento in fondo)",
+    "subtitle": "Esplora le tre dimensioni che conviene esaminare lungo tutto il ciclo di vita di un sistema di IA.",
+    "title": "Come smontare il marketing verde nell'intelligenza artificiale secondo SustAIn",
+    "type": "interactive-matrix"
+  }
+}

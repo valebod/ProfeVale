@@ -1,0 +1,88 @@
+{
+  "image_alt": "Photographie éditoriale en 35 mm d'un bureau en bois éclairé par la lumière d'une fenêtre : un véritable perroquet vert perché sur le dossier d'une chaise observe un bureau en chêne où reposent une machine à écrire mécanique classique avec une feuille vierge, des lunettes et des piles de livres anciens.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Pendant des années, une idée presque incontestée a dominé l'industrie technologique : accumuler toujours plus de données issues d'Internet et multiplier la puissance de calcul produirait forcément de meilleurs systèmes. La métaphore du **perroquet stochastique** est justement née pour remettre en question cette course et expliquer, en termes simples, ce que fait — et ne fait pas — un grand modèle de langage.\n\nPourquoi utiliser l'image du **perroquet stochastique** ? Parce que « stochastique » signifie fondé sur des probabilités. Un grand modèle de langage assemble des fragments de texte selon les mots qui ont l'habitude d'apparaître les uns après les autres sur des millions de pages web, mais **il n'a aucune expérience du monde réel, aucune intention de communiquer et aucune compréhension du sens**. Lorsqu'un lecteur humain parcourt une réponse fluide, il projette du sens sur ce texte — une illusion de compréhension — et court le risque de se fier aveuglément à des affirmations fausses, inventées ou trompeuses produites à grande échelle.\n\nDerrière cette aisance apparente se cachent également trois autres risques concrets qui figurent rarement dans les publicités :\n\n- **Coûts environnementaux et inégalités :** entraîner des modèles gigantesques exige d'énormes quantités d'électricité et de serveurs. Les émissions liées au changement climatique frappent d'abord les communautés les plus vulnérables, qui ne sont presque jamais celles qui profitent de ces outils ni celles qui parlent les quelques langues dominantes dans lesquelles ils sont entraînés.\n- **Des données polluées accumulées en masse :** lorsqu'on aspire Internet en vrac sans tri ni sélection, le volume empêche de vérifier ce qui entre dans le système. On y retrouve ainsi des discours de haine, des stéréotypes de genre ou d'origine et des données personnelles, tandis que les points de vue des communautés minoritaires restent sous-représentés, voire purement et simplement effacés.\n- **Des langues et des cultures figées dans le passé :** comme ces systèmes répètent des schémas déjà publiés en ligne, ils ont tendance à reproduire des préjugés historiques comme s'il s'agissait de vérités actuelles et à concentrer le développement technologique entre les mains de quelques entreprises disposant de budgets colossaux.\n\nFace à la course au « toujours plus grand », une voie bien plus raisonnable s'ouvre : **évaluer les coûts environnementaux et sociaux avant d'entraîner un modèle**, investir dans des **jeux de données plus petits, soignés et documentés**, et concevoir la technologie en pensant d'abord aux personnes concernées plutôt qu'aux records de taille.",
+      "heading": "Pourquoi parle-t-on de « perroquets stochastiques » et quels risques cache la course à la taille"
+    },
+    "hook": {
+      "content": "Imaginez un animateur de radio à la voix chaleureuse, posée et parfaite. Il lit à voix haute un long texte en finnois ou en japonais sans bafouiller une seule fois, en respectant chaque virgule et chaque intonation. En l'écoutant depuis la cuisine, on se dit aussitôt : *« comme il maîtrise bien son sujet »*. Mais si, une fois sa lecture terminée, vous lui demandez ce que voulait dire le deuxième paragraphe, il vous regarde avec sincérité et vous avoue qu'il ne parle pas un mot de cette langue : il a simplement entraîné son oreille à prononcer des suites de sons avec une grande précision.\n\nC'est exactement ce qui nous arrive presque tous les jours lorsque nous échangeons avec un agent conversationnel. Comme ses réponses paraissent soignées, assurées et bien écrites, notre cerveau humain comble les vides et suppose que, de l'autre côté, quelqu'un comprend, raisonne et vérifie la vérité. Dans le débat éthique sur l'intelligence artificielle, cette confusion a reçu un nom inoubliable : les **perroquets stochastiques**.",
+      "heading": "Un animateur qui lit d'une voix impeccable une langue qu'il ne comprend pas"
+    },
+    "humanistic": {
+      "content": "Dans notre vie quotidienne, les mots ne sont pas des jetons statistiques empilés les uns derrière les autres. Lorsqu'un grand-père raconte une anecdote, qu'une enseignante explique une erreur avec patience ou que deux amis débattent avec respect, quelqu'un répond de ce qu'il dit parce qu'il partage une histoire, un corps et un monde avec l'autre. La communication humaine naît de la rencontre et de la responsabilité.\n\nSe rappeler qu'une machine est un **perroquet stochastique** ne sert pas à mépriser les outils numériques ni à leur tourner le dos, mais à les remettre à leur juste place. Le langage fait de nous une communauté ; c'est pourquoi la clarté, la vérité et l'attention portée aux voix les moins entendues demeurent des responsabilités humaines irremplaçables.",
+      "heading": "Parler vraiment exige un monde partagé, un corps et une responsabilité"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l'assistance de l'Intelligence Artificielle.**\n- **Illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Bender, E. M., Gebru, T., McMillan-Major, A., & Shmitchell, S. (2021). *On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?* Dans *Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency (FAccT '21)*, pp. 610–623. Disponible sur [ACM Digital Library — DOI 10.1145/3442188.3445922](https://dl.acm.org/doi/10.1145/3442188.3445922).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe",
+  "source_hash": "35b76e6086326a32",
+  "summary": "Pourquoi les grands modèles de langage écrivent avec aisance sans comprendre le monde, d'où vient la métaphore des « perroquets stochastiques » et quels coûts environnementaux et culturels cache la course aux systèmes toujours plus grands.",
+  "tags": [
+    "modèles de langage",
+    "perroquets stochastiques",
+    "biais",
+    "environnement",
+    "ACM FAccT"
+  ],
+  "title": "Perroquets stochastiques : pourquoi un texte impeccable rédigé par l'IA ne veut pas dire que la machine « comprend »",
+  "widget": {
+    "controlsLabel": "Sélectionnez un signal d'alerte clé",
+    "items": [
+      {
+        "avoidList": [
+          "Lui prêter une intention, un sens moral ou un savoir véritable parce qu'il écrit sur un ton assuré.",
+          "Partager des textes générés automatiquement sans les relire ligne par ligne."
+        ],
+        "doList": [
+          "Toujours vérifier les données de santé, dates, lois ou citations auprès de sources fiables.",
+          "Utiliser le chatbot comme brouillon ou source d'idées, jamais comme autorité finale."
+        ],
+        "heading": "Bien écrire ne veut pas dire savoir si quelque chose est vrai",
+        "label": "Illusion de sens",
+        "metaphor": "Un animateur qui lit parfaitement un texte dans une langue qu'il ne parle pas : la voix convainc, mais ne garantit pas la compréhension.",
+        "status": "Risque communicationnel · Fluidité sans compréhension",
+        "summary": "Un modèle probabiliste assemble des formes linguistiques plausibles sans contact avec la réalité. C'est nous qui construisons le sens en le lisant.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Supposer qu'un modèle entraîné sur des millions de pages web représente toute l'humanité à égalité."
+        ],
+        "doList": [
+          "Demander avec quelles données et dans quelles langues a été entraîné un outil éducatif ou professionnel.",
+          "Privilégier les projets qui documentent leurs sources et veillent à la diversité linguistique."
+        ],
+        "heading": "Aspirer tout Internet amplifie les préjugés existants",
+        "label": "Données sans tri",
+        "metaphor": "Charger tout un camion de livres sans jamais en ouvrir une seule couverture ne garantit pas d'avoir une bonne bibliothèque.",
+        "status": "Risque culturel · La taille ne fait pas la diversité",
+        "summary": "Lorsqu'un corpus d'entraînement est si immense que personne ne peut le vérifier, il charrie des biais historiques, de la haine et des oublis culturels.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Croire que le seul progrès possible en IA consiste à multiplier les serveurs et la consommation électrique."
+        ],
+        "doList": [
+          "Choisir des outils proportionnés au problème réel, plutôt que de tout automatiser par effet de mode.",
+          "Soutenir les réglementations et les critères publics de transparence environnementale et documentaire."
+        ],
+        "heading": "Plus grand ne veut pas toujours dire meilleur ni plus juste",
+        "label": "Empreinte et limites",
+        "metaphor": "Inutile d'allumer un four industriel pour faire griller deux tranches de pain à la maison.",
+        "status": "Proposition éthique · Évaluer avant de passer à l'échelle",
+        "summary": "Il convient de peser le coût énergétique, climatique et social avant d'entraîner des modèles toujours plus massifs.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Concept de perroquets stochastiques · Voir la référence complète en fin d'article",
+    "subtitle": "Parcourez chaque dimension pour comprendre pourquoi la fluidité d'un texte n'équivaut ni à la compréhension ni à la neutralité.",
+    "title": "Trois signaux d'alerte clés pour utiliser les chatbots avec discernement",
+    "type": "interactive-matrix"
+  }
+}

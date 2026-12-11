@@ -1,19 +1,29 @@
 #!/usr/bin/env node
 // redaccion/scripts/build.mjs
-// Generador de sitio estático modular (cero dependencias npm) listo para Cloudflare Pages.
-// Compila artículos validados en Markdown -> HTML5 accesible + RSS 2.0 + JSON API + sitemap.xml.
+// Generador de sitio estático modular multiidioma (ES, EN, IT, FR · cero dependencias npm) listo para Cloudflare Pages.
+// Compila portada principal + artículos validados en Markdown + traducciones -> HTML5 accesible + RSS 2.0 + JSON API + sitemap.xml.
 
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { escapeHtml, renderMarkdown } from "../lib/markdown.mjs";
 import { renderInteractiveWidget } from "../lib/widgets.mjs";
+import {
+  SUPPORTED_LANGS,
+  LANG_META,
+  UI_STRINGS,
+  formatDateForLang,
+  getCategoryLabel,
+  mergeLocalizedWidget
+} from "../lib/i18n.mjs";
 import { validateAllArticles } from "./validate.mjs";
+import { buildHomePages } from "./build-home.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REDACCION_ROOT = path.resolve(__dirname, "..");
 const SITE_ROOT = path.resolve(REDACCION_ROOT, "..");
 const OUT_DIR = path.join(SITE_ROOT, "articulos");
+const TRANSLATIONS_DIR = path.join(REDACCION_ROOT, "content", "translations");
 
 const LOGO_SVG = `<svg class="site-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="10 30 226 180" aria-hidden="true">
   <defs>
@@ -45,93 +55,225 @@ const LOGO_SVG = `<svg class="site-logo-svg" xmlns="http://www.w3.org/2000/svg" 
   <path d="M126.7 123H226C220 164 206 200 168 200H94Z" fill="#75A90F" mask="url(#pv-low)"/>
 </svg>`;
 
-function formatDateEsAr(isoDate) {
-  const [y, m, d] = String(isoDate).split("-").map(Number);
-  const months = [
-    "enero", "febrero", "marzo", "abril", "mayo", "junio",
-    "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"
-  ];
-  if (!y || !m || !d) return isoDate;
-  return `${d} de ${months[m - 1]} de ${y}`;
+function getCategoryMeta(categoryId, lang, config) {
+  const found = config.editorialRules.categories.find((c) => c.id === categoryId) || {
+    id: categoryId,
+    label: categoryId,
+    accent: "azul"
+  };
+  return {
+    id: found.id,
+    accent: found.accent,
+    label: getCategoryLabel(categoryId, lang, config)
+  };
 }
 
-function getCategoryMeta(categoryId, config) {
-  return (
-    config.editorialRules.categories.find((c) => c.id === categoryId) || {
-      id: categoryId,
-      label: categoryId,
-      accent: "azul"
-    }
-  );
+function getCanonicalArticleUrl(baseUrl, sectionPath, lang, slug) {
+  return lang === "es"
+    ? `${baseUrl}${sectionPath}/${slug}/`
+    : `${baseUrl}${sectionPath}/${lang}/${slug}/`;
 }
 
-function renderHeader({ assetPrefix, homeHref, currentPage }) {
+function getCanonicalIndexUrl(baseUrl, sectionPath, lang) {
+  return lang === "es"
+    ? `${baseUrl}${sectionPath}/`
+    : `${baseUrl}${sectionPath}/${lang}/`;
+}
+
+function renderHreflangLinks(urlByLang) {
+  return [
+    ...SUPPORTED_LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${escapeHtml(urlByLang[l])}">`),
+    `<link rel="alternate" hreflang="x-default" href="${escapeHtml(urlByLang.es)}">`
+  ].join("\n  ");
+}
+
+function renderAutoDetectScript(lang, redirectMap) {
+  if (lang !== "es") return "";
+  const mapJson = JSON.stringify(redirectMap).replace(/</g, "\\u003c");
+  return `<script>(function(){try{if(/bot|crawl|spider|slurp|bingpreview|googlebot|duckduckbot|yandex|baiduspider|facebookexternalhit|twitterbot|whatsapp|linkedinbot/i.test(navigator.userAgent))return;var s={es:1,en:1,it:1,fr:1};var p=localStorage.getItem('pv_lang');var t=p&&s[p]?p:null;if(!t){var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'es'];for(var i=0;i<ls.length;i++){var c=String(ls[i]||'').toLowerCase().slice(0,2);if(s[c]){t=c;break;}}}if(!t||t==='es')return;var m=${mapJson};if(m[t])location.replace(m[t]+location.hash);}catch(e){}})();</script>`;
+}
+
+function renderLangSwitcher(currentLang, langSwitchUrls, ariaLabel) {
+  const links = SUPPORTED_LANGS.map((l) => {
+    const isCurrent = l === currentLang;
+    return `<a href="${escapeHtml(langSwitchUrls[l])}" lang="${l}" hreflang="${l}" data-set-lang="${l}" title="${escapeHtml(LANG_META[l].name)}"${isCurrent ? ' aria-current="page"' : ""}>${LANG_META[l].label}</a>`;
+  }).join("");
+  return `<nav class="lang-switch" aria-label="${escapeHtml(ariaLabel)}">${links}</nav>`;
+}
+
+function renderHeader({ lang, siteHomeHref, articlesIndexHref, feedHref, currentPage, langSwitchUrls }) {
+  const ui = UI_STRINGS[lang];
   return `<header class="site-header">
   <div class="header-inner">
-    <a class="site-logo" href="${homeHref}">
+    <a class="site-logo" href="${escapeHtml(articlesIndexHref)}">
       ${LOGO_SVG}
       <span class="site-logo-text">
         <span class="site-logo-brand">ProfeVale.IA</span>
-        <span class="site-logo-sub">Artículos IA · Ética y Sociedad</span>
+        <span class="site-logo-sub">${escapeHtml(ui.logoSub)}</span>
       </span>
     </a>
 
-    <nav class="site-nav" aria-label="Principal">
-      <button
-        class="menu-button"
-        type="button"
-        popovertarget="site-menu"
-        popovertargetaction="toggle"
-        aria-controls="site-menu"
-      >
-        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-          <path d="M4 6h16M4 12h16M4 18h16"/>
-        </svg>
-        <span>Menú</span>
-      </button>
+    <div class="header-controls">
+      ${renderLangSwitcher(lang, langSwitchUrls, ui.langAria)}
 
-      <ul id="site-menu" class="site-menu" popover="auto">
-        <li><a href="${assetPrefix}../index.html">ProfeVale.IA</a></li>
-        <li><a href="${homeHref}"${currentPage === "index" ? ' aria-current="page"' : ""}>Artículos IA</a></li>
-        <li><a href="${homeHref}#fuentes-verificadas">Fuentes verificadas</a></li>
-        <li><a href="${assetPrefix}feed.xml">RSS</a></li>
-      </ul>
-    </nav>
+      <nav class="site-nav" aria-label="${escapeHtml(ui.navAria)}">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <span>${escapeHtml(ui.menuButton)}</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="${escapeHtml(siteHomeHref)}">${escapeHtml(ui.navHome)}</a></li>
+          <li><a href="${escapeHtml(articlesIndexHref)}"${currentPage === "index" ? ' aria-current="page"' : ""}>${escapeHtml(ui.navArticles)}</a></li>
+          <li><a href="${escapeHtml(articlesIndexHref)}#fuentes-verificadas">${escapeHtml(ui.navSources)}</a></li>
+          <li><a href="${escapeHtml(feedHref)}">${escapeHtml(ui.navRss)}</a></li>
+        </ul>
+      </nav>
+    </div>
   </div>
 </header>`;
 }
 
-function renderFooter(config, homeHref, assetPrefix) {
+function renderFooter(config, lang, siteHomeHref, articlesIndexHref, feedHref) {
+  const ui = UI_STRINGS[lang];
   return `<footer class="site-footer">
   <div class="container footer-grid">
     <div>
-      <p class="footer-brand">ProfeVale.IA · Artículos IA</p>
+      <p class="footer-brand">${escapeHtml(ui.footerBrand)}</p>
       <p class="footer-desc">
-        Artículos respaldados por fuentes verificadas, para comprender la inteligencia artificial sin jerga y fortalecer nuestro pensamiento crítico. Cada publicación enlaza directamente a investigaciones revisadas por pares u observatorios independientes.
+        ${escapeHtml(ui.footerDesc)}
       </p>
     </div>
-    <nav class="footer-nav" aria-label="Enlaces institucionales">
+    <nav class="footer-nav" aria-label="${escapeHtml(ui.footerNavAria)}">
       <ul>
-        <li><a href="${assetPrefix}../index.html">Inicio ProfeVale.IA</a></li>
-        <li><a href="${homeHref}">Portada de Artículos IA</a></li>
-        <li><a href="${homeHref}#fuentes-verificadas">Carta de Fuentes Verificadas</a></li>
-        <li><a href="${assetPrefix}feed.xml">Suscribirse por RSS</a></li>
-        <li><a href="mailto:${escapeHtml(config.site.author.email)}">Contacto editorial</a></li>
+        <li><a href="${escapeHtml(siteHomeHref)}">${escapeHtml(ui.footerHome)}</a></li>
+        <li><a href="${escapeHtml(articlesIndexHref)}">${escapeHtml(ui.footerIndex)}</a></li>
+        <li><a href="${escapeHtml(articlesIndexHref)}#fuentes-verificadas">${escapeHtml(ui.footerCharter)}</a></li>
+        <li><a href="${escapeHtml(feedHref)}">${escapeHtml(ui.footerRss)}</a></li>
+        <li><a href="mailto:${escapeHtml(config.site.author.email)}">${escapeHtml(ui.footerContact)}</a></li>
       </ul>
     </nav>
   </div>
   <div class="container footer-bottom">
-    <p>© ${new Date().getFullYear()} ${escapeHtml(config.site.author.name)} · Esquel / Montevideo · Inteligencia artificial con mirada humana.</p>
+    <p>© ${new Date().getFullYear()} ${escapeHtml(config.site.author.name)} · ${escapeHtml(ui.footerTagline)}</p>
   </div>
 </footer>`;
 }
 
-function renderArticlePage(item, allItems, config) {
+async function loadTranslation(lang, slug) {
+  if (lang === "es") return null;
+  const filePath = path.join(TRANSLATIONS_DIR, lang, `${slug}.json`);
+  try {
+    return JSON.parse(await fs.readFile(filePath, "utf8"));
+  } catch {
+    return null;
+  }
+}
+
+function localizeItem(item, lang, translation) {
+  if (lang === "es" || !translation) return item;
+
+  const fm = {
+    ...item.frontmatter,
+    title: translation.title || item.frontmatter.title,
+    summary: translation.summary || item.frontmatter.summary,
+    image_alt: translation.image_alt || item.frontmatter.image_alt,
+    read_time: translation.read_time || item.frontmatter.read_time,
+    tags: Array.isArray(translation.tags) && translation.tags.length ? translation.tags : item.frontmatter.tags
+  };
+
+  const trSec = translation.sections || {};
+  const sections = {
+    ...item.sections,
+    hook: {
+      heading: trSec.hook?.heading || item.sections.hook.heading,
+      content: trSec.hook?.content || item.sections.hook.content
+    },
+    breakdown: {
+      heading: trSec.breakdown?.heading || item.sections.breakdown.heading,
+      content: trSec.breakdown?.content || item.sections.breakdown.content
+    },
+    humanistic: {
+      heading: trSec.humanistic?.heading || item.sections.humanistic.heading,
+      content: trSec.humanistic?.content || item.sections.humanistic.content
+    },
+    transparency: {
+      heading: trSec.transparency?.heading || item.sections.transparency.heading,
+      content: trSec.transparency?.content || item.sections.transparency.content
+    }
+  };
+
+  const widgetData = mergeLocalizedWidget(item.widgetData, translation.widget);
+
+  return {
+    ...item,
+    frontmatter: fm,
+    sections,
+    widgetData
+  };
+}
+
+function stripDuplicateTransparencyBadges(md) {
+  return (md || "")
+    .split(/\r?\n/)
+    .filter((line) => {
+      const clean = line.replace(/[*_`>-]/g, "").trim();
+      if (!clean) return true;
+      // Filtrar las dos leyendas obligatorias (en ES/EN/IT/FR) porque ya se muestran como badges arriba
+      if (/Nano Banana Pro/i.test(clean)) return false;
+      if (
+        /^(Nota|Article|Articolo|Note)\s+(elaborada|prepared|drafted|written|created|produced|elaborato|realizzato|redatto|scritto|élaboré|rédigé|préparé|réalisé)/i.test(clean) &&
+        /(Inteligencia Artificial|Artificial Intelligence|Intelligenza Artificiale|Intelligence Artificielle)/i.test(clean)
+      ) {
+        return false;
+      }
+      return true;
+    })
+    .join("\n")
+    .trim();
+}
+
+function renderArticlePage(item, allItems, config, lang) {
+  const ui = UI_STRINGS[lang];
+  const meta = LANG_META[lang];
   const fm = item.frontmatter;
-  const cat = getCategoryMeta(fm.category, config);
-  const canonicalUrl = `${config.site.baseUrl}${config.site.sectionPath}/${fm.slug}/`;
+  const cat = getCategoryMeta(fm.category, lang, config);
+  const canonicalUrl = getCanonicalArticleUrl(config.site.baseUrl, config.site.sectionPath, lang, fm.slug);
   const imageUrl = `${config.site.baseUrl}${config.site.sectionPath}/${fm.image}`;
   const hasChartJs = item.widgetData?.type === "chartjs";
+
+  const siteRootPrefix = lang === "es" ? "../../" : "../../../";
+  const articulosAssetPrefix = lang === "es" ? "../" : "../../";
+  const siteHomeHref = lang === "es" ? "../../" : `../../../${lang}/`;
+  const articlesIndexHref = "../";
+  const feedHref = "../feed.xml";
+
+  const langSwitchUrls =
+    lang === "es"
+      ? {
+          es: "./",
+          en: `../en/${fm.slug}/`,
+          it: `../it/${fm.slug}/`,
+          fr: `../fr/${fm.slug}/`
+        }
+      : {
+          es: `../../${fm.slug}/`,
+          en: lang === "en" ? "./" : `../../en/${fm.slug}/`,
+          it: lang === "it" ? "./" : `../../it/${fm.slug}/`,
+          fr: lang === "fr" ? "./" : `../../fr/${fm.slug}/`
+        };
+
+  const urlByLang = Object.fromEntries(
+    SUPPORTED_LANGS.map((l) => [l, getCanonicalArticleUrl(config.site.baseUrl, config.site.sectionPath, l, fm.slug)])
+  );
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -140,7 +282,7 @@ function renderArticlePage(item, allItems, config) {
     description: fm.summary,
     datePublished: fm.date,
     dateModified: fm.date,
-    inLanguage: "es-AR",
+    inLanguage: meta.htmlLang,
     mainEntityOfPage: canonicalUrl,
     image: [imageUrl],
     author: {
@@ -166,22 +308,8 @@ function renderArticlePage(item, allItems, config) {
   };
 
   const related = allItems.filter((x) => x.frontmatter.slug !== fm.slug).slice(0, 2);
-
-  const widgetHtml = item.widgetData ? renderInteractiveWidget(item.widgetData, fm.slug) : "";
-
-  // Evitar duplicación: las dos leyendas obligatorias se muestran como badges una sola vez;
-  // aquí dejamos únicamente la cita bibliográfica y enlaces directos a la fuente original.
-  const citationOnlyMd = (item.sections.transparency.content || "")
-    .split(/\r?\n/)
-    .filter((line) => {
-      const clean = line.replace(/[*_`>-]/g, "").trim();
-      return (
-        clean !== "Nota elaborada con asistencia de Inteligencia Artificial." &&
-        clean !== "Imagen ilustrativa generada con Nano Banana Pro en Antigravity."
-      );
-    })
-    .join("\n")
-    .trim();
+  const widgetHtml = item.widgetData ? renderInteractiveWidget(item.widgetData, fm.slug, lang) : "";
+  const citationOnlyMd = stripDuplicateTransparencyBadges(item.sections.transparency.content);
 
   const tagsHtml = (fm.tags || [])
     .map((t) => `<li class="tag-chip">#${escapeHtml(t)}</li>`)
@@ -190,7 +318,7 @@ function renderArticlePage(item, allItems, config) {
   const relatedHtml = related
     .map((rel) => {
       const rfm = rel.frontmatter;
-      const rcat = getCategoryMeta(rfm.category, config);
+      const rcat = getCategoryMeta(rfm.category, lang, config);
       return `<article class="related-card">
         <a href="../${escapeHtml(rfm.slug)}/">
           <span class="cat-badge cat-badge--${escapeHtml(rcat.accent)}">${escapeHtml(rcat.label)}</span>
@@ -203,23 +331,29 @@ function renderArticlePage(item, allItems, config) {
     .join("\n");
 
   return `<!DOCTYPE html>
-<html lang="es-AR">
+<html lang="${meta.htmlLang}">
 <head>
+  ${renderAutoDetectScript(lang, {
+    en: `../en/${fm.slug}/`,
+    it: `../it/${fm.slug}/`,
+    fr: `../fr/${fm.slug}/`
+  })}
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${escapeHtml(fm.title)} | Artículos IA · ProfeVale.IA</title>
+  <title>${escapeHtml(fm.title)} | ${escapeHtml(ui.metaArticleSuffix)}</title>
   <meta name="description" content="${escapeHtml(fm.summary)}">
   <link rel="canonical" href="${escapeHtml(canonicalUrl)}">
+  ${renderHreflangLinks(urlByLang)}
   <meta name="author" content="${escapeHtml(config.site.author.name)}">
   <meta name="theme-color" content="#005388">
   <meta name="google-adsense-account" content="ca-pub-2853501498139214">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2853501498139214" crossorigin="anonymous"></script>
-  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
-  <link rel="icon" type="image/png" href="../../LogoProfeVale.png">
-  <link rel="alternate" type="application/rss+xml" title="Artículos IA · ProfeVale.IA" href="../feed.xml">
+  <link rel="icon" type="image/svg+xml" href="${siteRootPrefix}favicon.svg">
+  <link rel="icon" type="image/png" href="${siteRootPrefix}LogoProfeVale.png">
+  <link rel="alternate" type="application/rss+xml" title="${escapeHtml(ui.rssTitle)}" href="${feedHref}">
   <meta property="og:type" content="article">
-  <meta property="og:locale" content="es_AR">
-  <meta property="og:site_name" content="ProfeVale.IA · Artículos IA">
+  <meta property="og:locale" content="${meta.ogLocale}">
+  <meta property="og:site_name" content="${escapeHtml(ui.metaArticleSuffix)}">
   <meta property="og:title" content="${escapeHtml(fm.title)}">
   <meta property="og:description" content="${escapeHtml(fm.summary)}">
   <meta property="og:url" content="${escapeHtml(canonicalUrl)}">
@@ -232,31 +366,38 @@ function renderArticlePage(item, allItems, config) {
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/redaccion.css">
+  <link rel="stylesheet" href="${articulosAssetPrefix}assets/redaccion.css">
   ${hasChartJs ? '<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js" defer></script>' : ""}
-  <script type="module" src="../assets/redaccion.js"></script>
+  <script type="module" src="${articulosAssetPrefix}assets/redaccion.js"></script>
 </head>
 <body class="page-article">
   <div id="reading-progress" class="reading-progress"></div>
-  <a href="#contenido-principal" class="skip-link visually-hidden">Saltar al contenido principal</a>
+  <a href="#contenido-principal" class="skip-link visually-hidden">${escapeHtml(ui.skipToContent)}</a>
 
-  ${renderHeader({ assetPrefix: "../", homeHref: "../index.html", currentPage: "article" })}
+  ${renderHeader({
+    lang,
+    siteHomeHref,
+    articlesIndexHref,
+    feedHref,
+    currentPage: "article",
+    langSwitchUrls
+  })}
 
   <main class="article-main">
     <article class="article-shell">
       <header class="article-hero container">
-        <nav class="breadcrumb" aria-label="Ruta de navegación">
+        <nav class="breadcrumb" aria-label="${escapeHtml(ui.breadcrumbAria)}">
           <ol>
-            <li><a href="../../index.html">Inicio</a></li>
-            <li><a href="../index.html">Artículos IA</a></li>
+            <li><a href="${escapeHtml(siteHomeHref)}">${escapeHtml(ui.breadcrumbHome)}</a></li>
+            <li><a href="${escapeHtml(articlesIndexHref)}">${escapeHtml(ui.sectionName)}</a></li>
             <li aria-current="page">${escapeHtml(cat.label)}</li>
           </ol>
         </nav>
 
         <div class="article-meta-top">
           <span class="cat-badge cat-badge--${escapeHtml(cat.accent)}">${escapeHtml(cat.label)}</span>
-          <time datetime="${escapeHtml(fm.date)}">${escapeHtml(formatDateEsAr(fm.date))}</time>
-          <span class="read-time">Lectura: ${escapeHtml(fm.read_time)}</span>
+          <time datetime="${escapeHtml(fm.date)}">${escapeHtml(formatDateForLang(fm.date, lang))}</time>
+          <span class="read-time">${escapeHtml(ui.readTimePrefix)} ${escapeHtml(fm.read_time)}</span>
         </div>
 
         <h1 id="contenido-principal" tabindex="-1">${escapeHtml(fm.title)}</h1>
@@ -264,69 +405,76 @@ function renderArticlePage(item, allItems, config) {
 
         <div class="article-toolbar">
           <div class="author-byline">
-            <span>Por <strong>Profe Vale (Vale Bodnar)</strong></span>
+            <span>${escapeHtml(ui.bylinePrefix)} <strong>Profe Vale (Vale Bodnar)</strong></span>
           </div>
 
-          <div class="reader-tools" role="group" aria-label="Herramientas de lectura">
-            <button type="button" class="tool-btn" data-font-scale="toggle" aria-pressed="false">
-              <span aria-hidden="true">A+</span> Letra cómoda
+          <div class="reader-tools" role="group" aria-label="${escapeHtml(ui.readerToolsAria)}">
+            <button
+              type="button"
+              class="tool-btn"
+              data-font-scale="toggle"
+              data-msg-on="${escapeHtml(ui.fontScaleOn)}"
+              data-msg-off="${escapeHtml(ui.fontScaleOff)}"
+              aria-pressed="false"
+            >
+              <span aria-hidden="true">A+</span> ${escapeHtml(ui.fontScaleLabel)}
             </button>
           </div>
         </div>
 
         <figure class="article-cover">
           <img
-            src="../${escapeHtml(fm.image)}"
+            src="${articulosAssetPrefix}${escapeHtml(fm.image)}"
             alt="${escapeHtml(fm.image_alt)}"
             width="1376"
             height="768"
             fetchpriority="high"
             decoding="async"
           >
-          <figcaption>Imagen ilustrativa generada con Inteligencia Artificial.</figcaption>
+          <figcaption>${escapeHtml(ui.coverCaption)}</figcaption>
         </figure>
       </header>
 
       <div class="article-body container">
         <section class="prose-block prose-block--hook" aria-labelledby="sec-hook">
-          <h2 id="sec-hook" class="section-kicker-heading">${escapeHtml(item.sections.hook.heading || "El dilema cotidiano")}</h2>
+          <h2 id="sec-hook" class="section-kicker-heading">${escapeHtml(item.sections.hook.heading || ui.hookFallbackHeading)}</h2>
           ${renderMarkdown(item.sections.hook.content)}
         </section>
 
         <section class="prose-block" aria-labelledby="sec-breakdown">
-          <h2 id="sec-breakdown">${escapeHtml(item.sections.breakdown.heading || "Qué encontró la investigación, en palabras simples")}</h2>
+          <h2 id="sec-breakdown">${escapeHtml(item.sections.breakdown.heading || ui.breakdownFallbackHeading)}</h2>
           ${renderMarkdown(item.sections.breakdown.content)}
         </section>
 
         ${widgetHtml}
 
         <section class="prose-block prose-block--humanistic" aria-labelledby="sec-humanistic">
-          <span class="humanistic-label">Mirada humanista y ética</span>
-          <h2 id="sec-humanistic">${escapeHtml(item.sections.humanistic.heading || "Dignidad, autonomía y comunidad")}</h2>
+          <span class="humanistic-label">${escapeHtml(ui.humanisticLabel)}</span>
+          <h2 id="sec-humanistic">${escapeHtml(item.sections.humanistic.heading || ui.humanisticFallbackHeading)}</h2>
           ${renderMarkdown(item.sections.humanistic.content)}
         </section>
 
         <aside class="transparency-box" aria-labelledby="sec-transparency">
           <h2 id="sec-transparency">
             <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
-            Nota al pie, transparencia y fuente verificada
+            ${escapeHtml(ui.transparencyHeading)}
           </h2>
           <div class="transparency-badges">
-            <span class="t-badge">Nota elaborada con asistencia de Inteligencia Artificial.</span>
-            <span class="t-badge">Imagen ilustrativa generada con Nano Banana Pro en Antigravity.</span>
+            <span class="t-badge">${escapeHtml(ui.transparencyBadge1)}</span>
+            <span class="t-badge">${escapeHtml(ui.transparencyBadge2)}</span>
           </div>
           <div class="transparency-citation">
             ${renderMarkdown(citationOnlyMd)}
           </div>
           <p class="source-direct-cta">
             <a class="btn-outline" href="${escapeHtml(fm.source_url)}" target="_blank" rel="noopener noreferrer">
-              Leer documento original en ${escapeHtml(item.matchedSource.name)}
-              <span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+              ${escapeHtml(ui.sourceCtaPrefix)} ${escapeHtml(item.matchedSource.name)}
+              <span class="visually-hidden">${escapeHtml(ui.opensNewTab)}</span>
             </a>
           </p>
         </aside>
 
-        <ul class="tag-list" role="list" aria-label="Etiquetas de la nota">
+        <ul class="tag-list" role="list" aria-label="${escapeHtml(ui.tagsAria)}">
           ${tagsHtml}
         </ul>
       </div>
@@ -336,7 +484,7 @@ function renderArticlePage(item, allItems, config) {
       related.length
         ? `<section class="related-section" aria-labelledby="related-heading">
       <div class="container">
-        <h2 id="related-heading">Seguí leyendo en la Redacción</h2>
+        <h2 id="related-heading">${escapeHtml(ui.relatedHeading)}</h2>
         <div class="related-grid">${relatedHtml}</div>
       </div>
     </section>`
@@ -346,22 +494,45 @@ function renderArticlePage(item, allItems, config) {
 
   <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
 
-  ${renderFooter(config, "../index.html", "../")}
+  ${renderFooter(config, lang, siteHomeHref, articlesIndexHref, feedHref)}
 </body>
 </html>`;
 }
 
-function renderIndexPage(sortedItems, config) {
-  const canonicalUrl = `${config.site.baseUrl}${config.site.sectionPath}/`;
+function renderIndexPage(sortedItems, config, lang) {
+  const ui = UI_STRINGS[lang];
+  const meta = LANG_META[lang];
+  const canonicalUrl = getCanonicalIndexUrl(config.site.baseUrl, config.site.sectionPath, lang);
   const lead = sortedItems[0];
   const rest = sortedItems.slice(1);
 
+  const siteRootPrefix = lang === "es" ? "../" : "../../";
+  const articulosAssetPrefix = lang === "es" ? "./" : "../";
+  const siteHomeHref = lang === "es" ? "../" : `../../${lang}/`;
+  const articlesIndexHref = "./";
+  const feedHref = "./feed.xml";
+
+  const langSwitchUrls =
+    lang === "es"
+      ? { es: "./", en: "./en/", it: "./it/", fr: "./fr/" }
+      : {
+          es: "../",
+          en: lang === "en" ? "./" : "../en/",
+          it: lang === "it" ? "./" : "../it/",
+          fr: lang === "fr" ? "./" : "../fr/"
+        };
+
+  const urlByLang = Object.fromEntries(
+    SUPPORTED_LANGS.map((l) => [l, getCanonicalIndexUrl(config.site.baseUrl, config.site.sectionPath, l)])
+  );
+
   const categoryButtons = [
-    `<button type="button" class="filter-chip is-active" data-filter-category="all" aria-pressed="true">Todas (${sortedItems.length})</button>`,
+    `<button type="button" class="filter-chip is-active" data-filter-category="all" aria-pressed="true">${escapeHtml(ui.filterAll)} (${sortedItems.length})</button>`,
     ...config.editorialRules.categories.map((c) => {
       const count = sortedItems.filter((x) => x.frontmatter.category === c.id).length;
       if (count === 0) return "";
-      return `<button type="button" class="filter-chip" data-filter-category="${escapeHtml(c.id)}" aria-pressed="false">${escapeHtml(c.label)} (${count})</button>`;
+      const label = getCategoryLabel(c.id, lang, config);
+      return `<button type="button" class="filter-chip" data-filter-category="${escapeHtml(c.id)}" aria-pressed="false">${escapeHtml(label)} (${count})</button>`;
     })
   ]
     .filter(Boolean)
@@ -369,7 +540,7 @@ function renderIndexPage(sortedItems, config) {
 
   const renderCard = (item, isLead = false) => {
     const fm = item.frontmatter;
-    const cat = getCategoryMeta(fm.category, config);
+    const cat = getCategoryMeta(fm.category, lang, config);
     const searchBlob = `${fm.title} ${fm.summary} ${(fm.tags || []).join(" ")} ${item.matchedSource.name} ${cat.label}`.toLowerCase();
 
     return `<article
@@ -379,7 +550,7 @@ function renderIndexPage(sortedItems, config) {
     >
       <a class="news-card-media" href="./${escapeHtml(fm.slug)}/">
         <img
-          src="./${escapeHtml(fm.image)}"
+          src="${articulosAssetPrefix}${escapeHtml(fm.image)}"
           alt="${escapeHtml(fm.image_alt)}"
           width="1376"
           height="768"
@@ -391,13 +562,13 @@ function renderIndexPage(sortedItems, config) {
         <div class="news-card-meta">
           <span class="cat-badge cat-badge--${escapeHtml(cat.accent)}">${escapeHtml(cat.label)}</span>
           <span class="source-tag">${escapeHtml(item.matchedSource.name)}</span>
-          ${item.widgetData?.type === "chartjs" ? '<span class="widget-pill">Con gráfico interactivo</span>' : ""}
+          ${item.widgetData?.type === "chartjs" ? `<span class="widget-pill">${escapeHtml(ui.widgetPill)}</span>` : ""}
         </div>
         <h3><a href="./${escapeHtml(fm.slug)}/">${escapeHtml(fm.title)}</a></h3>
         <p>${escapeHtml(fm.summary)}</p>
         <div class="news-card-foot">
-          <span>${escapeHtml(formatDateEsAr(fm.date))} · ${escapeHtml(fm.read_time)}</span>
-          <span class="card-cta" aria-hidden="true">Leer nota →</span>
+          <span>${escapeHtml(formatDateForLang(fm.date, lang))} · ${escapeHtml(fm.read_time)}</span>
+          <span class="card-cta" aria-hidden="true">${escapeHtml(ui.readMore)}</span>
         </div>
       </div>
     </article>`;
@@ -412,79 +583,106 @@ function renderIndexPage(sortedItems, config) {
     )
     .join("\n");
 
+  const initialStatus =
+    sortedItems.length === 1
+      ? ui.statusSingle
+      : ui.statusPlural.replace("{n}", String(sortedItems.length));
+
   return `<!DOCTYPE html>
-<html lang="es-AR">
+<html lang="${meta.htmlLang}">
 <head>
+  ${renderAutoDetectScript(lang, { en: "./en/", it: "./it/", fr: "./fr/" })}
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Artículos IA | ProfeVale.IA</title>
-  <meta name="description" content="Artículos respaldados por fuentes verificadas, para comprender la inteligencia artificial sin jerga y fortalecer nuestro pensamiento crítico. Por Profe Vale.">
+  <title>${escapeHtml(ui.metaIndexTitle)}</title>
+  <meta name="description" content="${escapeHtml(ui.metaIndexDesc)}">
   <link rel="canonical" href="${escapeHtml(canonicalUrl)}">
+  ${renderHreflangLinks(urlByLang)}
   <meta name="author" content="${escapeHtml(config.site.author.name)}">
   <meta name="theme-color" content="#005388">
   <meta name="google-adsense-account" content="ca-pub-2853501498139214">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2853501498139214" crossorigin="anonymous"></script>
-  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-  <link rel="icon" type="image/png" href="../LogoProfeVale.png">
-  <link rel="alternate" type="application/rss+xml" title="Artículos IA · ProfeVale.IA" href="./feed.xml">
+  <link rel="icon" type="image/svg+xml" href="${siteRootPrefix}favicon.svg">
+  <link rel="icon" type="image/png" href="${siteRootPrefix}LogoProfeVale.png">
+  <link rel="alternate" type="application/rss+xml" title="${escapeHtml(ui.rssTitle)}" href="${feedHref}">
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="es_AR">
+  <meta property="og:locale" content="${meta.ogLocale}">
   <meta property="og:site_name" content="ProfeVale.IA">
-  <meta property="og:title" content="Artículos IA | ProfeVale.IA">
-  <meta property="og:description" content="Artículos respaldados por fuentes verificadas, para comprender la inteligencia artificial sin jerga y fortalecer nuestro pensamiento crítico.">
+  <meta property="og:title" content="${escapeHtml(ui.metaIndexTitle)}">
+  <meta property="og:description" content="${escapeHtml(ui.metaIndexOgDesc)}">
   <meta property="og:url" content="${escapeHtml(canonicalUrl)}">
   <meta property="og:image" content="${escapeHtml(config.site.baseUrl)}/og-profevale.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./assets/redaccion.css">
-  <script type="module" src="./assets/redaccion.js"></script>
+  <link rel="stylesheet" href="${articulosAssetPrefix}assets/redaccion.css">
+  <script type="module" src="${articulosAssetPrefix}assets/redaccion.js"></script>
 </head>
 <body class="page-index">
-  <a href="#contenido-principal" class="skip-link visually-hidden">Saltar al contenido principal</a>
+  <a href="#contenido-principal" class="skip-link visually-hidden">${escapeHtml(ui.skipToContent)}</a>
 
-  ${renderHeader({ assetPrefix: "./", homeHref: "./index.html", currentPage: "index" })}
+  ${renderHeader({
+    lang,
+    siteHomeHref,
+    articlesIndexHref,
+    feedHref,
+    currentPage: "index",
+    langSwitchUrls
+  })}
 
   <main>
     <section class="newsroom-hero">
       <div class="container">
         <div class="hero-kicker-row">
-          <span class="kicker">Artículos IA · ProfeVale.IA</span>
-          <button type="button" class="tool-btn" data-font-scale="toggle" aria-pressed="false">
-            <span aria-hidden="true">A+</span> Letra cómoda
+          <span class="kicker">${escapeHtml(ui.heroKicker)}</span>
+          <button
+            type="button"
+            class="tool-btn"
+            data-font-scale="toggle"
+            data-msg-on="${escapeHtml(ui.fontScaleOn)}"
+            data-msg-off="${escapeHtml(ui.fontScaleOff)}"
+            aria-pressed="false"
+          >
+            <span aria-hidden="true">A+</span> ${escapeHtml(ui.fontScaleLabel)}
           </button>
         </div>
         <h1 id="contenido-principal" tabindex="-1">
-          Mis artículos sobre IA, <span class="accent-hand">con mirada humana</span>
+          ${escapeHtml(ui.heroTitlePrefix)}<span class="accent-hand">${escapeHtml(ui.heroTitleHand)}</span>
         </h1>
         <p class="hero-lead">
-          Artículos respaldados por fuentes verificadas, para comprender la inteligencia artificial sin jerga y fortalecer nuestro pensamiento crítico en el trabajo, la escuela y la vida cotidiana.
+          ${escapeHtml(ui.heroLead)}
         </p>
 
         <search class="filter-bar">
           <div class="search-field">
-            <label for="notas-search">Buscar por tema, fuente o palabra clave</label>
-            <input id="notas-search" type="search" placeholder="Ej.: UNESCO, trabajo, sesgos, escuela..." autocomplete="off">
+            <label for="notas-search">${escapeHtml(ui.searchLabel)}</label>
+            <input id="notas-search" type="search" placeholder="${escapeHtml(ui.searchPlaceholder)}" autocomplete="off">
           </div>
-          <div class="filter-chips" role="group" aria-label="Filtrar notas por eje temático">
+          <div class="filter-chips" role="group" aria-label="${escapeHtml(ui.filterGroupAria)}">
             ${categoryButtons}
           </div>
         </search>
-        <p id="filter-status" class="filter-status" aria-live="polite">
-          Mostrando ${sortedItems.length} notas verificadas.
+        <p
+          id="filter-status"
+          class="filter-status"
+          aria-live="polite"
+          data-status-single="${escapeHtml(ui.statusSingle)}"
+          data-status-plural="${escapeHtml(ui.statusPlural)}"
+        >
+          ${escapeHtml(initialStatus)}
         </p>
       </div>
     </section>
 
     <section class="newsroom-feed" aria-labelledby="feed-heading">
       <div class="container">
-        <h2 id="feed-heading" class="visually-hidden">Artículos publicados</h2>
+        <h2 id="feed-heading" class="visually-hidden">${escapeHtml(ui.feedHeading)}</h2>
         <div class="news-grid" id="news-grid">
           ${renderCard(lead, true)}
           ${rest.map((item) => renderCard(item, false)).join("\n")}
         </div>
         <p id="empty-state" class="empty-state" hidden>
-          No encontramos notas con ese filtro. Probá borrando la búsqueda o eligiendo “Todas”.
+          ${escapeHtml(ui.emptyState)}
         </p>
       </div>
     </section>
@@ -492,17 +690,17 @@ function renderIndexPage(sortedItems, config) {
     <section id="fuentes-verificadas" class="charter-section" aria-labelledby="charter-heading">
       <div class="container charter-layout">
         <div class="charter-intro">
-          <span class="kicker">Compromiso editorial y verificación estricta</span>
-          <h2 id="charter-heading">Solo publico a partir de fuentes validadas</h2>
+          <span class="kicker">${escapeHtml(ui.charterKicker)}</span>
+          <h2 id="charter-heading">${escapeHtml(ui.charterHeading)}</h2>
           <p>
-            Cada artículo parte exclusivamente de investigaciones revisadas por pares o de observatorios independientes reconocidos, e incluye al pie su cita completa y enlace directo al documento original.
+            ${escapeHtml(ui.charterP1)}
           </p>
           <p class="charter-note">
-            <strong>Transparencia total:</strong> Todas las piezas se elaboran con asistencia de Inteligencia Artificial bajo mi curaduría editorial y llevan sus leyendas visibles al pie.
+            <strong>${escapeHtml(ui.charterNoteStrong)}</strong> ${escapeHtml(ui.charterNoteBody)}
           </p>
         </div>
 
-        <ul class="whitelist-grid" role="list" aria-label="Lista blanca de fuentes verificadas">
+        <ul class="whitelist-grid" role="list" aria-label="${escapeHtml(ui.whitelistAria)}">
           ${whitelistItemsHtml}
         </ul>
       </div>
@@ -511,37 +709,41 @@ function renderIndexPage(sortedItems, config) {
 
   <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
 
-  ${renderFooter(config, "./index.html", "./")}
+  ${renderFooter(config, lang, siteHomeHref, articlesIndexHref, feedHref)}
 </body>
 </html>`;
 }
 
-function renderRssFeed(sortedItems, config) {
-  const base = `${config.site.baseUrl}${config.site.sectionPath}`;
+function renderRssFeed(sortedItems, config, lang) {
+  const ui = UI_STRINGS[lang];
+  const meta = LANG_META[lang];
+  const baseIndex = getCanonicalIndexUrl(config.site.baseUrl, config.site.sectionPath, lang);
+  const xslHref = lang === "es" ? "feed.xsl" : "../feed.xsl";
+
   const itemsXml = sortedItems
     .map((item) => {
       const fm = item.frontmatter;
-      const url = `${base}/${fm.slug}/`;
+      const url = getCanonicalArticleUrl(config.site.baseUrl, config.site.sectionPath, lang, fm.slug);
       return `    <item>
       <title>${escapeHtml(fm.title)}</title>
       <link>${escapeHtml(url)}</link>
       <guid isPermaLink="true">${escapeHtml(url)}</guid>
       <pubDate>${new Date(`${fm.date}T12:00:00Z`).toUTCString()}</pubDate>
-      <description>${escapeHtml(fm.summary)} — Fuente verificada: ${escapeHtml(item.matchedSource.name)} (${escapeHtml(fm.source_doi)}).</description>
+      <description>${escapeHtml(fm.summary)} — ${escapeHtml(ui.rssSourcePrefix)} ${escapeHtml(item.matchedSource.name)} (${escapeHtml(fm.source_doi)}).</description>
       <category>${escapeHtml(fm.category)}</category>
     </item>`;
     })
     .join("\n");
 
   return `<?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="feed.xsl"?>
+<?xml-stylesheet type="text/xsl" href="${xslHref}"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>${escapeHtml(config.site.name)}</title>
-    <link>${escapeHtml(base)}/</link>
-    <atom:link href="${escapeHtml(base)}/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>Divulgación crítica y pedagógica sobre ética en Inteligencia Artificial, derechos digitales y sociedad por Profe Vale.</description>
-    <language>es-ar</language>
+    <title>${escapeHtml(ui.rssTitle)}</title>
+    <link>${escapeHtml(baseIndex)}</link>
+    <atom:link href="${escapeHtml(baseIndex)}feed.xml" rel="self" type="application/rss+xml"/>
+    <description>${escapeHtml(ui.rssDesc)}</description>
+    <language>${meta.rssLang}</language>
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
 ${itemsXml}
   </channel>
@@ -554,17 +756,56 @@ async function updateSitemap(sortedItems, config) {
   const today = new Date().toISOString().slice(0, 10);
   const base = config.site.baseUrl;
 
+  const homeAlts = {
+    es: `${base}/`,
+    en: `${base}/en/`,
+    it: `${base}/it/`,
+    fr: `${base}/fr/`
+  };
+
+  const indexAlts = Object.fromEntries(
+    SUPPORTED_LANGS.map((l) => [l, getCanonicalIndexUrl(base, config.site.sectionPath, l)])
+  );
+
+  const renderAlts = (altMap) =>
+    [
+      ...SUPPORTED_LANGS.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${escapeHtml(altMap[l])}"/>`),
+      `<xhtml:link rel="alternate" hreflang="x-default" href="${escapeHtml(altMap.es)}"/>`
+    ].join("");
+
   const urls = [
-    { loc: `${base}/`, lastmod: "2026-11-30", changefreq: "weekly", priority: "1.0" },
-    { loc: `${base}/cooperacion`, lastmod: "2026-11-28", changefreq: "monthly", priority: "0.9" },
-    { loc: `${base}/articulos/`, lastmod: today, changefreq: "daily", priority: "0.95" },
-    ...sortedItems.map((item) => ({
-      loc: `${base}/articulos/${item.frontmatter.slug}/`,
-      lastmod: item.frontmatter.date,
-      changefreq: "monthly",
-      priority: "0.85"
+    // Portadas en 4 idiomas
+    ...SUPPORTED_LANGS.map((l) => ({
+      loc: homeAlts[l],
+      lastmod: today,
+      changefreq: "weekly",
+      priority: l === "es" ? "1.0" : "0.95",
+      alts: homeAlts
     })),
-    // Apps de micro:bit enlazadas desde la portada (sin lastmod: no se actualizan seguido)
+    { loc: `${base}/cooperacion`, lastmod: "2026-11-28", changefreq: "monthly", priority: "0.9" },
+    // Índices de Artículos IA en 4 idiomas
+    ...SUPPORTED_LANGS.map((l) => ({
+      loc: indexAlts[l],
+      lastmod: today,
+      changefreq: "daily",
+      priority: l === "es" ? "0.95" : "0.9",
+      alts: indexAlts
+    })),
+    // Artículos individuales en 4 idiomas
+    ...sortedItems.flatMap((item) => {
+      const slug = item.frontmatter.slug;
+      const alts = Object.fromEntries(
+        SUPPORTED_LANGS.map((l) => [l, getCanonicalArticleUrl(base, config.site.sectionPath, l, slug)])
+      );
+      return SUPPORTED_LANGS.map((l) => ({
+        loc: alts[l],
+        lastmod: item.frontmatter.date,
+        changefreq: "monthly",
+        priority: l === "es" ? "0.85" : "0.8",
+        alts
+      }));
+    }),
+    // Apps de micro:bit
     ...["AppMicrobitRF", "AppMicrobitFlechas", "AppMicrobitImageTrainer", "AppMicrobitTeachable"].map((app) => ({
       loc: `${base}/${app}/`,
       changefreq: "yearly",
@@ -573,11 +814,11 @@ async function updateSitemap(sortedItems, config) {
   ];
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urls
   .map(
     (u) =>
-      `  <url><loc>${escapeHtml(u.loc)}</loc>${u.lastmod ? `<lastmod>${escapeHtml(u.lastmod)}</lastmod>` : ""}<changefreq>${u.changefreq}</changefreq><priority>${u.priority}</priority></url>`
+      `  <url><loc>${escapeHtml(u.loc)}</loc>${u.alts ? renderAlts(u.alts) : ""}${u.lastmod ? `<lastmod>${escapeHtml(u.lastmod)}</lastmod>` : ""}<changefreq>${u.changefreq}</changefreq><priority>${u.priority}</priority></url>`
   )
   .join("\n")}
 </urlset>
@@ -592,64 +833,81 @@ async function main() {
     process.exit(1);
   }
 
+  // 0. Compilar portada principal en 4 idiomas (ES, EN, IT, FR)
+  await buildHomePages();
+
   const active = results.filter((item) => {
     const st = String(item.frontmatter.status || "published").toLowerCase();
     return st === "published" || st === "publicado";
   });
 
-  const sorted = [...active].sort((a, b) =>
+  const sortedEs = [...active].sort((a, b) =>
     String(b.frontmatter.date).localeCompare(String(a.frontmatter.date))
   );
 
   await fs.mkdir(OUT_DIR, { recursive: true });
 
-  // 1. Compilar páginas individuales de artículos
-  for (const item of sorted) {
-    const slugDir = path.join(OUT_DIR, item.frontmatter.slug);
-    await fs.mkdir(slugDir, { recursive: true });
-    const html = renderArticlePage(item, sorted, config);
-    await fs.writeFile(path.join(slugDir, "index.html"), html, "utf8");
+  const translationStats = { en: 0, it: 0, fr: 0 };
+
+  for (const lang of SUPPORTED_LANGS) {
+    const langOutDir = lang === "es" ? OUT_DIR : path.join(OUT_DIR, lang);
+    await fs.mkdir(langOutDir, { recursive: true });
+
+    const localizedSorted = [];
+    for (const item of sortedEs) {
+      const tr = await loadTranslation(lang, item.frontmatter.slug);
+      if (lang !== "es" && tr) translationStats[lang]++;
+      localizedSorted.push(localizeItem(item, lang, tr));
+    }
+
+    // 1. Páginas individuales
+    for (const item of localizedSorted) {
+      const slugDir = path.join(langOutDir, item.frontmatter.slug);
+      await fs.mkdir(slugDir, { recursive: true });
+      const html = renderArticlePage(item, localizedSorted, config, lang);
+      await fs.writeFile(path.join(slugDir, "index.html"), html, "utf8");
+    }
+
+    // 2. Portada de Artículos IA del idioma
+    await fs.writeFile(path.join(langOutDir, "index.html"), renderIndexPage(localizedSorted, config, lang), "utf8");
+
+    // 3. RSS feed del idioma
+    await fs.writeFile(path.join(langOutDir, "feed.xml"), renderRssFeed(localizedSorted, config, lang), "utf8");
+
+    // 4. Manifiesto JSON del idioma
+    const manifest = {
+      generated_at: new Date().toISOString(),
+      language: LANG_META[lang].htmlLang,
+      site: getCanonicalIndexUrl(config.site.baseUrl, config.site.sectionPath, lang),
+      count: localizedSorted.length,
+      articles: localizedSorted.map((item) => ({
+        title: item.frontmatter.title,
+        slug: item.frontmatter.slug,
+        url: getCanonicalArticleUrl(config.site.baseUrl, config.site.sectionPath, lang, item.frontmatter.slug),
+        date: item.frontmatter.date,
+        category: item.frontmatter.category,
+        tags: item.frontmatter.tags,
+        read_time: item.frontmatter.read_time,
+        summary: item.frontmatter.summary,
+        source_org: item.matchedSource.name,
+        source_url: item.frontmatter.source_url,
+        source_doi: item.frontmatter.source_doi,
+        image: `${config.site.baseUrl}${config.site.sectionPath}/${item.frontmatter.image}`,
+        has_widget: Boolean(item.widgetData),
+        widget_type: item.widgetData?.type || null,
+        has_interactive_chart: item.widgetData?.type === "chartjs",
+        nano_banana_style: item.frontmatter.nano_banana_style
+      }))
+    };
+    await fs.writeFile(path.join(langOutDir, "articles.json"), JSON.stringify(manifest, null, 2), "utf8");
   }
 
-  // 2. Compilar portada /notas/index.html
-  await fs.writeFile(path.join(OUT_DIR, "index.html"), renderIndexPage(sorted, config), "utf8");
+  // 5. Actualizar sitemap.xml multiidioma
+  await updateSitemap(sortedEs, config);
 
-  // 3. Compilar RSS feed
-  await fs.writeFile(path.join(OUT_DIR, "feed.xml"), renderRssFeed(sorted, config), "utf8");
-
-  // 4. Compilar índice JSON (útil para integraciones, búsqueda externa o ValeBot RAG)
-  const manifest = {
-    generated_at: new Date().toISOString(),
-    site: `${config.site.baseUrl}${config.site.sectionPath}/`,
-    count: sorted.length,
-    articles: sorted.map((item) => ({
-      title: item.frontmatter.title,
-      slug: item.frontmatter.slug,
-      url: `${config.site.baseUrl}${config.site.sectionPath}/${item.frontmatter.slug}/`,
-      date: item.frontmatter.date,
-      category: item.frontmatter.category,
-      tags: item.frontmatter.tags,
-      read_time: item.frontmatter.read_time,
-      summary: item.frontmatter.summary,
-      source_org: item.matchedSource.name,
-      source_url: item.frontmatter.source_url,
-      source_doi: item.frontmatter.source_doi,
-      image: `${config.site.baseUrl}${config.site.sectionPath}/${item.frontmatter.image}`,
-      has_widget: Boolean(item.widgetData),
-      widget_type: item.widgetData?.type || null,
-      has_interactive_chart: item.widgetData?.type === "chartjs",
-      nano_banana_style: item.frontmatter.nano_banana_style
-    }))
-  };
-  await fs.writeFile(path.join(OUT_DIR, "articles.json"), JSON.stringify(manifest, null, 2), "utf8");
-
-  // 5. Actualizar sitemap.xml
-  await updateSitemap(sorted, config);
-
-  console.log(`Compilación exitosa: ${sorted.length} nota(s) generadas en ${OUT_DIR}`);
-  for (const item of sorted) {
-    console.log(`  ✓ /articulos/${item.frontmatter.slug}/index.html (${item.matchedSource.name})`);
-  }
+  console.log(
+    `Compilación exitosa: portada + ${sortedEs.length} nota(s) generadas en 4 idiomas (EN: ${translationStats.en}/${sortedEs.length}, IT: ${translationStats.it}/${sortedEs.length}, FR: ${translationStats.fr}/${sortedEs.length}).`
+  );
 }
 
 main().catch((err) => {

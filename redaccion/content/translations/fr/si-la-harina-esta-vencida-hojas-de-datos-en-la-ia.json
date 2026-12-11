@@ -1,0 +1,87 @@
+{
+  "image_alt": "Photographie éditoriale en 35 mm d’une cuisine familiale baignée par la lumière naturelle du matin : sur un plan de travail en bois reposent un sachet de farine en papier kraft muni d’une étiquette simple, un cahier de recettes manuscrit ouvert, un rouleau à pâtisserie en bois, des bols en céramique et un torchon en lin.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Dans l’industrie électronique, même le plus petit composant est accompagné d’une **fiche technique** (*datasheet*) qui précise comment il a été testé, quelle tension il supporte et dans quelles conditions il tombe en panne. À l’inverse, pendant des années, les jeux de données servant à entraîner des systèmes d’intelligence artificielle ont été partagés et réutilisés à l’aveugle, y compris dans des domaines aussi sensibles que la santé, la justice ou l’emploi.\n\nPour combler ce manque est née la proposition des **fiches de données** : que chaque jeu de données soit accompagné d’une fiche standardisée, construite autour de questions claires portant sur **sept étapes de son cycle de vie** :\n\n1. **Motivation :** dans quel but cette base de données a-t-elle été créée et qui a financé le travail ?\n2. **Composition :** que représentent les enregistrements (personnes, documents, images), combien sont-ils et contiennent-ils des informations personnelles sensibles ?\n3. **Processus de collecte :** comment les données ont-elles été obtenues — ont-elles été recueillies directement ou aspirées sur Internet — et y a-t-il eu un **consentement éclairé** lorsqu’elles concernaient des personnes ?\n4. **Prétraitement, nettoyage et étiquetage :** qu’est-ce qui a été supprimé, modifié ou classifié, et qui a réalisé ce travail ?\n5. **Usages :** pour quelles tâches convient-il d’utiliser ces données et pour lesquelles **ne devraient-elles pas être utilisées** en raison de leurs limites techniques ou éthiques ?\n6. **Distribution :** qui y a accès, sous quelles licences et avec quelles restrictions légales ?\n7. **Maintenance :** qui met la base à jour, corrige les erreurs et reçoit les signalements en cas de problème ?\n\nLa leçon de fond est culturelle avant d’être informatique : les données **ne sont jamais neutres et ne tombent pas du ciel**. Chaque fichier reflète des choix humains sur qui est inclus, qui est laissé de côté et ce qui est jugé important. Exiger des réponses à ces questions avant de publier un jeu de données évite que les défaillances n’apparaissent seulement lorsqu’une personne a déjà subi un préjudice, tout en établissant un lien de responsabilité entre celles et ceux qui constituent les données et celles et ceux qui entraînent ensuite des systèmes avec.",
+      "heading": "Que sont les « fiches de données » et à quelles sept questions devraient-elles répondre ?"
+    },
+    "hook": {
+      "content": "Quiconque a déjà pétri du pain maison ou cuisiné pour sa famille connaît une règle élémentaire : vous pouvez avoir le four le plus cher du marché, mais si la farine est humide, périmée ou mal conservée, la pâte ne lèvera pas correctement. Le secret tient rarement à l’appareil seul ; il commence presque toujours par la qualité, la fraîcheur et l’origine des ingrédients.\n\nDans le monde de l’intelligence artificielle, il se passe exactement la même chose. On parle souvent d’algorithmes sophistiqués comme s’il s’agissait de formules magiques, mais un système d’IA apprend à partir de millions d’exemples antérieurs — photos, dossiers médicaux, décisions de justice, textes ou voix — appelés **jeux de données** (*datasets*). Si ces données comportent des erreurs, laissent de côté certains groupes de la population ou ont été collectées sans autorisation, la machine finit par reproduire ces défauts à toute vitesse.",
+      "heading": "Même avec le four le plus moderne, des ingrédients périmés ne donnent jamais un bon pain"
+    },
+    "humanistic": {
+      "content": "Parfois, le mot « données » sonne froid, comme si l’on parlait de tableaux vides ou de chiffres abstraits. Pourtant, dans la vie réelle, presque toutes les données qui entraînent des systèmes d’intelligence artificielle sont des traces de personnes bien concrètes : leurs visages, leurs consultations médicales, leurs écrits, leur travail, leurs habitudes et leurs vulnérabilités.\n\nC’est pourquoi l’idée d’exiger des **fiches de données** a une portée profondément éthique : elle nous rappelle qu’il n’existe pas de technologie juste bâtie sur la négligence. Tout comme, dans n’importe quel métier honnête, on prend soin de la matière première et l’on répond de ce que l’on livre, à l’ère numérique, documenter l’origine et les limites des données est une manière concrète de respecter la dignité et la vie privée de toute la communauté.",
+      "heading": "Prendre soin des données, c’est au fond prendre soin des personnes qui sont derrière"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l’assistance de l’intelligence artificielle.**\n- **Image d’illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J. W., Wallach, H., Daumé III, H., & Crawford, K. (2018). *Datasheets for Datasets*. Prépublication sur arXiv (`arXiv:1803.09010` ; publié dans *Communications of the ACM*, vol. 64, n° 12, p. 86–92, décembre 2021). Disponible sur [arXiv — arXiv:1803.09010](https://arxiv.org/abs/1803.09010).",
+      "heading": "Référence vérifiée et transparencia"
+    }
+  },
+  "slug": "si-la-harina-esta-vencida-hojas-de-datos-en-la-ia",
+  "source_hash": "162318633f37be08",
+  "summary": "Pourquoi tout jeu de données qui entraîne une intelligence artificielle a besoin d’une « fiche de données » précisant son origine, le consentement recueilli et ses limites d’utilisation — tout comme on vérifie la fraîcheur des ingrédients avant de pétrir le pain.",
+  "tags": [
+    "fiches de données",
+    "Datasheets for Datasets",
+    "qualité des données",
+    "biais",
+    "arXiv"
+  ],
+  "title": "Si la farine est périmée, le pain est raté : pourquoi les « fiches de données » comptent tant en IA",
+  "widget": {
+    "controlsLabel": "Sélectionnez une étape du cycle des données",
+    "items": [
+      {
+        "avoidList": [
+          "Traiter des millions de données récupérées sur Internet comme s’il s’agissait d’un échantillon juste et neutre de la société."
+        ],
+        "doList": [
+          "Demander si les données qui alimentent une application scolaire ou médicale ont été obtenues avec un consentement clair.",
+          "Vérifier si les personnes de notre âge, de notre région ou de notre langue sont bien représentées."
+        ],
+        "heading": "Savoir d’où viennent les données et s’il y a eu consentement",
+        "label": "Origine et autorisation",
+        "metaphor": "Avant de cuisiner, vérifier de quel champ vient la farine et si elle est arrivée en bon état.",
+        "status": "Étapes 1 à 3 · Motivation, composition et collecte",
+        "summary": "Documenter qui a financé la collecte, qui l’échantillon représente et si les personnes ont autorisé l’utilisation de leurs informations.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Croire qu’un système d’IA apprend uniquement à partir de faits bruts, sans intervention humaine."
+        ],
+        "doList": [
+          "Valoriser les projets qui expliquent comment ils ont filtré et classifié leurs données avant l’entraînement.",
+          "Se rappeler que l’étiquetage repose souvent sur des choix culturels qui méritent d’être examinés."
+        ],
+        "heading": "Derrière chaque « donnée propre », il y a eu des critères et un travail humain",
+        "label": "Nettoyage et étiquettes",
+        "metaphor": "Mal tamiser un ingrédient ou modifier une mesure sans le noter change complètement la recette.",
+        "status": "Étape 4 · Prétraitement et classification humaine",
+        "summary": "Décider quels exemples sont supprimés ou comment une image est étiquetée introduit des choix subjectifs qui orientent le comportement final du système.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Recycler une ancienne base pour prendre des décisions critiques en santé, en justice ou pour l’emploi sans l’auditer."
+        ],
+        "doList": [
+          "Exiger des canaux clairs pour signaler les défaillances ou demander la correction de données erronées.",
+          "Vérifier qu’il existe des responsables identifiés pour assurer la maintenance dans la durée."
+        ],
+        "heading": "Une base utile pour une tâche peut être dangereuse pour une autre",
+        "label": "Usages et suivi",
+        "metaphor": "Un ingrédient parfait pour un gâteau ne convient pas pour préparer un médicament.",
+        "status": "Étapes 5 à 7 · Usages proscrits, distribution et maintenance",
+        "summary": "Réutiliser des données anciennes hors de leur contexte d’origine provoque des dommages évitables si personne ne se charge de les mettre à jour ou d’en corriger les erreurs.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Cadre des fiches de données · Voir la référence complète en fin d’article",
+    "subtitle": "Parcourez trois moments clés des fiches de données pour comprendre quelles questions protègent les personnes.",
+    "title": "Comment on prend soin de la « cuisine des données » en intelligence artificielle",
+    "type": "interactive-matrix"
+  }
+}

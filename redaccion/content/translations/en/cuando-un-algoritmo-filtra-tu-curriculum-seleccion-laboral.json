@@ -1,0 +1,87 @@
+{
+  "image_alt": "35mm editorial photograph of a bright office where two adults—an applicant in her fifties and an interviewer—talk face to face across a wooden table with a printed resume, a pen, and two cups of coffee, in an atmosphere of respectful listening.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "When examining the practices and public claims of **18 commercial vendors** of pre-employment assessment tools—platforms that evaluate resumes, questionnaires, cognitive games, and video interviews—several cracks appear behind the technological promise.\n\nThe first finding is revealing: although many companies state in their marketing that their systems are “unbiased” or “eliminate bias,” their algorithms and datasets are guarded as **trade secrets**. That prevents independent auditors, workers, or job seekers from verifying whether those promises hold up in practice. Moreover, there is no shared industry standard for what “fairness” or “validity” actually means in a hiring process.\n\nThe second key issue lies in **how the software learns**. To predict who will be a “good employee,” the program needs historical data—such as past managers’ ratings or how long people stayed in a role. Think of it like choosing a school’s next teachers by looking only at an old photo of who won awards twenty years ago. If in the past a company hired fewer women, overlooked older applicants, or evaluated certain groups unfairly, the algorithm learns those very same patterns and reproduces them under the guise of neutral math.\n\nOn top of that, there is a tough legal and technical knot to untangle. Some vendors try to fix **disparate impact**—that is, when a filter disproportionately harms a protected group—by removing variables tied to gender or age or by adjusting the model. Yet measuring whether a system discriminates requires collecting sensitive demographic data, which often runs up against privacy laws and anti-discrimination rules. That is why bias in hiring cannot be solved with an automatic button: it demands **verifiable transparency, external audits, and human accountability** at every stage.",
+      "heading": "How automated hiring filters work—and why they can fail"
+    },
+    "hook": {
+      "content": "Job hunting in your forties or fifties already brings enough nerves without adding an invisible closed door. You put real effort into sending your resume, update your references, and prepare to explain your experience… and within minutes an automated email arrives saying your profile “does not match the search.” Nobody listened to you, nobody asked about that year you cared for a family member, or about the craft you learned hands-on.\n\nMore and more companies use automated programs to screen candidates through resumes, digital games, or video recordings. Their makers often promote them as faster and “free of human prejudice.” But is it true that an algorithm chooses more fairly than a person?",
+      "heading": "Before anyone reads your name, a silent filter has already decided whether you move forward"
+    },
+    "humanistic": {
+      "content": "When a resume gets trapped in an opaque filter, what is at stake is not just administrative paperwork: it is the concrete chance to support a household, practice a trade, and feel like a valued member of the community. Over a century ago, in 1891, the social encyclical *Rerum Novarum* recalled a truth that still illuminates our times: human work can never be treated as a mere commodity governed solely by convenience or mechanical calculation.\n\nIn keeping with the humanist perspective of *Magnifica Humanitas*, every applicant carries an unrepeatable life story: years of experience, vocation, caregiving responsibilities, and the capacity to learn new things. Software can help organize folders or schedule interviews, yet it should never replace the attentive, fair judgment of another human being capable of recognizing the dignity of someone stepping forward to offer their work.",
+      "heading": "A person looking for work is not a file to be discarded"
+    },
+    "transparency": {
+      "content": "- **Article prepared with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Raghavan, M., Barocas, S., Kleinberg, J., & Levy, K. (2020). *Mitigating Bias in Algorithmic Hiring: Evaluating Claims and Practices*. In *Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency (FAT\\* '20)*, Barcelona, pp. 469–481. Available at [ACM Digital Library — DOI 10.1145/3351095.3372828](https://dl.acm.org/doi/10.1145/3351095.3372828).",
+      "heading": "Verified reference and transparency"
+    }
+  },
+  "slug": "cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral",
+  "source_hash": "a7c225bf37afa474",
+  "summary": "More and more companies use automated software to screen resumes and interviews, yet an analysis of 18 vendors revealed why their promises of 'zero bias' are hard to verify and can repeat old unfairness.",
+  "tags": [
+    "job screening",
+    "resume",
+    "bias",
+    "human dignity",
+    "Rerum Novarum",
+    "ACM FAccT"
+  ],
+  "title": "When an algorithm filters your resume: what automated hiring tools hide",
+  "widget": {
+    "controlsLabel": "Select a stage of the process",
+    "items": [
+      {
+        "avoidList": [
+          "Assuming an automated score is more objective than a well-prepared interview.",
+          "Accepting black boxes in decisions that determine a family's livelihood."
+        ],
+        "doList": [
+          "Ask whether a hiring process uses automated filters and what criteria it evaluates.",
+          "Require independent audits before adopting screening software in organizations or companies."
+        ],
+        "heading": "Claiming a system is 'unbiased' is not the same as proving it",
+        "label": "Opaque promises",
+        "metaphor": "Trusting a corner-store scale that no one is allowed to inspect or calibrate.",
+        "status": "Key finding · 18 vendors analyzed",
+        "summary": "Vendors make bold claims against bias, yet keep their models and data locked behind trade secrecy.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Reducing a person's potential to keywords or gestures measured in a short video."
+        ],
+        "doList": [
+          "Check whether job criteria reflect real tasks rather than rigid molds from the past.",
+          "Value diverse career paths, continuous learning, and family caregiving breaks."
+        ],
+        "heading": "If the past was unequal, the algorithm turns it into a rule",
+        "label": "Mirror of the past",
+        "metaphor": "Choosing the next chef solely by measuring whether they look like the previous chef.",
+        "status": "Technical risk · Biased historical data",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Handing the gateway to employment over to an algorithm with no oversight or right of review."
+        ],
+        "doList": [
+          "Clearly inform every applicant whenever an automated system is involved.",
+          "Maintain human interviews and respectful feedback."
+        ],
+        "heading": "Evaluating someone for a job requires real human encounter",
+        "label": "Right to be heard",
+        "metaphor": "A work history is talked through around a table, not dismissed in a second by a silent filter.",
+        "status": "Human safeguard · Decisions with a human face",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Analysis of 18 hiring software vendors · See full reference at the end",
+    "subtitle": "Explore why automated Human Resources tools need human oversight and clear rules.",
+    "title": "Three keys to understanding automated job-screening filters",
+    "type": "interactive-matrix"
+  }
+}

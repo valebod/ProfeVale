@@ -1,0 +1,87 @@
+{
+  "slug": "etiqueta-nutricional-para-algoritmos-que-son-las-model-cards",
+  "source_hash": "e5325c1e0a2c65e2",
+  "title": "A Nutrition Label for Algorithms: What 'Model Cards' Are and Why We Should Demand Them",
+  "summary": "Just as we check nutrition labels before bringing food home, 'Model Cards' work like a plain-language spec sheet showing how each AI system performs, what data it was trained on, and where it falls short.",
+  "image_alt": "35mm editorial photograph of a wooden counter lit by natural light: a structured spec sheet printed on thick paper with a brass magnifying glass resting on top, alongside simply labeled glass jars and a closed notebook.",
+  "read_time": "3 min",
+  "tags": [
+    "Model Cards",
+    "transparency",
+    "digital rights",
+    "bias",
+    "ACM FAccT"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "If you wouldn't buy food without checking the label, why accept algorithms without a spec sheet?",
+      "content": "When you walk into a grocery store and pick up a pack of crackers or a carton of milk, you make an almost automatic gesture: you turn it around to check the nutrition facts panel, the expiration date, and the black warning labels. You don't need to be a food engineer to tell if something is high in sugar, contains gluten, or isn't recommended for certain people. That simple label gives you back the power to decide what comes into your home.\n\nWith artificial intelligence, for years the exact opposite happened: schools, hospitals, banks, and everyday users were handed closed software with no clear leaflet explaining how it had been tested or where it failed. To close that information gap, a tool as practical as it is transformative was created: **Model Cards**."
+    },
+    "breakdown": {
+      "heading": "What information an AI \"nutrition label\" should include",
+      "content": "The **Model Cards** proposal aims to fix a concrete gap in machine learning: ensuring every trained system goes out into the world accompanied by a **short, standardized sheet** that anyone can understand—not only the engineers who programmed it.\n\nWhat should that \"nutrition label\" for algorithms include? **Nine clear sections**:\n\n1. **Basic model details:** who built it, which version it is, its date, and what license it is shared under.\n2. **Intended use and out-of-scope uses:** which tasks it works for and—just as importantly—in which contexts it **must not be used** (much like a medicine leaflet listing contraindications).\n3. **Relevant factors:** demographic, cultural, or technical characteristics that can change how it performs, such as age, gender, skin tone, or camera quality.\n4. **Chosen metrics:** how its performance was measured and why those measures were selected.\n5. **Evaluation data** and **6. Training data:** where the examples used to teach and test the system came from.\n7. **Disaggregated quantitative analyses:** this is one of the most valuable parts. An overall average—say, \"90% accuracy\"—can hide serious errors against a specific group. That is why it is essential to show performance separately and **intersectionally** (crossing, for example, age and gender, or skin tone and gender).\n8. **Ethical considerations:** potential harms, privacy risks, and mitigation strategies.\n9. **Caveats and recommendations:** known limits, blind spots, and precautions for responsible use.\n\nTo prove this was not just a theoretical ideal, the first real Model Cards were designed for very everyday examples: a computer vision system that detects smiling faces and a language model that identifies toxic comments. The great strength of **Model Cards** is that they democratize information: they let teachers, journalists, patients, families, and public agencies see what is in front of them before entrusting an important decision to a program."
+    },
+    "humanistic": {
+      "heading": "Naming limits is the first form of care",
+      "content": "In everyday life, real trust never grows out of pretended perfection—it grows out of honesty. We trust the doctor who clearly explains the risks of a treatment, the builder who warns which wall needs reinforcement, and the teacher who kindly points out where more practice is still needed. Hiding a system's flaws behind complicated jargon does not protect us: it leaves us defenseless.\n\n**Model Cards** embody a deeply humanistic view of technology: tools that shape our health, our education, or our civic life must be accountable in plain language anyone can grasp. Demanding clear labels for algorithms is not picky skepticism; it is exercising our everyday right to choose with our eyes wide open."
+    },
+    "transparency": {
+      "heading": "Verified reference and transparency",
+      "content": "- **Article prepared with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Mitchell, M., Wu, S., Zaldivar, A., Barnes, P., Vasserman, L., Hutchinson, B., Spitzer, E., Raji, I. D., & Gebru, T. (2019). *Model Cards for Model Reporting*. In *Proceedings of the Conference on Fairness, Accountability, and Transparency (FAT\\* '19)*, pp. 220–229. Available at [ACM Digital Library — DOI 10.1145/3287560.3287596](https://dl.acm.org/doi/10.1145/3287560.3287596)."
+    }
+  },
+  "widget": {
+    "type": "interactive-matrix",
+    "title": "What to look for in a Model Card before trusting an AI system",
+    "subtitle": "Explore three key pillars of this standardized nine-part spec sheet.",
+    "controlsLabel": "Select a section of the card",
+    "sourceNote": "Model Cards framework · See full reference below",
+    "items": [
+      {
+        "label": "Uses & limits",
+        "tone": "azul",
+        "status": "Key section · Intended use and contraindications",
+        "heading": "Know what the tool is for—and what it is NOT for",
+        "summary": "A good card clearly states both recommended scenarios and out-of-scope uses that could cause harm.",
+        "doList": [
+          "Check whether an educational or medical app was actually designed for the setting where it will be used.",
+          "Be wary of tools claiming to work for everything without spelling out limitations."
+        ],
+        "avoidList": [
+          "Repurposing a system built for entertainment or testing in school, hiring, or healthcare decisions."
+        ],
+        "metaphor": "A serious medicine leaflet doesn't only say what a drug relieves: it warns in clear print who shouldn't take it."
+      },
+      {
+        "label": "Beyond the average",
+        "tone": "naranja",
+        "status": "Core insight · Disaggregated & intersectional evaluation",
+        "heading": "A strong overall average can hide local unfairness",
+        "summary": "Measuring performance across groups and overlapping factors (like age and gender) uncovers errors a single headline number conceals.",
+        "doList": [
+          "Ask which populations, languages, or accents the system was tested on before adopting it.",
+          "Demand separate breakdowns whenever software affects diverse groups of people."
+        ],
+        "avoidList": [
+          "Settling for an overall accuracy percentage without knowing whom it fails most often."
+        ],
+        "metaphor": "If a classroom averages a 7 out of 10 because half scored 10 and half scored 4, the average hides who needs help."
+      },
+      {
+        "label": "Ethics & safeguards",
+        "tone": "verde",
+        "status": "Public accountability · Caveats and mitigation",
+        "heading": "Transparency makes public conversation possible",
+        "summary": "Documenting privacy risks, potential biases, and blind spots lets non-technical people weigh in and make informed choices.",
+        "doList": [
+          "Ask vendors offering AI tools to schools, municipalities, or businesses for clear documentation.",
+          "Use these cards as teaching material to build digital critical thinking."
+        ],
+        "avoidList": [
+          "Treating ethical documentation as an internal checkbox the public never gets to read."
+        ],
+        "metaphor": "Putting the nutrition label on the front of the package so anyone can choose freely."
+      }
+    ]
+  }
+}

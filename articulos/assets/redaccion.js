@@ -116,7 +116,11 @@ function initFontScaleToggle() {
       } catch {
         // Sin almacenamiento local disponible
       }
-      announce(next ? "Tamaño de letra cómoda activado." : "Tamaño de letra estándar restaurado.");
+      announce(
+        next
+          ? btn.dataset.msgOn || "Tamaño de letra cómoda activado."
+          : btn.dataset.msgOff || "Tamaño de letra estándar restaurado."
+      );
     });
   });
 }
@@ -257,10 +261,12 @@ function initIndexFilters() {
 
     if (emptyEl) emptyEl.hidden = visibleCount > 0;
     if (statusEl) {
+      const singleTpl = statusEl.dataset.statusSingle || "Mostrando 1 nota verificada.";
+      const pluralTpl = statusEl.dataset.statusPlural || "Mostrando {n} notas verificadas.";
       statusEl.textContent =
         visibleCount === 1
-          ? "Mostrando 1 nota verificada."
-          : `Mostrando ${visibleCount} notas verificadas.`;
+          ? singleTpl
+          : pluralTpl.replace("{n}", String(visibleCount));
     }
   };
 
@@ -284,7 +290,21 @@ function initIndexFilters() {
   }
 }
 
+// 10. Persistencia de idioma elegido por el lector
+function initLangSwitchPersistence() {
+  document.querySelectorAll("[data-set-lang]").forEach((link) => {
+    link.addEventListener("click", () => {
+      try {
+        localStorage.setItem("pv_lang", link.dataset.setLang);
+      } catch {
+        // Sin almacenamiento local disponible
+      }
+    });
+  });
+}
+
 // Arranque modular
+initLangSwitchPersistence();
 initResponsiveNavbar();
 initReadingProgressFallback();
 initFontScaleToggle();

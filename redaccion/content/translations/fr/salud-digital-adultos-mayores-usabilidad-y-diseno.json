@@ -1,0 +1,90 @@
+{
+  "image_alt": "Photographie éditoriale sur pellicule 35 mm d'une table de cuisine lumineuse avec un carnet ouvert et un stylo, des lunettes de lecture, une tasse en céramique terre cuite, un pilulier semainier bleu, une plante verte et un smartphone à l'écran éteint.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "L'étude analyse comment les systèmes de télémédecine, les applications de suivi médical et les portails de santé échouent souvent auprès des personnes âgées pour une raison simple : ils ont été conçus en prenant pour modèle un utilisateur jeune, doté d'une vue parfaite et d'une patience infinie pour déchiffrer des écrans complexes.\n\nLorsqu'une personne âgée abandonne un outil numérique de santé, trois obstacles concrets de conception pèsent généralement dans la balance :\n\n- **Les changements naturels liés au vieillissement ignorés :** les interfaces ne tiennent compte ni de la baisse de la vue, ni de la précision motrice plus lente sur de petits écrans tactiles, ni de la surcharge cognitive face à des formulaires interminables aux étapes cachées.\n- **Des normes techniques sans empathie :** beaucoup d'applications cochent les cases officielles d'une « accessibilité minimale », mais restent confuses au quotidien, sans contrastes nets ni indications compréhensibles.\n- **Concevoir « pour » plutôt que de concevoir « avec » :** on n'invite presque jamais de véritables personnes âgées ni leurs aidants à tester l'application et à donner leur avis pendant sa création.\n\nLa bonne nouvelle, c'est que lorsque la technologie est bien pensée, **les personnes âgées adoptent avec enthousiasme la télémédecine et les outils de santé**. Les clés qui ont fait leurs preuves sont simples et humaines : des écrans à **contraste élevé**, des parcours courts en peu d'étapes, des retours clairs sous plusieurs formats (visuel, sonore ou tactile) et la possibilité facultative d'associer, avec son accord, un proche ou un aidant lorsqu'un soutien est nécessaire.",
+      "heading": "Ce qui exclut les personnes âgées de la santé numérique et comment y remédier"
+    },
+    "hook": {
+      "content": "Vous l'avez sûrement déjà vécu à la maison : votre mère, votre père ou un voisin âgé possède un smartphone, une connexion Internet et l'envie de faire ses démarches en toute autonomie. Pourtant, en ouvrant l'application de son assurance santé ou de l'hôpital, il se heurte à de minuscules boutons gris, à des menus cachés, à des codes qui expirent au bout de trente secondes et à des messages d'erreur qui n'expliquent rien. Au bout du compte, il ferme l'écran, frustré, et demande à nouveau de l'aide.\n\nPendant des années, nous avons répété que la fracture numérique chez les personnes âgées était un problème d'accès aux appareils ou de manque d'habitude. Une étude publiée en janvier 2026 sur la santé numérique montre tout autre chose : **le véritable mur n'est pas le manque d'accès, mais un fossé d'utilisabilité**.",
+      "heading": "Lorsqu'une personne âgée ne parvient pas à prendre un rendez-vous médical en ligne, le problème vient-il du fait « qu'elle ne sait pas utiliser son téléphone » ou d'une application pensée sans elle ?"
+    },
+    "humanistic": {
+      "content": "Perdre la capacité de prendre soi-même un rendez-vous médical ou de lire une ordonnance sans dépendre d'un enfant n'est pas un détail anodin : cela touche directement à l'estime de soi et à l'autonomie, à une étape de la vie où se débrouiller par soi-même est synonyme de liberté. Lorsque la conception numérique met nos aînés à l'écart, elle transforme un outil de santé en porte close.\n\nExiger des applications claires, bien contrastées, rédigées dans un langage simple et accompagnées en permanence d'une voix humaine au bout du fil, ce n'est pas de la nostalgie : c'est une question de justice au quotidien. Vieillir dans la dignité signifie aussi que le monde numérique s'adapte aux personnes, et non l'inverse.",
+      "heading": "La technologie prend vraiment soin de nous lorsqu'elle ne nous oblige pas à demander la permission"
+    },
+    "transparency": {
+      "content": "- **Article élaboré avec l'assistance de l'Intelligence Artificielle.**\n- **Image d'illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Ine, C. (2026). *The Digital Divide in Geriatric Care: Why Usability, Not Access, is the Real Problem*. Disponible sur [arXiv (arXiv:2601.17012)](https://arxiv.org/abs/2601.17012).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "salud-digital-adultos-mayores-usabilidad-y-diseno",
+  "source_hash": "511fa5c5eef452d9",
+  "summary": "Beaucoup de personnes âgées ont un téléphone et accès à Internet, mais restent exclues des rendez-vous médicaux et des applications de santé à cause d'écrans confus et de caractères minuscules. Concevoir avec elles leur rend autonomie et équité.",
+  "tags": [
+    "personnes âgées",
+    "santé numérique",
+    "accessibilité",
+    "conception humaine",
+    "autonomie"
+  ],
+  "title": "Santé numérique et personnes âgées : pourquoi le véritable obstacle n'est pas d'avoir un téléphone, mais une conception qui exclut",
+  "widget": {
+    "controlsLabel": "Choisissez un aspect de conception",
+    "items": [
+      {
+        "avoidList": [
+          "Mettre l'âge en cause lorsqu'un système numérique est mal expliqué.",
+          "Imposer de courts comptes à rebours qui génèrent de l'anxiété lors des démarches médicales."
+        ],
+        "doList": [
+          "Exiger un contraste élevé, une typographie lisible, de grands boutons et des parcours en peu d'étapes claires.",
+          "Toujours proposer une alternative par téléphone ou en personne lorsqu'on ne peut pas utiliser l'application."
+        ],
+        "heading": "Ce n'est pas de la maladresse du patient : c'est une mauvaise architecture visuelle",
+        "label": "Écrans confus",
+        "metaphor": "C'est comme construire un escalier aux marches immenses sans rampe et dire que celui qui trébuche ne sait pas marcher.",
+        "status": "Obstacle principal · Faute rejetée à tort sur l'utilisateur",
+        "summary": "Des caractères minuscules, un faible contraste et des menus cachés obligent à dépendre d'un tiers même pour des gestes simples comme confirmer un rendez-vous.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Surcharger l'écran de notifications envahissantes ou de jargon informatique en anglais.",
+          "Traiter les personnes âgées comme si elles étaient incapables d'apprendre à utiliser des outils bien conçus."
+        ],
+        "doList": [
+          "Permettre à chacun de choisir comment recevoir ses rappels (voix, grands caractères ou notification simple).",
+          "Concevoir des modes clairs d'accompagnement familial sans retirer le contrôle au titulaire."
+        ],
+        "heading": "Des consignes simples et des aides qui n'infantilisent pas",
+        "label": "Soutien multimodal",
+        "metaphor": "Comme un panneau de gare bien éclairé : n'importe qui comprend où aller au premier coup d'œil, sans demander la permission.",
+        "status": "Solution pratique · Clarté et sérénité",
+        "summary": "Associer des textes clairs, des icônes compréhensibles, des confirmations sonores et la possibilité d'inclure un aidant de confiance améliore l'usage réel.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Fermer les guichets humains en pensant qu'une application peut tout résoudre.",
+          "Mesurer le succès uniquement au nombre de téléchargements plutôt qu'à l'autonomie réelle apportée."
+        ],
+        "doList": [
+          "Intégrer de vrais tests avec des personnes âgées de différents âges avant de lancer des portails médicaux.",
+          "Valoriser l'accompagnement humain comme une part indissociable du soin."
+        ],
+        "heading": "Tester chaque système avec celles et ceux qui vont l'utiliser tous les jours",
+        "label": "Co-conception réelle",
+        "metaphor": "On ne conçoit pas une chaise confortable en regardant des photos : on invite celle ou celui qui va s'y asseoir tous les jours à l'essayer.",
+        "status": "Changement de regard · Concevoir AVEC les personnes",
+        "summary": "L'étude propose de passer de « concevoir pour les aînés » à « concevoir avec eux » dès les premières esquisses.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Analyse sur le fossé d'utilisabilité en santé gériatrique (janvier 2026) · Référence complète en bas de page",
+    "subtitle": "Touchez chaque élément pour comparer pourquoi tant d'applications excluent aujourd'hui et quelles décisions simples rendent l'autonomie.",
+    "title": "Santé numérique adaptée à l'âge : obstacles fréquents et conception respectueuse",
+    "type": "interactive-matrix"
+  }
+}

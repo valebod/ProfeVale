@@ -84,4 +84,13 @@ ProfeVale/
 - **Build output directory:** `.` (raíz del repositorio `ProfeVale`)
 - **Node version:** `20` o `22` (cero `npm install` necesario).
 
+## Sitio multiidioma estático (ES · EN · IT · FR)
+
+`build.mjs` compila automáticamente todo el sitio en **español (predeterminado), inglés, italiano y francés**, compartiendo las mismas imágenes, videos y estilos:
+
+- **Portada principal:** fuente única en `redaccion/home/template.html` + textos en `redaccion/home/i18n/{es,en,it,fr}.json` → compila `/index.html`, `/en/index.html`, `/it/index.html` y `/fr/index.html` (medios compartidos en `assets/home/`).
+- **Artículos IA:** fuente en español en `redaccion/content/articulos/*.md` + traducciones en `redaccion/content/translations/{en,it,fr}/<slug>.json` + diccionario UI en `redaccion/lib/i18n.mjs` → compila `/articulos/`, `/articulos/en/`, `/articulos/it/`, `/articulos/fr/`, cada nota individual, 4 feeds RSS, 4 `articles.json` y `sitemap.xml` con etiquetas `hreflang`.
+- **Detección automática y selector:** en las URLs en español por defecto, si el navegador del visitante tiene como idioma inglés, italiano o francés (y no es un buscador ni eligió manualmente otro idioma), redirige automáticamente a su idioma; el selector `ES · EN · IT · FR` del encabezado cambia de idioma en la misma página y recuerda la elección en `localStorage` (`pv_lang`).
+- **Control de desincronización:** `validate.mjs` compara el `source_hash` de cada artículo en español contra sus JSON en `en`, `it` y `fr` y avisa si alguna traducción quedó desactualizada tras una edición.
+
 > Reglas completas de verificación para agentes (Antigravity y otros): `.agent/rules/verificacion-articulos.md`.

@@ -1,0 +1,88 @@
+{
+  "image_alt": "Photographie éditoriale sur pellicule 35 mm d'un bureau en bois dans un service public lumineux, avec des dossiers papier attachés par un ruban de coton, des formulaires imprimés et un stylo-plume posés sur la table, à côté d'une plante verte et d'un écran d'ordinateur éteint sur le côté.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Sous la promesse de réaliser des économies budgétaires et de « moderniser » l'État, différents organismes publics ont adopté des algorithmes opaques qui ont fini par pénaliser précisément celles et ceux qui avaient le plus besoin de protection. Trois cas réels illustrent clairement le problème :\n\n- **Les Pays-Bas et le système SyRI :** à partir de 2014, l'État néerlandais a utilisé *Systeem Risico Indicatie* (SyRI), un outil secret qui croisait des bases de données fiscales, d'emploi, de logement, d'éducation et d'assurance maladie afin de signaler des profils et des quartiers présentant un supposé « risque de fraude » aux aides sociales. Dans la pratique, le dispositif s'est concentré de manière disproportionnée sur les quartiers à faibles revenus et les familles migrantes. À la suite d'un recours intenté par des syndicats et des organisations de défense des droits civiques, un tribunal de La Haye a déclaré illégale en février 2020 la réglementation encadrant SyRI, estimant qu'elle violait le droit au respect de la vie privée garanti par la Convention européenne des droits de l'homme.\n- **La Pologne et le score de chômage :** dès 2014, un système automatisé classait les personnes sans emploi selon des profils rigides déterminant le type d'aide publique auquel elles pouvaient accéder. Un audit du Bureau suprême d'audit polonais et des actions en justice menées par la société civile ont mis au jour son manque de transparence et démontré qu'il **discriminait systématiquement les mères seules et les personnes en situation de handicap**, ce qui a finalement conduit le gouvernement à le démanteler après des décisions de justice.\n- **L'Autriche et l'algorithme du service de l'emploi (AMS) :** celui-ci a conçu un modèle pour prédire les chances de réinsertion professionnelle en fonction de l'âge, du genre, de la nationalité, de l'état de santé et du parcours antérieur, en concentrant l'accompagnement sur le groupe « intermédiaire ». Dans les faits, l'algorithme transformait d'anciennes inégalités en règle automatique, attribuant un score plus bas — et donc moins d'aide — aux femmes, aux personnes âgées, aux personnes en situation de handicap et aux ressortissants étrangers.\n\nPour prendre une comparaison du quotidien, c'est comme si un service d'urgences médicales cessait de soigner le patient le plus gravement atteint parce que ses statistiques indiquent qu'il « coûte plus cher à rétablir ». Ces trois épisodes démontrent une chose tout aussi essentielle : lorsque les citoyens, les journalistes et la justice exigent des comptes, ces systèmes injustes peuvent être stoppés et démantelés.",
+      "heading": "Ce qui s'est passé aux Pays-Bas, en Pologne et en Autriche quand l'État a automatisé les aides"
+    },
+    "hook": {
+      "content": "Pensez à une situation que n'importe quelle famille peut traverser : perdre son emploi, élever un enfant seule ou avoir besoin d'une aide sociale pour boucler la fin du mois. À ce guichet public, on s'attend à des démarches claires et à un regard humain qui comprenne le contexte. Imaginez maintenant qu'avant même de vous dire bonjour, un programme secret croise vos données fiscales, de logement, de santé et de quartier, et vous colle une étiquette invisible de « suspect » ou de « dossier peu rentable », sans que personne ne vous explique pourquoi.\n\nLoin d'être un scénario de science-fiction, cela s'est déjà produit dans plusieurs pays européens. Une enquête approfondie portant sur plus d'une centaine de systèmes de décision automatisée dans **16 pays d'Europe** a révélé comment ces outils fonctionnent concrètement — et leurs applications dans l'aide sociale et l'emploi livrent une leçon urgente pour le monde entier.",
+      "heading": "Si vous demandez de l'aide après avoir perdu votre emploi, qui décide si vous méritez un soutien : une personne qui vous écoute ou un score secret ?"
+    },
+    "humanistic": {
+      "content": "Lorsqu'un État traite une personne qui traverse une difficulté économique comme un coupable présumé sous soupçon statistique, c'est le pacte le plus élémentaire de la vie en société qui se brise : prendre soin les uns des autres quand quelqu'un trébuche. Un chiffre ne pourra jamais saisir les efforts d'une mère seule qui réorganise sa vie, ni le parcours d'un travailleur âgé qui cherche à se réinventer.\n\nLa bonne nouvelle que nous laissent ces affaires est profondément porteuse d'espoir : rien de tout cela n'est inéluctable. Là où des habitants se sont organisés avec des syndicats, des journalistes d'investigation et des juges attentifs aux droits humains, les boîtes noires se sont ouvertes et les dispositifs abusifs ont été arrêtés. Au sein de l'État, la technologie n'a de sens que si elle renforce la justice et laisse toujours la porte ouverte à l'écoute humaine.",
+      "heading": "La dignité ne se calcule pas avec une grille de risque"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l'assistance de l'Intelligence Artificielle.**\n- **Image d'illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Chiusi, F., Fischer, S., Kayser-Bril, N., & Spielkamp, M. (Eds.) (2020). *Automating Society Report 2020*. Berlin et Gütersloh : AlgorithmWatch & Bertelsmann Stiftung. Disponible sur [AlgorithmWatch — Automating Society Report 2020](https://algorithmwatch.org/en/automating-society-2020/).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "algoritmos-en-ayudas-sociales-confundir-pobreza-con-sospecha",
+  "source_hash": "e07bf91639c5680a",
+  "summary": "Plus de 100 systèmes automatisés recensés dans 16 pays européens montrent le risque de confier les aides sociales à des algorithmes opaques : aux Pays-Bas, en Pologne et en Autriche, ils ont fini par stigmatiser des familles vulnérables, des mères seules et des personnes en situation de handicap.",
+  "tags": [
+    "État",
+    "aides sociales",
+    "biais",
+    "AlgorithmWatch",
+    "droits humains",
+    "SyRI"
+  ],
+  "title": "Quand un algorithme évalue les aides sociales : le danger de confondre pauvreté et suspicion",
+  "widget": {
+    "controlsLabel": "Sélectionnez un cas européen",
+    "items": [
+      {
+        "avoidList": [
+          "Accepter des systèmes publics de notation dont la formule ou les critères restent secrets."
+        ],
+        "doList": [
+          "Exiger des lois claires et un contrôle judiciaire avant de croiser des bases de données personnelles détenues par l'État.",
+          "Défendre la présomption d'innocence : avoir besoin d'une aide sociale ne doit jamais être un motif de suspicion."
+        ],
+        "heading": "Croiser des bases de données secrètes sur des quartiers modestes a violé les droits humains",
+        "label": "Pays-Bas · SyRI",
+        "metaphor": "Installer des contrôles de police uniquement à l'entrée des quartiers les plus modestes et appeler cela une statistique objective.",
+        "status": "Décision de justice historique · Février 2020",
+        "summary": "SyRI profilait les citoyens pour détecter une fraude sociale présumée en combinant sans transparence des données fiscales, de logement et de santé. Le tribunal de La Haye a déclaré son cadre juridique illégal.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Lier des droits sociaux fondamentaux à une étiquette automatique rigide sans écouter l'histoire familiale."
+        ],
+        "doList": [
+          "Garantir que toute évaluation sociale comporte un véritable examen humain et une possibilité de recours.",
+          "Réaliser des audits d'impact indépendants avant et pendant l'utilisation de technologies publiques."
+        ],
+        "heading": "Un algorithme de classement a laissé de côté les mères seules et les personnes en situation de handicap",
+        "label": "Pologne · Chômage",
+        "metaphor": "Rejeter une demande à un guichet fermé où personne ne peut lire les précisions inscrites sur le formulaire.",
+        "status": "Système démantelé · Discrimination avérée",
+        "summary": "Le système automatisé décidait qui accédait aux programmes d'aide à l'emploi. Le Bureau suprême d'audit et des décisions de justice ont mis en évidence son inefficacité et son biais discriminatoire.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Confondre économies budgétaires immédiates avec justice sociale ou efficacité publique."
+        ],
+        "doList": [
+          "Utiliser l'action publique pour compenser des désavantages réels, et non pour les aggraver.",
+          "Publier des registres ouverts de tous les algorithmes utilisés par l'administration publique."
+        ],
+        "heading": "Copier les données du passé sans discernement reproduit les mêmes injustices",
+        "label": "Autriche · AMS",
+        "metaphor": "Donner moins de vêtements chauds à la personne qui a déjà le plus froid sous prétexte qu'elle a toujours eu plus de mal à se réchauffer.",
+        "status": "Alerte aux biais · Automatiser les inégalités",
+        "summary": "En calculant les chances de réinsertion professionnelle à partir de l'âge, du genre ou de la nationalité, le modèle réduisait le score des femmes, des seniors et des étrangers, restreignant leur accès à un accompagnement actif.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Enquête sur des systèmes publics automatisés dans 16 pays européens · Référence complète en bas de page",
+    "subtitle": "Explorez trois cas réels documentés en Europe et les garanties qui protègent les familles.",
+    "title": "Ce qui s'est passé quand l'État a délégué les aides sociales à des algorithmes opaques",
+    "type": "interactive-matrix"
+  }
+}

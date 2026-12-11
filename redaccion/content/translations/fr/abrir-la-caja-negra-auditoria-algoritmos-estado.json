@@ -1,0 +1,46 @@
+{
+  "image_alt": "Photographie éditoriale en 35 mm d’une table d’ingénierie publique avec des plans architecturaux dépliés d’un pont, une règle métallique, une loupe, un casque d’inspection et des dossiers d’audit sous la lumière naturelle d’une fenêtre.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Gouvernements, entreprises et organismes utilisent souvent des termes comme « audit » ou « évaluation d’impact » comme s’ils étaient synonymes. Cette confusion n’est pas un simple détail de dictionnaire : lorsque tout porte le même nom, il devient très facile de confondre une vérification interne de bonne volonté avec une inspection publique rigoureuse.\n\nPour y voir plus clair, le contrôle algorithmique peut être classé en **deux grandes familles** qui regroupent **quatre outils distincts**, chacun intervenant à un moment et dans un but bien précis :\n\nLa première famille regroupe les **audits algorithmiques**, axés sur l’examen du système et de ses résultats concrets. On y distingue les **audits de biais**, qui sont des tests ciblés visant à détecter si un algorithme discrimine injustement selon le genre, l’origine, l’âge ou la situation socio-économique ; et les **inspections réglementaires**, beaucoup plus larges, menées par des organismes publics de contrôle afin de vérifier si le système respecte les lois, les règles de confidentialité et les droits en vigueur.\n\nLa seconde famille rassemble les **évaluations d’impact algorithmique**, qui regardent au-delà du code et s’interrogent sur la manière dont le système affecte la vie de la collectivité. On y trouve les **évaluations préalables des risques** (*ex-ante*), réalisées avant le lancement de l’outil pour anticiper d’éventuels préjudices et corriger sa conception — comme on vérifie les plans d’un pont avant de l’ouvrir à la circulation —, et les **évaluations d’impact a posteriori** (*ex-post*), qui analysent ce qu’il est réellement advenu des personnes une fois le système déployé sur le terrain.\n\nEn pratique, trois mises en garde très actuelles méritent d’être gardées à l’esprit : les contrôles volontaires menés par les entreprises elles-mêmes ne suffisent pas ; les organismes de régulation ont besoin de véritables prérogatives légales et de capacités techniques pour inspecter les systèmes ; et les évaluations a posteriori portant sur l’impact social réel demeurent les moins abouties, ce qui exige une collaboration ouverte et une transparence sur les erreurs détectées.",
+      "heading": "Quatre outils concrets pour inspecter un algorithme, en termes simples"
+    },
+    "hook": {
+      "content": "Lorsqu’on construit un pont sur une route ou qu’on met en service un ascenseur dans un immeuble, personne ne se contente d’entendre l’entreprise de construction dire « faites-nous confiance, c’est du solide ». Avant le passage de la première famille, des ingénieurs indépendants examinent les plans, testent le poids que la structure peut supporter et, une fois l’ouvrage ouvert, reviennent l’inspecter régulièrement afin de repérer toute fissure à temps.\n\nAvec les algorithmes qui attribuent des bourses, fixent des priorités médicales, filtrent des aides sociales ou évaluent des crédits, c’est souvent l’inverse qui se produit : on les met d’abord en service comme une « boîte noire » fermée, et ce n’est que lorsqu’un scandale éclate que quelqu’un demande comment ils prenaient leurs décisions. Lorsqu’on parle d’« auditer un algorithme », on met bien souvent tout dans le même panier, si bien qu’un léger contrôle interne finit par passer pour une vérification indépendante. Comprendre quels outils réels existent pour ouvrir cette boîte noire est essentiel pour protéger nos droits.",
+      "heading": "Traverseriez-vous un pont neuf si personne n’avait effectué l’inspection technique avant son ouverture ?"
+    },
+    "humanistic": {
+      "content": "Lorsqu’une décision publique ou institutionnelle touche à la santé, à l’éducation ou aux moyens de subsistance d’une famille, le droit de comprendre *pourquoi* cette décision a été prise est indissociable de la dignité humaine. Aucun citoyen ne devrait se voir opposer un « le système a dit non » comme réponse définitive.\n\nOuvrir la boîte noire ne signifie pas que nous devions tous apprendre la programmation. Cela signifie bâtir des institutions solides qui inspectent nos ponts numériques avant et après leur mise en service, avec des mots clairs et des responsabilités visibles. En démocratie, la confiance ne s’impose jamais par décret ni par prestige technologique : elle se gagne en rendant des comptes aux citoyens.",
+      "heading": "Demander des comptes, c’est protéger la démocratie"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l’assistance de l’Intelligence Artificielle.**\n- **Image d’illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Ada Lovelace Institute & DataKind UK. (2020). *Examining the Black Box: Tools for Assessing Algorithmic Systems*. Londres : Ada Lovelace Institute. Disponible sur [Ada Lovelace Institute — Examining the Black Box](https://www.adalovelaceinstitute.org/report/examining-the-black-box-tools-for-assessing-algorithmic-systems/).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "abrir-la-caja-negra-auditoria-algoritmos-estado",
+  "source_hash": "2752e7f28fdc330f",
+  "summary": "Toutes les vérifications d’algorithmes ne se valent pas : découvrez les quatre outils clés pour inspecter les systèmes automatisés avant et après leur déploiement au sein de l’État, et pourquoi l’éthique volontaire ne suffit pas.",
+  "tags": [
+    "audit algorithmique",
+    "transparence",
+    "État",
+    "droits numériques",
+    "Ada Lovelace Institute"
+  ],
+  "title": "Ouvrir la boîte noire : comment auditer un algorithme avant qu’il n’affecte des droits au sein de l’État",
+  "widget": {
+    "controlsLabel": "Choisissez un type d’évaluation",
+    "items": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "sourceNote": "Panorama des outils d’évaluation algorithmique · Voir la référence complète en bas de page",
+    "subtitle": "Explorez chaque outil pour distinguer ce qu’il contrôle, qui le met en œuvre et à quel moment il doit s’appliquer.",
+    "title": "Quatre façons d’évaluer un système algorithmique au sein de l’État",
+    "type": "interactive-matrix"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "image_alt": "Photographie éditoriale en 35 mm baignée d'une lumière chaude de fin d'après-midi, montrant une maison simple en briques entourée de prairies et d'arbres verts au premier plan, avec des pylônes électriques et le bâtiment sobre d'un centre de données à l'arrière-plan sous un ciel bleu parsemé de vrais nuages blancs.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Une étude scientifique pionnière a mesuré avec précision la quantité d'électricité, les émissions d'équivalent dioxyde de carbone (CO₂e) et le coût de calcul dans le cloud nécessaires pour entraîner et ajuster les modèles modernes de traitement du langage.\n\nPour éviter que ces chiffres restent abstraits, il est utile de les comparer à des repères de tous les jours. Un vol aller-retour en avion entre New York et San Francisco par passager représente environ **1 984 livres de CO₂** (près de 900 kilos), et un seul entraînement isolé d'un modèle comme BERT-base génère environ **1 438 livres** (près de 652 kilos). L'empreinte annuelle moyenne d'une personne dans le monde avoisine **11 023 livres** (près de 5 tonnes), et toute la durée de vie d'une voiture moyenne — y compris sa fabrication et le carburant qu'elle brûle jusqu'à sa mise hors circulation — équivaut à environ **126 000 livres** (près de 57 tonnes).\n\nLe saut est impressionnant lorsqu'on observe ce qui se passe réellement lors de la recherche et de l'ajustement intensif. Entraîner un modèle Transformer en appliquant une recherche automatique d'architecture (*Neural Architecture Search*, une technique qui entraîne des milliers de variantes d'essai pour grappiller quelques dixièmes de précision supplémentaires) a atteint environ **626 155 livres de CO₂e** (près de 284 tonnes) : presque **cinq fois les émissions de toute la durée de vie d'une voiture**.\n\nFace à cette course vers des modèles toujours plus grands, la solution n'est pas d'éteindre la technologie, mais de changer les règles du jeu avec trois propositions concrètes : **toujours indiquer le temps d'entraînement, le matériel utilisé et la consommation énergétique** pour chaque développement ; **récompenser des algorithmes et des équipements plus sobres et efficaces** plutôt que de miser uniquement sur la force brute pour des gains minimes ; et **créer une infrastructure publique partagée** afin que les universités et les équipes disposant de moins de moyens ne restent pas à l'écart de la science face aux grandes entreprises.",
+      "heading": "Ce que pèse l'entraînement d'une IA, en comparaisons du quotidien"
+    },
+    "hook": {
+      "content": "Quand nous enregistrons des photos ou posons une question à un assistant d'intelligence artificielle, nous imaginons souvent quelque chose de léger qui flotte dans l'air, comme de la vapeur d'eau ou du linge étendu au vent. Le mot « nuage » est si doux qu'il nous fait oublier la salle des machines.\n\nPourtant, derrière chaque réponse instantanée sur votre téléphone se cachent d'immenses hangars remplis d'ordinateurs allumés jour et nuit, alimentés par des réseaux électriques bien concrets et maintenus par des systèmes de refroidissement continus qui consomment de l'énergie et de l'eau pour éviter la surchauffe des processeurs. En 2019, une équipe universitaire a décidé de faire ce que presque personne n'avait encore fait : regarder le compteur électrique de l'intelligence artificielle et le traduire en comparaisons compréhensibles par n'importe quelle famille.",
+      "heading": "On l'appelle « le nuage », mais il a des câbles, des compteurs électriques et un vrai refroidissement"
+    },
+    "humanistic": {
+      "content": "À la maison, nous avons appris il y a longtemps à éteindre la lumière en quittant une pièce et à ne pas laisser couler le robinet sans raison. Avec l'intelligence artificielle, il nous manque encore cette même conscience matérielle, car les serveurs sont loin et personne ne nous envoie à la fin du mois la facture environnementale de chaque entraînement géant.\n\nSe rappeler que le numérique fait partie de la nature — et qu'il consomme réellement de l'électricité, des matériaux et du refroidissement — nous aide à utiliser la technologie avec mesure et bon sens. Il ne s'agit pas de culpabilité individuelle, mais de citoyenneté éclairée : exiger la transparence énergétique de la part des plateformes, privilégier des solutions sobres et efficaces plutôt que des géants démesurés, et prendre soin ensemble de la maison commune que nous laisserons aux générations futures.",
+      "heading": "Prendre soin de notre maison commune inclut aussi nos écrans"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l'assistance de l'Intelligence Artificielle.**\n- **Image d'illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Strubell, E., Ganesh, A., & McCallum, A. (2019). *Energy and Policy Considerations for Deep Learning in NLP*. Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics (ACL 2019). Disponible sur [arXiv:1906.02243](https://arxiv.org/abs/1906.02243).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "huella-invisible-nube-energia-entrenamiento-ia",
+  "source_hash": "009f1c58839f65cd",
+  "summary": "Le « nuage » de l'intelligence artificielle ne flotte pas dans les airs : entraîner et ajuster un seul grand modèle de langage peut émettre presque cinq fois le CO2 de toute la durée de vie d'une voiture.",
+  "tags": [
+    "environnement",
+    "énergie",
+    "empreinte carbone",
+    "centres de données",
+    "arXiv"
+  ],
+  "title": "L'empreinte invisible du cloud : combien d'énergie consomme l'entraînement de l'intelligence artificielle",
+  "widget": {
+    "ariaLabel": "Graphique à barres horizontales comparant les émissions estimées en livres de CO2e : entraînement unique de BERT-base (1 438 lb), vol aller-retour New York–San Francisco par passager (1 984 lb), empreinte annuelle moyenne d'une personne (11 023 lb), durée de vie complète d'une voiture moyenne (126 000 lb) et entraînement d'un Transformer avec recherche automatique d'architecture NAS (626 155 lb).",
+    "caption": "Alors qu'un entraînement isolé équivaut à moins qu'un vol long-courrier, la recherche exhaustive d'architectures multiplie les émissions jusqu'à presque cinq voitures complètes.",
+    "chart": {
+      "data": {
+        "datasets": [
+          {
+            "backgroundColor": [
+              "#75A90F",
+              "#23AEDD",
+              "#005388",
+              "#EE6E0B",
+              "#B91C1C"
+            ],
+            "borderRadius": 8,
+            "data": [
+              1438,
+              1984,
+              11023,
+              126000,
+              626155
+            ],
+            "label": "Livres de CO2e",
+            "maxBarThickness": 42
+          }
+        ],
+        "labels": [
+          "BERT-base (1 entraînement)",
+          "Vol NY–SF (1 passager)",
+          "1 personne (1 an)",
+          "1 voiture (durée de vie complète)",
+          "Transformer avec NAS"
+        ]
+      },
+      "options": {
+        "indexAxis": "y",
+        "maintainAspectRatio": false,
+        "plugins": {
+          "legend": {
+            "display": false
+          }
+        },
+        "responsive": true,
+        "scales": {
+          "x": {
+            "beginAtZero": true,
+            "grid": {
+              "color": "#E5DFD5"
+            },
+            "ticks": {
+              "color": "#13263A"
+            }
+          },
+          "y": {
+            "grid": {
+              "display": false
+            },
+            "ticks": {
+              "color": "#13263A"
+            }
+          }
+        }
+      },
+      "type": "bar"
+    },
+    "sourceNote": "Mesures de consommation énergétique des modèles de langage · Référence complète en fin d'article",
+    "subtitle": "Émissions estimées en livres d'équivalent CO2 (avec leur approximation en tonnes dans le tableau).",
+    "tableHeaders": [
+      "Activité ou entraînement mesuré",
+      "Livres de CO2e",
+      "Équivalence approximative"
+    ],
+    "tableRows": [
+      {
+        "label": "Entraînement unique de BERT-base",
+        "values": [
+          "1 438 lb",
+          "~0,65 tonne"
+        ]
+      },
+      {
+        "label": "Vol aller-retour NY–San Francisco (1 passager)",
+        "values": [
+          "1 984 lb",
+          "~0,90 tonne"
+        ]
+      },
+      {
+        "label": "Empreinte annuelle moyenne d'une personne",
+        "values": [
+          "11 023 lb",
+          "~5,0 tonnes"
+        ]
+      },
+      {
+        "label": "Durée de vie complète d'une voiture (fabrication + carburant)",
+        "values": [
+          "126 000 lb",
+          "~57,2 tonnes"
+        ]
+      },
+      {
+        "label": "Transformer avec recherche automatique d'architecture (NAS)",
+        "values": [
+          "626 155 lb",
+          "~284 tonnes (~5 voitures)"
+        ]
+      }
+    ],
+    "title": "L'empreinte invisible à l'échelle du quotidien : émissions estimées de CO2e",
+    "type": "chartjs"
+  }
+}

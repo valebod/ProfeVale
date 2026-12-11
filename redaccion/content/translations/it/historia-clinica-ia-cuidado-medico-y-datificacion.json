@@ -1,0 +1,87 @@
+{
+  "image_alt": "Fotografia editoriale in 35 mm di una scrivania in legno di uno studio medico illuminata dalla luce naturale del mattino, su cui convivono una cartella clinica cartacea, uno stetoscopio metallico, una penna e uno smartwatch appoggiato accanto a uno smartphone spento.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Quello che sta accadendo ha un nome preciso: **datificazione**. È il processo che trasforma ogni gesto quotidiano e ogni segnale del corpo in dati quantificabili per i computer, cancellando poco a poco i confini tradizionali della salute.\n\nIl primo cambiamento profondo è che i dati sanitari non vivono più soltanto negli ospedali, nei laboratori o nelle cartelle cliniche regolamentate. Smartphone, braccialetti fitness, monitor del sonno e applicazioni per il benessere raccolgono un flusso continuo di informazioni fisiologiche e comportamentali. Il problema è che molti di questi strumenti abitano una **zona grigia normativa**: vengono venduti come prodotti per il «benessere» o lo «stile di vita» anziché come dispositivi medici. In questo modo aggirano i test clinici rigorosi e i controlli sanitari, pur influendo direttamente sull’ansia, sulle abitudini e sulle decisioni mediche di chi li usa.\n\nIl secondo campanello d’allarme riguarda la **commercializzazione e le inferenze invisibili**. A differenza di un sistema sanitario pubblico o di una visita protetta dalla riservatezza clinica, i dati raccolti dalle applicazioni private finiscono spesso esposti ad accordi commerciali, pubblicità mirata e cessioni a terzi nascoste dietro termini e condizioni impossibili da leggere. Non solo: grazie agli algoritmi di apprendimento automatico, un’azienda può dedurre segnali sensibili — come indizi di disagio emotivo, cambiamenti neurologici o patologie croniche — incrociando tracce digitali quotidiane che la persona non avrebbe mai immaginato di condividere come informazioni mediche.\n\nInfine, cresce il rischio di **disuguaglianza**. Un modello di salute sempre più basato su dispositivi a pagamento e grandi volumi di dati può ampliare i divari esistenti e creare nuove forme di esclusione digitale o «povertà di dati» per le persone anziane o per i gruppi meno rappresentati. Per questo sempre più esperti di sanità digitale chiedono di colmare i vuoti normativi delle app per il benessere, pretendere una trasparenza reale oltre le clausole scritte in piccolo, definire responsabilità chiare se un’app dà un consiglio sbagliato e garantire una governance orientata al bene pubblico.",
+      "heading": "Come la datificazione sta cancellando i confini della salute"
+    },
+    "hook": {
+      "content": "Per decenni c’è stato un confine piuttosto chiaro: quando parlavi con il tuo medico di famiglia, la tua storia clinica restava custodita dal segreto professionale, dentro uno studio medico e soggetta a norme sanitarie rigorose. Oggi, invece, un orologio al polso conta quante ore dormi, un’applicazione sullo smartphone annota i tuoi sintomi o il tuo ciclo mestruale, e un motore di ricerca registra alle due di notte quale dolore ti preoccupa.\n\nTutto questo promette comodità e prevenzione, e in molti casi può aiutare. Ma apre anche una domanda che raramente ci facciamo quando tocchiamo «Accetta» sullo schermo: *dove finisce la cura della salute e dove inizia il business silenzioso sui dati più intimi del nostro corpo?* Quando ogni segnale corporeo diventa informazione digitale elaborata da piattaforme private, cambia completamente il modo in cui viene curata — e chi utilizza — la nostra salute.",
+      "heading": "La tua cartella medica sotto chiave… e l’orologio che racconta il tuo battito a degli sconosciuti"
+    },
+    "humanistic": {
+      "content": "La medicina più preziosa unisce scienza rigorosa e qualcosa che nessun sensore può registrare in una tabella: lo sguardo attento, il contesto della tua vita, le tue paure, i tuoi legami e il tempo di una conversazione sincera. Quando riduciamo il benessere a una valanga di notifiche e grafici quotidiani, corriamo il rischio di trasformare la cura in sorveglianza e la salute in un mercato di dati.\n\nSfruttare il lato positivo dell’intelligenza artificiale nella diagnosi o nella prevenzione non richiede di rinunciare alla nostra intimità. Richiede di tracciare di nuovo una linea etica molto chiara: i dati del tuo corpo appartengono alla tua dignità e alla cura condivisa, mai a un affare opaco nascosto dietro condizioni d’uso interminabili.",
+      "heading": "Curare non significa soltanto misurare"
+    },
+    "transparency": {
+      "content": "- **Articolo realizzato con l’assistenza dell’Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro in Antigravity.**\n- **Citazione completa:** Ada Lovelace Institute. (2020). *The Data Will See You Now: Datafication and the Boundaries of Health*. Londra: Ada Lovelace Institute. Disponibile su [Ada Lovelace Institute — The Data Will See You Now](https://www.adalovelaceinstitute.org/report/the-data-will-see-you-now/).",
+      "heading": "Riferimento verificato e trasparenza"
+    }
+  },
+  "slug": "historia-clinica-ia-cuidado-medico-y-datificacion",
+  "source_hash": "0a94339723be2e55",
+  "summary": "Smartwatch, app per il benessere e intelligenza artificiale stanno cancellando il confine tra l’assistenza clinica regolamentata e lo sfruttamento commerciale dei dati più intimi del tuo corpo.",
+  "tags": [
+    "salute",
+    "privacy",
+    "dati sanitari",
+    "app per il benessere",
+    "Ada Lovelace Institute"
+  ],
+  "title": "La tua cartella clinica ai tempi dell’IA: dove finisce la cura medica e inizia la datificazione",
+  "widget": {
+    "controlsLabel": "Scegli un confine della salute",
+    "items": [
+      {
+        "avoidList": [
+          "Fidarsi ciecamente di un punteggio automatico su sonno, stress o salute senza un parere medico."
+        ],
+        "doList": [
+          "Prendere gli avvisi di orologi e app come orientamento complementare, mai come diagnosi definitiva.",
+          "Consultare sempre professionisti sanitari prima di cambiare farmaci o abitudini."
+        ],
+        "heading": "App che consigliano come medici ma sono regolate come intrattenimento",
+        "label": "Zona grigia legale",
+        "metaphor": "Come un volantino di un negozio di prodotti naturali che esprime pareri sulla tua pressione arteriosa senza averti mai misurato il polso né avere l’abilitazione medica.",
+        "status": "Normativa incompleta · Benessere vs. medicina",
+        "summary": "Molte applicazioni per il sonno, i sintomi o l’attività fisica vengono classificate come «stile di vita», evitando così le valutazioni cliniche richieste ai veri dispositivi medici.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Caricare referti medici, ricette o cartelle cliniche complete su chat o app commerciali senza garanzie di privacy."
+        ],
+        "doList": [
+          "Controllare i permessi di posizione, salute e condivisione dei dati prima di installare app gratuite.",
+          "Diffidare delle applicazioni che chiedono dati intimi in cambio di funzioni di base."
+        ],
+        "heading": "Quello che un algoritmo deduce senza che glielo abbia raccontato",
+        "label": "Tracce e inferenze",
+        "metaphor": "Come lasciare appunti sui tuoi sintomi sulla bacheca del corridoio pensando che li legga soltanto il tuo medico.",
+        "status": "Privacy intima · Oltre la cartella clinica",
+        "summary": "L’incrocio tra ricerche online, orari del sonno, spostamenti e app gratuite permette di dedurre stati fisici o emotivi sensibili ed esporli a usi commerciali.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Credere che avere più grafici sul telefono equivalga automaticamente a essere curati meglio."
+        ],
+        "doList": [
+          "Difendere la visita in presenza e l’ascolto clinico come cuore della cura.",
+          "Sostenere regole chiare affinché i dati sanitari servano l’interesse pubblico e non solo il profitto."
+        ],
+        "heading": "I dati possono aiutare, ma non sostituiscono l’ascolto umano",
+        "label": "Relazione ed equità",
+        "metaphor": "Un termometro serve a misurare la febbre, ma non sostituisce mai chi si siede accanto al letto e ti chiede come ti senti.",
+        "status": "Diritto alla salute · Cura senza esclusioni",
+        "summary": "Una medicina centrata solo sui dispositivi connessi può accentuare le disuguaglianze e lasciare indietro chi non usa o non può permettersi quella tecnologia.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Punti chiave sulla datificazione nella salute · Riferimento completo in fondo",
+    "subtitle": "Tocca ogni confine per capire cosa cambia quando la nostra salute passa attraverso app commerciali e algoritmi.",
+    "title": "Cura medica e datificazione a confronto: cosa cambia con app e algoritmi",
+    "type": "interactive-matrix"
+  }
+}

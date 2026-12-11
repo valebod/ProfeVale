@@ -1,0 +1,90 @@
+{
+  "image_alt": "35mm editorial photograph of a bright wooden desk with printed paper resumes, a blue pen, reading glasses, a terracotta ceramic mug, and a small green plant beside a window.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "To measure the effect without outside noise, the study took real resumes written before generative AI became widespread, along with job postings across different occupations. It then simulated successive rounds of automated rewriting using different language models and tracked how merit rankings shifted within groups of twenty applicants.\n\nThe results revealed three concrete consequences:\n\n- **A ranking turned upside down in a single pass:** just **one round of AI rewriting** was enough to replace **more than 50% of the top five candidates** from the original list. Someone with the strongest experience could be pushed aside simply because another application adopted the exact phrasing rewarded by the similarity system.\n- **Embellishments with no real backing:** when comparing the rewritten resumes line by line against the original documents, **between 37% and 74% of the sentences in the rewritten text included claims that were not supported** by the person's actual work history. Even without being asked to lie, the model tends to inflate tasks or add skills suggested by the job posting.\n- **Cloned applicants:** after several passes of optimization, different candidates' resumes begin to look increasingly alike in structure and tone. That erases the personal nuances that help tell one real person apart from another.\n\nThe study also tested what happens when an automated check is used to filter out unsupported sentences and replace them with the original wording. While that cleanup stops fabricated exaggerations, **between 35% and 38% of the strongest original candidates still get displaced** from the top spots: simply homogenizing style and vocabulary is enough to scramble the automated filter.",
+      "heading": "What happens when AI-optimized resumes meet automated filters"
+    },
+    "hook": {
+      "content": "Looking for a job has always come with its share of nerves, and now a curious hall of mirrors has joined the mix. On one side, many companies use automated software to rank hundreds of applications based on how closely a resume's wording matches the job posting. On the other, more and more people ask an AI assistant to \"improve\" their resume so it can make it past that first screen.\n\nAt first glance, it looks like a fair match: machine against machine. Yet research published in December 2026 simulated what actually happens inside these hiring processes and uncovered a deep distortion—one that hurts both honest job seekers and employers trying to hire.",
+      "heading": "If everyone polishes their resume with the same automated assistant, what is a company's screening filter actually evaluating?"
+    },
+    "humanistic": {
+      "content": "Behind every resume are years of learning, early mornings, mistakes overcome, and workplace relationships that cannot fit into a mathematical formula. When companies hand that first encounter over to blind filters and applicants feel forced to disguise their own voice just to survive an algorithm, the world of work grows colder and less fair.\n\nIf you use artificial intelligence to organize your thoughts while job hunting, treat it like asking someone to help tidy up a rough draft—never to invent a character. And for those doing the hiring, it is worth remembering that bringing someone on board means opening a human door: no machine can replace the responsibility of reading attentively to see the real person on the other side.",
+      "heading": "Human work deserves to be heard, not turned into a keyword race"
+    },
+    "transparency": {
+      "content": "- **Article prepared with Artificial Intelligence assistance.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Di Vece, M., Giannotti, F., Pedreschi, D., & Pappalardo, L. (2026). *Resume optimization with large language models disrupts candidate rankings in recruitment*. arXiv. Available at [arXiv:2612.05930](https://arxiv.org/abs/2612.05930).",
+      "heading": "Verified reference and transparency"
+    }
+  },
+  "slug": "curriculums-con-ia-desorden-ranking-laboral",
+  "source_hash": "c6695eb34c1e3752",
+  "summary": "When job seekers use language models to rewrite their resumes and companies screen by automated similarity, more than 50% of the top spots change places and unsupported claims appear.",
+  "tags": [
+    "employment",
+    "resume",
+    "hiring",
+    "artificial intelligence",
+    "human dignity"
+  ],
+  "title": "AI-Written Resumes and Automated Filters: When Everyone Sounds the Same and Rankings Get Scrambled",
+  "widget": {
+    "controlsLabel": "Choose a stage of the process",
+    "items": [
+      {
+        "avoidList": [
+          "Pasting the job posting and asking to \"rewrite it so I get picked\" without reviewing the result.",
+          "Leaving grand-sounding or generic phrases that do not reflect your real background."
+        ],
+        "doList": [
+          "Use digital tools only to polish spelling, clarity, and chronological order.",
+          "Check every new word and ask yourself: can I back this up with a real example in an interview?"
+        ],
+        "heading": "Organize what is yours, yes; invent skills, no",
+        "label": "Writing the resume",
+        "metaphor": "Like wearing a borrowed suit that is far too big: it might get you through the front door, but in a face-to-face conversation everyone notices right away.",
+        "status": "Proven risk · 37% to 74% unsupported sentences",
+        "summary": "When a machine is asked to tailor a resume to a job posting, it often adds skills or achievements that never existed in the original.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Relying blindly on text-similarity scores to screen candidates out.",
+          "Assuming that longer, more technical-sounding text belongs to a better-qualified applicant."
+        ],
+        "doList": [
+          "On hiring teams, pair any initial filter with human reading of real career paths.",
+          "Value concrete projects, verifiable skills, and structured interviews."
+        ],
+        "heading": "Measuring keywords is not the same as knowing a person",
+        "label": "Automated filters",
+        "metaphor": "Like choosing a chef by counting who wrote the word \"fire\" the most times on a page instead of tasting a dish.",
+        "status": "Merit distortion · Over half of the top 5 changes",
+        "summary": "Automated text-matching systems reward surface overlap and lose the ability to distinguish genuine experience from inflated wording.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Erasing your personal story behind catchphrases repeated by every AI assistant.",
+          "Handing over your entire cover letter without adding any of your own perspective."
+        ],
+        "doList": [
+          "Describe in plain words what problem you solved in your previous job and how you work with others.",
+          "Keep your natural voice in both your resume and your introductory email or message."
+        ],
+        "heading": "Your concrete experience matters more than a flawless template",
+        "label": "Your own voice",
+        "metaphor": "In a line where everyone is speaking through the same megaphone, an honest, clear voice is the only one people remember.",
+        "status": "Standout value · What is human cannot be cloned",
+        "summary": "As more applicants rely on similar formulas, authentic stories and measurable first-person achievements stand out once again.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Study on automated resume rewriting and hiring rankings (2026) · Full reference below",
+    "subtitle": "Tap each stage to see what helps and what to avoid when preparing a job application.",
+    "title": "Resumes and AI: where the tool helps and where it breaks trust",
+    "type": "interactive-matrix"
+  }
+}

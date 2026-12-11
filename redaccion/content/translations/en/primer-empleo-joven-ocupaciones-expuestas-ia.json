@@ -1,0 +1,89 @@
+{
+  "image_alt": "35mm editorial photograph of a bright study desk with an open notebook, graphite pencils, a blue project folder, a keyboard, and a terracotta ceramic mug beside a window.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "The study analyzed **141 monthly waves** of the official U.S. population survey between **January 2015 and October 2026**. Rather than relying on anecdotes, it compared employment trends in fields most exposed to generative AI tools against those with lower exposure.\n\nThe numbers send a real warning signal, along with important nuances that help avoid simplistic conclusions:\n\n- **A 9% drop in the relative share of young workers:** Comparing the period before the chatbot boom (late 2021 to late 2022) with the recent stretch from late 2024 to October 2026, the relative share of workers aged **22 to 25** in highly exposed occupations compared with those aged **35 to 49** fell by **9.0%** (with a statistical margin between 3.2% and 14.4%). This decline was concentrated mainly between **December 2025 and October 2026**.\n- **It isn't only about young workers losing jobs:** Breaking down the numbers, roughly **38% of that gap** comes from a growing share of older workers aged 35 to 49 in those same fields. Looking solely within the younger group, the decline in the most exposed areas was **9.2%**, noticeably smaller than the 19% suggested by some private payroll records.\n- **A reason to read headlines carefully:** The analysis itself cautions that population surveys track which occupation each person currently works in rather than month-to-month new hires, and that shifts in how sectors are classified can affect results depending on which exposure measure is used.\n\nThe broader takeaway is clear: we are not looking at a sudden disappearance of youth employment, but rather an early sign that **entry-level learning roles are the most vulnerable when routine drafting, basic analysis, or support tasks are automated**.",
+      "heading": "What the official data shows—and the nuances worth keeping in mind"
+    },
+    "hook": {
+      "content": "Whenever we talk about how artificial intelligence affects work, two extremes tend to confuse more than they clarify: those who promise nothing will change, and those who predict immediate disaster for every job. In between, parents, teachers, and young people taking their first steps into the workforce are asking a much more practical question: **are entry-level job opportunities shrinking?**\n\nA study published in December 2026 examined more than a decade of official employment surveys to take a closer look at what happened to young workers aged 22 to 25 compared with more experienced adults aged 35 to 49.",
+      "heading": "If machines take over entry-level office tasks, where will newcomers learn the ropes?"
+    },
+    "humanistic": {
+      "content": "A first job has never been just about a paycheck at the end of the month: it is where a young person learns to collaborate with colleagues, make mistakes with guidance, take on responsibility, and discover where their strengths lie. If organizations close off that entry gate to cut immediate costs with artificial intelligence, within a few years we will lack experienced adults who know the craft well enough to lead, review, and teach.\n\nEducating and supporting young people today means advocating for labor and educational policies that safeguard spaces for learning. Technology makes sense when it expands human capacity to create and care—never when it shuts the door on those just entering the world of work.",
+      "heading": "Protecting first jobs means protecting every community's future"
+    },
+    "transparency": {
+      "content": "- **Article prepared with Artificial Intelligence assistance.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Bhardwaj, M. (2026). *Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015–2026*. arXiv. Available at [arXiv:2612.08082](https://arxiv.org/abs/2612.08082).",
+      "heading": "Verified reference and transparency"
+    }
+  },
+  "slug": "primer-empleo-joven-ocupaciones-expuestas-ia",
+  "source_hash": "1d52112577586d27",
+  "summary": "An analysis of more than ten years of labor surveys shows a 9% drop in the share of workers aged 22 to 25 in occupations heavily exposed to generative AI, underscoring the need to protect entry-level pathways into a profession.",
+  "tags": [
+    "youth",
+    "entry-level jobs",
+    "work",
+    "generative AI",
+    "training"
+  ],
+  "title": "Entry-Level Jobs and Generative AI: What Ten Years of Data Reveal About Young Workers",
+  "widget": {
+    "controlsLabel": "Choose an area of action",
+    "items": [
+      {
+        "avoidList": [
+          "Panicking over isolated numbers stripped of methodological context.",
+          "Discouraging teens and young adults from pursuing human-centered, technical, or creative careers."
+        ],
+        "doList": [
+          "Look at multi-year trends by age and sector before drawing conclusions.",
+          "Distinguish between automating a routine task and replacing an entire profession."
+        ],
+        "heading": "A real warning, but far from doomsday headlines",
+        "label": "Reading the data",
+        "metaphor": "It's like checking the whole week's weather forecast instead of canceling a trip over a ten-minute rain shower.",
+        "status": "Early signal · 9.0% relative decline (2024–2026)",
+        "summary": "Official surveys show a moderate pullback among workers aged 22 to 25 in highly exposed fields, smaller than some private payroll reports suggested.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Stopping hiring of interns or apprentices on the assumption that a digital assistant fills that role.",
+          "Training young workers who only know how to copy answers without understanding the full process."
+        ],
+        "doList": [
+          "Preserve guided practice and mentoring spaces where beginners learn the reasoning behind every step.",
+          "Teach newcomers how to verify, correct, and question whatever an automated tool suggests."
+        ],
+        "heading": "If no one does the entry-level tasks, how will tomorrow's experts be trained?",
+        "label": "Learning the craft",
+        "metaphor": "It's like removing the bottom four rungs of a ladder and expecting people to learn how to climb by jumping straight to the fifth.",
+        "status": "Broken-ladder risk · Fewer starter tasks",
+        "summary": "In many offices, writing summaries, early drafts, and basic checks served as natural on-the-job training for newcomers.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Reducing school or university education to learning trendy app shortcuts.",
+          "Assuming a machine can replace professional ethics or empathy."
+        ],
+        "doList": [
+          "Strengthen critical reading, independent writing, spoken communication, and real-world problem-solving.",
+          "Encourage internships, community projects, and trades built around direct human interaction."
+        ],
+        "heading": "What sets today's newcomers apart is independent judgment",
+        "label": "Educational guidance",
+        "metaphor": "The calculator didn't make math teachers obsolete; it pushed us to do a better job teaching what the calculations are for.",
+        "status": "Human advantage · Judgment, connection, and context",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Analysis of official population surveys, 2015–2026 (December 2026) · Full reference below",
+    "subtitle": "Tap each focus area to understand what is shifting in entry-level roles and how to strengthen human training.",
+    "title": "First jobs and AI tools: how to read the data calmly and offer better support",
+    "type": "interactive-matrix"
+  }
+}

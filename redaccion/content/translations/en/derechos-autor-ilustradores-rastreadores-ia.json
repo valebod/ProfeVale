@@ -1,0 +1,90 @@
+{
+  "image_alt": "35mm editorial photograph of an illustrator's hands working with watercolors, brushes, and pencil sketches on a wooden table bathed in natural window light.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Looking at the tools currently offered to stop automated scraping of images and text—such as the `robots.txt` file, `NoAI` tags, and active network blocks—alongside an in-depth survey of **203 professional artists**, a huge gap emerges between what voluntary technical solutions promise and what creative workers experience every day.\n\nThat gap comes down to three very concrete obstacles:\n\n- **Lack of clear information (awareness):** Although over 97% of the surveyed artists wanted a tool to block AI crawlers, **59% had never heard of `robots.txt`**, the decades-old text file created to tell search engines which parts of a site they may read. Asking a visual artist to configure hidden technical rules is like expecting a baker to design their own electronic lock to keep intruders out at night.\n- **Lack of real power on platforms (agency):** Most illustrators do not run their own servers; instead, they publish their portfolios on popular commercial platforms. Many of those services simply do not allow users to edit `robots.txt` or offer a simple toggle to opt out of AI crawling, leaving creators with no real say over their own work.\n- **Limits of voluntary agreements (efficacy):** Even when a site puts up a \"keep out\" sign using `robots.txt`, the protocol relies entirely on the goodwill of whoever is crawling. Large-scale web measurements revealed that several crawlers linked to AI tools outright ignore those administrative signals, forcing people to rely on more complex technical blocks that few individual artists can maintain on their own.\n\nIn short, the problem is not that creators \"refuse to adapt\": the problem is that the current system shifts the entire burden of self-defense onto the smallest party, while major platforms extract human labor on an industrial scale.",
+      "heading": "What actually happens when 203 artists try to protect their work"
+    },
+    "hook": {
+      "content": "When an illustrator, photographer, or writer shares their work online to find clients, they are doing the same thing a craftsperson does when arranging pieces in a shop window: inviting people to look, discover their style, and value a craft honed over years. Nobody assumes that displaying work in public authorizes an automated factory to come by in the middle of the night, photocopy the entire catalog, and train a machine to imitate that style without permission or pay.\n\nIn the debate over generative artificial intelligence, it is often claimed that machines \"learn just like a person visiting a museum.\" But when we look at what actually happens on the web—by surveying over two hundred professional artists and measuring how automated AI crawlers behave—reality quickly disproves that comparison.",
+      "heading": "If you hung your drawings in your studio window, would that mean anyone could copy and resell them?"
+    },
+    "humanistic": {
+      "content": "A drawing, an essay, or a photograph does not spring out of thin air: it distills hours of practice, trial and error, a personal perspective, and a family's livelihood. Equating the slow, grounded learning of a human being with the industrial absorption of millions of other people's works erases an essential distinction: when a person draws inspiration from another, they enter into dialogue with a tradition; when a commercial system scrapes works without permission or credit to compete against their very creators, it undermines the dignity of labor.\n\nStanding up for creators does not mean halting technological innovation—it means remembering a basic rule of fair coexistence: you do not build the future by taking, for free, the effort of the people who make the culture we enjoy every day.",
+      "heading": "Behind every line lies a lifetime of work and craft"
+    },
+    "transparency": {
+      "content": "- **Article drafted with Artificial Intelligence assistance.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Liu, E., Luo, E., Shan, S., Voelker, G. M., Zhao, B. Y., & Savage, S. (2024). *Somesite I Used To Crawl: Awareness, Agency and Efficacy in Protecting Content Creators From AI Crawlers*. Accepted at ACM Internet Measurement Conference (IMC). Available at [arXiv (arXiv:2411.15091)](https://arxiv.org/abs/2411.15091).",
+      "heading": "Verified Reference and Transparency"
+    }
+  },
+  "slug": "derechos-autor-ilustradores-rastreadores-ia",
+  "source_hash": "7399cebb35700d25",
+  "summary": "Although the vast majority of professional artists want to protect their work from AI crawlers, a survey of 203 creators shows that technical barriers, closed platforms, and unchecked voluntary agreements strip them of real control.",
+  "tags": [
+    "copyright",
+    "artists",
+    "creative craft",
+    "robots.txt",
+    "generative AI"
+  ],
+  "title": "Copyright and Illustrators in the Age of Generative AI: Human Inspiration or Mass Copying?",
+  "widget": {
+    "controlsLabel": "Choose an obstacle",
+    "items": [
+      {
+        "avoidList": [
+          "Assuming that anyone who did not configure a technical rule gave consent to train models.",
+          "Burdening individual artists with computer engineering tasks just to defend their livelihood."
+        ],
+        "doList": [
+          "Explain in plain language what options currently exist on each platform before uploading original work.",
+          "Demand clear, understandable default notices on websites where creators publish."
+        ],
+        "heading": "Tools built for technicians, not for creators",
+        "label": "1. Awareness",
+        "metaphor": "It's like putting up a \"no entry\" sign written in postal code and hidden behind the door.",
+        "status": "59% of the 203 artists did not know about robots.txt",
+        "summary": "Current opt-out mechanisms require understanding programming files and tags that are far removed from the daily craft of an illustrator or educator.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Accepting as inevitable that showing work online equals giving it away unconditionally.",
+          "Leaving consent decisions solely in the hands of commercial intermediaries."
+        ],
+        "doList": [
+          "Review terms of service and privacy settings before concentrating your entire body of work on a single platform.",
+          "Support collective advocacy by associations of illustrators, photographers, and authors demanding real controls."
+        ],
+        "heading": "Publishing on someone else's portfolio removes control",
+        "label": "2. Agency",
+        "metaphor": "Like renting a shop inside a mall where the landlord won't let you pull down the shutter when you close.",
+        "status": "Many platforms prevent authors from deciding",
+        "summary": "Many major portfolio and web-hosting services simply do not let creators modify anti-crawling rules or offer clear opt-out switches.",
+        "tone": "celeste"
+      },
+      {
+        "avoidList": [
+          "Confusing the personal inspiration of a human learner with the automated, mass extraction of thousands of works.",
+          "Relying solely on voluntary codes of conduct without independent auditing."
+        ],
+        "doList": [
+          "Promote legal frameworks that require prior consent (opt-in), transparency about training data, and fair compensation.",
+          "Value and commission original human work in schools, publishing houses, and local projects."
+        ],
+        "heading": "Without binding rules, asking permission is not enough",
+        "label": "3. Efficacy",
+        "metaphor": "Like painting a line on the curb with no city ordinance to fine anyone who parks on top of it.",
+        "status": "Voluntary signs are ignored without enforcement",
+        "summary": "Web measurements showed that several crawlers simply disobey voluntary opt-out signals, making self-regulation insufficient.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Survey of 203 artists and web measurements (2024) · See full reference below",
+    "subtitle": "Select each obstacle to see what is failing on the web today and what deeper changes are needed.",
+    "title": "Why it is still so hard to protect creative work online from AI crawlers",
+    "type": "interactive-matrix"
+  }
+}

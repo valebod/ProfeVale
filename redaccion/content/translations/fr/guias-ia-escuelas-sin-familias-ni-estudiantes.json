@@ -1,0 +1,90 @@
+{
+  "image_alt": "Photographie éditoriale sur pellicule 35 mm d’un bureau d’école en bois lumineux avec des cahiers ouverts, des crayons de couleur, une règle en bois, un classeur bleu à anneaux et une tasse en céramique près d’une fenêtre donnant sur des arbres verts.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "L’étude a comparé le contenu, les priorités et les sources de ces 36 documents éducatifs publiés après l’arrivée massive des agents conversationnels. Le diagnostic montre un large accord sur les grands titres, mais d’immenses lacunes dans la pratique quotidienne :\n\n- **Un consensus quasi total sur le juridique et la discipline :** **97 %** des guides abordent la **confidentialité des données** des élèves et **97 %** traitent de **l’intégrité académique** (c’est-à-dire comment réagir face aux devoirs réalisés par des machines). De même, **97 %** mentionnent les biais algorithmiques et **86 %** évoquent l’équité d’accès, l’apprentissage personnalisé et la préparation au monde du travail.\n- **L’urgence sans budget ni plan concret :** bien que la majorité insiste sur la nécessité pour l’école de s’adapter rapidement, presque aucun de ces documents n’accompagne ce discours de budgets précis, de plans concrets de formation des enseignants ni d’indicateurs permettant d’évaluer l’efficacité des mesures.\n- **Des guides copiés de l’extérieur, pas pensés depuis la salle de classe :** l’analyse des citations a montré que les priorités de chaque district ne répondaient pas à leurs réalités locales, mais dépendaient fortement de modèles rédigés par des organisations externes à but non lucratif que plusieurs États ont repris presque mot pour mot.\n- **La grande absence de la communauté :** la donnée la plus révélatrice concernait les signataires et contributeurs des guides. **Aucun des États étudiés n’a inclus de parents comme coauteurs officiels**, et **à peine cinq ont intégré la voix des élèves**.\n\nEn somme, on a écrit des manuels destinés à la communauté éducative, mais presque toujours à huis clos, entre bureaux administratifs et cabinets de conseil externes.",
+      "heading": "Ce que disent les règlements scolaires sur l’IA et ce qu’ils laissent de côté"
+    },
+    "hook": {
+      "content": "Lorsqu’une école ou un ministère décide d’encadrer l’usage de l’intelligence artificielle en classe, il élabore généralement un document technique rempli de recommandations sur la confidentialité, la triche aux examens et la préparation à l’avenir. Sur le papier, tout paraît soigné et urgent. Mais dès qu’on entre dans la salle de classe réelle, une question gênante s’impose : **qui s’est assis autour de la table pour rédiger ces règles ?**\n\nUne étude comparative publiée en novembre 2026 a examiné les guides officiels de l’enseignement primaire et secondaire publiés dans **35 États des États-Unis et à Porto Rico**. Ses constats offrent aussi un miroir très précieux pour nos écoles en Amérique latine.",
+      "heading": "Est-il pertinent de rédiger les règles sur l’intelligence artificielle à l’école sans rien demander aux familles ni aux jeunes ?"
+    },
+    "humanistic": {
+      "content": "Chaque fois qu’une nouvelle technologie apparaît, la tentation revient d’imposer des recettes toutes faites d’en haut pour montrer qu’« on a déjà un protocole ». Mais éduquer est tout le contraire de copier un modèle anonyme : c’est dialoguer au sein de l’école, regarder les visages réels des élèves, comprendre les préoccupations des familles et préserver le temps des enseignants.\n\nUn guide sur l’intelligence artificielle ne vaut pas grand-chose s’il reste archivé sur un site officiel. Il a en revanche une valeur immense lorsqu’il aide une enseignante à concevoir de meilleures questions, une famille à accompagner sereinement à la maison et un élève à découvrir que penser par soi-même reste irremplaçable.",
+      "heading": "L’école se construit la porte ouverte sur sa communauté"
+    },
+    "transparency": {
+      "content": "- **Article élaboré avec l’assistance de l’intelligence artificielle.**\n- **Image d’illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Memon, S. A., Gueorguieva, A.-M., Kumar, A., Wang, L. L., West, J. D., & Weber, N. (2026). *U.S. State Guidance on AI in K-12 Education: A Comparative Content and Citation Analysis*. arXiv. Disponible sur [arXiv:2611.06762](https://arxiv.org/abs/2611.06762).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "guias-ia-escuelas-sin-familias-ni-estudiantes",
+  "source_hash": "5907a7c98b94b53f",
+  "summary": "Une analyse comparative de guides scolaires officiels de 35 États et de Porto Rico révèle que 97 % mettent l’accent sur la confidentialité et l’intégrité académique, mais avec une participation quasi nulle des élèves et aucune inclusion des parents comme coauteurs.",
+  "tags": [
+    "école",
+    "familles",
+    "enseignants",
+    "politiques éducatives",
+    "enfance"
+  ],
+  "title": "Des guides sur l’IA pour les écoles rédigés sans parents ni élèves : ce que révèlent 36 documents officiels",
+  "widget": {
+    "controlsLabel": "Choisissez un pilier de l’accord scolaire",
+    "items": [
+      {
+        "avoidList": [
+          "Copier des guides étrangers mot pour mot sans vérifier la connectivité ni le contexte local.",
+          "Demander à l’enseignant de tout contrôler sans lui donner de critères ni de ressources."
+        ],
+        "doList": [
+          "Accompagner chaque règle d’exemples concrets d’activités autorisées et interdites selon le niveau.",
+          "Garantir des heures de formation rémunérées et des espaces d’expérimentation pour les enseignants."
+        ],
+        "heading": "De grands principes qui sonnent bien, mais sans outils concrets",
+        "label": "Ce qui se répète",
+        "metaphor": "C’est comme distribuer un code de la route impeccable dans une rue sans feux tricolores ni trottoirs.",
+        "status": "97 % confidentialité et intégrité · 86 % équité",
+        "summary": "Presque tous les documents s’accordent sur la protection des données et la prévention du plagiat, mais ils en restent souvent à des déclarations générales sans soutien pour les enseignants.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Communiquer des interdictions strictes par note de service sans en expliquer le sens pédagogique.",
+          "Supposer que tous les foyers disposent des mêmes appareils ou du même accompagnement."
+        ],
+        "doList": [
+          "Organiser de courts ateliers avec les familles pour expliquer quels outils sont utilisés en classe et pourquoi.",
+          "Écouter la manière dont les adolescents utilisent réellement l’IA en dehors des heures de cours."
+        ],
+        "heading": "On ne peut pas protéger les enfants et les jeunes sans les écouter",
+        "label": "Voix absentes",
+        "metaphor": "C’est comme composer le menu de la cantine scolaire sans demander si un enfant a une allergie ou ce que mangent les familles chez elles.",
+        "status": "0 État avec familles coautrices · Seulement 5 avec élèves",
+        "summary": "Laisser les parents et les élèves de côté transforme ces guides en textes lointains que personne n’applique ensuite, ni à la maison ni en classe.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Transformer l’évaluation en chasse policière à l’aide de détecteurs peu fiables.",
+          "Laisser l’agenda commercial des entreprises technologiques dicter le rythme de l’école."
+        ],
+        "doList": [
+          "Définir ensemble quand l’IA sert de brouillon ou d’aide et quand le travail doit être à 100 % personnel.",
+          "Réviser l’accord à mi-année en fonction de ce qui a fonctionné et de ce qui a suscité des doutes."
+        ],
+        "heading": "Des règles simples, humaines et pensées pour la salle de classe réelle",
+        "label": "Accord vivant",
+        "metaphor": "Un bon règlement de vie scolaire tient sur deux pages et reste compréhensible dès la première année d’école jusqu’aux grands-parents.",
+        "status": "Proposition communautaire · Révision chaque année",
+        "summary": "Un bon accord scolaire ne cherche pas à prédire chaque nouvelle application, mais à protéger le lien pédagogique et la curiosité authentique.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Analyse comparative de guides officiels K-12 dans 35 États et à Porto Rico (novembre 2026) · Référence en bas de page",
+    "subtitle": "Cliquez sur chaque pilier pour comparer ce qui figure dans les textes officiels et ce dont une vraie communauté éducative a besoin.",
+    "title": "Règlements scolaires sur l’IA : du manuel copié à l’accord vivant à l’école",
+    "type": "interactive-matrix"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "slug": "aprender-ia-despues-de-los-50-motivaciones-y-barreras",
+  "source_hash": "1348aeaa0f274ee7",
+  "title": "Learning AI After 50: What Truly Motivates Older Adults and What Barriers Hold Them Back",
+  "summary": "The myth that people over 50 \"aren't interested in technology\" collapses under the data: 83.5% of surveyed older adults report high motivation to learn AI, and 59.2% prefer hands-on workshops over abstract theory.",
+  "image_alt": "Warm editorial photograph of a group of adults in their fifties to seventies gathered around a large table in a sunlit neighborhood cultural center, curiously testing tools on tablets alongside handwritten notebooks, reading glasses, and coffee mugs.",
+  "read_time": "3 min",
+  "tags": [
+    "older adults",
+    "AI literacy",
+    "education",
+    "digital autonomy",
+    "lifelong learning"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "Is it true that people over 50 \"aren't interested in technology,\" or has no one simply sat down to explain it without rushing?",
+      "content": "At more than a few family gatherings or casual chats, you hear the same prejudice wrapped in polite concern: *\"Leave it, Dad, this AI stuff is for young people—I'll do it for you real quick.\"* Even when meant kindly, that line shuts out millions of adults who manage their own finances, look after their health, read the news every day, and want to understand the world they live in without relying on someone else.\n\nWhat happens when, instead of speaking for them, scientific research asks older adults directly what they want to learn about artificial intelligence and what gets in their way? The numbers completely dismantle the myth of indifference."
+    },
+    "breakdown": {
+      "heading": "What people over 50 want to learn and what holds them back, in plain English",
+      "content": "Nearly all AI education has been designed with schoolkids and university students in mind, pushing aside millions of older adults who encounter these tools every day. When a survey asked **103 adults aged 50 and older** (with an average age of **64**; 63% women and 37% men) what motivates them and what challenges them when approaching AI, the picture flipped completely.\n\nThe first finding is striking: far from rejecting technology, **83.5%** of participants reported **high motivation** to learn about artificial intelligence (averaging 4.27 out of 5), and **82.5%** rated it as **very important** (4.13 out of 5). What drives them? Three practical, grounded reasons: using helpful tools in everyday life, **protecting themselves from scams and fake news**, and preserving their independence so they aren't left behind by digital shifts.\n\nIn fact, **92.2%** had already tried learning on their own through informal channels: **57.3%** by searching the web, **53.4%** by watching videos, **50.5%** by reading newspapers and news articles, and **48.5%** via social media. Only **7.8%** had never consulted any source at all.\n\nSo why do so many feel frustrated along the way? The main barriers aren't a lack of ability—they are teaching barriers: **struggling with concepts packed with technical jargon** and **not knowing where or how to start**. When asked how they prefer to learn, **59.2%** chose a **hands-on, experiential** approach: learning by trying real examples directly, talking things through, and getting practical experience rather than sitting through abstract lectures on how a neural network works. It's like learning a new recipe: nobody wants two hours of flour chemistry before kneading their first loaf of bread."
+    },
+    "humanistic": {
+      "heading": "Lifelong learning is a right of citizenship, not a privilege for the young",
+      "content": "Treating older adults as if technology were \"no longer for them\" is a quiet form of exclusion. Someone in their fifties, sixties, or seventies does not come to artificial intelligence empty-handed: they bring decades of judgment, historical memory, common sense, and human experience that no machine possesses.\n\nWhen we build learning spaces without rush, without intimidating buzzwords, and without talking down to people—starting from real questions about errands, health, trustworthy information, and caring for family—we give back something vital: autonomy, and the joy of continuing to learn together at every stage of life."
+    },
+    "transparency": {
+      "heading": "Verified reference and transparency",
+      "content": "- **Article drafted with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Tang, E. K. J., Song, T., Zhu, Z., Li, J., & Lee, Y.-C. (2025). *AI Literacy Education for Older Adults: Motivations, Challenges and Preferences*. National University of Singapore. Available at [arXiv:2504.14649](https://arxiv.org/abs/2504.14649)."
+    }
+  },
+  "widget": {
+    "type": "chartjs",
+    "title": "Adults 50+ and artificial intelligence: real drive and preferred ways to learn",
+    "subtitle": "Percentages surveyed among 103 adults aged 50 and older (average age: 64).",
+    "ariaLabel": "Horizontal bar chart showing survey results from 103 older adults aged 50 and up: 83.5 percent report high motivation to learn AI, 82.5 percent perceive high importance, 59.2 percent prefer hands-on experiential learning, 57.3 percent learn via web search engines, 53.4 percent via videos, 50.5 percent via news, and 48.5 percent via social media.",
+    "caption": "More than 8 in 10 older adults want to learn AI, and nearly 6 in 10 prefer learning by doing with concrete examples.",
+    "sourceNote": "Survey of 103 adults aged 50 and older (2025) · Full reference below",
+    "tableHeaders": [
+      "Surveyed indicator (N = 103)",
+      "Percentage",
+      "Teaching takeaway"
+    ],
+    "tableRows": [
+      {
+        "label": "High motivation to learn about AI",
+        "values": [
+          "83.5%",
+          "86 of 103 participants"
+        ]
+      },
+      {
+        "label": "High perceived importance of AI",
+        "values": [
+          "82.5%",
+          "85 of 103 participants"
+        ]
+      },
+      {
+        "label": "Preference for hands-on, experiential learning",
+        "values": [
+          "59.2%",
+          "Learning by doing, without heavy theory"
+        ]
+      },
+      {
+        "label": "Prior learning via web search engines",
+        "values": [
+          "57.3%",
+          "59 of 103 participants"
+        ]
+      },
+      {
+        "label": "Learning by watching videos",
+        "values": [
+          "53.4%",
+          "55 of 103 participants"
+        ]
+      },
+      {
+        "label": "Reading newspapers and online news",
+        "values": [
+          "50.5%",
+          "52 of 103 participants"
+        ]
+      },
+      {
+        "label": "Getting information through social media",
+        "values": [
+          "48.5%",
+          "50 of 103 participants"
+        ]
+      }
+    ],
+    "chart": {
+      "type": "bar",
+      "data": {
+        "labels": [
+          "High motivation to learn AI",
+          "High perceived importance",
+          "Prefer hands-on learning",
+          "Use web search engines",
+          "Watch explainer videos",
+          "Read newspapers and news",
+          "Check social media"
+        ],
+        "datasets": [
+          {
+            "label": "Percentage (%)",
+            "data": [
+              83.5,
+              82.5,
+              59.2,
+              57.3,
+              53.4,
+              50.5,
+              48.5
+            ],
+            "backgroundColor": [
+              "#005388",
+              "#23AEDD",
+              "#75A90F",
+              "#EE6E0B",
+              "#4F5F6E",
+              "#005388",
+              "#23AEDD"
+            ],
+            "borderRadius": 8,
+            "maxBarThickness": 40
+          }
+        ]
+      },
+      "options": {
+        "indexAxis": "y",
+        "responsive": true,
+        "maintainAspectRatio": false,
+        "plugins": {
+          "legend": {
+            "display": false
+          }
+        },
+        "scales": {
+          "x": {
+            "beginAtZero": true,
+            "max": 100,
+            "ticks": {
+              "color": "#13263A"
+            },
+            "grid": {
+              "color": "#E5DFD5"
+            }
+          },
+          "y": {
+            "ticks": {
+              "color": "#13263A"
+            },
+            "grid": {
+              "display": false
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "image_alt": "35 mm editorial photograph of a teacher's desk in a sunlit classroom, featuring handwritten paper tests, a red pen next to a blue pen, reading glasses, a ceramic mug, and an open gradebook.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "To move beyond lab promises disconnected from real schools, a co-design pilot was conducted with **19 school-level teachers** using an AI-assisted assessment platform. Usage logs, surveys, and interviews with both teachers and students were analyzed.\n\nThe findings drew a very clear line between **formative feedback** and **grading**:\n\n- **Yes as a draft for comments:** teachers valued the tool's speed in writing **personalized narrative feedback** based on rubrics. That quick draft helped highlight strengths and concrete suggestions while students were still working on the topic, saving mechanical time without losing pedagogical richness.\n- **Distrust toward automated grades:** when it came to assigning numerical scores or final marks, teachers deeply distrusted automation. They pointed out that a machine does not know each student's individual journey, prior effort, or the nuances of an original answer, and they demanded **mandatory human oversight**.\n- **The students' perspective:** students appreciated receiving quick comments they could use to revise and improve their drafts, but they were also skeptical about the idea of being graded solely by an algorithm without their teacher's involvement.\n\nThe pedagogical takeaway is valuable for any school: when a tool is designed around the teacher, it can ease the repetitive burden of writing initial suggestions; when it tries to replace human judgment, it loses trust and educational meaning.",
+      "heading": "What happens when teachers and students try AI-assisted grading"
+    },
+    "hook": {
+      "content": "Every teacher knows that scene: a stack of papers on the dining table, the clock ticking, and the certainty that each student deserves more than a cold number in the margin. Amid that very real workload, many platforms today promise to \"grade exams automatically with artificial intelligence in seconds.\"\n\nThe temptation is understandable, but the pedagogical question runs deep: **does AI help deliver better feedback, or does it end up breaking the educational bond when it tries to assign grades?** A pilot experience with primary and secondary school teachers offers concrete clues from inside the classroom.",
+      "heading": "When it's Sunday night and you have forty exams left to grade, would you trust a machine with the final mark?"
+    },
+    "humanistic": {
+      "content": "Assessment has never been about tallying right answers on a spreadsheet: it is about reading between the lines to see where a child got stuck, spotting a spark of understanding in a messy paragraph, and encouraging them to keep trying. That gesture blends craft, shared memory, and pedagogical care that no machine possesses.\n\nIf artificial intelligence can save hours of repetitive writing so teachers regain time for genuine listening in the classroom, it is welcome as an assistant under human lock and key. But if it seeks to turn education into a conveyor belt of automated scores, it is worth saying clearly: in school, the final word on learning always belongs to the teacher.",
+      "heading": "Grading is also about looking learners in the eye"
+    },
+    "transparency": {
+      "content": "- **Article drafted with Artificial Intelligence assistance.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Tian, Z., Liu, A., Esbenshade, L., Sarkar, S., Zhang, Z., He, K., & Sun, M. (2025). *Implementation Considerations for Automated AI Grading of Student Work*. University of Washington & Hensun Innovation. Available on [arXiv (arXiv:2506.07955)](https://arxiv.org/abs/2506.07955).",
+      "heading": "Verified reference and transparency"
+    }
+  },
+  "slug": "ia-para-corregir-examenes-escolares-mirada-docente",
+  "source_hash": "39472cb4ca533297",
+  "summary": "In a pilot experience with 19 school teachers, educators valued AI's speed at drafting guiding feedback, but distrusted machine-assigned grades and insisted on keeping human judgment in charge.",
+  "tags": [
+    "teachers",
+    "assessment",
+    "school",
+    "grading",
+    "pedagogy",
+    "AI in the classroom"
+  ],
+  "title": "Can AI Grade School Exams? What 19 Teachers Discovered When Testing It in the Classroom",
+  "widget": {
+    "controlsLabel": "Choose an assessment stage",
+    "items": [
+      {
+        "avoidList": [
+          "Copying and pasting automated responses without having read the student's actual work.",
+          "Uploading assignments with minors' names or personal data to platforms lacking institutional backing."
+        ],
+        "doList": [
+          "Read, edit, and adapt every automated comment with the teacher's own voice and judgment.",
+          "Use feedback as a starting point for classroom dialogue, never as a closed verdict."
+        ],
+        "heading": "Quick drafts to guide improvements on time",
+        "label": "Formative feedback",
+        "metaphor": "Like a side whiteboard for jotting down preliminary ideas before talking one-on-one with each student.",
+        "status": "Useful support · Always reviewed by the teacher",
+        "summary": "In the pilot, both teachers and students valued fast descriptive comments during the learning process, useful for revising drafts before final submission.",
+        "tone": "verde"
+      },
+      {
+        "avoidList": [
+          "Accepting automated numerical scores without a full review of the exam.",
+          "Penalizing creative or unconventional answers simply because they depart from a standard pattern."
+        ],
+        "doList": [
+          "Always reserve the decision to pass, grade, and weigh criteria exclusively for the teacher.",
+          "Clearly explain to students and families how work is assessed and which tools are used."
+        ],
+        "heading": "Grading should never be left on autopilot",
+        "label": "Final grade",
+        "metaphor": "A thermometer measures temperature, but it cannot decide what a patient needs; the same goes for a grade in the classroom.",
+        "status": "Red line · Exclusively human grading",
+        "summary": "Both teachers and students distrusted grades generated by AI alone: assessing means interpreting processes, contexts, and effort.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Buying closed platforms that dictate how to teach and what to measure.",
+          "Assuming that faster grading automatically equals better learning."
+        ],
+        "doList": [
+          "Agree on shared guidelines in each school regarding privacy, transparency, and assessment criteria.",
+          "Prioritize policies that improve teachers' working conditions rather than quick-fix solutions."
+        ],
+        "heading": "Technology serving the school's mission, not the other way around",
+        "label": "Rubrics and time",
+        "metaphor": "A hammer helps the carpenter, but it never decides the shape or quality of the table.",
+        "status": "Prerequisite · Pedagogical agency",
+        "summary": "Trustworthy educational tools are built by listening to teachers in real classrooms and safeguarding their professional autonomy.",
+        "tone": "azul"
+      }
+    ],
+    "sourceNote": "School co-design pilot with 19 teachers (2025) · Full reference below",
+    "subtitle": "Tap each stage of assessment to distinguish which tasks can receive technical support and which belong to the teacher's irreplaceable judgment.",
+    "title": "The teacher's roadmap for AI-assisted grading",
+    "type": "interactive-matrix"
+  }
+}

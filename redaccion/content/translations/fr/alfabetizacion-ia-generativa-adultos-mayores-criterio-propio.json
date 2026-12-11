@@ -1,0 +1,93 @@
+{
+  "image_alt": "Photographie éditoriale en 35 mm baignée d’une lumière naturelle chaleureuse, où deux personnes âgées d’environ soixante-dix ans discutent détendues autour d’une table en bois avec des cahiers annotés à la main, des tasses de thé et un ordinateur portable ouvert dans un lieu communautaire.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Lorsqu’on travaille l’éducation à l’intelligence artificielle générative avec des personnes de **65 ans et plus** — en combinant des entretiens approfondis et des séances pratiques guidées par un agent conversationnel pédagogique conçu pour dialoguer sur les notions de base de l’IA, les usages du quotidien, les précautions de sécurité et les dilemmes éthiques —, deux constats très clairs se dégagent.\n\nLe premier résultat est une excellente nouvelle : même si les participants arrivaient avec des degrés très variables de familiarité préalable avec la technologie, ils partageaient une **curiosité sincère et une forte envie d’apprendre**. Ils ne voulaient ni rester en marge des mutations actuelles ni dépendre systématiquement d’un enfant ou d’un petit-enfant pour résoudre leurs questions du quotidien. De plus, ils ont apprécié l’échange guidé comme une porte d’entrée conviviale, bien moins intimidante qu’un manuel technique truffé de termes obscurs.\n\nMais le second résultat est encore plus instructif — et très lucide — : même si les données ont montré une tendance positive sur les connaissances générales après l’expérience, cette progression initiale n’a pas atteint de seuil statistiquement significatif et, surtout, **n’a pas augmenté de manière significative la confiance ni le sentiment de sécurité** face à l’IA générative.\n\nQu’est-ce que cela nous apprend ? Pensez à la première fois où vous avez appris à utiliser un nouvel appareil électroménager ou un distributeur automatique de billets. Qu’on vous montre où se trouve le bouton de mise en marche lors d’une discussion d’une demi-heure aide à surmonter l’appréhension initiale, mais cela ne suffit pas pour vous sentir en sécurité si personne ne vous explique ce qui se passe en cas de mauvaise manipulation, comment éviter une arnaque ou où finissent vos données personnelles. La conclusion est aussi claire que précieuse : **la méfiance des personnes âgées n’est pas de l’entêtement, c’est de la prudence**. C’est pourquoi initier les seniors à l’IA ne peut pas se résumer à montrer des « astuces » pour rédiger des textes ; il faut des espaces continus qui parlent franchement de confidentialité, de désinformation, de fraudes et des limites réelles de ces outils.",
+      "heading": "Ce qui se passe quand les seniors explorent l’IA pas à pas"
+    },
+    "hook": {
+      "content": "Chaque fois qu’à la fin d’un repas de famille quelqu’un évoque l’intelligence artificielle, le même préjugé resurgit sous couvert d’une plaisanterie affectueuse : *« Laisse tomber, papi, c’est un truc de jeunes »*. Pourtant, lorsqu’on écoute vraiment les personnes de plus de 60 ou 70 ans, on découvre tout autre chose. Ce qui manque, ce n’est ni l’intérêt ni la capacité : c’est presque toujours quelqu’un qui prenne le temps d’expliquer sans précipitation, sans sigles en anglais et sans traiter un adulte riche de décennies d’expérience comme s’il ne pouvait pas réfléchir par lui-même.\n\nEn réalité, quand on échange en profondeur avec des personnes de plus de 65 ans qui découvrent ces outils pour la première fois, on entend des phrases qui balaient tous les stéréotypes, comme celle d’un participant qui l’a résumé ainsi : *« Nous devons tirer parti de l’IA générative pour élargir la diffusion des connaissances »*.",
+      "heading": "Est-il vrai qu’après 65 ans, « le train est déjà passé » pour comprendre l’intelligence artificielle ?"
+    },
+    "humanistic": {
+      "content": "Une société juste ne se mesure pas seulement à la vitesse à laquelle elle lance des nouveautés technologiques, mais au nombre de personnes qui restent incluses lorsque le monde change. Quand nous laissons les personnes âgées en dehors de la conversation sur l’intelligence artificielle, nous perdons deux fois : elles perdent des outils qui pourraient renforcer leur autonomie, et toute la communauté perd la mémoire, le recul et le flair critique de celles et ceux qui ont déjà vu passer bien des promesses à la mode.\n\nApprendre à connaître l’IA après 60 ou 70 ans ne signifie pas devenir adepte de chaque écran. Cela signifie exercer son droit de citoyen à comprendre le monde dans lequel on vit, à poser des questions dérangeantes et à décider librement quand un outil apporte quelque chose à notre vie et quand on préfère le laisser éteint.",
+      "heading": "Vieillir avec sa propre voix à l’ère des algorithmes"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l’assistance de l’Intelligence Artificielle.**\n- **Image d’illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Ko, E. G., Nanayakkara, S., & Huff Jr., E. W. (2025). *“We need to avail ourselves of GenAI to enhance knowledge distribution”: Empowering Older Adults through GenAI Literacy*. Disponible sur [arXiv (2506.06225)](https://arxiv.org/abs/2506.06225).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "alfabetizacion-ia-generativa-adultos-mayores-criterio-propio",
+  "source_hash": "8d62f0e0b41cf8d3",
+  "summary": "Après 65 ans, la curiosité pour l’intelligence artificielle ne manque pas, mais bâtir une véritable confiance exige des espaces d’apprentissage continus qui abordent franchement la confidentialité, la sécurité, les arnaques et les limites.",
+  "tags": [
+    "seniors",
+    "culture numérique",
+    "IA générative",
+    "autonomie",
+    "arXiv"
+  ],
+  "title": "Éducation à l’IA générative pour les seniors : de la méfiance au discernement personnel",
+  "widget": {
+    "controlsLabel": "Choisissez une étape d’apprentissage",
+    "items": [
+      {
+        "avoidList": [
+          "Dire des phrases comme « laisse, je te le fais », qui retirent toute autonomie.",
+          "Supposer que l’âge équivaut à un manque d’intérêt ou à une incapacité face au numérique."
+        ],
+        "doList": [
+          "Demander quels sujets de leur vie quotidienne les intéressent avant même d’ouvrir une application.",
+          "Employer un langage clair, un rythme posé et des exemples concrets de la vie de tous les jours.",
+          "Reconnaître leur discernement acquis pour évaluer des informations, des sources et des relations."
+        ],
+        "heading": "L’intérêt existe ; l’obstacle vient souvent de la façon d’enseigner",
+        "label": "1. Curiosité sans préjugés",
+        "metaphor": "Comme apprendre une nouvelle langue : à 70 ans, vous savez déjà converser, argumenter et lire entre les lignes ; il ne vous manque que le vocabulaire.",
+        "status": "Point de départ · Respecter l’expérience",
+        "summary": "Les expériences menées auprès des plus de 65 ans montrent une forte motivation à comprendre comment fonctionne l’IA et ce qu’elle peut apporter au quotidien, même avec peu de pratique préalable.",
+        "tone": "celeste"
+      },
+      {
+        "avoidList": [
+          "Donner des cours magistraux chargés de jargon technique ou de sigles non traduits.",
+          "Attendre qu’une seule séance suffise à lever toutes les interrogations."
+        ],
+        "doList": [
+          "Accompagner les premiers essais avec des exercices utiles : résumer un long texte, organiser une recette ou comparer des informations.",
+          "Laisser la personne écrire, tester et corriger ses propres questions sans se presser.",
+          "Échanger en groupe ou en famille sur ce que la machine a répondu et sur ce qu’il manquait."
+        ],
+        "heading": "Essayer dans un cadre bienveillant enlève la peur du bouton",
+        "label": "2. Pratique conversationnelle",
+        "metaphor": "Comme tester un nouveau four en préparant ensemble un gâteau simple avant de cuisiner le repas de fin d’année.",
+        "status": "Expérience guidée · Apprendre en questionnant",
+        "summary": "Interagir étape par étape avec un outil conçu pour expliquer les concepts, les usages et les enjeux éthiques a offert une expérience d’apprentissage positive et accessible.",
+        "tone": "verde"
+      },
+      {
+        "avoidList": [
+          "Présenter l’IA comme infaillible ou minimiser les craintes légitimes liées à la vie privée.",
+          "Confondre éducation numérique et insistance pour convaincre quelqu’un d’utiliser une application à tout prix."
+        ],
+        "doList": [
+          "Expliquer quelles données il ne faut jamais saisir dans une discussion (numéro de pièce d’identité, codes bancaires, diagnostics médicaux privés).",
+          "Montrer par des exemples que l’IA peut inventer des faits sur un ton très assuré et qu’il faut toujours vérifier.",
+          "Bâtir une confiance critique : utiliser ce qui est utile et écarter ce qui n’offre pas de garanties."
+        ],
+        "heading": "La prudence n’est pas un frein : c’est un outil de protection",
+        "label": "3. Sécurité et prudence",
+        "metaphor": "Comme traverser une grande avenue : vous ne cherchez pas à baisser votre garde, vous cherchez à comprendre le feu tricolore pour marcher sereinement.",
+        "status": "Constat clé · Confiance éclairée",
+        "summary": "Les données montrent qu’une brève initiation ne dissipe pas les réserves concernant la confidentialité, la désinformation ou les arnaques. Répondre franchement à ces inquiétudes est indispensable.",
+        "tone": "naranja"
+      }
+    ],
+    "sourceNote": "Expérience d’éducation à l’IA générative auprès de personnes de plus de 65 ans (2025) · Source complète en bas de page",
+    "subtitle": "Touchez chaque étape pour voir ce qui aide vraiment lorsqu’on accompagne des seniors dans la découverte de l’IA générative.",
+    "title": "De la méfiance au discernement personnel : trois clés pour accompagner l’apprentissage",
+    "type": "interactive-matrix"
+  }
+}

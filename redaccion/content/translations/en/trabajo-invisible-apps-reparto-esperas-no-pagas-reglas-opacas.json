@@ -1,0 +1,89 @@
+{
+  "image_alt": "Editorial 35mm film photograph at dusk on a neighborhood corner: an adult delivery rider in a blue jacket rests seated on the sidewalk curb under the shade of a tree, looking patiently at their phone beside their bicycle and an orange thermal delivery backpack.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "In-depth conversations with delivery riders for major food delivery platforms in Hyderabad—such as Swiggy and Zomato—reveal an everyday contradiction: the sector provides a vital livelihood for many families from vulnerable communities, yet at the same time traps those who work in it inside exhausting, invisible routines.\n\nThe first concrete problem is **unpaid waiting time**. According to 14 interviewed delivery riders, a substantial share of their active time on the platform—which they estimate at around **25% to 30%**—is spent waiting: waiting for a restaurant to finish cooking a delayed order, waiting between one assignment and the next, or sitting idle on the street when the algorithm is saturated with orders. Yet the system only pays for the actual delivery trip, leaving the worker to absorb all that dead time out of pocket and in sheer fatigue.\n\nThe second issue is what is known as **“digital discomfort.”** Far from being a lightweight helper, the app itself demands exhausting, repetitive attention: switching nonstop between the navigation map and the delivery app, tapping redundant confirmations over and over, and dealing with notifications designed like a game of incentives that pushes riders to stay on constant alert. Think of it like driving a cab while an invisible boss changes the fare rules mid-trip and forces you to press five buttons at every traffic light just to prove you are still there.\n\nFaced with opaque algorithms that hand down automatic penalties without explaining why, riders improvise survival tactics—such as marking themselves as having arrived seconds early to avoid unfair sanctions. The constructive way forward is not to get rid of technology, but to shift its compass: designing **worker-centered interfaces and automations** that reduce friction, make the rules transparent, and restore autonomy instead of prioritizing only the platform's speed.",
+      "heading": "The hidden burdens behind every app-based order"
+    },
+    "hook": {
+      "content": "On any rainy afternoon or Friday night, we see delivery riders on bicycles or motorbikes waiting on neighborhood corners, staring at their phone screens for an order to come through or the next notification to chime. For the person on the other side of the app, the service feels like magic: you tap a button and food arrives at your door. Yet between one tap and the next lies a huge amount of time, stress, and effort that platforms simply do not count or pay for.\n\nThat behind-the-scenes reality came to light through listening closely to the daily experiences of food delivery workers in cities across India. Even though that fieldwork took place on the other side of the world, what it describes resonates closely on the streets of Latin America and across our region.",
+      "heading": "When you wait for an order at home, have you ever wondered who pays for the twenty minutes the rider spent standing outside the restaurant?"
+    },
+    "humanistic": {
+      "content": "At the heart of this everyday reality beats an ethical principle as timeless as it is urgent. When the encyclical *Rerum Novarum* (1891) defended fair wages and protection against abuses in new forms of production, it pointed to a truth that spans the centuries: anyone who puts their time, body, and availability at the service of work has a right to clear conditions and a livelihood that honors their life and their family's. Ignoring entire hours of waiting because an algorithm chooses not to count them is a way of making the person invisible.\n\nFrom that same spirit that animates *Magnifica Humanitas*, caring for human dignity in the digital age requires looking beyond our immediate convenience. The person ringing the doorbell with an insulated bag is not an extension of a smartphone: they are a neighbor, a father, a mother, or a young person supporting their household. Demanding transparent rules, designs that care for those who work, and respectful treatment at our doorstep is a concrete way of giving the digital economy back its human face.",
+      "heading": "A worker's time has sacred value, even when the app doesn't count it"
+    },
+    "transparency": {
+      "content": "- **Article prepared with Artificial Intelligence assistance.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Suvarnapathaki, P., Shah, V., Negi, S., & Rangaswamy, N. (2025). *‘The Boring and the Tedious’: Invisible Labour in India’s Gig-Economy*. International Institute of Information Technology (IIIT), Hyderabad. Preprint available at [arXiv:2504.17697](https://arxiv.org/abs/2504.17697).",
+      "heading": "Verified reference and transparency"
+    }
+  },
+  "slug": "trabajo-invisible-apps-reparto-esperas-no-pagas-reglas-opacas",
+  "source_hash": "94c7374f90501e6b",
+  "summary": "Behind every app-ordered meal lies a hidden burden: delivery riders themselves estimate that 25% to 30% of their active time on the app goes to unpaid waiting, exhausting screens, and opaque algorithms that shift all the risk onto the rider.",
+  "tags": [
+    "work",
+    "delivery apps",
+    "invisible labor",
+    "Global South",
+    "human dignity",
+    "Rerum Novarum",
+    "arXiv"
+  ],
+  "title": "The Invisible Work Behind Delivery Apps: Unpaid Waiting and Rules Nobody Explains",
+  "widget": {
+    "controlsLabel": "Choose an invisible burden",
+    "items": [
+      {
+        "avoidList": [
+          "Taking out kitchen delays on the delivery rider's rating."
+        ],
+        "doList": [
+          "Recognize and compensate delays outside the rider's control at restaurants and during wait times.",
+          "Treat the person bringing your order with patience and human respect, especially on rainy days or during peak demand."
+        ],
+        "heading": "Standing ready on the corner is work, too",
+        "label": "Unpaid waiting",
+        "metaphor": "Like hiring a plumber and refusing to pay for the hour they spent waiting for someone to unlock the building door.",
+        "status": "Invisible time · ~25% to 30% of active time (riders' estimate)",
+        "summary": "Restaurant delays and gaps between orders eat up nearly a third of the workday, yet that time goes unpaid and falls entirely on the rider.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Using game-like incentives that push riders to accept trips nonstop or look at their screens while driving."
+        ],
+        "doList": [
+          "Design simpler apps with fewer repetitive steps, shaped together with riders themselves.",
+          "Prioritize road safety over obsessive collection of micro-data."
+        ],
+        "heading": "A high-friction interface adds mental exhaustion and street risk",
+        "label": "Digital discomfort",
+        "metaphor": "Asking someone to ride a bicycle down a busy avenue while filling out forms on the handlebars.",
+        "status": "Daily fatigue · Repetitive screens and alerts",
+        "summary": "Constantly switching between maps, redundant confirmations, and gamified alerts causes ongoing cognitive strain while riding through traffic.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Shifting 100% of technological and weather uncertainty onto the person pedaling."
+        ],
+        "doList": [
+          "Require clear explanations of pay rates, order assignments, and reasons for any suspension.",
+          "Guarantee real human support channels to resolve everyday disputes."
+        ],
+        "heading": "No one should have to work under rules that change silently",
+        "label": "Opaque rules",
+        "metaphor": "Playing a match where the referee is invisible and changes the foul rules while the ball is already in play.",
+        "status": "Lack of transparency · Automatic penalties",
+        "summary": "Opacity around how orders are assigned and penalties applied forces workers to look for defensive workarounds instead of being able to appeal to a real person.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Interviews with delivery platform riders (2025) · See full reference below",
+    "subtitle": "Explore the three hidden burdens of app-based delivery and what needs to change for fairer work.",
+    "title": "What delivery apps don't show on the customer's screen",
+    "type": "interactive-matrix"
+  }
+}

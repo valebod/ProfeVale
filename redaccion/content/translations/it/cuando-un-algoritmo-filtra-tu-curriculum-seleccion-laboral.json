@@ -1,0 +1,89 @@
+{
+  "image_alt": "Fotografia editoriale in 35mm di un ufficio luminoso in cui due persone adulte — una candidata sulla cinquantina e una selezionatrice — conversano faccia a faccia attorno a un tavolo di legno con un curriculum stampato, una penna e due tazze di caffè, in un clima di ascolto rispettoso.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Analizzando le pratiche e le dichiarazioni pubbliche di **18 fornitori commerciali** di strumenti di valutazione pre-assunzione — piattaforme che esaminano curriculum, questionari, giochi cognitivi e colloqui video — emergono diverse crepe dietro la promessa tecnologica.\n\nIl primo dato è rivelatore: sebbene molte aziende affermino nelle loro pubblicità che i propri sistemi sono “imparziali” o che “eliminano i pregiudizi”, i loro algoritmi e le loro banche dati vengono custoditi come **segreti commerciali**. Ciò impedisce a revisori indipendenti, lavoratori o candidati di verificare se quelle promesse vengano davvero mantenute nella realtà. Inoltre, nel settore non esiste uno standard condiviso su cosa significhi esattamente “equità” o “validità” in un processo di assunzione.\n\nIl secondo punto fondamentale riguarda **il modo in cui il programma apprende**. Per prevedere chi sarà un “buon dipendente”, il software ha bisogno di dati storici: per esempio, le valutazioni dei vecchi responsabili o il tempo di permanenza in un ruolo. Immagina di scegliere i futuri insegnanti di una scuola guardando soltanto una vecchia foto di chi ha ricevuto dei premi vent'anni fa. Se in passato un'azienda ha assunto meno donne, ha scartato persone più anziane o ha valutato con pregiudizio determinati gruppi, l'algoritmo impara quegli stessi schemi e li riproduce sotto l'apparenza di un calcolo matematico neutrale.\n\nEsiste inoltre un nodo legale e tecnico difficile da sciogliere. Alcuni fornitori cercano di correggere l'**impatto sproporzionato** — cioè quando un filtro penalizza in misura eccessiva un gruppo tutelato — rimuovendo variabili legate a genere o età oppure regolando il modello. Tuttavia, per misurare se un sistema discrimina, è necessario raccogliere dati demografici sensibili, un'operazione che spesso si scontra con le leggi sulla privacy e con le norme antidiscriminatorie. Per questo motivo, i pregiudizi nelle assunzioni non si risolvono con un pulsante automatico: richiedono **trasparenza verificabile, verifiche esterne e responsabilità umana** in ogni fase.",
+      "heading": "Come funzionano i filtri automatici per il lavoro e perché possono sbagliare"
+    },
+    "hook": {
+      "content": "Cercare lavoro dopo i quarant'anni o i cinquant'anni porta già con sé abbastanza preoccupazioni per doverci aggiungere anche una porta invisibile. Invii il tuo curriculum con impegno, aggiorni le referenze, ti prepari a raccontare la tua esperienza… e dopo pochi minuti arriva un'e-mail automatica che dice che il tuo profilo “non corrisponde alla posizione ricercata”. Nessuno ti ha ascoltato, nessuno ti ha chiesto di quell'anno in cui ti sei preso cura di un familiare né del mestiere che hai imparato sul campo.\n\nSempre più aziende utilizzano programmi automatici per preselezionare i candidati attraverso curriculum, giochi digitali o videoregistrazioni. Chi li produce li promuove spesso come più rapidi e “privi di pregiudizi umani”. Ma è davvero vero che un algoritmo sceglie con maggiore giustizia rispetto a una persona?",
+      "heading": "Prima ancora che qualcuno legga il tuo nome, un filtro silenzioso ha già deciso se puoi passare"
+    },
+    "humanistic": {
+      "content": "Quando un curriculum resta intrappolato in un filtro opaco, in gioco non c'è soltanto una pratica amministrativa: c'è la possibilità concreta di sostenere una famiglia, mettere a frutto un mestiere e sentirsi parte utile della comunità. Più di un secolo fa, nel 1891, l'enciclica sociale *Rerum Novarum* ricordava una verità che continua a illuminare il nostro tempo: il lavoro umano non può mai essere trattato come una semplice merce, sottomessa unicamente alla convenienza o al calcolo meccanico.\n\nIn sintonia con la visione umanistica di *Magnifica Humanitas*, ogni candidato porta con sé una biografia irripetibile: anni di esperienza, vocazione, responsabilità di cura e capacità di imparare cose nuove. Un programma può aiutare a ordinare le candidature o a fissare gli appuntamenti per i colloqui, ma non dovrebbe mai sostituire lo sguardo attento e giusto di un altro essere umano capace di riconoscere la dignità di chi si presenta a offrire il proprio lavoro.",
+      "heading": "Una persona che cerca lavoro non è un file da scartare"
+    },
+    "transparency": {
+      "content": "- **Articolo realizzato con il supporto dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro in Antigravity.**\n- **Citazione completa:** Raghavan, M., Barocas, S., Kleinberg, J., & Levy, K. (2020). *Mitigating Bias in Algorithmic Hiring: Evaluating Claims and Practices*. In *Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency (FAT\\* '20)*, Barcelona, pp. 469–481. Disponibile su [ACM Digital Library — DOI 10.1145/3351095.3372828](https://dl.acm.org/doi/10.1145/3351095.3372828).",
+      "heading": "Riferimenti verificati e trasparenza"
+    }
+  },
+  "slug": "cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral",
+  "source_hash": "a7c225bf37afa474",
+  "summary": "Sempre più aziende usano software automatici per filtrare curriculum e colloqui, ma un'analisi condotta su 18 fornitori ha mostrato perché le loro promesse di 'zero pregiudizi' sono difficili da verificare e rischiano di ripetere vecchie ingiustizie.",
+  "tags": [
+    "selezione del personale",
+    "curriculum",
+    "pregiudizi",
+    "dignità umana",
+    "Rerum Novarum",
+    "ACM FAccT"
+  ],
+  "title": "Quando un algoritmo filtra il tuo curriculum: cosa nascondono gli strumenti automatici di selezione del personale",
+  "widget": {
+    "controlsLabel": "Seleziona un aspetto del processo",
+    "items": [
+      {
+        "avoidList": [
+          "Dare per scontato che un punteggio automatico sia più oggettivo di un colloquio ben preparato.",
+          "Accettare scatole nere in decisioni da cui dipende il sostentamento di una famiglia."
+        ],
+        "doList": [
+          "Chiedere se una selezione utilizza filtri automatici e in base a quali criteri valuta i candidati.",
+          "Esigere verifiche indipendenti prima di adottare software di selezione in enti o aziende."
+        ],
+        "heading": "Dire che un sistema è 'imparziale' non equivale a dimostrarlo",
+        "label": "Promesse opache",
+        "metaphor": "Affidarsi a una bilancia di bottega che nessuno ha il permesso di controllare né tarare.",
+        "status": "Dato chiave · 18 fornitori analizzati",
+        "summary": "I produttori diffondono affermazioni decise contro i pregiudizi, ma tengono chiusi modelli e dati sotto segreto commerciale.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Ridurre il potenziale di una persona a parole chiave o a gesti misurati in un breve video."
+        ],
+        "doList": [
+          "Verificare che i requisiti di un ruolo rispecchino le attività reali e non schemi rigidi del passato.",
+          "Valorizzare percorsi diversi, apprendimento continuo e pause dedicate alla cura familiare."
+        ],
+        "heading": "Se il passato è stato diseguale, l'algoritmo lo trasforma in regola",
+        "label": "Specchio del passato",
+        "metaphor": "Scegliere il prossimo cuoco misurando soltanto se assomiglia fisicamente al cuoco precedente.",
+        "status": "Rischio tecnico · Dati storici distorti",
+        "summary": "Molti sistemi prendono come riferimento le valutazioni passate dei supervisori o profili storici, ereditando pregiudizi su età, genere o percorso professionale.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Delegare a un algoritmo la porta d'accesso al lavoro senza supervisione né diritto di revisione."
+        ],
+        "doList": [
+          "Informare con chiarezza ogni candidato quando interviene un sistema automatizzato.",
+          "Mantenere momenti di colloquio umano e un riscontro rispettoso."
+        ],
+        "heading": "Valutare qualcuno per un lavoro richiede un incontro reale",
+        "label": "Diritto all'ascolto",
+        "metaphor": "Una storia lavorativa si racconta attorno a un tavolo, non si scarta in un secondo tramite un filtro muto.",
+        "status": "Garanzia umana · Decisione con un volto",
+        "summary": "Le leggi antidiscriminatorie e l'etica del lavoro richiedono alternative meno penalizzanti e una revisione umana di fronte a qualsiasi esclusione automatica.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Analisi di 18 fornitori di software per la selezione · Vedi riferimento completo in fondo",
+    "subtitle": "Scopri perché gli strumenti automatici delle Risorse Umane hanno bisogno di controllo umano e regole chiare.",
+    "title": "Tre punti chiave per capire i filtri automatici nella selezione del lavoro",
+    "type": "interactive-matrix"
+  }
+}

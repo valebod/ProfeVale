@@ -1,0 +1,88 @@
+{
+  "image_alt": "Fotografia editoriale su pellicola 35 mm di uno studio in legno illuminato dalla luce di una finestra: un vero pappagallo verde appollaiato sullo schienale di una sedia osserva una scrivania in rovere con una macchina da scrivere meccanica classica con un foglio bianco, occhiali da vista e pile di libri antichi.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Per anni nell'industria tecnologica ha dominato un'idea quasi indiscussa: accumulare più dati da internet e moltiplicare la potenza di calcolo produce sempre sistemi migliori. La metafora del **pappagallo stocastico** è nata proprio per mettere in discussione questa corsa e spiegare, con parole semplici, cosa fa — e cosa non fa — un grande modello linguistico.\n\nPerché si usa l'immagine del **pappagallo stocastico**? Perché “stocastico” significa basato sulle probabilità. Un grande modello linguistico intreccia frammenti di testo in base a quale parola tende a comparire dopo un'altra in milioni di pagine web, ma **non ha esperienza del mondo reale, né intenzione comunicativa, né comprensione del significato**. Quando un lettore umano legge una risposta fluida, proietta senso su quel testo — un'illusione di comprensione — e corre il rischio di fidarsi ciecamente di affermazioni false, inventate o fuorvianti prodotte su larga scala.\n\nDietro questa fluidità apparente si nascondono inoltre altri tre rischi concreti che compaiono raramente nelle pubblicità:\n\n- **Costi ambientali e disuguaglianza:** addestrare modelli giganteschi richiede enormi quantità di elettricità e server. Le emissioni legate al cambiamento climatico colpiscono per prime le comunità più vulnerabili, che quasi mai sono quelle che traggono beneficio da questi strumenti né quelle che parlano le poche lingue dominanti su cui vengono addestrati.\n- **Spazzatura accumulata nei dati:** quando si raccoglie materiale da internet in blocco senza alcuna cura editoriale, il volume stesso impedisce di verificare cosa entra. Così finiscono dentro discorsi d'odio, stereotipi di genere o razziali e dati personali, mentre i punti di vista delle comunità minoritarie restano sottorappresentati o vengono direttamente cancellati.\n- **Lingue e culture congelate nel passato:** poiché questi sistemi ripetono schemi già pubblicati in rete, tendono a riprodurre pregiudizi storici come se fossero verità attuali e a concentrare lo sviluppo della tecnologia in pochissime aziende con budget multimilionari.\n\nDi fronte alla corsa al “più grande è, meglio è”, si apre una strada molto più sensata: **valutare i costi ambientali e sociali prima di addestrare**, investire in **raccolte di dati più piccole, curate e documentate**, e progettare la tecnologia pensando prima alle persone coinvolte anziché a battere record di dimensioni.",
+      "heading": "Perché si parla di “pappagalli stocastici” e quali rischi nasconde la corsa alle dimensioni"
+    },
+    "hook": {
+      "content": "Immagina uno speaker radiofonico dalla voce calda, posata e perfetta. Legge ad alta voce un lungo testo in finlandese o in giapponese senza esitare neanche una volta, rispettando ogni virgola e ogni intonazione. Chi lo ascolta dalla cucina pensa subito: *“quanto padroneggia bene questo argomento”*. Ma se alla fine della lettura gli chiedi cosa volesse dire il secondo paragrafo, lo speaker ti guarda con sincerità e ti confessa che non parla una sola parola di quella lingua: ha solo allenato l'orecchio a pronunciare sequenze di suoni con enorme precisione.\n\nÈ esattamente ciò che ci succede quasi ogni giorno quando conversiamo con un chatbot. Poiché le sue risposte suonano curate, sicure e ben scritte, il nostro cervello umano completa ciò che manca e dà per scontato che dall'altra parte ci sia qualcuno che comprende, ragiona e verifica la verità. Nel dibattito etico sull'intelligenza artificiale, questa confusione ha ricevuto un nome indimenticabile: i **pappagalli stocastici**.",
+      "heading": "Uno speaker che legge con voce impeccabile una lingua che non comprende"
+    },
+    "humanistic": {
+      "content": "Nella nostra vita quotidiana, le parole non sono gettoni statistici impilati uno dietro l'altro. Quando un nonno racconta un aneddoto, quando una maestra spiega con pazienza un errore o quando due amici discutono con rispetto, c'è qualcuno che si assume la responsabilità di ciò che dice perché condivide una storia, un corpo e un mondo con l'altro. La comunicazione umana nasce dall'incontro e dalla responsabilità.\n\nRicordare che una macchina è un **pappagallo stocastico** non serve a disprezzare gli strumenti digitali né a voltare loro le spalle, ma a rimetterli al loro giusto posto. Il linguaggio ci rende comunità; per questo la chiarezza, la verità e la cura per le voci meno ascoltate restano compiti irrinunciabili delle persone.",
+      "heading": "Parlare davvero richiede un mondo condiviso, un corpo e responsabilità"
+    },
+    "transparency": {
+      "content": "- **Articolo realizzato con l'assistenza dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro in Antigravity.**\n- **Citazione completa:** Bender, E. M., Gebru, T., McMillan-Major, A., & Shmitchell, S. (2021). *On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?* In *Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency (FAccT '21)*, pp. 610–623. Disponibile su [ACM Digital Library — DOI 10.1145/3442188.3445922](https://dl.acm.org/doi/10.1145/3442188.3445922).",
+      "heading": "Fonte verificata e trasparenza"
+    }
+  },
+  "slug": "loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe",
+  "source_hash": "35b76e6086326a32",
+  "summary": "Perché i grandi modelli linguistici scrivono in modo fluido senza comprendere il mondo, da dove nasce la metafora dei 'pappagalli stocastici' e quali costi ambientali e culturali nasconde la corsa a sistemi sempre più grandi.",
+  "tags": [
+    "modelli linguistici",
+    "pappagalli stocastici",
+    "pregiudizi",
+    "ambiente",
+    "ACM FAccT"
+  ],
+  "title": "Pappagalli stocastici: perché un testo impeccabile dell'IA non significa che la macchina 'capisca'",
+  "widget": {
+    "controlsLabel": "Seleziona un avviso chiave",
+    "items": [
+      {
+        "avoidList": [
+          "Attribuirgli intenzione, giudizio morale o conoscenza autentica solo perché scrive con tono sicuro.",
+          "Condividere testi generati automaticamente senza controllarli riga per riga."
+        ],
+        "doList": [
+          "Verificare sempre dati su salute, date, leggi o citazioni con fonti affidabili.",
+          "Usare il chatbot come bozza o spunto per nuove idee, mai come autorità finale."
+        ],
+        "heading": "Scrivere bene non significa sapere se qualcosa è vero",
+        "label": "Illusione di senso",
+        "metaphor": "Uno speaker che legge perfettamente un copione in una lingua che non parla: la voce convince, ma non garantisce comprensione.",
+        "status": "Rischio comunicativo · Fluidità senza comprensione",
+        "summary": "Un modello probabilistico combina forme linguistiche plausibili senza contatto con la realtà. Il senso lo costruiamo noi mentre leggiamo.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Dare per scontato che un modello addestrato su milioni di pagine web rappresenti tutta l'umanità allo stesso modo."
+        ],
+        "doList": [
+          "Chiedere con quali dati e in quali lingue è stato addestrato uno strumento educativo o lavorativo.",
+          "Valorizzare i progetti che documentano le proprie fonti e tutelano la diversità linguistica."
+        ],
+        "heading": "Raccogliere tutto internet amplifica i pregiudizi esistenti",
+        "label": "Dati senza cura editoriale",
+        "metaphor": "Caricare un intero camion di libri senza aprire nemmeno una copertina non ti garantisce di avere una buona biblioteca.",
+        "status": "Rischio culturale · Dimensione non significa diversità",
+        "summary": "Quando un archivio di addestramento è così enorme che nessuno può controllarlo, si trascina dietro pregiudizi storici, odio e silenzi culturali.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Credere che l'unico progresso possibile nell'IA consista nel moltiplicare server e consumo elettrico."
+        ],
+        "doList": [
+          "Scegliere strumenti proporzionati al problema reale, invece di automatizzare tutto per moda.",
+          "Sostenere regole e criteri pubblici di trasparenza ambientale e documentale."
+        ],
+        "heading": "Più grande non è sempre migliore né più giusto",
+        "label": "Impronta e limiti",
+        "metaphor": "Non serve accendere un forno industriale per tostare due fette di pane a casa.",
+        "status": "Proposta etica · Valutare prima di scalare",
+        "summary": "Conviene soppesare il costo energetico, climatico e sociale prima di addestrare modelli sempre più massicci.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Concetto di pappagalli stocastici · Vedi la fonte completa in fondo",
+    "subtitle": "Esplora ogni aspetto per capire perché la fluidità di un testo non equivale né a comprensione né a neutralità.",
+    "title": "Tre avvisi chiave per usare i chatbot con criterio",
+    "type": "interactive-matrix"
+  }
+}

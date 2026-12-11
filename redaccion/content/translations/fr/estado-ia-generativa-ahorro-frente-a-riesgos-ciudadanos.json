@@ -1,0 +1,89 @@
+{
+  "image_alt": "Photographie éditoriale en 35 mm d'une citoyenne âgée discutant en face à face avec un agent administratif dans un bureau public lumineux, entourés de dossiers papier dans une ambiance d'accueil personnalisé.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "En observant la manière dont les grands modèles génératifs pénètrent dans les administrations nationales et locales, un décalage frappant saute immédiatement aux yeux : alors que les projets officiels approuvés se limitent presque toujours à des pilotes ou à de petits prototypes, de nombreux agents publics utilisent déjà des outils commerciaux comme ChatGPT de façon informelle dans leur travail quotidien, bien souvent sans consignes claires ni formation.\n\nLes tâches pour lesquelles l'usage de ces modèles est le plus souvent envisagé concernent l'analyse de documents et de contrats volumineux, l'aide à la rédaction administrative, la recherche dans de grandes bases de données internes et la réponse aux demandes des usagers via des chatbots. Le problème de fond est le risque de tomber dans le **« solutionnisme technologique »** : adopter une IA générative simplement parce qu'elle est à la mode ou qu'elle promet une efficacité rapide, sans vérifier d'abord si un outil plus simple — ou le renforcement des équipes humaines — ne résoudrait pas mieux le problème.\n\nLorsqu'on examine ces déploiements, des risques majeurs apparaissent pour le secteur public :\n\n- **Erreurs et inventions (« hallucinations ») :** ces modèles peuvent rédiger des informations fausses avec un aplomb total, ce qui est inacceptable lorsqu'un droit ou une règle juridique est en jeu.\n- **Biais et discriminations :** ils peuvent hériter des inégalités présentes dans les données historiques d'entraînement et les amplifier.\n- **Confidentialité et dépendance commerciale :** saisir des données sensibles de citoyens sur des plateformes privées expose des informations confidentielles et crée une forte dépendance envers quelques grandes entreprises technologiques.\n- **Perte de savoir-faire (*deskilling*) :** trop se fier aux brouillons automatiques risque d'affaiblir le sens critique et les capacités d'analyse et de maîtrise juridique des équipes publiques elles-mêmes.\n\nFace à ce constat, les recommandations en matière de gouvernance publique tracent une voie claire : toujours évaluer si le recours à l'IA est réellement nécessaire avant d'acheter quoi que ce soit, exiger des audits et une diligence raisonnable de la part des fournisseurs, appliquer les principes éthiques de la vie publique — tels que la transparence, l'objectivité et la responsabilité —, former le personnel et consulter les citoyens avant de déployer des systèmes qui touchent à des services essentiels.",
+      "heading": "Ce qui se passe quand l'IA générative entre dans le secteur public"
+    },
+    "hook": {
+      "content": "Cela vous est sûrement déjà arrivé : vous devez régler une question de retraite, de pension, d'aide sociale ou une erreur sur une facture, et en cherchant de l'aide, vous tombez sur une messagerie automatisée qui vous répond par des phrases impeccables, mais qui ne comprend pas votre situation particulière, répète des instructions erronées et ne vous laisse parler à personne. Imaginez maintenant que cette même logique s'étende aux dossiers internes qui décident de l'attribution des prestations, des avis juridiques ou des politiques publiques.\n\nAvec des budgets serrés et des listes d'attente qui s'allongent, de nombreux gouvernements se tournent vers les modèles de fondation d'intelligence artificielle générative — comme les grands modèles de langage — dans l'espoir de gagner du temps et de l'argent. Pourtant, les données recueillies auprès des organismes publics montrent que se précipiter pour installer ces outils au sein de l'État sans règles claires peut coûter bien plus cher aux droits des citoyens.",
+      "heading": "Quand la démarche bloque et qu'en face, seul un robot très poli vous répond"
+    },
+    "humanistic": {
+      "content": "Lorsqu'une personne âgée se présente pour effectuer une démarche ou qu'une famille demande de l'aide dans un moment difficile, elle ne cherche pas uniquement de la rapidité administrative : elle a besoin d'être écoutée, comprise dans sa situation et traitée avec justice. L'État existe pour protéger les droits et veiller à ce que personne ne soit laissé de côté, non pour se comporter comme une application impersonnelle qui clôture des requêtes à la chaîne.\n\nL'intelligence artificielle peut aider à classer des dossiers ou à alléger la paperasse répétitive si elle est utilisée avec transparence et rigueur. Mais le dernier mot, la responsabilité juridique et la possibilité réelle de regarder un autre être humain dans les yeux pour expliquer un problème et demander un réexamen ne devraient jamais disparaître du service public.",
+      "heading": "Le guichet humain n'est pas un luxe : c'est un droit"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l'assistance de l'Intelligence Artificielle.**\n- **Image d'illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Jones, E. et al. (2023). *Foundation Models in the Public Sector*. Evidence Review. Londres : Ada Lovelace Institute. Disponible sur [Ada Lovelace Institute — Foundation Models in the Public Sector](https://www.adalovelaceinstitute.org/evidence-review/foundation-models-public-sector/).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "estado-ia-generativa-ahorro-frente-a-riesgos-ciudadanos",
+  "source_hash": "c4fe152c9157a68a",
+  "summary": "Alors que de nombreux organismes publics testent ou utilisent déjà de manière informelle des outils d'IA générative pour gagner du temps, les alertes se multiplient quant aux erreurs, aux biais et à l'importance de ne jamais supprimer le contrôle humain ni le droit de recours.",
+  "tags": [
+    "secteur public",
+    "IA générative",
+    "démarches administratives",
+    "droits des citoyens",
+    "Ada Lovelace Institute"
+  ],
+  "title": "Quand l'État adopte des modèles d'IA générative : promesses d'économies face aux risques pour les citoyens",
+  "widget": {
+    "controlsLabel": "Choisissez une étape du service public",
+    "items": [
+      {
+        "avoidList": [
+          "Verser des données confidentielles de citoyens dans des messageries commerciales gratuites sans cadre de protection.",
+          "Lier des services publics essentiels à un fournisseur privé unique sans plan de sortie."
+        ],
+        "doList": [
+          "Demander quel problème concret des citoyens on cherche à résoudre et s'il existe des méthodes plus sûres.",
+          "Exiger une diligence raisonnable technique, des contrats clairs et des tests d'impact avant de dépasser le stade pilote."
+        ],
+        "heading": "Prouver d'abord que l'IA fait mieux qu'une solution plus simple",
+        "label": "Avant de passer contrat",
+        "metaphor": "Comme acheter une machine industrielle pour une école alors qu'il fallait surtout réparer le toit et recruter un enseignant.",
+        "status": "Freiner le solutionnisme · Évaluer le besoin réel",
+        "summary": "L'État ne devrait pas adopter de modèles génératifs par effet de mode ni sous pression commerciale, mais après avoir comparé les alternatives et audité en profondeur le fournisseur.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Utiliser des réponses générées par l'IA sans vérification professionnelle sur des questions de santé, de justice ou d'aides sociales.",
+          "Remplacer les guichets physiques en laissant de côté les personnes âgées ou sans connexion Internet."
+        ],
+        "doList": [
+          "Informer clairement le citoyen lorsqu'il interagit avec un système automatisé.",
+          "Garantir toujours la possibilité de parler à une vraie personne capable de corriger une erreur."
+        ],
+        "heading": "L'IA peut aider en coulisses, mais jamais effacer le visage humain",
+        "label": "Au guichet",
+        "metaphor": "Un tampon automatique accélère le travail de bureau, mais quelqu'un en chair et en os doit lire le dossier avant de signer.",
+        "status": "Accueil digne · Révision humaine réelle",
+        "summary": "Parce que les modèles commettent des erreurs et ne comprennent pas les situations limites, toute décision importante doit reposer sur une supervision humaine qualifiée et une voie de recours simple.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Garder l'usage des algorithmes secret par crainte du débat public."
+        ],
+        "doList": [
+          "Publier quels systèmes d'IA utilise chaque organisme et dans quelles limites.",
+          "Fournir des consignes claires et une formation continue aux agentes et agents publics."
+        ],
+        "heading": "Un État ouvert rend des comptes et forme ses équipes",
+        "label": "Contrôle et comptes",
+        "metaphor": "Comme les procès-verbaux d'une copropriété : si l'on dépense l'argent commun et qu'on change les règles, tous les habitants ont le droit de les lire.",
+        "status": "Principes de vie publique · Transparence active",
+        "summary": "Associer la société civile, suivre les systèmes en service et former les agents publics évite la dépendance aveugle et renforce la confiance.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Guide de gouvernance de l'IA dans le secteur public · Référence complète en bas de page",
+    "subtitle": "Parcourez trois étapes clés pour protéger les droits des citoyens lorsque l'État utilise une technologie générative.",
+    "title": "Ce que nous devrions exiger lorsqu'un organisme public intègre l'IA générative",
+    "type": "interactive-matrix"
+  }
+}

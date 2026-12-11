@@ -1,0 +1,156 @@
+{
+  "slug": "brecha-confianza-ia-trabajo-escuela-stanford-2026",
+  "source_hash": "ffe4232826272dd2",
+  "title": "The AI Trust Gap: Why Builders Celebrate While Schools and Everyday Citizens Have Doubts",
+  "summary": "A 50-point gap separates the optimism of AI specialists from public caution, even as 4 in 5 U.S. students already use AI and hardly any teachers feel their school's rules are clear.",
+  "image_alt": "Two adult teachers in their fifties talking at a wooden table in a school library lit by afternoon sunlight, with handwritten notebooks, reading glasses, a ceramic mug, and an open tablet between them.",
+  "read_time": "3 min",
+  "tags": [
+    "trust",
+    "education",
+    "work",
+    "transparency",
+    "Stanford HAI"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "Same car, two different seats",
+      "content": "Imagine someone builds a new car with self-steering, automatic brakes, and a promise to cut hours off your commute. The engineer who assembled the engine at the factory hops in calmly because they know every bolt. Meanwhile, the person sitting in the back seat—with their kids or on their way to work—looks out the window and asks a completely reasonable question: *who is responsible if the brakes fail on a rainy corner?*\n\nSomething very similar is happening with artificial intelligence today. While tech headlines celebrate breakthroughs week after week, around dinner tables, in teachers' lounges, and in neighborhood offices, a different feeling shows up: curiosity mixed with distrust. Are everyday people overreacting, or does the data show that caution has real grounds?"
+    },
+    "breakdown": {
+      "heading": "Why this gap exists between tech experts and everyday life",
+      "content": "The surveys compiled in the 2026 AI Index put hard numbers on that everyday distance: while **73% of AI specialists** believe these tools will profoundly improve how we work, only **23% of the general public** shares that view. That is a **50-percentage-point gap** looking at the exact same technology.\n\nTo see why this happens, picture a shared kitchen where someone brings in an ultra-fast industrial food processor—with no manual in plain language and no safety lid. In just three years, generative AI adoption has reached roughly **53% of people worldwide**. Yet over the same period, documented incidents of AI-related failures and harm climbed—hitting **362 reported cases in 2025**, up from 233 in 2024—while public transparency from the makers of the largest models declined.\n\nIn the classroom, the picture is even clearer. In the United States, **4 out of 5 high school and college students** already use generative AI to research, polish drafts, or get unstuck on ideas. Yet only **half of schools** have formal usage policies in place, and among teachers at schools that do have policies, just **6%** feel those rules are clear. It is like opening a six-lane highway right in front of a school before painting the crosswalk or putting up traffic lights.\n\nThere is also a paradox behind public fatigue: globally, **59%** recognize that AI offers practical benefits, yet **52%** admit feeling nervous about its rise. And when asked whether governments and institutions can regulate it in time, the United States records the lowest trust of any country surveyed: **31%**. This isn't irrational fear of something new—it is a healthy warning sign about tools entering our homes before we can even check the ingredients."
+    },
+    "humanistic": {
+      "heading": "Civic judgment over resignation",
+      "content": "When a 50-point gap opens between the people creating a technology and the people living with its consequences, the issue is not that adults or teachers are failing to \"catch up.\" It is a democratic issue: no one should be expected to place blind trust in systems whose rules, biases, and margins of error are not explained honestly.\n\nProtecting our autonomy today means reclaiming one simple question that applies equally at school and at work: *does this tool help us think more clearly and care for one another better, or does it just speed things up while taking away our voice?* Demanding transparency from tech platforms and building clear agreements in every school and community is a concrete way to defend digital rights and human dignity."
+    },
+    "transparency": {
+      "heading": "Verified reference and transparency",
+      "content": "- **Article drafted with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Verified source:** Stanford Institute for Human-Centered Artificial Intelligence (HAI). (2026). *Artificial Intelligence Index Report 2026* (9th edition). Stanford University. Available at [Stanford HAI AI Index](https://hai.stanford.edu/ai-index/2026-ai-index-report)."
+    }
+  },
+  "widget": {
+    "type": "chartjs",
+    "title": "The gap in numbers: technical enthusiasm vs. everyday life",
+    "subtitle": "Recent global indicators on work, classrooms, and public perception shown in percentages.",
+    "ariaLabel": "Bar chart comparing the percentage of AI specialists optimistic about work (73%) versus the general public (23%), alongside AI use among U.S. students (80%), U.S. schools with an AI policy (50%), teachers in those schools who consider the policy clear (6%), and citizens who feel nervous about AI (52%).",
+    "caption": "While student adoption and technical optimism top 70%, policy clarity in schools sits at just 6%.",
+    "sourceNote": "Stanford HAI · Artificial Intelligence Index Report 2026",
+    "tableHeaders": [
+      "Surveyed indicator",
+      "Percentage",
+      "Educational takeaway"
+    ],
+    "tableRows": [
+      {
+        "label": "AI specialists who believe AI will improve work",
+        "values": [
+          "73%",
+          "High technical optimism"
+        ]
+      },
+      {
+        "label": "General public who believe AI will improve work",
+        "values": [
+          "23%",
+          "50-point gap"
+        ]
+      },
+      {
+        "label": "U.S. students who use generative AI",
+        "values": [
+          "80%",
+          "Widespread adoption"
+        ]
+      },
+      {
+        "label": "U.S. middle and high schools with an AI policy",
+        "values": [
+          "50%",
+          "Incomplete coverage"
+        ]
+      },
+      {
+        "label": "Teachers (in schools with a policy) who find it clear",
+        "values": [
+          "6%",
+          "Practical gap in the classroom"
+        ]
+      },
+      {
+        "label": "Global public feeling nervous about AI",
+        "values": [
+          "52%",
+          "Majority caution"
+        ]
+      }
+    ],
+    "chart": {
+      "type": "bar",
+      "data": {
+        "labels": [
+          "Specialists: AI improves work",
+          "Public: AI improves work",
+          "U.S. students using AI",
+          "Schools with an AI policy",
+          "Teachers: policy is clear",
+          "Public nervous about AI"
+        ],
+        "datasets": [
+          {
+            "label": "Percentage (%)",
+            "data": [
+              73,
+              23,
+              80,
+              50,
+              6,
+              52
+            ],
+            "backgroundColor": [
+              "#005388",
+              "#EE6E0B",
+              "#23AEDD",
+              "#75A90F",
+              "#B91C1C",
+              "#4F5F6E"
+            ],
+            "borderRadius": 8,
+            "maxBarThickness": 44
+          }
+        ]
+      },
+      "options": {
+        "indexAxis": "y",
+        "responsive": true,
+        "maintainAspectRatio": false,
+        "plugins": {
+          "legend": {
+            "display": false
+          }
+        },
+        "scales": {
+          "x": {
+            "beginAtZero": true,
+            "max": 100,
+            "ticks": {
+              "color": "#13263A"
+            },
+            "grid": {
+              "color": "#E5DFD5"
+            }
+          },
+          "y": {
+            "ticks": {
+              "color": "#13263A"
+            },
+            "grid": {
+              "display": false
+            }
+          }
+        }
+      }
+    }
+  }
+}

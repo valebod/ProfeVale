@@ -1,0 +1,156 @@
+{
+  "image_alt": "Fotografia editoriale a luce naturale di un angolo di quartiere a mezzogiorno davanti a una bottega tradizionale con tenda blu e marciapiede alberato, dove alcune residenti camminano con borse di tela mentre una telecamera di sicurezza urbana in cima a un palo osserva l'isolato.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Un'ampia indagine rappresentativa su **4.109 persone adulte** nel Regno Unito ha tradotto in numeri concreti ciò che molti intuiscono già nella vita di tutti i giorni: quanto si conosce davvero del riconoscimento facciale e in quali luoghi quotidiani appare accettabile oppure inaccettabile.\n\nIl primo risultato invita a fermarsi e spiegare meglio: si sta installando una tecnologia molto invasiva in spazi condivisi mentre gran parte della popolazione non ha ricevuto quasi nessuna informazione chiara su come vengono usati i dati del proprio volto.\n\nNonostante questa carenza di informazione tecnica, i cittadini hanno tracciato confini molto netti. Quando le telecamere biometriche escono dall'ambito eccezionale ed entrano nella vita quotidiana o negli interessi commerciali privati, il rifiuto è schiacciante: il **77%** si è detto a disagio per l'uso del riconoscimento facciale in **negozi e punti vendita** per tracciare i clienti, e il **76%** ha espresso disagio di fronte ai reparti risorse umane che lo impiegano nei **processi di selezione del personale**.\n\nLa contrarietà è risultata maggioritaria anche nei luoghi in cui ci muoviamo per diritto o dove sono presenti minori: il **67%** si è opposto all'installazione del riconoscimento facciale nelle **scuole**, e il **61%** ne ha respinto l'uso sui **mezzi pubblici**. Diverso, invece, l'atteggiamento verso le forze dell'ordine, che è sempre condizionato e mai un assegno in bianco: il **49%** ha sostenuto un uso quotidiano da parte della polizia *esclusivamente* in presenza di garanzie legali e di una regolamentazione rigorosa. Inoltre, il **55%** chiede al governo di porre limiti all'impiego da parte della polizia e il **70%** appoggia una sospensione volontaria della vendita di questa tecnologia alle scuole da parte delle aziende (il **50%** anche alla polizia) finché non ci sarà un più ampio confronto pubblico.",
+      "heading": "Cosa pensano davvero i cittadini del riconoscimento facciale"
+    },
+    "hook": {
+      "content": "Immagina di entrare al supermercato del quartiere per comprare pane e caffè e di trovare qualcuno all'ingresso che ti scatta una foto in primo piano, annota il tuo nome, registra a che ora sei arrivato e quali scaffali hai guardato, archiviando poi questa scheda in un fascicolo che non ti farà mai vedere. Quasi certamente chiederesti subito: *a cosa vi servono i miei dati e chi lo ha autorizzato?*\n\nCon il riconoscimento facciale succede qualcosa di molto simile, solo in silenzio e senza che nessuno ti fermi all'ingresso. Spesso questa tecnologia viene presentata come un passo inevitabile per la sicurezza. Eppure, quando si chiede direttamente alle persone che cosa ne pensano e fino a che punto sono disposte ad accettare queste telecamere, la risposta è molto più sfumata — e molto più netta — di quanto raccontino di solito le brochure commerciali.",
+      "heading": "Se ti chiedessero i documenti sulla porta del negozio sotto casa, li consegneresti senza fare domande?"
+    },
+    "humanistic": {
+      "content": "Il tuo volto non è una password che puoi cambiare se un giorno finisce in una fuga di dati. Fa parte della tua identità più intima e della tua libertà di attraversare una piazza, accompagnare i figli a scuola o entrare in un negozio senza sentirti sotto sospetto permanente.\n\nQuesti numeri smontano un luogo comune molto diffuso: le persone non sono indifferenti alla privacy né accettano qualsiasi telecamera in cambio della promessa di maggiore comodità. Quando vengono interpellate con onestà, chiedono qualcosa di elementare in una democrazia: regole chiare per legge, moratorie dove i rischi sono alti e rispetto per l'anonimato negli spazi di tutti i giorni. Proteggere la privacy in strada e in classe significa, in fondo, proteggere la fiducia che ci permette di vivere insieme.",
+      "heading": "Camminare senza essere schedati fa parte della libertà"
+    },
+    "transparency": {
+      "content": "- **Articolo realizzato con l'assistenza dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro su Antigravity.**\n- **Riferimento completo:** Ada Lovelace Institute. (2019). *Beyond Face Value: Public Attitudes to Facial Recognition Technology*. Londra: Ada Lovelace Institute (in collaborazione con YouGov, n = 4.109). Disponibile su [Ada Lovelace Institute — Beyond Face Value](https://www.adalovelaceinstitute.org/report/beyond-face-value-public-attitudes-to-facial-recognition-technology/).",
+      "heading": "Riferimento verificato e trasparenza"
+    }
+  },
+  "slug": "reconocimiento-facial-donde-dice-basta-la-ciudadania",
+  "source_hash": "6a5048e5d92afc0e",
+  "summary": "Quando si chiede alle persone dove accettano le telecamere per il riconoscimento facciale, il confine è chiarissimo: la maggioranza le rifiuta nei negozi, nella selezione del personale, nelle scuole e sui mezzi pubblici.",
+  "tags": [
+    "riconoscimento facciale",
+    "privacy",
+    "spazio pubblico",
+    "scuole",
+    "Ada Lovelace Institute"
+  ],
+  "title": "Riconoscimento facciale per strada, al supermercato e a scuola: dove i cittadini dicono «basta»",
+  "widget": {
+    "ariaLabel": "Grafico a barre orizzontali con i risultati sull'opinione pubblica riguardo al riconoscimento facciale: 77% a disagio nei negozi, 76% a disagio nella selezione del personale, 67% contrario nelle scuole, 61% contrario sui mezzi pubblici, 49% favorevole all'uso quotidiano da parte della polizia solo con una regolamentazione rigorosa e 70% favorevole a sospenderne la vendita alle scuole.",
+    "caption": "Più lo spazio è commerciale o quotidiano, maggiore è il rifiuto dei cittadini verso la scansione biometrica del volto.",
+    "chart": {
+      "data": {
+        "datasets": [
+          {
+            "backgroundColor": [
+              "#B91C1C",
+              "#EE6E0B",
+              "#005388",
+              "#23AEDD",
+              "#75A90F",
+              "#4F5F6E"
+            ],
+            "borderRadius": 8,
+            "data": [
+              77,
+              76,
+              67,
+              61,
+              49,
+              70
+            ],
+            "label": "Percentuale (%)",
+            "maxBarThickness": 42
+          }
+        ],
+        "labels": [
+          "Disagio nei negozi",
+          "Disagio nelle HR",
+          "Contrari nelle scuole",
+          "Contrari sui trasporti",
+          "Polizia solo con legge",
+          "Stop vendite a scuole"
+        ]
+      },
+      "options": {
+        "indexAxis": "y",
+        "maintainAspectRatio": false,
+        "plugins": {
+          "legend": {
+            "display": false
+          }
+        },
+        "responsive": true,
+        "scales": {
+          "x": {
+            "beginAtZero": true,
+            "grid": {
+              "color": "#E5DFD5"
+            },
+            "max": 100,
+            "ticks": {
+              "color": "#13263A"
+            }
+          },
+          "y": {
+            "grid": {
+              "display": false
+            },
+            "ticks": {
+              "color": "#13263A"
+            }
+          }
+        }
+      },
+      "type": "bar"
+    },
+    "sourceNote": "Indagine rappresentativa nel Regno Unito (n = 4.109) · Riferimento completo in fondo",
+    "subtitle": "Percentuali rilevate in un'indagine rappresentativa su 4.109 persone adulte nel Regno Unito.",
+    "tableHeaders": [
+      "Contesto rilevato",
+      "Percentuale",
+      "Orientamento dei cittadini"
+    ],
+    "tableRows": [
+      {
+        "label": "Disagio per il riconoscimento facciale nei negozi",
+        "values": [
+          "77%",
+          "Forte rifiuto del tracciamento commerciale"
+        ]
+      },
+      {
+        "label": "Disagio per l'uso nella selezione del personale (HR)",
+        "values": [
+          "76%",
+          "Forte sfiducia in ambito lavorativo"
+        ]
+      },
+      {
+        "label": "Opposizione all'uso nelle scuole",
+        "values": [
+          "67%",
+          "Chiara tutela dei minori"
+        ]
+      },
+      {
+        "label": "Opposizione all'uso sui mezzi pubblici",
+        "values": [
+          "61%",
+          "Difesa dell'anonimato quotidiano"
+        ]
+      },
+      {
+        "label": "Sostegno all'uso quotidiano della polizia solo con regole severe",
+        "values": [
+          "49%",
+          "Accettazione vincolata alla legge"
+        ]
+      },
+      {
+        "label": "Sostegno alla pausa delle vendite alle scuole da parte delle aziende",
+        "values": [
+          "70%",
+          "Richiesta di confronto pubblico"
+        ]
+      }
+    ],
+    "title": "Riconoscimento facciale in base al contesto: dove i cittadini pongono un limite",
+    "type": "chartjs"
+  }
+}

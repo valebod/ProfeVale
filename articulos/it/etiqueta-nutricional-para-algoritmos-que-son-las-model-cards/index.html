@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Etichetta nutrizionale per gli algoritmi: cosa sono le &#39;Model Cards&#39; e perché dovremmo esigerle | Articoli IA · ProfeVale.IA</title>
+  <meta name="description" content="Proprio come controlliamo le etichette nutrizionali prima di portare un alimento a casa, le &#39;Model Cards&#39; funzionano come una scheda tecnica in linguaggio chiaro per sapere come rende, con quali dati è stato addestrato e dove fallisce ogni sistema di intelligenza artificiale.">
+  <link rel="canonical" href="https://profevale.com.ar/articulos/it/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/">
+  <link rel="alternate" hreflang="es" href="https://profevale.com.ar/articulos/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/">
+  <link rel="alternate" hreflang="en" href="https://profevale.com.ar/articulos/en/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/">
+  <link rel="alternate" hreflang="it" href="https://profevale.com.ar/articulos/it/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/">
+  <link rel="alternate" hreflang="fr" href="https://profevale.com.ar/articulos/fr/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/">
+  <link rel="alternate" hreflang="x-default" href="https://profevale.com.ar/articulos/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/">
+  <meta name="author" content="Valeria Alejandra Bodnar">
+  <meta name="theme-color" content="#005388">
+  <meta name="google-adsense-account" content="ca-pub-2853501498139214">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2853501498139214" crossorigin="anonymous"></script>
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+  <link rel="icon" type="image/png" href="../../../LogoProfeVale.png">
+  <link rel="alternate" type="application/rss+xml" title="ProfeVale.IA · Articoli IA (Italiano)" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="Articoli IA · ProfeVale.IA">
+  <meta property="og:title" content="Etichetta nutrizionale per gli algoritmi: cosa sono le &#39;Model Cards&#39; e perché dovremmo esigerle">
+  <meta property="og:description" content="Proprio come controlliamo le etichette nutrizionali prima di portare un alimento a casa, le &#39;Model Cards&#39; funzionano come una scheda tecnica in linguaggio chiaro per sapere come rende, con quali dati è stato addestrato e dove fallisce ogni sistema di intelligenza artificiale.">
+  <meta property="og:url" content="https://profevale.com.ar/articulos/it/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/">
+  <meta property="og:image" content="https://profevale.com.ar/articulos/img/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards.jpg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta property="og:image:alt" content="Fotografia editoriale in 35 mm di un bancone di legno illuminato da luce naturale: una scheda tecnica strutturata stampata su carta spessa con una lente d&#39;ingrandimento in ottone appoggiata sopra, accanto a barattoli di vetro con etichette semplici e a un quaderno chiuso.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Etichetta nutrizionale per gli algoritmi: cosa sono le 'Model Cards' e perché dovremmo esigerle","description":"Proprio come controlliamo le etichette nutrizionali prima di portare un alimento a casa, le 'Model Cards' funzionano come una scheda tecnica in linguaggio chiaro per sapere come rende, con quali dati è stato addestrato e dove fallisce ogni sistema di intelligenza artificiale.","datePublished":"2026-12-04","dateModified":"2026-12-04","inLanguage":"it","mainEntityOfPage":"https://profevale.com.ar/articulos/it/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/","image":["https://profevale.com.ar/articulos/img/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards.jpg"],"author":{"@type":"Person","name":"Valeria Alejandra Bodnar","alternateName":"Profe Vale","url":"https://profevale.com.ar/"},"publisher":{"@type":"Organization","name":"ProfeVale.IA","logo":{"@type":"ImageObject","url":"https://profevale.com.ar/LogoProfeVale.png"}},"citation":{"@type":"ScholarlyArticle","name":"Model Cards for Model Reporting","url":"https://dl.acm.org/doi/10.1145/3287560.3287596","identifier":"10.1145/3287560.3287596"}}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/redaccion.css">
+  
+  <script type="module" src="../../assets/redaccion.js"></script>
+</head>
+<body class="page-article">
+  <div id="reading-progress" class="reading-progress"></div>
+  <a href="#contenido-principal" class="skip-link visually-hidden">Vai al contenuto principale</a>
+
+  <header class="site-header">
+  <div class="header-inner">
+    <a class="site-logo" href="../">
+      <svg class="site-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="10 30 226 180" aria-hidden="true">
+  <defs>
+    <mask id="pv-cel" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M101 123V135L88 148V152" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="88" cy="159" r="6.5" fill="none" stroke="#000" stroke-width="5"/>
+      <path d="M72 123V131" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="72" cy="136.5" r="3.6" fill="#000"/>
+    </mask>
+    <mask id="pv-up" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M176 65.5L187.3 72L187.3 85L176 91.5L164.7 85L164.7 72Z" fill="#000"/>
+      <line x1="176" y1="65.5" x2="124" y2="35.5" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="72" x2="187.3" y2="12" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="85" x2="239.2" y2="55" stroke="#000" stroke-width="5"/>
+      <line x1="176" y1="91.5" x2="228" y2="121.5" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="85" x2="164.7" y2="145" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="72" x2="112.8" y2="102" stroke="#000" stroke-width="5"/>
+    </mask>
+    <mask id="pv-low" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M112 192C148 160 182 140 214 128C186 146 156 166 120 196Z" fill="#000"/>
+    </mask>
+  </defs>
+  <path d="M20 40H62L88 101.2 114 40H156L123.3 117H52.7Z" fill="#005388"/>
+  <path d="M55.3 123H120.7L88 200Z" fill="#23AEDD" mask="url(#pv-cel)"/>
+  <path d="M162 40H182A38.5 38.5 0 0 1 182 117H129.3Z" fill="#EE6E0B" mask="url(#pv-up)"/>
+  <path d="M126.7 123H226C220 164 206 200 168 200H94Z" fill="#75A90F" mask="url(#pv-low)"/>
+</svg>
+      <span class="site-logo-text">
+        <span class="site-logo-brand">ProfeVale.IA</span>
+        <span class="site-logo-sub">Articoli IA · Etica e Società</span>
+      </span>
+    </a>
+
+    <div class="header-controls">
+      <nav class="lang-switch" aria-label="Cambia lingua"><a href="../../etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/" lang="es" hreflang="es" data-set-lang="es" title="Español">ES</a><a href="../../en/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/" lang="en" hreflang="en" data-set-lang="en" title="English">EN</a><a href="./" lang="it" hreflang="it" data-set-lang="it" title="Italiano" aria-current="page">IT</a><a href="../../fr/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/" lang="fr" hreflang="fr" data-set-lang="fr" title="Français">FR</a></nav>
+
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="../../../it/">ProfeVale.IA</a></li>
+          <li><a href="../">Articoli IA</a></li>
+          <li><a href="../#fuentes-verificadas">Fonti verificate</a></li>
+          <li><a href="../feed.xml">RSS</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+  <main class="article-main">
+    <article class="article-shell">
+      <header class="article-hero container">
+        <nav class="breadcrumb" aria-label="Percorso di navigazione">
+          <ol>
+            <li><a href="../../../it/">Home</a></li>
+            <li><a href="../">Articoli IA</a></li>
+            <li aria-current="page">Bias e Diritti Digitali</li>
+          </ol>
+        </nav>
+
+        <div class="article-meta-top">
+          <span class="cat-badge cat-badge--azul">Bias e Diritti Digitali</span>
+          <time datetime="2026-12-04">4 dicembre 2026</time>
+          <span class="read-time">Lettura: 3 min</span>
+        </div>
+
+        <h1 id="contenido-principal" tabindex="-1">Etichetta nutrizionale per gli algoritmi: cosa sono le &#39;Model Cards&#39; e perché dovremmo esigerle</h1>
+        <p class="article-summary">Proprio come controlliamo le etichette nutrizionali prima di portare un alimento a casa, le &#39;Model Cards&#39; funzionano come una scheda tecnica in linguaggio chiaro per sapere come rende, con quali dati è stato addestrato e dove fallisce ogni sistema di intelligenza artificiale.</p>
+
+        <div class="article-toolbar">
+          <div class="author-byline">
+            <span>Di <strong>Profe Vale (Vale Bodnar)</strong></span>
+          </div>
+
+          <div class="reader-tools" role="group" aria-label="Strumenti di lettura">
+            <button
+              type="button"
+              class="tool-btn"
+              data-font-scale="toggle"
+              data-msg-on="Testo ingrandito attivato."
+              data-msg-off="Dimensione standard del testo ripristinata."
+              aria-pressed="false"
+            >
+              <span aria-hidden="true">A+</span> Testo grande
+            </button>
+          </div>
+        </div>
+
+        <figure class="article-cover">
+          <img
+            src="../../img/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards.jpg"
+            alt="Fotografia editoriale in 35 mm di un bancone di legno illuminato da luce naturale: una scheda tecnica strutturata stampata su carta spessa con una lente d&#39;ingrandimento in ottone appoggiata sopra, accanto a barattoli di vetro con etichette semplici e a un quaderno chiuso."
+            width="1376"
+            height="768"
+            fetchpriority="high"
+            decoding="async"
+          >
+          <figcaption>Immagine illustrativa generata con Intelligenza Artificiale.</figcaption>
+        </figure>
+      </header>
+
+      <div class="article-body container">
+        <section class="prose-block prose-block--hook" aria-labelledby="sec-hook">
+          <h2 id="sec-hook" class="section-kicker-heading">Se non compri cibo senza guardare l&#39;etichetta, perché dovremmo accettare algoritmi senza scheda tecnica?</h2>
+          <p>Quando vai al supermercato e prendi un pacco di biscotti o un cartone di latte, fai un gesto quasi automatico: lo giri per guardare la tabella nutrizionale, la data di scadenza e gli ottagoni neri. Non serve essere un tecnologo alimentare per capire se contiene troppi zuccheri, se c&#39;è glutine o per chi è sconsigliato. Questa semplice etichetta ti restituisce il potere di decidere cosa entra in casa tua.</p>
+<p>Con l&#39;intelligenza artificiale, per anni è successo esattamente l&#39;opposto: scuole, ospedali, banche e cittadini ricevevano programmi chiusi, senza alcun foglietto illustrativo chiaro su come fossero stati testati né in quali casi fallissero. Per mettere fine a questa mancanza di informazioni è nato uno strumento tanto pratico quanto trasformativo: le <strong>Model Cards</strong>, ovvero le schede dei modelli.</p>
+        </section>
+
+        <section class="prose-block" aria-labelledby="sec-breakdown">
+          <h2 id="sec-breakdown">Quali informazioni dovrebbe riportare l’“etichetta nutrizionale” di un’IA</h2>
+          <p>La proposta delle <strong>Model Cards</strong> cerca di colmare una lacuna concreta nell&#39;apprendimento automatico: far sì che ogni sistema addestrato arrivi nel mondo accompagnato da una <strong>scheda breve e standardizzata</strong> che chiunque possa capire, non solo gli ingegneri che lo hanno programmato.</p>
+<p>Cosa dovrebbe includere questa “etichetta nutrizionale” per algoritmi? <strong>Nove blocchi chiari</strong>:</p>
+<ol>
+<li><strong>Dettagli di base del modello:</strong> chi lo ha creato, che versione è, che data ha e con quale licenza viene condiviso.</li>
+<li><strong>Uso previsto e usi controindicati:</strong> per quali compiti serve e — altrettanto importante — in quali contesti <strong>non deve essere usato</strong> (come un farmaco che chiarisce le proprie controindicazioni).</li>
+<li><strong>Fattori rilevanti:</strong> caratteristiche demografiche, culturali o tecniche che possono alterarne il funzionamento, come età, genere, tonalità della pelle o qualità della fotocamera.</li>
+<li><strong>Metriche scelte:</strong> come sono state misurate le sue prestazioni e perché sono state scelte proprio quelle misure.</li>
+<li><strong>Dati di valutazione</strong> e <strong>6. Dati di addestramento:</strong> da dove provengono gli esempi usati per istruire e mettere alla prova il sistema.</li>
+<li><strong>Analisi quantitative disaggregate:</strong> questo è uno dei punti più preziosi. Una media generale — per esempio, “90 % di risultati corretti” — può nascondere errori gravi ai danni di un gruppo specifico. Per questo è fondamentale mostrare le prestazioni separatamente e in modo <strong>intersezionale</strong> (incrociando, ad esempio, età e genere, oppure tonalità della pelle e genere).</li>
+<li><strong>Considerazioni etiche:</strong> possibili danni, rischi per la privacy e strategie di mitigazione.</li>
+<li><strong>Avvertenze e raccomandazioni:</strong> limiti noti, punti ciechi e accorgimenti per un uso responsabile.</li>
+</ol>
+<p>Per dimostrare che non si trattava di un&#39;utopia teorica, le prime schede reali sono state progettate per casi molto quotidiani: un sistema di visione artificiale che rileva volti sorridenti e un modello linguistico che individua commenti tossici. Il grande merito delle <strong>Model Cards</strong> è che democratizzano l&#39;informazione: permettono a docenti, giornalisti, pazienti, famiglie ed enti pubblici di sapere cosa hanno davanti prima di affidare una decisione importante a un programma.</p>
+        </section>
+
+        
+<section class="editorial-widget editorial-widget--matrix" aria-labelledby="widget-matrix-etiqueta-nutricional-para-algoritmos-que-son-las-model-cards-title">
+  <div class="widget-header">
+    <span class="widget-kicker">Guida pratica interattiva</span>
+    <h3 id="widget-matrix-etiqueta-nutricional-para-algoritmos-que-son-las-model-cards-title">Cosa dovremmo cercare in una Model Card prima di fidarci di un sistema di IA</h3>
+    <p class="widget-subtitle">Esplora tre pilastri chiave di questa scheda tecnica standardizzata in nove blocchi.</p>
+  </div>
+
+  <div class="matrix-controls" role="group" aria-label="Seleziona un blocco della scheda">
+    <button
+        type="button"
+        class="matrix-pill is-active"
+        data-matrix-trigger="widget-matrix-etiqueta-nutricional-para-algoritmos-que-son-las-model-cards"
+        data-matrix-index="0"
+        aria-pressed="true"
+      >
+        <span class="matrix-dot matrix-dot--azul" aria-hidden="true"></span>
+        <span>Usi e limiti</span>
+      </button>
+<button
+        type="button"
+        class="matrix-pill"
+        data-matrix-trigger="widget-matrix-etiqueta-nutricional-para-algoritmos-que-son-las-model-cards"
+        data-matrix-index="1"
+        aria-pressed="false"
+      >
+        <span class="matrix-dot matrix-dot--naranja" aria-hidden="true"></span>
+        <span>Oltre la media</span>
+      </button>
+<button
+        type="button"
+        class="matrix-pill"
+        data-matrix-trigger="widget-matrix-etiqueta-nutricional-para-algoritmos-que-son-las-model-cards"
+        data-matrix-index="2"
+        aria-pressed="false"
+      >
+        <span class="matrix-dot matrix-dot--verde" aria-hidden="true"></span>
+        <span>Etica e tutele</span>
+      </button>
+  </div>
+
+  <div class="matrix-stage" aria-live="polite">
+    <div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-etiqueta-nutricional-para-algoritmos-que-son-las-model-cards"
+        data-matrix-index="0"
+        
+      >
+        <div class="matrix-badge matrix-badge--azul">Sezione chiave · Uso previsto e controindicazioni</div>
+        <h4>Sapere a cosa serve — e a cosa NON serve — lo strumento</h4>
+        <p>Una buona scheda dichiara sia gli scenari consigliati sia gli usi fuori portata che possono causare danni.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>Cosa conviene privilegiare</h5>
+            <ul><li>Verificare se un&#39;app educativa o medica sia stata davvero pensata per il contesto in cui verrà applicata.</li><li>Diffidare delle soluzioni che promettono di servire a tutto senza specificare alcuna limitazione.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>Cosa conviene evitare</h5>
+            <ul><li>Riutilizzare un sistema progettato per l&#39;intrattenimento o per test sperimentali in decisioni scolastiche, lavorative o sanitarie.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>In parole semplici:</strong> Un foglietto illustrativo serio non dice soltanto cosa allevia un farmaco: avvisa a chiare lettere chi non deve assumerlo.</p>
+      </div>
+<div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-etiqueta-nutricional-para-algoritmos-que-son-las-model-cards"
+        data-matrix-index="1"
+        hidden
+      >
+        <div class="matrix-badge matrix-badge--naranja">Contributo centrale · Valutazione disaggregata e intersezionale</div>
+        <h4>Una buona media generale può nascondere ingiustizie locali</h4>
+        <p>Misurare le prestazioni per gruppi e incroci di variabili (come età e genere) rivela errori che il dato globale nasconde.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>Cosa conviene privilegiare</h5>
+            <ul><li>Chiedere con quali popolazioni, lingue o accenti sia stato testato il sistema prima di adottarlo.</li><li>Esigere risultati separati quando il programma riguarda persone diverse tra loro.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>Cosa conviene evitare</h5>
+            <ul><li>Accontentarsi di una percentuale generale di accuratezza senza sapere su chi sbaglia più spesso.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>In parole semplici:</strong> Se in una classe la media è sette perché metà degli studenti ha preso dieci e l&#39;altra metà quattro, la media nasconde chi ha bisogno di aiuto.</p>
+      </div>
+<div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-etiqueta-nutricional-para-algoritmos-que-son-las-model-cards"
+        data-matrix-index="2"
+        hidden
+      >
+        <div class="matrix-badge matrix-badge--verde">Responsabilità pubblica · Avvertenze e mitigazione</div>
+        <h4>La trasparenza rende possibile il confronto pubblico</h4>
+        <p>Documentare rischi per la privacy, possibili pregiudizi e punti ciechi permette anche a chi non è un tecnico di esprimere un&#39;opinione e decidere con criterio.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>Cosa conviene privilegiare</h5>
+            <ul><li>Chiedere documentazione chiara ai fornitori che propongono strumenti di IA a scuole, comuni o aziende.</li><li>Usare queste schede come materiale didattico per insegnare il pensiero critico digitale.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>Cosa conviene evitare</h5>
+            <ul><li>Trattare la documentazione etica come una pratica interna che il pubblico non può mai leggere.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>In parole semplici:</strong> Mettere l&#39;etichetta nutrizionale sul davanti della confezione affinché chiunque possa scegliere liberamente.</p>
+      </div>
+  </div>
+
+  <p class="widget-caption"><span class="widget-source">Basato su: Quadro delle Model Cards · Vedi riferimento completo in fondo</span></p>
+</section>
+
+        <section class="prose-block prose-block--humanistic" aria-labelledby="sec-humanistic">
+          <span class="humanistic-label">Sguardo umanistico ed etico</span>
+          <h2 id="sec-humanistic">Dare un nome ai limiti è la prima forma di cura</h2>
+          <p>Nella vita di tutti i giorni, la vera fiducia non nasce mai da una perfezione simulata, bensì dall&#39;onestà. Ci fidiamo del medico che spiega con chiarezza i rischi di una terapia, del muratore che avvisa quale muro ha bisogno di rinforzo e della maestra che indica con affetto dove serve ancora un po&#39; di esercizio. Nascondere i difetti di un sistema dietro parole difficili non ci protegge: ci lascia indifesi.</p>
+<p>Le <strong>Model Cards</strong> incarnano un&#39;idea profondamente umanista della tecnologia: gli strumenti che incidono sulla nostra salute, sulla nostra istruzione o sulla nostra vita civica devono rendere conto in un linguaggio comprensibile a tutti. Pretendere etichette chiare per gli algoritmi non è diffidenza capricciosa; è esercitare il nostro diritto quotidiano di scegliere a occhi aperti.</p>
+        </section>
+
+        <aside class="transparency-box" aria-labelledby="sec-transparency">
+          <h2 id="sec-transparency">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            Nota a piè di pagina, trasparenza e fonte verificata
+          </h2>
+          <div class="transparency-badges">
+            <span class="t-badge">Articolo elaborato con l&#39;assistenza dell&#39;Intelligenza Artificiale.</span>
+            <span class="t-badge">Immagine illustrativa generata con Nano Banana Pro in Antigravity.</span>
+          </div>
+          <div class="transparency-citation">
+            <ul>
+<li><strong>Citazione completa:</strong> Mitchell, M., Wu, S., Zaldivar, A., Barnes, P., Vasserman, L., Hutchinson, B., Spitzer, E., Raji, I. D., &amp; Gebru, T. (2019). <em>Model Cards for Model Reporting</em>. In <em>Proceedings of the Conference on Fairness, Accountability, and Transparency (FAT\</em> &#39;19)*, pp. 220–229. Disponibile su <a href="https://dl.acm.org/doi/10.1145/3287560.3287596" target="_blank" rel="noopener noreferrer">ACM Digital Library — DOI 10.1145/3287560.3287596</a>.</li>
+</ul>
+          </div>
+          <p class="source-direct-cta">
+            <a class="btn-outline" href="https://dl.acm.org/doi/10.1145/3287560.3287596" target="_blank" rel="noopener noreferrer">
+              Leggi il documento originale su ACM FAccT Conference Papers
+              <span class="visually-hidden"> (si apre in una nuova scheda)</span>
+            </a>
+          </p>
+        </aside>
+
+        <ul class="tag-list" role="list" aria-label="Tag dell&#39;articolo">
+          <li class="tag-chip">#Model Cards</li><li class="tag-chip">#trasparenza</li><li class="tag-chip">#diritti digitali</li><li class="tag-chip">#pregiudizi</li><li class="tag-chip">#ACM FAccT</li>
+        </ul>
+      </div>
+    </article>
+
+    <section class="related-section" aria-labelledby="related-heading">
+      <div class="container">
+        <h2 id="related-heading">Continua a leggere in Redazione</h2>
+        <div class="related-grid"><article class="related-card">
+        <a href="../carteles-privacidad-aceptar-todo-diseno-manipulador/">
+          <span class="cat-badge cat-badge--celeste">Sorveglianza e Privacy</span>
+          <h3>L&#39;inganno dietro «Accetta tutto»: perché i banner sulla privacy sono pensati per farti arrendere</h3>
+          <p>Molti avvisi sulla privacy rispettano formalmente la legge, ma nascondono le opzioni o stancano l&#39;utente finché non accetta tutto. Un nuovo modello di valutazione analizza queste quattro trappole partendo dall&#39;esperienza reale delle persone.</p>
+          <span class="related-meta">3 min · arXiv (cs.CY &amp; cs.AI)</span>
+        </a>
+      </article>
+<article class="related-card">
+        <a href="../curriculums-con-ia-desorden-ranking-laboral/">
+          <span class="cat-badge cat-badge--naranja">Lavoro e Dignità Umana</span>
+          <h3>Curriculum scritti con l&#39;IA e filtri automatici: quando tutti suonano uguali e la graduatoria si stravolge</h3>
+          <p>Quando chi cerca lavoro usa modelli linguistici per riscrivere il proprio curriculum e le aziende filtrano per somiglianza automatica, oltre il 50% dei primi posti cambia posizione e compaiono frasi prive di riscontro.</p>
+          <span class="related-meta">3 min · arXiv (cs.CY &amp; cs.AI)</span>
+        </a>
+      </article></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">ProfeVale.IA · Articoli IA</p>
+      <p class="footer-desc">
+        Articoli basati su fonti verificate, per comprendere l&#39;intelligenza artificiale senza gergo tecnico e rafforzare il nostro pensiero critico. Ogni pubblicazione rimanda direttamente a ricerche sottoposte a revisione paritaria o a osservatori indipendenti.
+      </p>
+    </div>
+    <nav class="footer-nav" aria-label="Link istituzionali">
+      <ul>
+        <li><a href="../../../it/">Home ProfeVale.IA</a></li>
+        <li><a href="../">Indice degli Articoli IA</a></li>
+        <li><a href="../#fuentes-verificadas">Carta delle Fonti Verificate</a></li>
+        <li><a href="../feed.xml">Iscriviti via RSS</a></li>
+        <li><a href="mailto:profevalebod@gmail.com">Contatto editoriale</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 Valeria Alejandra Bodnar · Esquel / Montevideo · Intelligenza artificiale con sguardo umano.</p>
+  </div>
+</footer>
+</body>
+</html>

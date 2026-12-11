@@ -1,0 +1,103 @@
+{
+  "image_alt": "Fotografia editoriale in 35 mm con luce naturale calda su un tavolo rotondo in legno comunitario, dove mani di persone di età e culture diverse tengono aperto un quaderno di accordi cittadini accanto a foglie verdi di pianta e a una tazza di caffè.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Questo accordo funziona come una sorta di **Costituzione etica condivisa**. Pur non essendo un trattato penale con multe automatiche, stabilisce standard chiari che gli Stati si sono impegnati a tradurre nelle proprie leggi, scuole, ospedali ed enti pubblici.\n\nL'intero documento si fonda su **4 valori fondamentali**: rispettare e promuovere i diritti umani e la dignità umana; proteggere l'ambiente e gli ecosistemi; garantire la diversità e l'inclusione; e costruire società pacifiche, giuste e interconnesse.\n\nA partire da questi valori, definisce **10 principi pratici** — tra cui proporzionalità e principio di non nuocere, sicurezza, equità e non discriminazione, sostenibilità ambientale, diritto alla privacy, trasparenza e spiegabilità, responsabilità, alfabetizzazione dei cittadini e **supervisione umana**—. E declina questi principi in **11 aree concrete di politiche pubbliche**, che vanno dalla valutazione dell'impatto etico e dalla protezione dei dati fino a genere, cultura, istruzione, lavoro, salute e comunicazione.\n\nC'è però una frase del documento che traccia una linea rossa indimenticabile: **i sistemi di IA non devono essere utilizzati per scopi di punteggio sociale né di sorveglianza di massa**. Detto in parole povere: nessuno Stato né alcuna azienda dovrebbe usare gli algoritmi per sorvegliare in modo indiscriminato l'intera popolazione, né per assegnare un «punteggio di condotta» a ogni cittadino che ne condizioni i diritti.\n\nPensalo come al regolamento di condominio di un grande edificio o alle norme di base sulla sicurezza alimentare. Anche se ogni famiglia cucina in modo diverso a casa propria, siamo tutti d'accordo sul fatto che non si possa vendere cibo contaminato né installare telecamere dentro l'appartamento del vicino. Allo stesso modo, questo consenso globale ha messo nero su bianco che **l'innovazione tecnologica non può mai passare sopra la dignità umana, la diversità culturale né la salute del pianeta**. Inoltre, offre ai governi strumenti pratici come la Valutazione dell'Impatto Etico e la Metodologia di Valutazione della Preparazione (RAM) per verificare se un sistema sia sicuro *prima* di metterlo in campo.",
+      "heading": "Cosa dice l'accordo di 193 paesi, in parole semplici"
+    },
+    "hook": {
+      "content": "Quando sentiamo notizie su algoritmi che decidono i prestiti, telecamere che riconoscono i volti per strada o sistemi che consumano enormi quantità di acqua ed elettricità, è facile avere la sensazione di vivere nel far west: che ogni grande azienda faccia ciò che vuole e che i cittadini possano solo stare a guardare da fuori.\n\nEppure esiste un accordo storico di cui si parla molto meno di quanto meriti. Il **23 novembre 2021**, i **193 Stati Membri dell'UNESCO** — paesi con culture, lingue e sistemi politici molto diversi tra loro — hanno approvato all'unanimità la **Raccomandazione sull'Etica dell'Intelligenza Artificiale**: il primo quadro normativo globale su come l'IA dovrebbe essere progettata, usata e regolamentata per proteggere le persone e il pianeta.",
+      "heading": "Esiste una legge morale comune per l'intelligenza artificiale o vale tutto?"
+    },
+    "humanistic": {
+      "content": "In un mondo in cui è difficile mettersi d'accordo quasi su qualsiasi tema, il fatto che **193 paesi** abbiano firmato uno stesso documento per affermare che la tecnologia deve servire i diritti umani, la giustizia e la casa comune non è un dettaglio da poco. Ci ricorda che il futuro digitale non è un fenomeno meteorologico che cade semplicemente dal cielo: è una costruzione umana soggetta a valori, limiti e scelte collettive.\n\nConoscere questa Raccomandazione ci dà un terreno solido come cittadini, docenti e famiglie. Perché quando chiediamo privacy, spiegazioni chiare o un trattamento umano davanti a un algoritmo, non stiamo chiedendo un favore capriccioso: stiamo difendendo un consenso etico sottoscritto da quasi tutto il pianeta.",
+      "heading": "Quando 193 paesi concordano nel proteggere la dignità"
+    },
+    "transparency": {
+      "content": "- **Articolo redatto con l'assistenza dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro in Antigravity.**\n- **Citazione completa:** UNESCO (2021). *Recommendation on the Ethics of Artificial Intelligence*. Adottata dalla Conferenza Generale dell'UNESCO il 23 novembre 2021 (193 Stati Membri). Parigi: UNESCO. Disponibile nella [Biblioteca Digitale dell'UNESCO (UNESDOC)](https://unesdoc.unesco.org/ark:/48223/pf0000381137).",
+      "heading": "Riferimento verificato e trasparenza"
+    }
+  },
+  "slug": "constitucion-global-etica-ia-unesco-193-paises",
+  "source_hash": "97806a4dbffbedb5",
+  "summary": "Centonovantatré paesi hanno approvato all'UNESCO la prima norma mondiale sull'etica dell'IA: 4 valori, 10 principi, 11 aree d'azione e un limite netto contro la sorveglianza di massa e il punteggio sociale.",
+  "tags": [
+    "UNESCO",
+    "etica IA",
+    "diritti umani",
+    "privacy",
+    "ambiente"
+  ],
+  "title": "La Costituzione globale dell'etica nell'IA: cosa hanno firmato 193 paesi all'UNESCO e perché conta",
+  "widget": {
+    "controlsLabel": "Scegli un pilastro dell'accordo globale",
+    "items": [
+      {
+        "avoidList": [
+          "Considerare normale il tracciamento permanente negli spazi pubblici, nelle scuole o nei luoghi di lavoro.",
+          "Ridurre la reputazione o i diritti di una persona a un punteggio automatico."
+        ],
+        "doList": [
+          "Esigere una reale protezione dei dati personali e il consenso informato in pratiche e applicazioni.",
+          "Chiedere quali informazioni vengono raccolte e a quale scopo prima di accettare tecnologie invasive."
+        ],
+        "heading": "Divieto etico della sorveglianza di massa e del punteggio sociale",
+        "label": "Niente sorveglianza di massa",
+        "metaphor": "Come la porta di casa tua: la convivenza ha bisogno di regole chiare, non di occhi nascosti in ogni stanza.",
+        "status": "Linea rossa esplicita · Dignità e privacy",
+        "summary": "Il testo stabilisce espressamente che i sistemi di IA non devono essere usati per sorvegliare in modo massivo i cittadini né per classificare le persone con punteggi sociali.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Accettare la scusa del «l'ha deciso il sistema» quando viene negato un servizio o un diritto."
+        ],
+        "doList": [
+          "Richiedere spiegazioni comprensibili quando un sistema automatico interviene in una decisione.",
+          "Garantire sempre una persona reale con la capacità di rivedere e correggere un errore algoritmico."
+        ],
+        "heading": "Una macchina non può mai essere l'ultima responsabile di una decisione grave",
+        "label": "Supervisione umana",
+        "metaphor": "Come il pilota automatico di un aereo: può aiutare durante il volo, ma la responsabilità resta sempre dell'equipaggio umano.",
+        "status": "Principio centrale · Responsabilità non delegabile",
+        "summary": "L'accordo stabilisce che gli algoritmi non devono mai sostituire la valutazione né la responsabilità umana in ambiti che toccano diritti, salute, giustizia o lavoro.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Dare per scontato che un'IA addestrata con dati di pochi paesi rappresenti tutta l'umanità."
+        ],
+        "doList": [
+          "Fare attenzione se uno strumento ignora voci locali, minoranze o lingue meno rappresentate.",
+          "Promuovere la partecipazione di comunità diverse nella progettazione e valutazione delle tecnologie."
+        ],
+        "heading": "Tutelare le nostre lingue, accenti e identità di fronte all'omologazione",
+        "label": "Diversità e cultura",
+        "metaphor": "Come una biblioteca pubblica che custodisce storie di tutti i quartieri, non un unico libro tradotto.",
+        "status": "Valore fondamentale · Giustizia e inclusione",
+        "summary": "L'accordo promuove l'equità di genere, la non discriminazione e la tutela della diversità culturale e linguistica nei dati e nei sistemi di IA.",
+        "tone": "celeste"
+      },
+      {
+        "avoidList": [
+          "Usare sistemi ad alto consumo energetico per compiti semplici in cui non offrono un reale valore aggiunto."
+        ],
+        "doList": [
+          "Ricordare che dietro la «nuvola» ci sono elettricità, acqua e minerali finiti.",
+          "Sostenere valutazioni d'impatto ambientale prima di adottare sistemi su larga scala non necessari."
+        ],
+        "heading": "Misurare l'impronta energetica e ambientale lungo tutto il ciclo di vita dell'IA",
+        "label": "Pianeta ed ecosistemi",
+        "metaphor": "Come non accendere un intero forno industriale solo per tostare una fetta di pane.",
+        "status": "Valore fondamentale · Sostenibilità reale",
+        "summary": "La Raccomandazione richiede di valutare l'impatto ecologico dei data center, dell'energia e dei rifiuti elettronici, privilegiando soluzioni proporzionate e sostenibili.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "UNESCO · Raccomandazione sull'Etica dell'IA (2021) · Riferimento completo in fondo",
+    "subtitle": "Tocca ogni pilastro della Raccomandazione sull'Etica dell'IA (2021) per scoprire cosa protegge nella vita di tutti i giorni.",
+    "title": "Cosa hanno firmato 193 paesi all'UNESCO: 4 punti chiave per difendere i tuoi diritti",
+    "type": "interactive-matrix"
+  }
+}

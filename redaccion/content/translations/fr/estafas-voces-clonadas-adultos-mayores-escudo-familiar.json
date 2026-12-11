@@ -1,0 +1,93 @@
+{
+  "image_alt": "Photographie éditoriale chaleureuse d’une grand-mère d’environ soixante-dix ans et de sa petite-fille adolescente discutant avec le sourire autour de la table de la cuisine, baignées par la lumière naturelle de l’après-midi, avec un cahier ouvert couvert de notes manuscrites, une bouilloire et deux tasses de thé, tandis qu’un téléphone portable repose face cachée sur le côté.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Lorsque l’on écoute de près comment les personnes âgées font face aux arnaques au « faux petit-fils » amplifiées par des voix et des vidéos clonées — comme ce fut le cas lors de récents groupes de discussion menés auprès de **37 personnes âgées** —, un phénomène apparaît et change complètement notre regard sur le problème : la **double victimisation**.\n\nDans ce type de tromperie, il n’y a pas une seule victime, mais **deux générations blessées en même temps**. D’un côté, la personne âgée qui subit le choc, l’angoisse émotionnelle et le risque de perdre des économies accumulées toute une vie. De l’autre, le petit-fils, le fils ou la nièce dont la voix ou l’image publique a été dérobée sans autorisation et transformée en outil pour manipuler les êtres qui lui sont les plus chers.\n\nPour comprendre pourquoi les défenses individuelles échouent, pensez à une serrure de porte. Si l’on demande seulement au grand-père de regarder par le judas au beau milieu d’une urgence inventée, la pression du moment joue contre lui. Dans la vie de tous les jours, les personnes âgées s’appuient déjà tout naturellement sur leur cercle familial — en particulier sur les plus jeunes — pour vérifier des messages étranges et dissiper leurs doutes. Le problème, c’est que nous mettons presque jamais ce protocole en place **avant** que l’appel d’urgence ne retentisse.\n\nC’est pourquoi l’étude propose de passer de la méfiance isolée à la **résilience intergénérationnelle** : des règles simples convenues autour d’un repas tranquille, comme choisir un **mot de passe familial** et intégrer une éducation à la sécurité numérique à l’école afin que les plus jeunes protègent aussi leur empreinte vocale et contribuent à veiller sur leurs aînés. À cela s’ajoute un réflexe que plusieurs participants pratiquent déjà : raccrocher et vérifier auprès d’un autre membre de la famille, par exemple en rappelant sur le numéro enregistré habituel.",
+      "heading": "Pourquoi se méfier seul ne suffit plus face aux voix clonées"
+    },
+    "hook": {
+      "content": "Imaginez un après-midi tranquille à la maison. Le téléphone sonne et, au bout du fil, vous reconnaissez exactement la voix de votre petit-fils ou de votre fille : agitée, avec un écho de rue, vous appelant à l’aide d’urgence après un accident de voiture ou un problème juridique, et réclamant un virement sur-le-champ. À cet instant, le cœur bat la chamade, la raison se brouille et l’instinct de protéger ceux que vous aimez passe avant tout.\n\nPendant des années, nous avons entendu le même conseil répété comme une formule magique : « ne faites confiance à personne et raccrochez vite ». Mais lorsque l’intelligence artificielle parvient à imiter le timbre et les pauses d’un proche à partir de quelques secondes d’audio extraites d’une vidéo sur les réseaux sociaux, se méfier seul ne suffit plus. Comment se protéger en famille sans vivre replié dans la peur ?",
+      "heading": "Si la voix de votre petit-fils résonne en pleurs au téléphone, suffit-il de se méfier tout seul ?"
+    },
+    "humanistic": {
+      "content": "Les arnaques aux voix clonées nous blessent bien au-delà de l’argent : elles tentent d’exploiter ce que nous avons de meilleur, à savoir l’amour et la solidarité envers notre famille. Si nous réagissions en nous enfermant dans une suspicion permanente envers tout le monde, les escrocs gagneraient deux fois — sur notre compte en banque et dans notre cœur.\n\nC’est pourquoi l’idée d’un bouclier intergénérationnel est si profondément humaine. Elle reconnaît que les personnes âgées n’ont besoin ni qu’on leur retire leur autonomie ni qu’on les traite avec paternalisme, et que les jeunes ont un rôle précieux à jouer lorsqu’ils mettent leur proximité et leur écoute au service de la protection mutuelle. La technologie évolue vite, mais la protection la plus solide continue de naître autour d’une table partagée.",
+      "heading": "Prendre soin des liens est la meilleure technologie de sécurité"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l’assistance de l’Intelligence Artificielle.**\n- **Image d’illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Source vérifiée :** LaRubbio, K., Lanter, A., Lee, S., Ramesh, M., & Freed, D. (2025). *Intergenerational Support for Deepfake Scams Targeting Older Adults*. Université Brown. Disponible sur [arXiv:2508.11579](https://arxiv.org/abs/2508.11579).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "estafas-voces-clonadas-adultos-mayores-escudo-familiar",
+  "source_hash": "6fdf257386b94e11",
+  "summary": "Les arnaques utilisant des voix clonées par IA touchent deux générations à la fois. Voici comment fonctionne la double victimisation et pourquoi un mot de passe familial offre une vraie protection.",
+  "tags": [
+    "arnaques",
+    "voix clonées",
+    "personnes âgées",
+    "famille",
+    "sécurité numérique"
+  ],
+  "title": "Arnaques aux voix clonées visant les personnes âgées : comment bâtir un bouclier familial intergénérationnel",
+  "widget": {
+    "controlsLabel": "Choisissez une étape du protocole familial",
+    "items": [
+      {
+        "avoidList": [
+          "Utiliser comme mot de passe des informations publiques comme le nom de l’animal de compagnie ou une date d’anniversaire.",
+          "Tenir pour acquis qu’en famille, tout le monde sait déjà comment réagir face à une fausse urgence."
+        ],
+        "doList": [
+          "Choisir un mot de passe familial facile à retenir et qui ne soit jamais publié sur les réseaux sociaux.",
+          "Noter sur papier, près du téléphone, les vrais numéros des proches.",
+          "Discuter avec les plus jeunes des audios et vidéos qu’ils laissent en accès public sur leurs profils."
+        ],
+        "heading": "Définir un mot de passe et des canaux de vérification",
+        "label": "Avant l’appel",
+        "metaphor": "C’est comme fixer un point de rendez-vous en cas de coupure de courant : on le décide quand il fait jour, pas dans le noir.",
+        "status": "Prévention au calme · Accord autour de la table",
+        "summary": "Le meilleur moment pour se protéger n’est pas dans la panique, mais lors d’une discussion sereine où grands-parents, parents et petits-enfants fixent des règles claires.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Rester en ligne pendant qu’on vous met la pression pour transférer de l’argent à la seconde même.",
+          "Avoir honte de douter : quelqu’un qui vous aime vraiment ne vous reprochera jamais de vérifier son identité."
+        ],
+        "doList": [
+          "Demander le mot de passe familial ou poser une question du quotidien que seul ce proche connaît.",
+          "Raccrocher et rappeler vous-même sur le numéro enregistré habituel ou contacter un autre membre de la famille.",
+          "Prendre deux minutes pour souffler avant d’effectuer le moindre virement ou de partager un code."
+        ],
+        "heading": "Si l’on vous demande de l’argent vite et en secret, arrêtez-vous d’abord",
+        "label": "Pendant l’urgence",
+        "metaphor": "Face à une odeur de gaz dans la cuisine, on ferme d’abord le robinet et on ouvre la fenêtre ; on cherche ensuite ce qui s’est passé.",
+        "status": "Frein à main émotionnel · Raccrocher et vérifier",
+        "summary": "Les escrocs misent sur la précipitation, la culpabilité et le silence pour vous empêcher de consulter un proche. Demander le mot de passe ou rappeler soi-même déjoue la ruse en quelques secondes.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Gronder ou infantiliser la personne âgée, ce qui ne fait que créer du silence par peur d’être jugée.",
+          "Bloquer le numéro sans rien dire, en laissant d’autres oncles, tantes ou grands-parents de la famille exposés."
+        ],
+        "doList": [
+          "Signaler dans le groupe familial toute tentative suspecte dès qu’elle survient pour alerter tout le monde.",
+          "Entourer avec affection et sans reproches la personne qui a failli tomber ou est tombée dans le piège.",
+          "Encourager des échanges intergénérationnels dans les écoles et les centres associatifs sur les voix synthétiques."
+        ],
+        "heading": "Protéger les deux générations et en parler sans honte",
+        "label": "Après coup et ensemble",
+        "metaphor": "Dans un immeuble sûr, quand quelqu’un remarque une serrure forcée, il prévient la copropriété pour protéger tout le monde.",
+        "status": "Bienveillance mutuelle · Sans reproches ni tabous",
+        "summary": "La personne qui reçoit l’appel comme celle dont la voix a été volée sont toutes deux victimes. En parler ouvertement évite l’isolement et prévient de nouvelles arnaques.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "LaRubbio, Lanter, Lee, Ramesh & Freed (2025) · arXiv:2508.11579",
+    "subtitle": "Parcourez chaque étape et repartez avec des accords simples à partager lors de votre prochaine réunion de famille.",
+    "title": "Comment mettre en place un protocole familial face aux arnaques aux voix clonées",
+    "type": "interactive-matrix"
+  }
+}

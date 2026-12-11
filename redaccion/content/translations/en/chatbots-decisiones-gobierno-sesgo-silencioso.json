@@ -1,0 +1,90 @@
+{
+  "image_alt": "35mm editorial photograph of an antique wooden government desk with paper case files tied with blue ribbon, a fountain pen, reading glasses, and a slightly out-of-focus laptop screen next to a bright window.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "An analysis of public administrations in **Germany, Switzerland, and the United Kingdom** showed that everyday use of generative models inside government is moving much faster than democratic safeguards. Even when senior leaders publicly praise these tools for saving time, formal freedom-of-information requests often run into vague replies or generic guidelines that fail to explain how risks are actually assessed.\n\nThe core problem isn't just fabricated facts or obvious errors, which are usually easy to spot. The subtler risk is the **framing effect**:\n\n- **Flattening political debate:** chatbots tend to write in a neutral, confident, consensus-sounding tone that papers over legitimate clashes between competing values—such as economic efficiency versus social equity.\n- **Importing private priorities into public policy:** the preferences, omissions, and blind spots built into a model by the companies that created it end up shaping draft legislation, technical briefings, and official speeches without anyone ever voting for them.\n- **The illusion of \"human oversight\":** many official guidelines simply advise having a person \"review the output\" before using it. But when someone turns to a chatbot precisely because they are short on time, they are unlikely to notice which viewpoint was softened or sidelined by the way the machine phrased its answer.\n\nThat is why the latest recommendations for democratic institutions urge going well beyond a quick proofread: requiring **transparent records of when and why these tools are used**, examining how the initial prompt shapes the framing, and reserving political and ethical judgment strictly for people accountable to the public.",
+      "heading": "The quiet bias behind administrative \"convenience\""
+    },
+    "hook": {
+      "content": "Imagine a city council meeting debating how to reorganize neighborhood transit. Before walking in, a decision-maker asks an automated assistant for \"a balanced five-point summary.\" The answer comes back neat, fast, and persuasive—without explaining which perspectives it left out or why it ranked cost savings ahead of accessibility for older adults.\n\nFor years, we have watched how artificial intelligence might sway citizens' votes. Yet a 2026 investigation turned the spotlight onto an equally sensitive and far less visible channel: **what happens when the people already in power—lawmakers, advisers, and civil servants—use commercial chatbots in their day-to-day work**.",
+      "heading": "If a public official summarizes a bill with a private chatbot, who decides which arguments get left out?"
+    },
+    "humanistic": {
+      "content": "Democracy isn't measured by how fast a decree is printed or a report is drafted, but by the legitimacy of listening to the people who live with the consequences of every rule. When an official looks for shortcuts in a chatbot built by a private company, they risk trading public deliberation for a surface-level convenience that nobody chose at the ballot box.\n\nTechnology can help organize files or pull up background research, as long as we recognize its limits and keep the lights on across the entire process. In public life, human responsibility cannot be delegated: whoever signs off on a policy must be able to explain, in their own words and face to face with their neighbors, why they made that decision.",
+      "heading": "Governing means owning the questions, not outsourcing the answers"
+    },
+    "transparency": {
+      "content": "- **Article prepared with Artificial Intelligence assistance.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Loi, M., & Marsh, O. (2026). *Could AI Chatbots influence a Government's Decisions?* and Helming, C., Loi, M., & Marsh, O. (2026). *Chatbots & Democratic Decisionmakers – Guidelines*. Berlin and Zurich: AlgorithmWatch. Available at [AlgorithmWatch — Could AI Chatbots influence a Government's Decisions?](https://algorithmwatch.org/en/could-ai-chatbots-influence-governments/).",
+      "heading": "Verified reference & transparency"
+    }
+  },
+  "slug": "chatbots-decisiones-gobierno-sesgo-silencioso",
+  "source_hash": "e1389a8c50b52ee3",
+  "summary": "When public officials and lawmakers use AI chatbots to summarize reports or draft public policy, the biases and blind spots of private models can slip into decisions that affect everyone.",
+  "tags": [
+    "democracy",
+    "government",
+    "chatbots",
+    "transparency",
+    "public policy"
+  ],
+  "title": "When Those in Power Consult a Chatbot: The Invisible Risk of Drafting Laws with AI",
+  "widget": {
+    "controlsLabel": "Choose a public checkpoint",
+    "items": [
+      {
+        "avoidList": [
+          "Accepting an automated summary as a neutral starting point without checking its assumptions.",
+          "Mistaking polished writing for legal or social rigor."
+        ],
+        "doList": [
+          "Always cross-check primary sources, impact assessments, and hearings with affected communities.",
+          "Document which prompts were asked and which options were set aside."
+        ],
+        "heading": "When the way something is summarized is already a political choice",
+        "label": "Hidden framing",
+        "metaphor": "It's like asking an automated summary to tell you what happened at a neighborhood assembly: if it trims out the uncomfortable voices, it sounds like everyone agreed.",
+        "status": "Subtle risk · Shapes options without being noticed",
+        "summary": "A chatbot can present a social conflict as a purely technical problem, leaving out community alternatives or rights at stake.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Treating a human signature as an automatic stamp of validity.",
+          "Outsourcing the drafting of legal rationales to opaque commercial systems."
+        ],
+        "doList": [
+          "Train technical and legislative teams on framing bias and model limitations.",
+          "Require internal traceability whenever assistants are used in preparatory work."
+        ],
+        "heading": "Skimming is not the same as overseeing",
+        "label": "Real oversight",
+        "metaphor": "It's like checking whether a scale has fresh batteries without testing if it was calibrated with rigged weights.",
+        "status": "Limit of current guidelines · Human-in-the-loop",
+        "summary": "The standard instruction to \"have a human review it\" catches typos or obvious mistakes, but usually misses shifts in perspective or framing.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Hiding the use of private systems behind generic boilerplate replies.",
+          "Using government modernization as an excuse to narrow public debate."
+        ],
+        "doList": [
+          "Publish clear protocols covering permitted tools, prohibited uses, and regular audits.",
+          "Provide concrete, substantive answers to public information requests."
+        ],
+        "heading": "The public has a right to know how rules are made",
+        "label": "Public transparency",
+        "metaphor": "In a public house, the books and the blueprints belong on the table, not locked inside a private box.",
+        "status": "Core safeguard · Accountability",
+        "summary": "Investigations in Europe uncovered major hurdles when trying to learn, through freedom-of-information requests, how ministries and advisers use AI.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "European observatory on chatbots and democratic decision-making (2026) · Full reference below",
+    "subtitle": "Tap each dimension to compare why a quick review isn't enough and what safeguards transparent government requires.",
+    "title": "Chatbots in public decisions: quiet risks and democratic safeguards",
+    "type": "interactive-matrix"
+  }
+}

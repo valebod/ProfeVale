@@ -1,0 +1,93 @@
+{
+  "image_alt": "Fotografia editoriale dai toni caldi di una nonna sulla settantina e di sua nipote adolescente che conversano sorridenti al tavolo della cucina nella luce naturale del pomeriggio, con un quaderno aperto pieno di appunti scritti a mano, un bollitore e due tazze di tè, mentre uno smartphone poggia a faccia in giù su un lato.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Quando si ascolta da vicino come le persone anziane affrontano le truffe del «finto nipote» potenziate da voci e video clonati — come è emerso in recenti focus group con **37 persone anziane** — appare un fenomeno che cambia completamente il modo di guardare al problema: la **doppia vittimizzazione**.\n\nIn questi raggiri non c'è una sola vittima, ma **due generazioni ferite allo stesso tempo**. Da una parte, la persona anziana che subisce lo spavento, il peso emotivo e il rischio di perdere i risparmi di una vita intera. Dall'altra, il nipote, il figlio o la nipote la cui voce o immagine pubblica è stata rubata senza permesso e trasformata in uno strumento per manipolare proprio chi ama di più.\n\nPer capire perché le difese individuali falliscono, pensa a una serratura di casa. Se chiediamo soltanto al nonno di guardare dallo spioncino nel bel mezzo di un'emergenza inventata, la pressione del momento gioca contro di lui. Nella vita di tutti i giorni, gli anziani si affidano già con naturalezza alla propria rete familiare — soprattutto ai parenti più giovani — per controllare messaggi sospetti e sciogliere i dubbi. Il problema è che quasi mai costruiamo questo accordo **prima** che arrivi la telefonata urgente.\n\nPer questo lo studio propone di passare dalla diffidenza isolata alla **resilienza intergenerazionale**: patti semplici di cui parlare con calma dopo pranzo, come stabilire una **parola chiave di famiglia** e introdurre l'educazione alla sicurezza digitale nelle scuole, così che anche i più giovani proteggano la propria impronta vocale e aiutino a prendersi cura dei più grandi. A questo si aggiunge un'abitudine che diversi partecipanti già adottano: riattaccare e verificare con un'altra persona della famiglia, per esempio richiamando il numero salvato in rubrica da sempre.",
+      "heading": "Perché diffidare da soli non basta contro le voci clonate"
+    },
+    "hook": {
+      "content": "Immagina un pomeriggio tranquillo in casa. Squilla il telefono e dall'altra parte senti esattamente la voce di tuo nipote o di tua figlia: agitata, con i rumori della strada in sottofondo, che chiede aiuto urgente perché ha fatto un incidente in auto o ha avuto un problema legale e ha bisogno subito di un bonifico. In quell'istante il cuore batte forte, la lucidità si offusca e l'istinto di proteggere chi ami passa davanti a tutto.\n\nPer anni ci siamo sentiti ripetere lo stesso consiglio come fosse una formula magica: «Non fidarti di nessuno e riattacca subito». Ma quando l'intelligenza artificiale riesce a imitare il timbro e le pause di un familiare partendo da pochi secondi di audio presi da un video sui social, diffidare da soli non basta più. Come possiamo proteggerci in famiglia senza vivere prigionieri della paura?",
+      "heading": "Se al telefono senti la voce di tuo nipote che piange, basta diffidare da soli?"
+    },
+    "humanistic": {
+      "content": "Le truffe con voci clonate ci feriscono per qualcosa di più profondo del denaro: cercano di sfruttare il lato migliore di noi, cioè l'affetto e la solidarietà verso la nostra famiglia. Se rispondessimo chiudendoci nel sospetto continuo verso tutti, i truffatori vincerebbero due volte: nel portafoglio e nell'animo.\n\nEcco perché l'idea di uno scudo intergenerazionale ha un valore umano così forte. Riconosce che gli anziani non hanno bisogno di vedersi togliere l'autonomia né di essere trattati con paternalismo, e che i giovani svolgono un ruolo prezioso quando mettono la loro vicinanza e la loro capacità di ascolto al servizio della cura reciproca. La tecnologia corre veloce, ma la protezione più solida continua a nascere attorno a una tavola condivisa.",
+      "heading": "Prendersi cura dei legami è la migliore tecnologia di sicurezza"
+    },
+    "transparency": {
+      "content": "- **Articolo redatto con il supporto dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro in Antigravity.**\n- **Fonte verificata:** LaRubbio, K., Lanter, A., Lee, S., Ramesh, M., & Freed, D. (2025). *Intergenerational Support for Deepfake Scams Targeting Older Adults*. Brown University. Disponibile su [arXiv:2508.11579](https://arxiv.org/abs/2508.11579).",
+      "heading": "Fonte verificata e trasparenza"
+    }
+  },
+  "slug": "estafas-voces-clonadas-adultos-mayores-escudo-familiar",
+  "source_hash": "6fdf257386b94e11",
+  "summary": "Le truffe con voci clonate dall'IA colpiscono due generazioni contemporaneamente. Ecco come funziona la doppia vittimizzazione e perché una parola chiave di famiglia costruisce una vera protezione.",
+  "tags": [
+    "truffe",
+    "voci clonate",
+    "anziani",
+    "famiglia",
+    "sicurezza digitale"
+  ],
+  "title": "Truffe con voci clonate ai danni degli anziani: come costruire uno scudo familiare intergenerazionale",
+  "widget": {
+    "controlsLabel": "Scegli una fase del protocollo familiare",
+    "items": [
+      {
+        "avoidList": [
+          "Usare come parola chiave informazioni pubbliche come il nome dell'animale domestico o la data di compleanno.",
+          "Dare per scontato che in famiglia tutti sappiano già come reagire davanti a una falsa emergenza."
+        ],
+        "doList": [
+          "Scegliere una parola chiave di famiglia facile da ricordare e mai pubblicata sui social.",
+          "Tenere annotati su carta, vicino al telefono, i numeri reali dei familiari stretti.",
+          "Parlare con i più giovani di quali audio e video lasciano pubblici sui loro profili."
+        ],
+        "heading": "Stabilire una parola chiave e i canali di verifica",
+        "label": "Prima della chiamata",
+        "metaphor": "È come decidere il punto di ritrovo in caso di blackout: si sceglie quando c'è luce, non al buio.",
+        "status": "Prevenzione con calma · Accordo a tavola",
+        "summary": "Il momento migliore per proteggersi non è durante lo spavento, ma in una chiacchierata tranquilla in cui nonni, figli e nipoti fissano regole chiare.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Restare in linea mentre fanno pressione per farti inviare denaro in quell'esatto istante.",
+          "Provare imbarazzo nel dubitare: chi ti vuole bene davvero non si offenderà mai se verifichi la sua identità."
+        ],
+        "doList": [
+          "Chiedere la parola chiave di famiglia o fare una domanda quotidiana che solo quel familiare può conoscere.",
+          "Chiudere la chiamata e telefonare di persona al numero salvato in rubrica da sempre o a un altro parente.",
+          "Prendersi due minuti per respirare prima di effettuare qualsiasi bonifico o condividere un codice."
+        ],
+        "heading": "Se chiedono denaro in fretta e in segreto, fermarsi prima",
+        "label": "Durante l'urgenza",
+        "metaphor": "Se senti odore di gas in cucina, prima chiudi il rubinetto e apri la finestra; poi guardi cos'è successo.",
+        "status": "Freno a mano emotivo · Riattaccare e verificare",
+        "summary": "I truffatori puntano su fretta, senso di colpa e silenzio per impedirti di consultare qualcun altro. Chiedere la parola chiave o richiamare smonta l'inganno in pochi secondi.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Rimproverare o trattare come un bambino l'anziano, perché porta solo a chiudersi nel silenzio per paura di essere giudicati.",
+          "Bloccare il numero e tacere, lasciando esposti altri zii o nonni della stessa famiglia."
+        ],
+        "doList": [
+          "Raccontare nel gruppo di famiglia qualsiasi tentativo sospetto appena succede, per mettere in guardia tutti.",
+          "Stare vicino con affetto e senza rimproveri se qualcuno ha rischiato di cadere o è caduto in un inganno.",
+          "Promuovere incontri intergenerazionali nelle scuole e nei centri di quartiere sulle voci sintetiche."
+        ],
+        "heading": "Proteggere entrambe le generazioni e parlarne senza vergogna",
+        "label": "Dopo e in comunità",
+        "metaphor": "In un condominio sicuro, quando qualcuno nota una serratura forzata avvisa tutti i vicini per proteggere l'intero palazzo.",
+        "status": "Cura reciproca · Senza colpe né stigmi",
+        "summary": "Sia chi riceve la telefonata sia chi subisce il furto della propria voce è una vittima. Parlarne apertamente evita l'isolamento e previene nuovi raggiri.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "LaRubbio, Lanter, Lee, Ramesh & Freed (2025) · arXiv:2508.11579",
+    "subtitle": "Esplora ogni fase e porta con te accordi semplici di cui parlare alla prossima riunione di famiglia.",
+    "title": "Come costruire un protocollo familiare contro le truffe con voci clonate",
+    "type": "interactive-matrix"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "image_alt": "35 mm editorial photograph of a wooden nightstand at night illuminated by a warm lamp: a smartphone resting face down next to an open paper book, reading glasses, and a ceramic mug.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Major tech companies combine two distinct yet complementary gears: **AI-powered recommendation systems** and **dark patterns**—screen design tricks crafted to nudge us into choices that benefit the platform at the expense of our own wellbeing.\n\nTo picture this without technical jargon, imagine a classic casino with no clocks on the walls and no windows to the street, so no one notices the hours slipping by. Social networks and video platforms recreate that same logic inside your pocket through three very concrete mechanisms:\n\n- **Infinite scroll:** As you swipe down, the screen keeps loading fresh content without pauses. By removing the bottom of the page, it erases the natural moment when your mind would ask, \"Have I seen enough?\"\n- **Autoplay:** The instant one video ends, the next begins on its own, riding your momentum to keep you watching without requiring an active choice to continue.\n- **Intermittent notifications:** Alerts that chime at unpredictable times and act as external hooks to pull you back into the app right after you had managed to put it down.\n\nWhat matters most is understanding that these features are not mere visual conveniences. When paired with algorithms that learn which emotions hook you fastest—especially among teenagers and young adults, though they affect people of all ages—these designs cultivate compulsive habits that serve to **maintain market dominance** and keep users locked inside a single digital ecosystem.\n\nThis business model also makes content moderation very difficult: when profit rewards keeping eyes glued to the screen at any cost, recommendations tend to push flashier or more intense material ahead of calm, measured information. That is why the problem cannot be solved simply by asking individuals for more self-control; it calls for clear standards of responsible design and public policies that restore real stopping cues to platforms.",
+      "heading": "What dark patterns are and how they trap our attention"
+    },
+    "hook": {
+      "content": "It is eleven at night. You have already turned off the TV, put on your pajamas, and told yourself out loud: \"I'll just check a quick message from family and go to sleep.\" You open a social media app, watch one short video, then another that happens to be about a recipe or a news story that worries you, and by the time you look up, it is nearly one in the morning. The next day, you blame yourself for lacking willpower.\n\nBut stop and think about one detail: a printed newspaper has a back page; a book has chapters; even a conversation around the dinner table has a moment when someone starts clearing the dishes. In most modern apps, by contrast, those natural stopping cues were removed on purpose. That late-night exhaustion is not a personal flaw—it is the result of a commercial architecture designed to capture your time.",
+      "heading": "Have you ever picked up your phone five minutes before bed and ended up watching videos for a whole hour?"
+    },
+    "humanistic": {
+      "content": "Attention is neither an infinite resource nor a free commodity: it is the space where our conversations, our reading, our rest, and our inner lives take place. When an interface is built to erase pauses and squeeze out every spare minute, what erodes is not just a single night's sleep, but our ability to choose calmly where we want to direct our gaze.\n\nProtecting our boundaries with screens—and demanding transparent rules that curb manipulative design, especially for younger people—does not mean rejecting technology. It means putting it back in its rightful place: as a tool that serves us when we call on it, and knows how to stay quiet when we choose to rest.",
+      "heading": "Reclaiming rest is also a way of defending our freedom"
+    },
+    "transparency": {
+      "content": "- **Article drafted with Artificial Intelligence assistance.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Nie, M. (2025). *Algorithmic Addiction by Design: Big Tech's Leverage of Dark Patterns to Maintain Market Dominance and its Challenge for Content Moderation*. Available at [arXiv (arXiv:2505.00054)](https://arxiv.org/abs/2505.00054).",
+      "heading": "Verified reference and transparency"
+    }
+  },
+  "slug": "patrones-oscuros-adiccion-algoritmica-celular",
+  "source_hash": "898a234eb88ab976",
+  "summary": "Why major platforms combine recommendation algorithms with dark patterns—such as infinite scroll, autoplay, and notifications—to hold our attention and consolidate their market dominance.",
+  "tags": [
+    "dark patterns",
+    "algorithmic addiction",
+    "attention",
+    "social media",
+    "digital wellbeing"
+  ],
+  "title": "Dark Patterns and Algorithmic Addiction: Why It's So Hard to Put Your Phone Down at Night",
+  "widget": {
+    "controlsLabel": "Choose a design pattern",
+    "items": [
+      {
+        "avoidList": [
+          "Opening social media when you are tired or already in bed without a specific reason.",
+          "Blaming yourself by assuming the issue is purely a lack of willpower."
+        ],
+        "doList": [
+          "Set a brief limit before opening the app (for example, checking only three posts or setting a ten-minute timer).",
+          "Leave your phone charging away from your nightstand before going to bed.",
+          "Choose media with a clear beginning and end: a newsletter, a book, or a full article."
+        ],
+        "heading": "The page that never ends",
+        "label": "Infinite scroll",
+        "metaphor": "It is like a bowl of salted peanuts someone keeps refilling from under the table: you never see the bottom of the dish.",
+        "status": "Removes natural stopping cues",
+        "summary": "By loading new content without asking you to turn a page, the app skips the small mental pause that used to remind you to check the clock and close it.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Using queued videos as background noise to fall asleep.",
+          "Leaving autoplay enabled on devices used by children or teenagers."
+        ],
+        "doList": [
+          "Go into your settings on YouTube, streaming platforms, and social apps to turn off autoplay.",
+          "Pause for a few seconds when a video ends and ask yourself whether you genuinely want to watch another one."
+        ],
+        "heading": "One video pushing the next without asking permission",
+        "label": "Autoplay",
+        "metaphor": "Like an escalator that carries you up to the next floor even though you had already reached where you were going.",
+        "status": "Rides the momentum of the moment",
+        "summary": "When the next video starts on its own in two seconds, watching becomes the default option and stopping takes an active effort.",
+        "tone": "celeste"
+      },
+      {
+        "avoidList": [
+          "Leaving audible alerts enabled for every newly installed app.",
+          "Checking every buzz in the middle of a meal or an in-person conversation."
+        ],
+        "doList": [
+          "Keep notifications turned on only for real people (phone calls and important family messages).",
+          "Mute promotional alerts, \"likes,\" and automated suggestions from social apps.",
+          "Turn on nighttime Sleep or Do Not Disturb mode on your phone at a set hour each evening."
+        ],
+        "heading": "Constant alerts that fragment your day",
+        "label": "Notifications",
+        "metaphor": "Like a salesperson ringing your doorbell every twenty minutes just to remind you they are still out on the sidewalk.",
+        "status": "External triggers that pull you back in",
+        "summary": "Red badges and unpredictable pings rekindle the urge to check your phone even when nothing urgent is waiting.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Digital design and the attention economy · See full reference below",
+    "subtitle": "Tap each mechanism to see how it works on your phone and which concrete habit helps you take back control.",
+    "title": "Three design tricks that extend your phone use without you noticing",
+    "type": "interactive-matrix"
+  }
+}

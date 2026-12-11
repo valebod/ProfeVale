@@ -1,0 +1,93 @@
+{
+  "image_alt": "Warm natural-light 35mm editorial photograph of two older adults in their seventies chatting comfortably around a wooden table with handwritten notebooks, cups of tea, and an open laptop in a community space.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "When generative AI literacy is explored with adults **65 and older**—combining in-depth interviews with hands-on sessions guided by an educational chatbot designed for discussing AI basics, everyday uses, safety precautions, and ethical dilemmas—two very clear realities emerge.\n\nThe first finding is welcome news: even though participants arrived with very different levels of prior familiarity with technology, they shared **genuine curiosity and a strong desire to learn**. They didn't want to be left behind by today's changes or always rely on a son, daughter, or grandchild to answer everyday questions. They also appreciated guided conversation as a welcoming entry point—far less intimidating than a technical manual packed with obscure terms.\n\nThe second finding, however, is even more revealing—and refreshingly honest: while the data showed a positive trend in general knowledge after the experience, that initial gain did not reach statistical significance, and above all, it **did not significantly increase confidence or a sense of safety** around generative AI.\n\nWhat does this teach us? Think about learning to operate a new kitchen appliance or using an ATM for the first time. Having someone point out the power button in a half-hour talk helps take away the initial fear, but it isn't enough to make you feel safe if nobody explains what happens when you press the wrong button, how to avoid a scam, or where your personal data goes. The takeaway is as clear as it is valuable: **older adults' distrust isn't stubbornness—it's prudence**. That is why teaching AI to older adults cannot stop at showing clever prompts for writing text; it requires ongoing learning spaces that speak openly about privacy, misinformation, fraud, and the real limits of these tools.",
+      "heading": "What happens when older adults explore AI step by step"
+    },
+    "hook": {
+      "content": "Whenever someone brings up artificial intelligence around the family dinner table, the same prejudice often pops up disguised as an affectionate joke: *“Never mind, Grandpa, that’s for the young folks.”* Yet when we truly listen to people in their 60s and 70s, we discover something very different. What's missing is neither interest nor ability: what's almost always missing is someone willing to explain without rushing, without confusing acronyms, and without treating an adult with decades of life experience as if they couldn't think for themselves.\n\nIn fact, when older adults over 65 approaching these tools for the first time are truly heard, they voice thoughts that dismantle every stereotype—like one participant who summed it up this way: *“We need to avail ourselves of GenAI to enhance knowledge distribution.”*",
+      "heading": "Have people over 65 really “missed the boat” on understanding artificial intelligence?"
+    },
+    "humanistic": {
+      "content": "A fair society isn't measured solely by how fast it launches new technology, but by how many people are included when the world changes. When we leave older adults out of the conversation about artificial intelligence, we lose twice: they miss out on tools that could expand their independence, and the whole community loses the memory, steadiness, and critical instinct of people who have already seen plenty of passing tech promises come and go.\n\nLearning about AI in your 60s or 70s doesn't mean becoming obsessed with every screen. It means exercising the civic right to understand the world we live in, ask tough questions, and freely decide when a tool adds value to your life—and when you'd rather leave it switched off.",
+      "heading": "Growing older with a voice of one's own in the age of algorithms"
+    },
+    "transparency": {
+      "content": "- **Article prepared with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Ko, E. G., Nanayakkara, S., & Huff Jr., E. W. (2025). *“We need to avail ourselves of GenAI to enhance knowledge distribution”: Empowering Older Adults through GenAI Literacy*. Available on [arXiv (2506.06225)](https://arxiv.org/abs/2506.06225).",
+      "heading": "Verified Reference and Transparency"
+    }
+  },
+  "slug": "alfabetizacion-ia-generativa-adultos-mayores-criterio-propio",
+  "source_hash": "8d62f0e0b41cf8d3",
+  "summary": "After age 65, there is no shortage of curiosity about artificial intelligence, but building real confidence requires ongoing spaces that speak plainly about privacy, safety, scams, and limits.",
+  "tags": [
+    "older adults",
+    "digital literacy",
+    "generative AI",
+    "autonomy",
+    "arXiv"
+  ],
+  "title": "Generative AI Literacy for Older Adults: From Distrust to Independent Judgment",
+  "widget": {
+    "controlsLabel": "Choose a learning stage",
+    "items": [
+      {
+        "avoidList": [
+          "Saying things like “let me just do it for you,” which takes away autonomy.",
+          "Assuming that age means a lack of interest or digital capability."
+        ],
+        "doList": [
+          "Ask what everyday topics interest them before opening any app.",
+          "Use plain language, an unhurried pace, and concrete everyday examples.",
+          "Respect their existing judgment for evaluating information, sources, and relationships."
+        ],
+        "heading": "The interest is there; the barrier is usually how it's taught",
+        "label": "1. Curiosity Without Prejudice",
+        "metaphor": "Like learning a new language: at 70, you already know how to hold a conversation, make an argument, and read between the lines—you just need the vocabulary.",
+        "status": "Starting point · Respect lived experience",
+        "summary": "Initiatives with adults over 65 show strong motivation to learn how AI works and how it can support daily life, even when starting with little prior experience.",
+        "tone": "celeste"
+      },
+      {
+        "avoidList": [
+          "Giving lectures packed with technical jargon or unexplained acronyms.",
+          "Expecting a single session to answer every question."
+        ],
+        "doList": [
+          "Support early hands-on trials with practical exercises: summarizing a long text, planning a recipe, or comparing information.",
+          "Let the person type, test, and refine their own questions without rushing.",
+          "Talk together in a group or with family about what the machine answered and what it missed."
+        ],
+        "heading": "Trying it out in a supportive setting takes away fear of the screen",
+        "label": "2. Conversational Practice",
+        "metaphor": "Like trying out a new oven by baking a simple cake together before cooking a big holiday dinner.",
+        "status": "Guided experience · Learning by asking",
+        "summary": "Interacting step by step with a tool designed to explain concepts, uses, and ethics created a positive and approachable learning experience.",
+        "tone": "verde"
+      },
+      {
+        "avoidList": [
+          "Selling AI as infallible or brushing off legitimate privacy concerns.",
+          "Confusing digital literacy with convincing someone to use an app at all costs."
+        ],
+        "doList": [
+          "Explain which details should never be typed into a chat (national ID numbers, bank passwords, private medical diagnoses).",
+          "Show through examples that AI can state made-up facts with complete confidence and always needs to be verified.",
+          "Build critical confidence: use what is helpful and set aside what doesn't offer clear safeguards."
+        ],
+        "heading": "Caution isn't an obstacle—it's a protective tool",
+        "label": "3. Safety and Prudence",
+        "metaphor": "Like crossing a busy avenue: you're not trying to stop being careful—you're learning how the traffic light works so you can walk with peace of mind.",
+        "status": "Key finding · Informed confidence",
+        "summary": "Evidence shows that a brief introduction does not erase concerns about privacy, misinformation, or scams. Addressing those worries head-on is essential.",
+        "tone": "naranja"
+      }
+    ],
+    "sourceNote": "Generative AI literacy initiative with adults aged 65 and older (2025) · Full source below",
+    "subtitle": "Tap each stage to see what truly helps when supporting older adults as they explore generative AI.",
+    "title": "From Distrust to Independent Judgment: Three Keys to Supporting Learning",
+    "type": "interactive-matrix"
+  }
+}

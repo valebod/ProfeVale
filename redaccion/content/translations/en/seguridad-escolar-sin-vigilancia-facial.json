@@ -1,0 +1,90 @@
+{
+  "image_alt": "Editorial 35mm film photograph of a sunlit school hallway beside an open classroom door: resting on a wooden bench are two canvas backpacks in deep blue and terracotta orange, an open notebook with colored pencils, and a potted green plant.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "The alternative starts from a very simple everyday observation. Think of shadow puppetry behind a lit sheet: even if you can't see anyone's face or know their name, you can tell right away whether someone is walking calmly, sprinting straight toward a desk, or caught up in a sudden shove.\n\nTranslating that same intuition into computer vision relies on three privacy-respecting design choices:\n\n- **Postures and motion instead of faces:** the system discards raw video pixels showing faces, uniforms, or personal features. It works exclusively with **abstract posture and kinematics data**—that is, the direction, speed, acceleration, and intensity of body movement. A fall or a hit is distinguished by how motion changes over time, not by a child's identity.\n- **Lightweight models instead of large, invasive servers:** to make the analysis practical and affordable without relying on massive external data centers, researchers use a technique called **knowledge distillation**. A large model (\"teacher\") trains a small model (\"student\") to recognize those complex movement dynamics. This achieves better results than much heavier models while using **less than one-tenth of the computational cost**.\n- **Training without exposing real videos of minors:** because collecting real footage of children in schools rightly runs up against child protection laws, the system uses a hybrid dataset combining synthetically generated videos with real anonymous posture data, achieving strong performance when moving from simulated settings to real classrooms.\n\nThe takeaway for school communities is crystal clear: when a vendor insists on installing facial recognition in a school by claiming \"there is no other technical way to keep kids safe,\" they are leaving out the fact that privacy-by-design approaches already exist.",
+      "heading": "How incident recognition works without faces or biometric surveillance"
+    },
+    "hook": {
+      "content": "Whenever a legitimate concern about school safety comes up—an accident against a piece of furniture, a sudden fall, or a scuffle in the classroom—the exact same commercial pitch tends to follow: fill hallways and classrooms with facial recognition cameras that record, identify, and profile every student throughout the school day. Faced with that proposal, many families and teachers feel trapped in an uncomfortable dilemma: do we have to choose between keeping kids safe and giving up their privacy?\n\nThe good news is that this is a false choice. Current engineering already shows that it is technically possible to detect falls, impacts, or risky incidents in a classroom **without looking at faces, clothing, or biometric data** that could identify any student.",
+      "heading": "To know if someone tripped or got hurt in the schoolyard, do we really need to scan every child's face?"
+    },
+    "humanistic": {
+      "content": "School is one of the few places where children learn to make mistakes, ask awkward questions, play, and figure out who they are without being judged forever. When we fill that space with cameras that recognize faces and store biometric histories, we change the air in the room: care quietly turns into suspicion.\n\nResearching alternatives that protect privacy by design is a meaningful step because it proves that engineering can also stand on the side of children's rights. Even so, no camera—not even the most privacy-respecting one—replaces the attentive presence of a teacher, a school aide, or an engaged school community. Relationships first, tools second.",
+      "heading": "Growing up cared for is not the same as growing up watched"
+    },
+    "transparency": {
+      "content": "- **Article prepared with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Parmar, P., Lan, L., Yang, H., Yi, C., & Tay, C. P. (2026). *Robust and Efficient Motion Reasoning for Privacy-Aware Classroom Incident Recognition*. Institute of High Performance Computing, A\\*STAR, Singapore. Available at [arXiv (arXiv:2608.05115)](https://arxiv.org/abs/2608.05115).",
+      "heading": "Verified Reference and Transparency"
+    }
+  },
+  "slug": "seguridad-escolar-sin-vigilancia-facial",
+  "source_hash": "970c0a7e1c118293",
+  "summary": "Keeping classrooms safe does not require installing facial recognition cameras. Lightweight systems can now detect falls or incidents by analyzing only movement trajectories and abstract postures, without recording or identifying children's faces.",
+  "tags": [
+    "school",
+    "children's privacy",
+    "surveillance",
+    "childhood",
+    "school safety"
+  ],
+  "title": "School Safety Without Facial Surveillance: Protecting Classrooms Without Scanning Children's Faces",
+  "widget": {
+    "controlsLabel": "Choose a school approach",
+    "items": [
+      {
+        "avoidList": [
+          "Accepting facial recognition in schools under the promise of \"automatic safety.\"",
+          "Normalizing the idea that kids grow up feeling every gesture is logged under their full name."
+        ],
+        "doList": [
+          "Require prior children's rights impact assessments before installing any camera.",
+          "Ask who stores the footage, for how long, and under what legal framework."
+        ],
+        "heading": "Recording and cataloging faces in classrooms and hallways",
+        "label": "Facial surveillance",
+        "metaphor": "Like putting a police filing cabinet in the classroom just to prevent a scraped knee at recess.",
+        "status": "High risk to children's rights and privacy",
+        "summary": "Exposes irreplaceable biometric data of minors, creates an atmosphere of constant suspicion, and builds databases vulnerable to leaks or misuse.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Installing technology without informed consensus from teachers, school leaders, and families.",
+          "Assuming a detection system can replace having enough school staff present."
+        ],
+        "doList": [
+          "Prioritize data minimization principles: collect only what is strictly necessary and never biometric data.",
+          "Use any technical alert strictly as a supporting cue for adults on site."
+        ],
+        "heading": "Analyzing postures and kinematics without identifying people",
+        "label": "Motion without faces",
+        "metaphor": "Like watching shadows behind a curtain: you can still notice a stumble to step in and help, without invading anyone's privacy.",
+        "status": "Privacy-respecting technical alternative",
+        "summary": "This approach processes only anonymous movement trajectories at low computational cost, avoiding the capture of faces or personal features.",
+        "tone": "celeste"
+      },
+      {
+        "avoidList": [
+          "Cutting back on human support while entrusting classroom safety to cameras or sensors.",
+          "Treating pedagogical or emotional conflicts as purely policing problems."
+        ],
+        "doList": [
+          "Invest first in school teams, community climate, accessible buildings, and teacher training.",
+          "Involve parents, guardians, and students in decisions about any digital tool used at school."
+        ],
+        "heading": "Relationships, listening, and present adults",
+        "label": "Human care",
+        "metaphor": "Like a safe home: what protects you most isn't the most expensive lock, but knowing there is always someone attentive inside.",
+        "status": "Irreplaceable foundation of every safe school",
+        "summary": "Safe school communities are built first and foremost through well-cared-for spaces, supported teachers, attentive staff, and open dialogue with families.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Privacy-preserving school safety systems (2026) · See full reference below",
+    "subtitle": "Tap each approach to compare privacy risks, technical limits, and the central role of the school community.",
+    "title": "Three perspectives on care and technology in schools",
+    "type": "interactive-matrix"
+  }
+}

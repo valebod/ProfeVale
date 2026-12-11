@@ -1,0 +1,88 @@
+{
+  "image_alt": "35mm editorial photograph of a real office or warehouse desk lit by natural window light: on the worn wood rest a handheld barcode scanner, a metal mechanical stopwatch next to a handwritten form on a clipboard, a coffee mug, and an out-of-focus monitor in the background.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Labor studies across European countries including **Italy, Poland, Sweden, and the United Kingdom** have given a name to a quietly growing trend: the **“platformization” or “gigification” of traditional work**.\n\nWhat does that look like in practice? Digital monitoring and algorithmic management tools—the kind that once only assigned rides to drivers or orders to couriers—are now being installed in warehouses, supermarkets, retail stores, administrative offices, and healthcare services. They range from software that logs keystrokes, desk breaks, or time in front of a webcam to automated systems that assign shifts and score performance minute by minute under the promise of “optimizing productivity.”\n\nTo put it in everyday terms, it is as if around the family dinner table we measured love solely by the grams of food served per minute. When everything is reduced to what a sensor can count, the most valuable parts of human work—handling an unexpected problem, helping a new colleague, patiently listening to an older customer—vanish from the dashboard because they do not fit in a spreadsheet. On top of that, constant monitoring drives up stress and psychological burnout, leaving workers feeling as though they are taking a never-ending exam without knowing exactly what data is collected or how it is used to decide a promotion or a firing.\n\nFaced with this reality, there are four practical paths forward that you do not need to be a programmer to understand: **negotiating algorithms** in labor agreements, ensuring **real transparency** about what data is gathered, setting **legal limits on invasive surveillance** given its impact on mental health, and **training workers and union representatives** so they can ask questions, audit tools, and have a say before a company rolls out an automated system.",
+      "heading": "How Algorithmic Surveillance Enters Everyday Work"
+    },
+    "hook": {
+      "content": "Picture a neighborhood bakery or a small office where everyone knows each other. The manager knows when someone is having a rough day, understands if a worker needs five minutes to take a family call, and values not just how many orders went out, but how neighbors are treated and how teammates look out for one another. Now imagine replacing that human judgment with an invisible clock attached to your computer or phone—counting the seconds between your keystrokes, tracking your routes, and calculating an automatic score without ever asking what happened.\n\nMany of us assumed that kind of tracking only existed on bike-delivery apps. Yet that silent logic has already walked right through the door of very traditional workplaces.",
+      "heading": "If Every Break Is Timed by an Invisible Stopwatch, Are You Still Working—or Have You Become a Cog?"
+    },
+    "humanistic": {
+      "content": "This debate did not begin yesterday with computers. More than a century ago, in 1891, the social encyclical *Rerum Novarum* warned amidst rapid industrialization that human labor can never be treated as a mere commodity, nor a person as a disposable part of a machine. Today the gears are invisible and run on servers, yet the moral question remains exactly the same: *are the economy and technology at the service of the human person, or is the person squeezed dry in the service of metrics?*\n\nAlong the same lines, the humanist tradition that inspires the perspective of *Magnifica Humanitas* reminds us of the irreducible dignity and worth of every human being: we are far more than an optimizable stream of data. Decent work requires trust, room for personal judgment, rest, and a voice. Artificial intelligence can ease heavy or repetitive tasks, but it must never become a faceless overseer that erases the humanity of the people who sustain community life every day.",
+      "heading": "Work Is Not a Commodity: A Reminder That Still Holds True"
+    },
+    "transparency": {
+      "content": "- **Article prepared with Artificial Intelligence assistance.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Verified source:** Chiusi, F. (2023). *Data Practices and Surveillance in the World of Work: Country Analyses*. Berlin: AlgorithmWatch / Cracked Labs (*Surveillance and Digital Control at Work* project, with support from AK Wien). Available at [AlgorithmWatch — Study: Data Practices and Surveillance in the World of Work](https://algorithmwatch.org/en/study-data-practices-surveillance-work/).",
+      "heading": "Verified Source and Transparency"
+    }
+  },
+  "slug": "cuando-el-jefe-es-un-algoritmo-vigilancia-y-dignidad-del-trabajo",
+  "source_hash": "8d6fd6519276e719",
+  "summary": "Algorithmic control has jumped from delivery apps into offices, shops, and factories. What this silent surveillance means for workplace health and workers' dignity.",
+  "tags": [
+    "work",
+    "surveillance",
+    "human dignity",
+    "AlgorithmWatch",
+    "Rerum Novarum"
+  ],
+  "title": "When the Boss Is an Algorithm: Silent Workplace Surveillance and Human Dignity",
+  "widget": {
+    "controlsLabel": "Select a workplace dimension",
+    "items": [
+      {
+        "avoidList": [
+          "Treating second-by-second measurement of complex human tasks as normal.",
+          "Confusing faster split-second speed with a job well done."
+        ],
+        "doList": [
+          "Ask in writing what metrics any new workplace software tracks.",
+          "Defend real breaks and a pace compatible with physical and mental health."
+        ],
+        "heading": "The digital stopwatch leaves delivery apps and enters offices and shops",
+        "label": "Pace and control",
+        "metaphor": "A clock that times how fast you greet a neighbor, while ignoring whether they left feeling reassured and well cared for.",
+        "status": "Key finding · Gigification of work",
+        "summary": "Tools originally built for delivery platforms now measure breaks, response times, warehouse routes, and screen activity in conventional jobs.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Letting an automated score determine penalties, firings, or cut hours without a right to respond."
+        ],
+        "doList": [
+          "Require a clear, understandable explanation whenever an algorithm is involved in a workplace decision.",
+          "Always guarantee review by a real person willing to listen."
+        ],
+        "heading": "No major evaluation should be a black box",
+        "label": "Transparency",
+        "metaphor": "If you get a grade on an exam, you have the right to see what was marked and talk it over with the teacher.",
+        "status": "Core principle · Right to know",
+        "summary": "Many workers do not know what personal data is being collected or how an automated system calculates their score or assigns shifts.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Reducing workplace ethics to nice posters without real tools for oversight and participation."
+        ],
+        "doList": [
+          "Include privacy clauses and surveillance limits in labor agreements.",
+          "Encourage open dialogue and plain-language tech training."
+        ],
+        "heading": "Workplace technology is talked through among people, not imposed in silence",
+        "label": "Health and agreements",
+        "metaphor": "Before changing the rules on the shop floor, the people who actually run the machines need a seat at the table.",
+        "status": "Institutional path · Negotiating the algorithm",
+        "summary": "Work teams and their representatives need practical training to take part in evaluating these tools before they are deployed.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "AlgorithmWatch · Data Practices and Surveillance in the World of Work (2023)",
+    "subtitle": "Explore each dimension to see what changes in practice and which rights are worth protecting.",
+    "title": "How Algorithmic Surveillance Enters Everyday Work",
+    "type": "interactive-matrix"
+  }
+}

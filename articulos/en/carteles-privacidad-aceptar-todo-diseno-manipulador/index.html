@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Trap Behind &quot;Accept All&quot;: Why Privacy Pop-Ups Are Designed to Make You Give Up | AI Articles · ProfeVale.IA</title>
+  <meta name="description" content="Many privacy notices follow the letter of the law while hiding choices or wearing users down until they click &quot;Accept all.&quot; A new evaluation framework examines these four traps from the real-world perspective of everyday people.">
+  <link rel="canonical" href="https://profevale.com.ar/articulos/en/carteles-privacidad-aceptar-todo-diseno-manipulador/">
+  <link rel="alternate" hreflang="es" href="https://profevale.com.ar/articulos/carteles-privacidad-aceptar-todo-diseno-manipulador/">
+  <link rel="alternate" hreflang="en" href="https://profevale.com.ar/articulos/en/carteles-privacidad-aceptar-todo-diseno-manipulador/">
+  <link rel="alternate" hreflang="it" href="https://profevale.com.ar/articulos/it/carteles-privacidad-aceptar-todo-diseno-manipulador/">
+  <link rel="alternate" hreflang="fr" href="https://profevale.com.ar/articulos/fr/carteles-privacidad-aceptar-todo-diseno-manipulador/">
+  <link rel="alternate" hreflang="x-default" href="https://profevale.com.ar/articulos/carteles-privacidad-aceptar-todo-diseno-manipulador/">
+  <meta name="author" content="Valeria Alejandra Bodnar">
+  <meta name="theme-color" content="#005388">
+  <meta name="google-adsense-account" content="ca-pub-2853501498139214">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2853501498139214" crossorigin="anonymous"></script>
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+  <link rel="icon" type="image/png" href="../../../LogoProfeVale.png">
+  <link rel="alternate" type="application/rss+xml" title="ProfeVale.IA · AI Articles (English)" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="AI Articles · ProfeVale.IA">
+  <meta property="og:title" content="The Trap Behind &quot;Accept All&quot;: Why Privacy Pop-Ups Are Designed to Make You Give Up">
+  <meta property="og:description" content="Many privacy notices follow the letter of the law while hiding choices or wearing users down until they click &quot;Accept all.&quot; A new evaluation framework examines these four traps from the real-world perspective of everyday people.">
+  <meta property="og:url" content="https://profevale.com.ar/articulos/en/carteles-privacidad-aceptar-todo-diseno-manipulador/">
+  <meta property="og:image" content="https://profevale.com.ar/articulos/img/carteles-privacidad-aceptar-todo-diseno-manipulador.jpg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta property="og:image:alt" content="Editorial 35 mm film photograph of a light wooden table next to a sunny window, featuring an open notebook, a reading magnifying glass, tortoiseshell glasses, a metal key with a blue ribbon, and a terracotta ceramic mug.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"The Trap Behind \"Accept All\": Why Privacy Pop-Ups Are Designed to Make You Give Up","description":"Many privacy notices follow the letter of the law while hiding choices or wearing users down until they click \"Accept all.\" A new evaluation framework examines these four traps from the real-world perspective of everyday people.","datePublished":"2026-12-11","dateModified":"2026-12-11","inLanguage":"en","mainEntityOfPage":"https://profevale.com.ar/articulos/en/carteles-privacidad-aceptar-todo-diseno-manipulador/","image":["https://profevale.com.ar/articulos/img/carteles-privacidad-aceptar-todo-diseno-manipulador.jpg"],"author":{"@type":"Person","name":"Valeria Alejandra Bodnar","alternateName":"Profe Vale","url":"https://profevale.com.ar/"},"publisher":{"@type":"Organization","name":"ProfeVale.IA","logo":{"@type":"ImageObject","url":"https://profevale.com.ar/LogoProfeVale.png"}},"citation":{"@type":"ScholarlyArticle","name":"UsersFirst: A User-Centric Threat Modeling Framework for Privacy Notice and Choice","url":"https://arxiv.org/abs/2612.12437","identifier":"arXiv:2612.12437"}}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/redaccion.css">
+  
+  <script type="module" src="../../assets/redaccion.js"></script>
+</head>
+<body class="page-article">
+  <div id="reading-progress" class="reading-progress"></div>
+  <a href="#contenido-principal" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+  <div class="header-inner">
+    <a class="site-logo" href="../">
+      <svg class="site-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="10 30 226 180" aria-hidden="true">
+  <defs>
+    <mask id="pv-cel" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M101 123V135L88 148V152" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="88" cy="159" r="6.5" fill="none" stroke="#000" stroke-width="5"/>
+      <path d="M72 123V131" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="72" cy="136.5" r="3.6" fill="#000"/>
+    </mask>
+    <mask id="pv-up" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M176 65.5L187.3 72L187.3 85L176 91.5L164.7 85L164.7 72Z" fill="#000"/>
+      <line x1="176" y1="65.5" x2="124" y2="35.5" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="72" x2="187.3" y2="12" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="85" x2="239.2" y2="55" stroke="#000" stroke-width="5"/>
+      <line x1="176" y1="91.5" x2="228" y2="121.5" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="85" x2="164.7" y2="145" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="72" x2="112.8" y2="102" stroke="#000" stroke-width="5"/>
+    </mask>
+    <mask id="pv-low" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M112 192C148 160 182 140 214 128C186 146 156 166 120 196Z" fill="#000"/>
+    </mask>
+  </defs>
+  <path d="M20 40H62L88 101.2 114 40H156L123.3 117H52.7Z" fill="#005388"/>
+  <path d="M55.3 123H120.7L88 200Z" fill="#23AEDD" mask="url(#pv-cel)"/>
+  <path d="M162 40H182A38.5 38.5 0 0 1 182 117H129.3Z" fill="#EE6E0B" mask="url(#pv-up)"/>
+  <path d="M126.7 123H226C220 164 206 200 168 200H94Z" fill="#75A90F" mask="url(#pv-low)"/>
+</svg>
+      <span class="site-logo-text">
+        <span class="site-logo-brand">ProfeVale.IA</span>
+        <span class="site-logo-sub">AI Articles · Ethics &amp; Society</span>
+      </span>
+    </a>
+
+    <div class="header-controls">
+      <nav class="lang-switch" aria-label="Switch language"><a href="../../carteles-privacidad-aceptar-todo-diseno-manipulador/" lang="es" hreflang="es" data-set-lang="es" title="Español">ES</a><a href="./" lang="en" hreflang="en" data-set-lang="en" title="English" aria-current="page">EN</a><a href="../../it/carteles-privacidad-aceptar-todo-diseno-manipulador/" lang="it" hreflang="it" data-set-lang="it" title="Italiano">IT</a><a href="../../fr/carteles-privacidad-aceptar-todo-diseno-manipulador/" lang="fr" hreflang="fr" data-set-lang="fr" title="Français">FR</a></nav>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="../../../en/">ProfeVale.IA</a></li>
+          <li><a href="../">AI Articles</a></li>
+          <li><a href="../#fuentes-verificadas">Verified sources</a></li>
+          <li><a href="../feed.xml">RSS</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+  <main class="article-main">
+    <article class="article-shell">
+      <header class="article-hero container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="../../../en/">Home</a></li>
+            <li><a href="../">AI Articles</a></li>
+            <li aria-current="page">Surveillance &amp; Privacy</li>
+          </ol>
+        </nav>
+
+        <div class="article-meta-top">
+          <span class="cat-badge cat-badge--celeste">Surveillance &amp; Privacy</span>
+          <time datetime="2026-12-11">December 11, 2026</time>
+          <span class="read-time">Read time: 3 min</span>
+        </div>
+
+        <h1 id="contenido-principal" tabindex="-1">The Trap Behind &quot;Accept All&quot;: Why Privacy Pop-Ups Are Designed to Make You Give Up</h1>
+        <p class="article-summary">Many privacy notices follow the letter of the law while hiding choices or wearing users down until they click &quot;Accept all.&quot; A new evaluation framework examines these four traps from the real-world perspective of everyday people.</p>
+
+        <div class="article-toolbar">
+          <div class="author-byline">
+            <span>By <strong>Profe Vale (Vale Bodnar)</strong></span>
+          </div>
+
+          <div class="reader-tools" role="group" aria-label="Reading tools">
+            <button
+              type="button"
+              class="tool-btn"
+              data-font-scale="toggle"
+              data-msg-on="Larger comfortable text enabled."
+              data-msg-off="Standard text size restored."
+              aria-pressed="false"
+            >
+              <span aria-hidden="true">A+</span> Larger text
+            </button>
+          </div>
+        </div>
+
+        <figure class="article-cover">
+          <img
+            src="../../img/carteles-privacidad-aceptar-todo-diseno-manipulador.jpg"
+            alt="Editorial 35 mm film photograph of a light wooden table next to a sunny window, featuring an open notebook, a reading magnifying glass, tortoiseshell glasses, a metal key with a blue ribbon, and a terracotta ceramic mug."
+            width="1376"
+            height="768"
+            fetchpriority="high"
+            decoding="async"
+          >
+          <figcaption>Illustrative image generated with Artificial Intelligence.</figcaption>
+        </figure>
+      </header>
+
+      <div class="article-body container">
+        <section class="prose-block prose-block--hook" aria-labelledby="sec-hook">
+          <h2 id="sec-hook" class="section-kicker-heading">When you open a news story and a giant pop-up blocks the screen with a bright &quot;Accept all&quot; button, are you really choosing freely?</h2>
+          <p>We all know this scene by heart. You open a webpage to look up an errand, a recipe, or the news, and a pop-up blocks your screen. To keep reading right away, there is a huge, colorful button: <strong>&quot;Accept all&quot;</strong>. If you want to say no or protect your data, you have to click &quot;Manage preferences,&quot; uncheck ten hidden boxes, and hunt for a nearly invisible gray button at the bottom. By the third click, most people give up and accept.</p>
+<p>Although many data protection laws require notices that are clear, useful, and free of deceptive design, technical audits until now mostly checked server security and barely looked at how an everyday person actually experiences that moment of choice. A proposal published in December 2026 shifts the focus: <strong>starting to measure privacy failures by stepping into the shoes of the real user</strong>.</p>
+        </section>
+
+        <section class="prose-block" aria-labelledby="sec-breakdown">
+          <h2 id="sec-breakdown">The four traps that turn a right into a maze</h2>
+          <p>To help app and website designers avoid burying their terms behind endless forms, the framework introduced in 2026 proposes reviewing privacy at two stages: first during <strong>design</strong> (identifying what a person needs to know and decide at every real step of use) and then during threat <strong>analysis</strong> to protect user autonomy.</p>
+<p>In that review, it identifies <strong>four specific categories of problems</strong> we encounter every day on our phones and computers:</p>
+<ul>
+<li><strong>Discovery and usability:</strong> when the option to manage your data is buried in distant menus, poorly placed on screen, or completely inaccessible to someone using a screen reader or a small phone.</li>
+<li><strong>Comprehension:</strong> when the text uses impenetrable legal jargon, vague phrasing, or explanations so long that nobody can tell which company will receive their data or why.</li>
+<li><strong>Meaningful choices:</strong> when the system offers a fake &quot;choose your options&quot; screen, yet won&#39;t let you reject ad tracking without breaking basic features or spending hours tweaking separate settings.</li>
+<li><strong>Manipulative elements:</strong> when colors, font sizes, guilt-tripping messages, or artificial delays subtly nudge you toward the option that benefits the platform most and protects you least.</li>
+</ul>
+<p>Naming these four failures matters because it shifts the responsibility: the problem isn&#39;t that &quot;people don&#39;t read the fine print,&quot; but that the design was built to get in the way of a calm, informed decision.</p>
+        </section>
+
+        
+<section class="editorial-widget editorial-widget--matrix" aria-labelledby="widget-matrix-carteles-privacidad-aceptar-todo-diseno-manipulador-title">
+  <div class="widget-header">
+    <span class="widget-kicker">Interactive practical guide</span>
+    <h3 id="widget-matrix-carteles-privacidad-aceptar-todo-diseno-manipulador-title">The 4 tests of an honest privacy notice vs. deceptive design</h3>
+    <p class="widget-subtitle">Tap each category to see what goes wrong on today&#39;s screens and what we should expect as users.</p>
+  </div>
+
+  <div class="matrix-controls" role="group" aria-label="Choose a dimension to explore">
+    <button
+        type="button"
+        class="matrix-pill is-active"
+        data-matrix-trigger="widget-matrix-carteles-privacidad-aceptar-todo-diseno-manipulador"
+        data-matrix-index="0"
+        aria-pressed="true"
+      >
+        <span class="matrix-dot matrix-dot--azul" aria-hidden="true"></span>
+        <span>Discovery &amp; usability</span>
+      </button>
+<button
+        type="button"
+        class="matrix-pill"
+        data-matrix-trigger="widget-matrix-carteles-privacidad-aceptar-todo-diseno-manipulador"
+        data-matrix-index="1"
+        aria-pressed="false"
+      >
+        <span class="matrix-dot matrix-dot--naranja" aria-hidden="true"></span>
+        <span>Real comprehension</span>
+      </button>
+<button
+        type="button"
+        class="matrix-pill"
+        data-matrix-trigger="widget-matrix-carteles-privacidad-aceptar-todo-diseno-manipulador"
+        data-matrix-index="2"
+        aria-pressed="false"
+      >
+        <span class="matrix-dot matrix-dot--verde" aria-hidden="true"></span>
+        <span>Meaningful choices</span>
+      </button>
+<button
+        type="button"
+        class="matrix-pill"
+        data-matrix-trigger="widget-matrix-carteles-privacidad-aceptar-todo-diseno-manipulador"
+        data-matrix-index="3"
+        aria-pressed="false"
+      >
+        <span class="matrix-dot matrix-dot--celeste" aria-hidden="true"></span>
+        <span>Manipulative design</span>
+      </button>
+  </div>
+
+  <div class="matrix-stage" aria-live="polite">
+    <div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-carteles-privacidad-aceptar-todo-diseno-manipulador"
+        data-matrix-index="0"
+        
+      >
+        <div class="matrix-badge matrix-badge--azul">Threat 1 · Hidden options</div>
+        <h4>If you need a magnifying glass to find the exit, it isn&#39;t accessible</h4>
+        <p>Many platforms tuck privacy controls away in submenus that are hard to find or awkward to use comfortably on a phone.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>What to prioritize</h5>
+            <ul><li>Display reject and accept options at the same level right on the first screen.</li><li>Make it easy to change your mind later through a visible, simple button.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>What to avoid</h5>
+            <ul><li>Hiding the reject option behind three or four extra clicks.</li><li>Designing full-screen pop-ups with buttons that don&#39;t work well on small screens.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>In plain words:</strong> Like a contract with a giant front door and an emergency exit hidden behind an unmarked curtain.</p>
+      </div>
+<div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-carteles-privacidad-aceptar-todo-diseno-manipulador"
+        data-matrix-index="1"
+        hidden
+      >
+        <div class="matrix-badge matrix-badge--naranja">Threat 2 · Opaque language</div>
+        <h4>Explaining things clearly is a sign of respect, not a favor</h4>
+        <p>Vague formulas like &quot;we share information with partners to improve your experience&quot; make it impossible to know what actually happens to your data.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>What to prioritize</h5>
+            <ul><li>Explain in plain language what data is collected, why, and who it is shared with.</li><li>Summarize the essentials up front and keep the full legal details available for anyone who wants to read more.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>What to avoid</h5>
+            <ul><li>Using euphemisms or endless walls of text written to discourage reading.</li><li>Mixing essential site functions and ad tracking into the same paragraph.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>In plain words:</strong> Like asking what ingredients are in a meal and being handed a forty-page chemistry manual.</p>
+      </div>
+<div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-carteles-privacidad-aceptar-todo-diseno-manipulador"
+        data-matrix-index="2"
+        hidden
+      >
+        <div class="matrix-badge matrix-badge--verde">Threat 3 · False freedom</div>
+        <h4>Being able to say &quot;no&quot; just as easily as &quot;yes&quot;</h4>
+        <p>Consent is only valid when there are real alternatives that match what a person expects when using the service.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>What to prioritize</h5>
+            <ul><li>Offer a direct &quot;Reject all non-essential&quot; button right next to &quot;Accept.&quot;</li><li>Clearly separate what is strictly needed for the site to work from what is optional.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>What to avoid</h5>
+            <ul><li>Forcing users to uncheck dozens of boxes one by one.</li><li>Blocking access to a site unless you agree to commercial profiling.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>In plain words:</strong> Like going to a pharmacy where they will only sell you medicine if you also agree to take junk mail flyers home.</p>
+      </div>
+<div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-carteles-privacidad-aceptar-todo-diseno-manipulador"
+        data-matrix-index="3"
+        hidden
+      >
+        <div class="matrix-badge matrix-badge--celeste">Threat 4 · Dark patterns</div>
+        <h4>Colors and wording that push you without asking</h4>
+        <p>Bright buttons paired with faded links, or wording that hints you will miss out on benefits, are built to wear down your resistance.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>What to prioritize</h5>
+            <ul><li>Use a balanced visual hierarchy and neutral wording across all choices.</li><li>Audit every screen before launch to fix visual biases.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>What to avoid</h5>
+            <ul><li>Using guilt-tripping phrases like &quot;No, I prefer to browse unsafely&quot; to decline tracking.</li><li>Using eye-catching colors only on the option that gives away the most data.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>In plain words:</strong> Like a waiter who shines a spotlight only on the most expensive dish and prints the daily special in barely visible gray ink.</p>
+      </div>
+  </div>
+
+  <p class="widget-caption"><span class="widget-source">Based on: User-centric evaluation framework for privacy notice and choice (December 2026) · Reference below</span></p>
+</section>
+
+        <section class="prose-block prose-block--humanistic" aria-labelledby="sec-humanistic">
+          <span class="humanistic-label">Humanistic &amp; ethical perspective</span>
+          <h2 id="sec-humanistic">Exhausted consent is not free consent</h2>
+          <p>When someone agrees to terms they don&#39;t understand because they need to book a doctor&#39;s appointment or pay a bill on time, that isn&#39;t free choice—it is resignation in the face of a screen designed to wear them down. Protecting digital privacy isn&#39;t a technical whim; it is defending the everyday peace of mind of knowing our private lives aren&#39;t left at the mercy of a deceptive button.</p>
+<p>Demanding clear notices, honest buttons, and tools that put people first helps build a more respectful internet, especially for older adults and families who deserve to browse without feeling tricked at every click.</p>
+        </section>
+
+        <aside class="transparency-box" aria-labelledby="sec-transparency">
+          <h2 id="sec-transparency">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            Footnote, transparency, and verified source
+          </h2>
+          <div class="transparency-badges">
+            <span class="t-badge">Article prepared with Artificial Intelligence assistance.</span>
+            <span class="t-badge">Illustrative image generated with Nano Banana Pro in Antigravity.</span>
+          </div>
+          <div class="transparency-citation">
+            <ul>
+<li><strong>Full citation:</strong> Sadeh, N., Cranor, L., Habib, H., Wang, T., Li, A., Chandrahasan, P., Gong, B., Gopi, G., Jain, A., Ko, S. Y., Liu, R., Maurya, Y., Pon, J., Qiu, Y., Rivera-Lanas, M., &amp; Song, Z. (2026). <em>UsersFirst: A User-Centric Threat Modeling Framework for Privacy Notice and Choice</em>. arXiv. Available at <a href="https://arxiv.org/abs/2612.12437" target="_blank" rel="noopener noreferrer">arXiv:2612.12437</a>.</li>
+</ul>
+          </div>
+          <p class="source-direct-cta">
+            <a class="btn-outline" href="https://arxiv.org/abs/2612.12437" target="_blank" rel="noopener noreferrer">
+              Read original document at arXiv (cs.CY &amp; cs.AI)
+              <span class="visually-hidden"> (opens in a new tab)</span>
+            </a>
+          </p>
+        </aside>
+
+        <ul class="tag-list" role="list" aria-label="Article tags">
+          <li class="tag-chip">#privacy</li><li class="tag-chip">#cookies</li><li class="tag-chip">#consent</li><li class="tag-chip">#dark patterns</li><li class="tag-chip">#digital rights</li>
+        </ul>
+      </div>
+    </article>
+
+    <section class="related-section" aria-labelledby="related-heading">
+      <div class="container">
+        <h2 id="related-heading">Keep reading in the Newsroom</h2>
+        <div class="related-grid"><article class="related-card">
+        <a href="../curriculums-con-ia-desorden-ranking-laboral/">
+          <span class="cat-badge cat-badge--naranja">Work &amp; Human Dignity</span>
+          <h3>AI-Written Resumes and Automated Filters: When Everyone Sounds the Same and Rankings Get Scrambled</h3>
+          <p>When job seekers use language models to rewrite their resumes and companies screen by automated similarity, more than 50% of the top spots change places and unsupported claims appear.</p>
+          <span class="related-meta">3 min · arXiv (cs.CY &amp; cs.AI)</span>
+        </a>
+      </article>
+<article class="related-card">
+        <a href="../primer-empleo-joven-ocupaciones-expuestas-ia/">
+          <span class="cat-badge cat-badge--naranja">Work &amp; Human Dignity</span>
+          <h3>Entry-Level Jobs and Generative AI: What Ten Years of Data Reveal About Young Workers</h3>
+          <p>An analysis of more than ten years of labor surveys shows a 9% drop in the share of workers aged 22 to 25 in occupations heavily exposed to generative AI, underscoring the need to protect entry-level pathways into a profession.</p>
+          <span class="related-meta">3 min · arXiv (cs.CY &amp; cs.AI)</span>
+        </a>
+      </article></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">ProfeVale.IA · AI Articles</p>
+      <p class="footer-desc">
+        Articles backed by verified sources to understand artificial intelligence without jargon and strengthen critical thinking. Every piece links directly to peer-reviewed research or independent watchdogs.
+      </p>
+    </div>
+    <nav class="footer-nav" aria-label="Site links">
+      <ul>
+        <li><a href="../../../en/">ProfeVale.IA Home</a></li>
+        <li><a href="../">AI Articles Index</a></li>
+        <li><a href="../#fuentes-verificadas">Verified Sources Charter</a></li>
+        <li><a href="../feed.xml">Subscribe via RSS</a></li>
+        <li><a href="mailto:profevalebod@gmail.com">Editorial contact</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 Valeria Alejandra Bodnar · Esquel / Montevideo · Artificial intelligence with a human perspective.</p>
+  </div>
+</footer>
+</body>
+</html>

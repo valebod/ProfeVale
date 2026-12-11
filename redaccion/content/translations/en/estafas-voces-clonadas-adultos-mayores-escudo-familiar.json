@@ -1,0 +1,93 @@
+{
+  "slug": "estafas-voces-clonadas-adultos-mayores-escudo-familiar",
+  "source_hash": "6fdf257386b94e11",
+  "title": "Voice-Cloning Scams Targeting Older Adults: How to Build an Intergenerational Family Shield",
+  "summary": "AI voice-cloning scams harm two generations at once. How dual victimization works and why a family safe word builds real protection.",
+  "image_alt": "Warm editorial photograph of a grandmother in her seventies and her teenage granddaughter smiling and talking at a kitchen table in natural afternoon light, with an open notebook with handwritten notes, a kettle, and two cups of tea, while a mobile phone rests face down to the side.",
+  "read_time": "3 min",
+  "tags": [
+    "scams",
+    "cloned voices",
+    "older adults",
+    "family",
+    "digital safety"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "If your grandchild's voice is crying on the phone, is being suspicious on your own enough?",
+      "content": "Picture a quiet afternoon at home. The phone rings and on the other end you hear the exact voice of your grandchild or your daughter—panicked, with street echo in the background, begging for urgent help because they crashed the car or ran into legal trouble and need a money transfer right now. In that split second your heart races, reason clouds over, and the instinct to protect the person you love takes over everything else.\n\nFor years we have heard the same advice repeated like a magic formula: \"trust no one and hang up fast.\" But when artificial intelligence can mimic a relative's tone and pauses from just a few seconds of audio pulled from a social media video, staying skeptical in isolation is no longer enough. How do we protect one another as a family without living locked in fear?"
+    },
+    "breakdown": {
+      "heading": "Why solo skepticism falls short against cloned voices",
+      "content": "When you listen closely to how older adults navigate \"fake grandchild\" scams supercharged by cloned voices and videos—as seen in recent focus groups with **37 older adults**—a pattern emerges that completely changes how we look at the problem: **dual victimization**.\n\nIn one of these scams there isn't just a single victim, but **two generations harmed at the same time**. On one side is the older adult who endures the shock, the emotional distress, and the risk of losing a lifetime of savings. On the other is the grandchild, child, or niece whose public voice or image was stolen without permission and turned into a weapon to manipulate someone they love.\n\nTo see why individual defenses break down, think of a neighborhood front-door lock. If we only tell a grandparent to peek through the peephole in the middle of a staged emergency, the pressure of the moment works against them. In everyday life, older adults already lean naturally on their family network—especially younger relatives—to double-check strange messages and clear up doubts. The problem is that we almost never set up that protocol **before** the urgent call rings.\n\nThat is why the study proposes moving from isolated distrust to **intergenerational resilience**: simple agreements talked through over a calm meal, such as choosing a **family safe word** and bringing digital safety education into schools so younger people also protect their voiceprint and help look out for their elders. Alongside that sits a habit several participants already practice: hanging up and verifying with another family member, for example by calling back the familiar saved number."
+    },
+    "humanistic": {
+      "heading": "Caring for our bonds is the strongest security technology",
+      "content": "Voice-cloning scams hurt for something deeper than money: they try to exploit the very best in us—our love and solidarity toward our family. If we responded by locking ourselves inside permanent suspicion of everyone, scammers would win twice: in our wallets and in our spirit.\n\nThat is why an intergenerational shield makes so much human sense. It recognizes that older adults do not need their independence taken away or to be treated patronizingly, and that young people have a meaningful role when they put their closeness and willingness to listen in the service of mutual care. Technology changes fast, but the most dependable protection still grows around a shared table."
+    },
+    "transparency": {
+      "heading": "Verified reference and transparency",
+      "content": "- **Article prepared with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Verified source:** LaRubbio, K., Lanter, A., Lee, S., Ramesh, M., & Freed, D. (2025). *Intergenerational Support for Deepfake Scams Targeting Older Adults*. Brown University. Available at [arXiv:2508.11579](https://arxiv.org/abs/2508.11579)."
+    }
+  },
+  "widget": {
+    "type": "interactive-matrix",
+    "title": "How to build a family protocol against voice-cloning scams",
+    "subtitle": "Walk through each stage and take simple agreements to talk over at your next family gathering.",
+    "controlsLabel": "Choose a stage of the family protocol",
+    "sourceNote": "LaRubbio, Lanter, Lee, Ramesh & Freed (2025) · arXiv:2508.11579",
+    "items": [
+      {
+        "label": "Before the call",
+        "tone": "azul",
+        "status": "Calm prevention · Table-talk agreement",
+        "heading": "Set a safe word and verification channels",
+        "summary": "The best time to protect one another is not during a panic, but in a relaxed conversation where grandparents, parents, and grandchildren agree on clear rules.",
+        "doList": [
+          "Choose a memorable family safe word that is never posted on social media.",
+          "Keep close relatives' real phone numbers written on paper right next to the phone.",
+          "Talk with younger relatives about what audio and video clips they leave public on their profiles."
+        ],
+        "avoidList": [
+          "Using public details like a pet's name or a birthday as the safe word.",
+          "Assuming everyone in the family already knows how to react to a fake emergency."
+        ],
+        "metaphor": "It is like agreeing on a meeting spot for a power outage: you decide while the lights are on, not in the dark."
+      },
+      {
+        "label": "During the urgency",
+        "tone": "naranja",
+        "status": "Emotional handbrake · Hang up and verify",
+        "heading": "If they demand fast, secret money, hit pause first",
+        "summary": "Scammers rely on urgency, guilt, and secrecy to keep you from checking with anyone else. Asking for the safe word or calling back dismantles the trick in seconds.",
+        "doList": [
+          "Ask for the family safe word or ask an everyday question only that relative would know.",
+          "Hang up and call the saved number you always use—or another relative—yourself.",
+          "Take two minutes to catch your breath before sending money or sharing any code."
+        ],
+        "avoidList": [
+          "Staying on the line while someone pressures you to transfer money on the spot.",
+          "Feeling embarrassed to double-check: anyone who truly loves you will never mind confirming who they are."
+        ],
+        "metaphor": "If you smell gas in the kitchen, first you shut off the valve and open the window; then you look at what happened."
+      },
+      {
+        "label": "Afterward & in community",
+        "tone": "verde",
+        "status": "Mutual care · No blame or stigma",
+        "heading": "Protect both generations and speak openly without shame",
+        "summary": "Both the person who receives the call and the person whose voice was stolen are victims. Speaking openly prevents isolation and stops future scams.",
+        "doList": [
+          "Tell the family group chat about any suspicious attempt right away so everyone stays alert.",
+          "Support someone warmly and without blame if they nearly fell for—or fell for—a scam.",
+          "Encourage intergenerational talks at schools and community centers about synthetic voices."
+        ],
+        "avoidList": [
+          "Scolding or patronizing an older relative, which only breeds silence out of fear of being judged.",
+          "Blocking the number quietly and saying nothing, leaving other aunts, uncles, or grandparents exposed."
+        ],
+        "metaphor": "In a safe apartment building, when someone spots a tampered lock, they warn the neighbors so everyone stays protected."
+      }
+    ]
+  }
+}

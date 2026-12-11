@@ -1,0 +1,88 @@
+{
+  "image_alt": "Fotografia editoriale in 35 mm di una vera scrivania d'ufficio o di un magazzino illuminata dalla luce naturale di una finestra: sul legno consumato poggiano un lettore manuale di codici a barre, un cronometro meccanico in metallo accanto a una scheda compilata a mano su una cartellina con fermaglio, una tazza di caffè e un monitor sfocato sullo sfondo.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Diverse indagini sul mondo del lavoro in paesi europei come **Italia, Polonia, Svezia e Regno Unito** hanno dato un nome a un fenomeno che cresce senza fare rumore: la **“piattaformizzazione” o “gigificazione” del lavoro tradizionale**.\n\nCosa significa questo nella pratica? Che gli strumenti di monitoraggio digitale e gestione algoritmica — quelli che prima assegnavano soltanto corse agli autisti o ordini ai fattorini — oggi vengono installati in magazzini, supermercati, negozi, uffici amministrativi e servizi sanitari. Si va dai software che registrano la battitura sulla tastiera, le pause alla scrivania o il tempo davanti alla videocamera, fino ai sistemi automatici che distribuiscono i turni e valutano il rendimento minuto per minuto con la promessa di “ottimizzare la produttività”.\n\nUsando una metafora quotidiana, è come se a tavola in famiglia misurassimo l'affetto soltanto dai grammi di cibo serviti al minuto. Quando tutto si riduce a ciò che un sensore riesce a contare, la parte più preziosa del lavoro umano — risolvere un imprevisto, aiutare un collega nuovo, ascoltare con pazienza un cliente anziano — sparisce dal cruscotto perché non entra in un foglio di calcolo. Inoltre, questa sorveglianza costante fa impennare lo stress e il logorio psicologico, perché la persona sente di lavorare sotto esame continuo senza sapere esattamente quali dati vengano raccolti né come vengano usati per decidere una promozione o un licenziamento.\n\nDavanti a questo scenario esistono quattro strade concrete che non richiedono di essere programmatori per essere capite: **negoziare gli algoritmi** negli accordi sindacali e di lavoro, garantire **trasparenza reale** su quali dati vengono raccolti, porre **limiti legali alla sorveglianza invasiva** per il suo impatto sulla salute mentale e **formare lavoratori e rappresentanti** affinché possano fare domande, verificare e far sentire la propria voce prima che un'azienda installi un sistema automatizzato.",
+      "heading": "Come entra la sorveglianza algoritmica nel lavoro di tutti i giorni"
+    },
+    "hook": {
+      "content": "Pensa a un panificio di quartiere o a un piccolo ufficio dove tutti si conoscono. Il responsabile sa quando c'è stata una giornata complicata, capisce se qualcuno ha avuto bisogno di cinque minuti per rispondere a una telefonata di famiglia e apprezza non solo quanti pacchi sono partiti, ma anche il rapporto con i clienti e lo spirito di squadra. Ora immagina che quel giudizio umano venga sostituito da un orologio invisibile incollato al tuo computer o al tuo telefono, che conta quanti secondi hai impiegato tra un tasto e l'altro, misura i tuoi spostamenti e calcola un voto automatico senza chiederti mai che cosa sia successo.\n\nMolti di noi credevano che questo tipo di controllo esistesse soltanto nelle app di consegna in bicicletta. Eppure, questa logica silenziosa ha già varcato la soglia di lavori molto tradizionali.",
+      "heading": "Se ti misurano ogni pausa con un cronometro invisibile, stai ancora lavorando o sei diventato un ingranaggio?"
+    },
+    "humanistic": {
+      "content": "Questa discussione non è iniziata ieri con i computer. Più di un secolo fa, nel 1891, l'enciclica sociale *Rerum Novarum* avvertiva già, davanti all'industrializzazione accelerata, che il lavoro umano non può mai essere trattato come una semplice merce né la persona come un pezzo intercambiabile di una macchina. Oggi l'ingranaggio è invisibile e gira su dei server, ma la domanda morale resta esattamente la stessa: *l'economia e la tecnica sono al servizio della persona, oppure la persona viene spremuta al servizio della metrica?*\n\nSulla stessa linea, la tradizione umanista che ispira lo sguardo di *Magnifica Humanitas* ci ricorda la grandezza irriducibile di ogni essere umano: siamo molto più di un flusso di dati ottimizzabile. Un lavoro dignitoso ha bisogno di fiducia, spazio per il giudizio personale, riposo e parola. L'intelligenza artificiale può alleggerire compiti pesanti o ripetitivi, ma non deve mai trasformarsi in un caporeparto senza volto che cancelli l'umanità di chi sostiene ogni giorno la vita della comunità.",
+      "heading": "Il lavoro non è una merce: una memoria che resta attuale"
+    },
+    "transparency": {
+      "content": "- **Articolo redatto con l'assistenza dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro in Antigravity.**\n- **Fonte verificata:** Chiusi, F. (2023). *Data Practices and Surveillance in the World of Work: Country Analyses*. Berlino: AlgorithmWatch / Cracked Labs (progetto *Surveillance and Digital Control at Work*, con il supporto di AK Wien). Disponibile su [AlgorithmWatch — Study: Data Practices and Surveillance in the World of Work](https://algorithmwatch.org/en/study-data-practices-surveillance-work/).",
+      "heading": "Riferimento verificato e trasparenza"
+    }
+  },
+  "slug": "cuando-el-jefe-es-un-algoritmo-vigilancia-y-dignidad-del-trabajo",
+  "source_hash": "8d6fd6519276e719",
+  "summary": "Il controllo algoritmico è uscito dalle app di consegna per entrare in uffici, negozi e fabbriche. Cosa comporta questa sorveglianza silenziosa per la salute lavorativa e la dignità di chi lavora.",
+  "tags": [
+    "lavoro",
+    "sorveglianza",
+    "dignità umana",
+    "AlgorithmWatch",
+    "Rerum Novarum"
+  ],
+  "title": "Quando il capo è un algoritmo: la sorveglianza silenziosa sul lavoro e la dignità umana",
+  "widget": {
+    "controlsLabel": "Seleziona una dimensione lavorativa",
+    "items": [
+      {
+        "avoidList": [
+          "Accettare come naturale la misurazione secondo per secondo di compiti umani complessi.",
+          "Confondere una maggiore velocità istantanea con un lavoro fatto bene."
+        ],
+        "doList": [
+          "Chiedere per iscritto quali metriche registra ogni nuovo software aziendale.",
+          "Difendere pause reali e ritmi compatibili con la salute fisica e mentale."
+        ],
+        "heading": "Il cronometro digitale esce dalle app e arriva in ufficio e in negozio",
+        "label": "Ritmo e controllo",
+        "metaphor": "Un orologio che misura quanto tempo impieghi a salutare un cliente di quartiere, ma ignora se è andato via sereno e ben seguito.",
+        "status": "Dato chiave · Gigificazione del lavoro",
+        "summary": "Strumenti nati per le piattaforme di consegna ora misurano pause, tempi di risposta, spostamenti nei magazzini e attività sullo schermo negli impieghi tradizionali.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Lasciare che un punteggio automatico stabilisca sanzioni, licenziamenti o tagli di ore senza diritto di replica."
+        ],
+        "doList": [
+          "Esigere una spiegazione comprensibile quando una decisione lavorativa coinvolge un algoritmo.",
+          "Garantire sempre una revisione da parte di una persona reale capace di ascoltare."
+        ],
+        "heading": "Nessuna valutazione importante dovrebbe essere una scatola nera",
+        "label": "Trasparenza",
+        "metaphor": "Se ti danno un voto a un esame, hai diritto di vedere cosa è stato corretto e di parlarne con l'insegnante.",
+        "status": "Punto centrale · Diritto di sapere",
+        "summary": "Molti lavoratori non sanno quali dati personali vengano raccolti né come un sistema automatico calcoli il loro punteggio o assegni i turni.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Ridurre l'etica sul lavoro a bei manifesti senza strumenti concreti di controllo e partecipazione."
+        ],
+        "doList": [
+          "Includere clausole sulla privacy e limiti alla sorveglianza negli accordi di lavoro.",
+          "Promuovere momenti di confronto e formazione tecnologica in un linguaggio chiaro."
+        ],
+        "heading": "La tecnologia sul lavoro si discute tra persone, non si impone in silenzio",
+        "label": "Salute e accordi",
+        "metaphor": "Prima di cambiare le regole di un'officina, chi lavora alle macchine deve potersi sedere al tavolo.",
+        "status": "Percorso istituzionale · Negoziare l'algoritmo",
+        "summary": "I gruppi di lavoro e i loro rappresentanti hanno bisogno di formazione pratica per partecipare alla valutazione di questi strumenti prima della loro introduzione.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "AlgorithmWatch · Data Practices and Surveillance in the World of Work (2023)",
+    "subtitle": "Esplora ogni dimensione per vedere cosa cambia nella pratica e quali diritti conviene tutelare.",
+    "title": "Come entra la sorveglianza algoritmica nel lavoro di tutti i giorni",
+    "type": "interactive-matrix"
+  }
+}

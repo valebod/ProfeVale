@@ -1,0 +1,93 @@
+{
+  "image_alt": "35mm editorial photograph of three adult teachers gathered around a wooden table in a bright school room, discussing with folders, notebooks, and an open laptop.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Created to guide ministries, teacher-training colleges, and schools, this global framework avoids listing commercial software that goes out of date in six months. Instead, it organizes **15 competencies** by combining **5 core dimensions** with **3 progressive levels** of professional development.\n\nNotice the order in which the **5 dimensions** appear—that order is no accident:\n\n1. **Human-centered mindset:** protecting human agency, professional judgment, and the irreplaceable bond between teacher and student. The machine assists; the person decides and cares.\n2. **Ethics of AI:** understanding data privacy, algorithmic bias, inclusion, transparency, and students' emotional well-being.\n3. **AI foundations and applications:** understanding without heavy jargon what AI is, how it processes data, and what it can—and cannot—do.\n4. **AI pedagogy:** integrating tools with genuine instructional purpose into lesson planning, differentiated teaching, and assessment, without hollowing out learning.\n5. **AI for professional learning:** using technology to learn alongside colleagues, ease repetitive administrative workloads, and look after teachers' own well-being.\n\nEach of these five areas unfolds across **3 gradual stages**: **Acquire** (understanding the basics and rules of care), **Deepen** (integrating AI with critical judgment into everyday classroom practice), and **Create** (designing original approaches, leading school-wide agreements, and ensuring that tools respect local culture and language).\n\nThink of it like learning to cook in culinary school. Nobody starts by buying the most expensive mixer on the market: first you learn hygiene, ingredients, and who you are cooking for; only then do you choose which utensil helps with each recipe. In the same way, this approach reminds us that **the first two rungs are always caring for people and ethics**, and only from there does the tool make sense. Moreover, the document stresses that this training cannot fall on the isolated shoulders of individual teachers in their free time: it requires public policy, paid training hours, and teamwork.",
+      "heading": "The 15 Teaching Competencies for the AI Era, in Plain Language"
+    },
+    "hook": {
+      "content": "In teachers' lounges across the country, the same sense of exhaustion keeps coming up: every week a new artificial intelligence tool appears promising to plan lessons in three seconds or grade stacks of papers while we have a cup of coffee. And right away comes that quiet pressure: *\"Will I have to take another button-clicking course before I become obsolete?\"*\n\nIn the face of that breathless race, **UNESCO** published a clear, grounded roadmap in 2024 designed especially for educators: the **AI Competency Framework for Teachers**. Its core message brings enormous relief: **building AI literacy does not mean chasing the latest app—it means setting your human and pedagogical compass first**.",
+      "heading": "If tomorrow's trendy app changes, what truly stays with a teacher?"
+    },
+    "humanistic": {
+      "content": "No algorithm can notice the unusual silence of a student who walked in worried from home, or celebrate with a sincere look the small breakthrough of someone who thought they couldn't learn. When UNESCO puts a **human-centered mindset** first among teaching competencies, it defends something essential: education is not a factory for right answers, but an encounter between people building meaning together.\n\nLearning about artificial intelligence is not meant to turn a teacher into a faster machine. It is meant to free up time, uphold children's rights, and protect what no screen will ever be able to imitate: the calling to walk alongside another human being as they grow.",
+      "heading": "Teaching Remains a Deeply Human Craft"
+    },
+    "transparency": {
+      "content": "- **Article prepared with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Miao, F., & Cukurova, M. (2024). *AI competency framework for teachers*. Paris: UNESCO. ISBN 978-92-3-100707-1. Available at [UNESCO Digital Library (UNESDOC)](https://unesdoc.unesco.org/ark:/48223/pf0000391104) · DOI: [10.54675/ZJTE2084](https://doi.org/10.54675/ZJTE2084).",
+      "heading": "Verified Reference and Transparency"
+    }
+  },
+  "slug": "que-necesita-saber-un-docente-sobre-ia-15-competencias-unesco",
+  "source_hash": "bb497117794afdc9",
+  "summary": "Before chasing the latest trendy app, teacher training in AI starts with a human-centered and ethical perspective: 15 competencies across 5 dimensions and 3 levels proposed by UNESCO.",
+  "tags": [
+    "teachers",
+    "UNESCO",
+    "AI competencies",
+    "pedagogy",
+    "educational ethics"
+  ],
+  "title": "What Teachers Really Need to Know About AI Today: The 15 Competencies Proposed by UNESCO",
+  "widget": {
+    "controlsLabel": "Choose a teacher progression level",
+    "items": [
+      {
+        "avoidList": [
+          "Uploading students' full names, grades, or sensitive reports to open platforms.",
+          "Believing you must master twenty different apps before having a say on AI at school."
+        ],
+        "doList": [
+          "Understand broadly how current models work and why they can make mistakes.",
+          "Know institutional policies for protecting children's and adolescents' data.",
+          "Keep a grounded perspective: neither paralyzing fear nor blind trust."
+        ],
+        "heading": "Understanding what AI is and where ethical boundaries lie",
+        "label": "Level 1: Acquire",
+        "metaphor": "Like reading the road signs and learning traffic rules before hitting the highway.",
+        "status": "Initial stage · Understanding and core judgment",
+        "summary": "The teacher recognizes common AI tools, spots basic privacy risks and errors, and reaffirms that their professional judgment stands above any automated output.",
+        "tone": "celeste"
+      },
+      {
+        "avoidList": [
+          "Outsourcing empathetic grading or personalized feedback to an automated score.",
+          "Accepting generated answers without verifying sources or checking for cultural bias."
+        ],
+        "doList": [
+          "Always review and edit AI-generated drafts to tailor them to your actual group of students.",
+          "Design prompts and assignments that reward explaining, debating, and justifying—not just handing in polished text.",
+          "Ease repetitive clerical tasks to free up real time for listening to students."
+        ],
+        "heading": "Using AI with instructional purpose and a critical eye",
+        "label": "Level 2: Deepen",
+        "metaphor": "Like using a mixer to save time on a batter, while always tasting the seasoning with your own spoon.",
+        "status": "Intermediate stage · Critical pedagogical integration",
+        "summary": "The educator adapts materials, designs activities that assess the thinking process, and checks for bias or inaccuracies before bringing any resource into the classroom.",
+        "tone": "verde"
+      },
+      {
+        "avoidList": [
+          "Imposing tech solutions without listening to the concrete needs of the school community.",
+          "Losing sight of the access gap among students with different resources."
+        ],
+        "doList": [
+          "Champion clear agreements on AI use alongside school leaders, colleagues, and families.",
+          "Share sound teaching practices through educator networks and ongoing professional learning spaces.",
+          "Insist that any educational tool serves real local needs and inclusion."
+        ],
+        "heading": "Co-designing approaches and protecting local culture as a community",
+        "label": "Level 3: Create",
+        "metaphor": "Like putting together the school's own recipe book with the whole team, honoring the tastes and ingredients of the neighborhood.",
+        "status": "Advanced stage · Leadership and school-wide agreements",
+        "summary": "The teacher leads school conversations on ethics, equity, and usage policies, creates original resources, and evaluates whether tools respect the linguistic and social context.",
+        "tone": "naranja"
+      }
+    ],
+    "sourceNote": "UNESCO · AI Competency Framework for Teachers (2024) · Full reference below",
+    "subtitle": "Tap each progression level (Acquire, Deepen, Create) to see how the 5 dimensions apply in everyday school life.",
+    "title": "The 15 Teaching Competencies in AI: Step by Step Without the Overwhelm",
+    "type": "interactive-matrix"
+  }
+}

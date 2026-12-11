@@ -1,0 +1,45 @@
+{
+  "image_alt": "Photographie éditoriale au format 35 mm d'une table de chevet en bois la nuit, éclairée par une lampe chaude : un téléphone portable posé face contre table à côté d'un livre papier ouvert, de lunettes de lecture et d'une tasse en céramique.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Les grandes entreprises technologiques combinent deux rouages distincts mais complémentaires : des **systèmes de recommandation propulsés par l'intelligence artificielle** et des **interfaces trompeuses** (*dark patterns*), c'est-à-dire des astuces de conception d'écran pensées pour nous pousser à prendre des décisions qui servent la plateforme avant notre propre bien-être.\n\nPour le comprendre sans jargon, imaginez un casino classique où il n'y a ni horloges aux murs ni fenêtres donnant sur la rue, afin que personne ne voie les heures défiler. Les réseaux sociaux et les plateformes vidéo reproduisent cette même logique dans notre poche grâce à trois mécanismes bien précis :\n\n- **Le défilement infini (*infinite scroll*) :** à mesure que vous faites glisser votre doigt vers le bas, l'écran charge de nouveaux contenus sans aucune pause. En supprimant le bas de page, il efface le moment naturel où votre esprit se demanderait « en ai-je déjà vu assez ? ».\n- **La lecture automatique (*autoplay*) :** à peine une vidéo terminée, la suivante démarre toute seule, profitant de l'élan du moment pour prolonger votre visionnage sans que vous ayez à choisir activement de continuer.\n- **Les notifications intermittentes :** des alertes qui résonnent à des moments imprévisibles et agissent comme autant d'hameçons extérieurs pour vous ramener dans l'application alors que vous aviez enfin réussi à la fermer.\n\nLe plus important est de comprendre que ces fonctionnalités ne sont pas de simples conforts visuels. En se croisant avec des algorithmes qui apprennent quelles émotions vous captent le plus vite — tout particulièrement chez les adolescents et les jeunes adultes, même si cela nous touche à tout âge —, ces interfaces cultivent des habitudes compulsives qui servent à **maintenir une position dominante sur le marché** et à enfermer les utilisateurs dans un même écosystème numérique.\n\nDe plus, ce modèle rend la modération des contenus très difficile : lorsque l'activité économique récompense le fait de rester rivé à l'écran à tout prix, les recommandations ont tendance à mettre en avant des contenus plus spectaculaires ou intenses plutôt qu'une information sereine. C'est pourquoi le problème ne se résout pas en demandant simplement à chacun de faire preuve de maîtrise de soi, mais exige des règles claires de conception responsable et des politiques publiques capables de réintroduire de véritables points d'arrêt sur les plateformes.",
+      "heading": "Que sont les dark patterns et comment captent-ils notre attention ?"
+    },
+    "hook": {
+      "content": "Il est onze heures du soir. Vous avez déjà éteint la télévision, enfilé votre pyjama et vous vous dites tout haut : « Je jette un œil à un petit message de la famille et je vais me coucher. » Vous ouvrez un réseau social, vous regardez une courte vidéo, puis une autre qui parle justement d'une recette ou d'une actualité qui vous inquiète, et lorsque vous levez enfin les yeux, il est presque une heure du matin. Le lendemain, vous vous reprochez votre manque de volonté.\n\nPourtant, pensez à un détail tout simple : un journal papier a une dernière page ; un livre a des chapitres ; même une discussion autour d'un repas s'achève quand quelqu'un se lève pour débarrasser la table. À l'inverse, dans la majorité des applications actuelles, ces freins naturels ont disparu à dessein. Cette fatigue nocturne n'est pas un défaut de votre part : c'est le résultat d'une architecture commerciale pensée pour capter votre temps.",
+      "heading": "Avez-vous déjà attrapé votre téléphone cinq minutes avant de dormir pour finir par regarder des vidéos pendant une heure entière ?"
+    },
+    "humanistic": {
+      "content": "L'attention n'est ni une ressource inépuisable ni une marchandise gratuite : c'est l'espace où se tissent nos conversations, nos lectures, notre repos et notre vie intérieure. Lorsqu'une interface est conçue pour gommer les pauses et presser chaque minute de temps libre, ce n'est pas seulement une nuit de sommeil qui s'effrite, mais notre capacité à choisir calmement vers quoi nous voulons porter notre regard.\n\nProtéger nos limites face aux écrans — et exiger des règles transparentes qui freinent les conceptions manipulatrices, surtout pour les plus jeunes — ne signifie pas rejeter la technologie. Cela veut dire la remettre à sa juste place : celle d'un outil qui nous rend service quand nous le sollicitons, et qui sait rester silencieux quand nous choisissons de nous reposer.",
+      "heading": "Retrouver le repos, c'est aussi défendre notre liberté"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l'assistance de l'Intelligence Artificielle.**\n- **Image d'illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Nie, M. (2025). *Algorithmic Addiction by Design: Big Tech's Leverage of Dark Patterns to Maintain Market Dominance and its Challenge for Content Moderation*. Disponible sur [arXiv (arXiv:2505.00054)](https://arxiv.org/abs/2505.00054).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "patrones-oscuros-adiccion-algoritmica-celular",
+  "source_hash": "898a234eb88ab976",
+  "summary": "Pourquoi les grandes plateformes associent algorithmes de recommandation et interfaces trompeuses (dark patterns) — comme le défilement infini, la lecture automatique et les notifications — pour capter notre attention et consolider leur position dominante sur le marché.",
+  "tags": [
+    "dark patterns",
+    "addiction algorithmique",
+    "attention",
+    "réseaux sociaux",
+    "bien-être numérique"
+  ],
+  "title": "Dark patterns et addiction algorithmique : pourquoi il est si difficile de lâcher son téléphone le soir",
+  "widget": {
+    "controlsLabel": "Choisissez un mécanisme de conception",
+    "items": [
+      true,
+      true,
+      true
+    ],
+    "sourceNote": "Design numérique et économie de l'attention · Voir la référence complète ci-dessous",
+    "subtitle": "Appuyez sur chaque mécanisme pour voir comment il agit sur votre téléphone et quelle habitude concrète aide à reprendre la main.",
+    "title": "Trois astuces de design qui prolongent l'usage du téléphone sans que vous le remarquiez",
+    "type": "interactive-matrix"
+  }
+}

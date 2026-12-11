@@ -1,0 +1,89 @@
+{
+  "image_alt": "Editorial 35 mm film photograph of a wooden table lit by natural light in a neighborhood café, featuring an open printed newspaper, a paper voter guide, reading glasses resting on a handwritten notebook, and a mobile phone next to a small cup of coffee.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Ahead of the federal elections in **Switzerland** and the German regional elections in **Bavaria and Hesse**, responses from **Bing Chat** (later renamed Microsoft Copilot) were systematically evaluated against typical voter questions: when an election takes place, who tops a party list, what a party proposes, or what the polls say.\n\nThe main finding is striking: **nearly a third of the election-related answers (around 33%) contained factual errors or outright nonsense**. These were not subtle differences of opinion, but basic facts reported wrongly: incorrect election dates, outdated candidate lists, and invented polls. In Hesse, for example, the system repeatedly named a former governor who had already stepped down as the lead candidate. In Bavaria, it went so far as to attribute the wrong controversies to real candidates and fabricate completely inaccurate polling forecasts for local parties. Even worse, at times it **invented false scandals about real politicians** and attributed them to reputable news outlets.\n\nThe tests also uncovered a second problem: **the safeguards were uneven and unpredictable**. In roughly **40% of the queries**, the chatbot flatly avoided answering political questions—even basic logistical ones about how to vote—while in others it answered smoothly and delivered false information. For an ordinary citizen, that makes it impossible to tell when silence is a sign of caution and when a fluent answer is actually a fabrication.\n\nIn subsequent monitoring ahead of the 2024 European Parliament elections, another quiet risk to the information ecosystem also emerged: when search engines display automated summaries instead of sending us to official sources and local journalism, they weaken the very people who verify facts on the ground—the exact sources that AI systems themselves later draw from.",
+      "heading": "What happened when AI chatbots were tested in real elections"
+    },
+    "hook": {
+      "content": "Imagine it is just a few days before an election. Instead of checking the official ballot or reading two different newspapers, you ask an acquaintance who speaks with total confidence, uses an impeccable tone, and drops journalists' names—yet every now and then mixes up dates, confuses retired candidates with current ones, and tells you about a scandal that never happened. If you knew they got things wrong one out of every three times, you would certainly double-check everything before believing them or forwarding that message to the family group chat.\n\nSomething very similar happens with AI chatbots and AI-powered search tools, except their polished tone makes us let our guard down. When these tools were put to the test on everyday voter questions during real elections in Europe, the results flashed a crucial warning light for any democracy.",
+      "heading": "Would you ask a neighbor who sometimes makes up gossip to tell you who is running on Sunday?"
+    },
+    "humanistic": {
+      "content": "Voting is not like choosing a product in an online store or asking an app to breeze through a quick errand. It is a civic act that asks us for patience, listening, comparing perspectives, and taking responsibility toward the people who share our country. When a machine speaks with an air of authority on public affairs, it tempts us to trade the healthy effort of informing ourselves for an instant answer that might be wrong.\n\nCaring for democracy in the age of artificial intelligence does not require knowing how to code: it requires reclaiming simple, worthwhile habits. Going to official sources, supporting verified journalism, talking respectfully around the dinner table, and always questioning any overly polished answer that nobody put their name to.",
+      "heading": "An informed vote is a conversation between people, not an automated summary"
+    },
+    "transparency": {
+      "content": "- **Article prepared with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** AlgorithmWatch & AI Forensics (2023–2024). *AI & Elections Monitoring: Chatbots and Political Information* (including the investigation into Bing Chat / Copilot in the October 2023 elections in Switzerland, Bavaria, and Hesse, and the follow-up ahead of the 2024 European elections). Available at [AlgorithmWatch — AI and Elections](https://algorithmwatch.org/en/ai-and-elections/).",
+      "heading": "Verified reference and transparency"
+    }
+  },
+  "slug": "chatbots-y-elecciones-que-pasa-al-preguntar-ia-por-quien-votar",
+  "source_hash": "77fc23d511127c2a",
+  "summary": "When AI chatbots were tested during real elections in Switzerland and Germany, around a third of their answers contained serious errors: wrong dates, retired candidates, and even fabricated scandals.",
+  "tags": [
+    "elections",
+    "democracy",
+    "chatbots",
+    "misinformation",
+    "AlgorithmWatch",
+    "fact-checking"
+  ],
+  "title": "Chatbots and Elections: What Happens When Voters Ask AI Who to Vote For",
+  "widget": {
+    "controlsLabel": "Choose a detected election risk",
+    "items": [
+      {
+        "avoidList": [
+          "Using a chatbot as your only source to find out where, when, or who to vote for.",
+          "Trusting polling figures generated in a chat without checking the original survey."
+        ],
+        "doList": [
+          "Always check voter registration, dates, and ballots on the official election authority's website.",
+          "Read proposals directly on party platforms or in established, fact-checked news outlets."
+        ],
+        "heading": "A confident tone does not guarantee accurate facts",
+        "label": "Factual errors (~33%)",
+        "metaphor": "Like relying on a five-year-old printed map to find a street that has since been turned one-way.",
+        "status": "Key finding · 1 in 3 answers flawed",
+        "summary": "In tests of Bing Chat, nearly a third of election-related answers included wrong dates, retired candidates, or nonexistent polling numbers.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Assuming that a link or newspaper name mentioned by an AI proves the story actually exists."
+        ],
+        "doList": [
+          "If a chatbot mentions an allegation or scandal, search for the exact headline directly in the outlet it cites.",
+          "Pause for two minutes before forwarding screenshots on WhatsApp to family and friends."
+        ],
+        "heading": "AI can fabricate fake news that looks like journalism",
+        "label": "Invented scandals",
+        "metaphor": "Someone quoting a famous doctor's name to back up a home remedy that the doctor never recommended.",
+        "status": "Reputational risk · False citations of real media",
+        "summary": "The system went so far as to invent scandals about real candidates and even attribute those falsehoods to recognized news organizations.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Handing over civic deliberation to canned answers from a private company."
+        ],
+        "doList": [
+          "Demand independent audits of tech platforms during election years.",
+          "Keep civic conversations going between real people, where we can ask follow-up questions and compare sources."
+        ],
+        "heading": "Sometimes it stays silent on basics, and other times it invents unchecked",
+        "label": "Uneven filters (~40%)",
+        "metaphor": "A doorman who turns away the mail carrier holding an official letter, yet lets anyone walk in with a made-up story.",
+        "status": "Opacity · Evasive answers with no clear standard",
+        "summary": "Around 40% of the time the system dodged answering political questions, yet its safeguards failed inconsistently.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Election tests in Switzerland, Germany, and the European Union (2023–2024) · Full reference at the end",
+    "subtitle": "Explore the patterns spotted in real election tests, along with simple habits to practice before voting or forwarding.",
+    "title": "What goes wrong when we ask a chatbot about elections—and how to protect ourselves",
+    "type": "interactive-matrix"
+  }
+}

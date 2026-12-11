@@ -1,0 +1,87 @@
+{
+  "image_alt": "35mm editorial photograph of a wooden doctor's office desk lit by natural morning light, holding a paper medical folder, a metal stethoscope, a pen, and a smartwatch resting beside a switched-off phone.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "What is happening has a clear name: **datafication**. It is the process of turning every everyday gesture and bodily signal into quantifiable data for computers, gradually erasing the traditional boundaries of health.\n\nThe first profound shift is that health data no longer lives solely in hospitals, laboratories, or regulated medical records. Smartphones, fitness trackers, sleep monitors, and wellness apps capture a continuous stream of physiological and behavioral information. The problem is that many of these tools operate in a **regulatory gray area**: they are marketed as \"wellness\" or \"lifestyle\" products rather than medical devices. That allows them to bypass rigorous clinical testing and healthcare oversight, even though they directly shape users' anxiety, habits, and medical decisions.\n\nThe second warning sign points to **commercialization and invisible inferences**. Unlike a public health system or a medical visit protected by clinical confidentiality, data collected by private apps is often exposed to commercial agreements, targeted advertising, and third-party data sharing buried inside unreadable terms and conditions. Even more concerning, using machine learning algorithms, a company can infer sensitive signals—such as signs of emotional distress, neurological changes, or chronic conditions—by cross-referencing everyday digital traces that a person never imagined they were sharing as medical information.\n\nFinally, there is a growing risk of **inequality**. A healthcare model increasingly reliant on paid devices and massive datasets can widen existing gaps and create new forms of digital exclusion or \"data poverty\" for older adults or underrepresented communities. That is why a growing number of digital health specialists are calling to close legal loopholes around wellness apps, demand genuine transparency beyond the fine print, establish clear accountability when an app gives harmful advice, and ensure governance oriented toward the public good.",
+      "heading": "How Datafication Is Blurring the Boundaries of Health"
+    },
+    "hook": {
+      "content": "For decades, there was a fairly clear boundary: when you spoke with your family doctor, your medical history stayed protected by professional confidentiality, inside a clinic and governed by strict healthcare rules. Today, by contrast, a watch on your wrist tracks how many hours you sleep, an app on your phone logs your symptoms or menstrual cycle, and a search engine records at two in the morning which pain is worrying you.\n\nAll of this promises convenience and prevention, and in many cases it can help. Yet it also raises a question we rarely ask when we tap \"Accept\" on the screen: *where does healthcare end, and where does the quiet business of trading our body's most intimate data begin?* When every bodily signal becomes digital information processed by private platforms, it fundamentally changes how our health is cared for—and who gets to use it.",
+      "heading": "Your Medical File Under Lock and Key… and the Watch Telling Strangers Your Pulse"
+    },
+    "humanistic": {
+      "content": "The most valuable medicine combines sound science with something no sensor can record in a spreadsheet: attentive presence, the context of your life, your fears, your relationships, and the time for an honest conversation. When we reduce well-being to a flood of daily notifications and charts, we risk turning care into surveillance and health into a data marketplace.\n\nMaking the most of artificial intelligence in diagnosis or prevention does not require giving up our privacy. It requires drawing a clear ethical line once again: the data from your body belongs to your dignity and to shared care, never to an opaque business hidden behind endless fine print.",
+      "heading": "Caring Is Not Just Measuring"
+    },
+    "transparency": {
+      "content": "- **Article prepared with Artificial Intelligence assistance.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Ada Lovelace Institute. (2020). *The Data Will See You Now: Datafication and the Boundaries of Health*. London: Ada Lovelace Institute. Available at [Ada Lovelace Institute — The Data Will See You Now](https://www.adalovelaceinstitute.org/report/the-data-will-see-you-now/).",
+      "heading": "Verified Reference and Transparency"
+    }
+  },
+  "slug": "historia-clinica-ia-cuidado-medico-y-datificacion",
+  "source_hash": "0a94339723be2e55",
+  "summary": "Smartwatches, wellness apps, and artificial intelligence are blurring the boundary between regulated clinical care and the commercial exploitation of your body's most intimate data.",
+  "tags": [
+    "health",
+    "privacy",
+    "medical data",
+    "wellness apps",
+    "Ada Lovelace Institute"
+  ],
+  "title": "Your Medical Record in the Age of AI: Where Healthcare Ends and Datafication Begins",
+  "widget": {
+    "controlsLabel": "Choose a health boundary",
+    "items": [
+      {
+        "avoidList": [
+          "Blindly trusting an automated sleep, stress, or health score without medical backing."
+        ],
+        "doList": [
+          "Treat smartwatch and app alerts as helpful context, never as a definitive diagnosis.",
+          "Always consult healthcare professionals before changing medication or habits."
+        ],
+        "heading": "Apps that advise like doctors but are regulated like entertainment",
+        "label": "Legal gray area",
+        "metaphor": "Like a health-food store flyer giving opinions on your blood pressure without ever taking your pulse or holding a license.",
+        "status": "Incomplete regulation · Wellness vs. medicine",
+        "summary": "Many sleep, symptom, or fitness apps are classified as \"lifestyle\" products, allowing them to avoid the clinical evaluations required of real medical devices.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Uploading lab results, prescriptions, or full medical histories to commercial chats or apps without privacy guarantees."
+        ],
+        "doList": [
+          "Review location, health, and data-sharing permissions before installing free apps.",
+          "Be wary of apps that ask for intimate data in exchange for basic features."
+        ],
+        "heading": "What an algorithm deduces without you ever telling it",
+        "label": "Traces & inferences",
+        "metaphor": "Like leaving notes about your symptoms on a hallway bulletin board assuming only your doctor will read them.",
+        "status": "Intimate privacy · Beyond the medical record",
+        "summary": "Cross-referencing searches, sleep schedules, mobility, and free apps makes it possible to infer sensitive physical or emotional states and expose them to commercial use.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Assuming that having more charts on your phone automatically means better care."
+        ],
+        "doList": [
+          "Champion in-person visits and clinical listening at the heart of care.",
+          "Support clear rules so health data serves the public interest, not just profit."
+        ],
+        "heading": "Data can help, but it cannot replace human listening",
+        "label": "Connection & equity",
+        "metaphor": "A thermometer is useful for measuring a fever, yet it never replaces someone sitting by the bed and asking how you feel.",
+        "status": "Right to health · Care without exclusion",
+        "summary": "Healthcare centered solely on connected devices can deepen inequalities and leave behind people who do not use or cannot afford that technology.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Key takeaways on health datafication · Full reference below",
+    "subtitle": "Tap each boundary to see what shifts when our health passes through commercial apps and algorithms.",
+    "title": "Medical Care vs. Datafication: What Changes With Apps and Algorithms",
+    "type": "interactive-matrix"
+  }
+}

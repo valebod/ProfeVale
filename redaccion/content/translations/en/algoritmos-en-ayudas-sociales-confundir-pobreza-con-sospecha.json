@@ -1,0 +1,88 @@
+{
+  "slug": "algoritmos-en-ayudas-sociales-confundir-pobreza-con-sospecha",
+  "source_hash": "e07bf91639c5680a",
+  "title": "When an Algorithm Evaluates Welfare Benefits: The Danger of Confusing Poverty With Suspicion",
+  "summary": "A survey of over 100 automated systems across 16 European countries reveals the risk of handing welfare decisions over to opaque algorithms: in the Netherlands, Poland, and Austria, they ended up stigmatizing vulnerable families, single mothers, and people with disabilities.",
+  "image_alt": "35mm editorial photograph of a wooden desk in a bright public office with paper case folders tied with cotton tape, printed forms, and a fountain pen on the table, next to a green plant and a switched-off computer monitor to one side.",
+  "read_time": "3 min",
+  "tags": [
+    "government",
+    "welfare benefits",
+    "bias",
+    "AlgorithmWatch",
+    "human rights",
+    "SyRI"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "If you go to ask for help after losing your job, who decides whether you deserve support: a person who listens to you or a secret score?",
+      "content": "Picture a situation any family could face: losing a job, raising a child alone, or needing public assistance to make ends meet. At a government office, you expect clear procedures and a human eye that understands your context. Now imagine that before anyone even says hello, a secret program cross-checks your tax, housing, health, and neighborhood records—and pins an invisible label on you as \"suspicious\" or \"low return,\" with no one explaining why.\n\nFar from science fiction, this has already happened in several European countries. A comprehensive survey of more than a hundred automated decision-making systems across **16 European countries** showed how these tools work in practice—and their use in welfare and employment services offers an urgent lesson for the whole world."
+    },
+    "breakdown": {
+      "heading": "What happened in the Netherlands, Poland, and Austria when governments automated welfare",
+      "content": "Promising budget savings and a \"modernized\" state, public agencies adopted opaque algorithms that ended up penalizing the very people who needed protection most. Three real cases illustrate the problem clearly:\n\n- **The Netherlands and the SyRI system:** Starting in 2014, the Dutch government used *Systeem Risico Indicatie* (SyRI), a secret tool that cross-referenced tax, employment, housing, education, and health insurance databases to flag profiles and neighborhoods for alleged welfare \"fraud risk.\" In practice, scrutiny fell disproportionately on low-income neighborhoods and migrant families. Following a lawsuit by trade unions and civil rights organizations, in February 2020 a court in The Hague ruled SyRI's legislation unlawful for violating the right to privacy under the European Convention on Human Rights.\n- **Poland and the unemployment score:** Beginning in 2014, an automated system sorted unemployed people into rigid profiles that determined what kind of state assistance they could receive. An audit by Poland's Supreme Audit Office and legal challenges from civil society exposed its lack of transparency and proved that it **systematically discriminated against single mothers and people with disabilities**, ultimately prompting the government to dismantle it after court rulings.\n- **Austria and the employment service (AMS) algorithm:** The agency designed a model to predict job-placement prospects based on age, gender, nationality, health, and prior work history, concentrating support on the \"middle\" group. In practice, the algorithm turned historical inequalities into an automatic rule—assigning lower scores, and therefore less help, to women, older adults, people with disabilities, and foreign nationals.\n\nTo put it in everyday terms, it is as if an emergency room stopped treating the sickest patient because statistics said they were \"more expensive to cure.\" These three episodes prove something equally important: when citizens, journalists, and the courts demand answers, unfair systems can be challenged and dismantled."
+    },
+    "humanistic": {
+      "heading": "Dignity cannot be calculated on a risk table",
+      "content": "When a government treats someone going through financial hardship as a presumed suspect under statistical scrutiny, it breaks the most basic pact of community life: looking out for one another when someone stumbles. A number can never capture the grit of a single mother rebuilding her household, or the lifetime of effort of an older worker trying to start fresh.\n\nThe good news from these cases is deeply encouraging: none of this is inevitable. Wherever organized neighbors, unions, investigative journalists, and judges attentive to human rights stepped in, black boxes were opened and abusive systems were stopped. Technology in public service only works when it expands justice—and always keeps the door open for a human to listen."
+    },
+    "transparency": {
+      "heading": "Verified reference and transparency",
+      "content": "- **Article drafted with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Chiusi, F., Fischer, S., Kayser-Bril, N., & Spielkamp, M. (Eds.) (2020). *Automating Society Report 2020*. Berlin and Gütersloh: AlgorithmWatch & Bertelsmann Stiftung. Available at [AlgorithmWatch — Automating Society Report 2020](https://algorithmwatch.org/en/automating-society-2020/)."
+    }
+  },
+  "widget": {
+    "type": "interactive-matrix",
+    "title": "What happened when governments handed welfare decisions to opaque algorithms",
+    "subtitle": "Explore three documented European cases and the safeguards that protect families.",
+    "controlsLabel": "Select a European case",
+    "sourceNote": "Survey of automated public systems in 16 European countries · Full reference below",
+    "items": [
+      {
+        "label": "Netherlands · SyRI",
+        "tone": "naranja",
+        "status": "Landmark court ruling · February 2020",
+        "heading": "Cross-checking secret databases on low-income neighborhoods violated human rights",
+        "summary": "SyRI profiled citizens to detect alleged welfare fraud by combining tax, housing, and health data without transparency. The court in The Hague declared its legal framework unlawful.",
+        "doList": [
+          "Require clear laws and judicial oversight before government agencies cross-reference personal databases.",
+          "Uphold the presumption of innocence: needing public assistance must never be treated as grounds for suspicion."
+        ],
+        "avoidList": [
+          "Accepting state scoring systems whose formulas or criteria remain secret."
+        ],
+        "metaphor": "Setting up police checkpoints only at the entrances to working-class neighborhoods and calling the results objective statistics."
+      },
+      {
+        "label": "Poland · Unemployment",
+        "tone": "azul",
+        "status": "System dismantled · Proven discrimination",
+        "heading": "A classification algorithm left single mothers and people with disabilities behind",
+        "summary": "The automated system decided who qualified for job-assistance programs. The Supreme Audit Office and court rulings exposed both its ineffectiveness and its discriminatory bias.",
+        "doList": [
+          "Guarantee meaningful human review and a clear right to appeal for every social-benefit assessment.",
+          "Conduct independent impact audits both before and during the use of public-sector technology."
+        ],
+        "avoidList": [
+          "Tying basic social rights to a rigid automated label without listening to a family's real circumstances."
+        ],
+        "metaphor": "Rejecting an application at a closed window where no one can read the notes written on the form."
+      },
+      {
+        "label": "Austria · AMS",
+        "tone": "verde",
+        "status": "Bias alert · Automating inequality",
+        "heading": "Copying past data uncritically reproduces the same injustices",
+        "summary": "By estimating job-placement odds using age, gender, or nationality, the model lowered scores for women, older people, and foreign nationals—cutting off their access to active support.",
+        "doList": [
+          "Use public policy to offset real-world disadvantages, not deepen them.",
+          "Publish open registries of every algorithm used by public administrations."
+        ],
+        "avoidList": [
+          "Confusing short-term budget cuts with social justice or public efficiency."
+        ],
+        "metaphor": "Giving a thinner coat to the person who is already coldest because it has historically taken them longer to warm up."
+      }
+    ]
+  }
+}

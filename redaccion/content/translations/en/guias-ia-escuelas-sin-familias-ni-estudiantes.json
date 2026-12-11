@@ -1,0 +1,90 @@
+{
+  "image_alt": "35mm film editorial photograph of a bright wooden school desk with open notebooks, colored pencils, a wooden ruler, a blue ring binder, and a ceramic mug next to a window overlooking green trees.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "The research compared the content, priorities, and sources of those 36 education documents published following the widespread arrival of chatbots. The diagnosis shows broad agreement in the headlines, yet huge gaps in everyday practice:\n\n- **Near-total consensus on legal issues and discipline:** **97%** of the guidelines address student **data privacy**, and **97%** cover **academic integrity** (that is, how to handle assignments completed with machines). Another **97%** mention algorithmic bias, while **86%** discuss equitable access, personalized learning, and workforce preparation.\n- **Urgency without a budget or concrete plan:** Although most insist that schools must adapt quickly, almost none of these documents back up that urgency with clear budgets, concrete teacher-training plans, or indicators to measure whether the policies actually work.\n- **Guidelines copied from outside, not designed for the classroom:** A citation analysis showed that local priorities did not stem from district-specific realities; instead, they relied heavily on templates drafted by external nonprofit organizations that several states replicated almost word for word.\n- **The glaring absence of the school community:** The most telling finding was who signed or contributed to the guidelines. **None of the states studied included mothers or fathers as formal coauthors**, and **just five included student voices**.\n\nIn short: handbooks were written for the school community, yet almost always behind closed doors among government offices and outside consultants.",
+      "heading": "What school AI policies say—and what they leave out"
+    },
+    "hook": {
+      "content": "When a school or an education department decides to regulate how artificial intelligence is used in class, it usually puts together a technical document packed with recommendations on privacy, exam cheating, and preparing for the future. On paper, everything sounds neat and urgent. But once we step into a real classroom, an uncomfortable question comes up: **who actually got a seat at the table to write those rules?**\n\nA comparative study published in November 2026 examined official K-12 primary and secondary education guidelines published across **35 U.S. states and Puerto Rico**. What it found also serves as a valuable mirror for our schools in Latin America.",
+      "heading": "Does it make sense to write the rules for AI in schools without asking families or kids a single thing?"
+    },
+    "humanistic": {
+      "content": "Every time a new technology arrives, the temptation returns to hand down quick fixes from the top just to show that \"we already have a protocol.\" Yet teaching is the exact opposite of copying a faceless template: it means talking inside the school, looking at students' real faces, understanding families' concerns, and protecting teachers' time.\n\nAn artificial intelligence policy means very little if it just sits archived on an official website. It means everything when it helps a teacher design better questions, helps a family offer calm guidance at home, and helps a young person discover that thinking for themselves remains irreplaceable.",
+      "heading": "Schools are built with their doors open to the community"
+    },
+    "transparency": {
+      "content": "- **Article drafted with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Memon, S. A., Gueorguieva, A.-M., Kumar, A., Wang, L. L., West, J. D., & Weber, N. (2026). *U.S. State Guidance on AI in K-12 Education: A Comparative Content and Citation Analysis*. arXiv. Available at [arXiv:2611.06762](https://arxiv.org/abs/2611.06762).",
+      "heading": "Verified reference and transparency"
+    }
+  },
+  "slug": "guias-ia-escuelas-sin-familias-ni-estudiantes",
+  "source_hash": "5907a7c98b94b53f",
+  "summary": "A comparative analysis of official school guidelines from 35 U.S. states and Puerto Rico found a 97% focus on privacy and academic integrity, but almost no student participation and zero inclusion of parents as coauthors.",
+  "tags": [
+    "schools",
+    "families",
+    "teachers",
+    "education policy",
+    "childhood"
+  ],
+  "title": "AI Guidelines for Schools Written Without Parents or Students: What 36 Official Documents Reveal",
+  "widget": {
+    "controlsLabel": "Choose a pillar of the school agreement",
+    "items": [
+      {
+        "avoidList": [
+          "Copying outside guidelines word for word without checking local connectivity or neighborhood context.",
+          "Expecting teachers to police everything without clear criteria or resources."
+        ],
+        "doList": [
+          "Pair every rule with concrete examples of permitted and non-permitted activities by grade level.",
+          "Guarantee paid training hours and dedicated space for teachers to experiment and test tools."
+        ],
+        "heading": "Big principles that sound good, but lack practical tools",
+        "label": "What gets repeated",
+        "metaphor": "Like handing out a spotless traffic rulebook on a street with no traffic lights or sidewalks.",
+        "status": "97% privacy & integrity · 86% equity",
+        "summary": "Nearly every document agrees on protecting data and preventing plagiarism, yet most stop at broad statements without real support for teachers.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Sending out blanket bans in memos without explaining the educational reasoning behind them.",
+          "Assuming every household has the same devices or adult support."
+        ],
+        "doList": [
+          "Hold brief workshops with families to explain which tools are used in class and why.",
+          "Listen to how teenagers actually use AI outside school hours."
+        ],
+        "heading": "You cannot care for children and teens without listening to them",
+        "label": "Missing voices",
+        "metaphor": "Like designing the school cafeteria menu without asking whether any child has allergies or what they eat at home.",
+        "status": "0 states with parent coauthors · Only 5 with students",
+        "summary": "Leaving mothers, fathers, and students out turns guidelines into distant texts that no one ends up following at home or in class.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Turning assessment into a witch hunt using unreliable AI detectors.",
+          "Letting tech companies' commercial agendas set the pace for the school."
+        ],
+        "doList": [
+          "Decide together when AI works as a brainstorming aid or draft helper, and when work must be 100% a student's own.",
+          "Review the agreement mid-year based on what worked and what raised questions."
+        ],
+        "heading": "Simple, human rules built for real classrooms",
+        "label": "Living agreement",
+        "metaphor": "A good community agreement fits on two pages and makes sense to everyone from first graders to grandparents.",
+        "status": "Community proposal · Reviewed every year",
+        "summary": "A strong school agreement does not try to predict every new app—it protects the learning bond and genuine curiosity.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Comparative analysis of official K-12 guidelines across 35 U.S. states and Puerto Rico (November 2026) · Reference below",
+    "subtitle": "Tap each pillar to compare what shows up in official paperwork with what a real school community actually needs.",
+    "title": "School AI policies: from copied handbooks to living agreements in the school",
+    "type": "interactive-matrix"
+  }
+}

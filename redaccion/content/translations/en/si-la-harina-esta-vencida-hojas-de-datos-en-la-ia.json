@@ -1,0 +1,87 @@
+{
+  "image_alt": "35mm editorial photograph of a home kitchen bathed in natural morning light: on a wooden countertop rest a kraft paper bag of flour with a simple label, an open handwritten recipe notebook, a wooden rolling pin, ceramic bowls, and a linen dish towel.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "In the electronics industry, even the tiniest component comes with a **datasheet** detailing how it was tested, what voltage it can handle, and under what conditions it fails. For years, however, the datasets that train artificial intelligence systems were shared and reused blindly—even in areas as sensitive as healthcare, justice, or employment.\n\nTo close that gap, the idea of **datasheets** was proposed: every dataset should be accompanied by a standardized fact sheet built around clear questions covering **seven stages of its lifecycle**:\n\n1. **Motivation:** Why was this database created, and who funded the work?\n2. **Composition:** What do the records represent (people, documents, images), how many are there, and do they include sensitive personal information?\n3. **Collection process:** How was the data obtained—collected directly or scraped from the internet—and was **informed consent** obtained when people were involved?\n4. **Preprocessing, cleaning, and labeling:** What was deleted, modified, or classified, and who did that work?\n5. **Uses:** What tasks is this data well suited for, and what tasks **should it not be used for** due to technical or ethical limitations?\n6. **Distribution:** Who has access, under what licenses, and with what legal restrictions?\n7. **Maintenance:** Who updates the database, fixes errors, and handles reports when problems arise?\n\nThe core lesson is cultural rather than purely technical: data is **never neutral, nor does it fall from the sky**. Every file reflects human decisions about who gets included, who is left out, and what counts as important. Requiring answers to these questions before releasing a dataset prevents failures from surfacing only after someone has already been harmed, and builds a bridge of accountability between those who assemble the data and those who later train systems with it.",
+      "heading": "What \"datasheets\" are and the seven questions they should answer"
+    },
+    "hook": {
+      "content": "Anyone who has ever kneaded homemade bread or cooked for their family knows a basic rule: you can own the most expensive oven on the market, but if the flour is damp, expired, or poorly stored, the dough simply won't rise properly. The secret rarely lies in the appliance alone; it almost always starts with the quality, freshness, and origin of the ingredients.\n\nIn the world of artificial intelligence, the exact same thing happens. We often talk about sophisticated algorithms as if they were magic formulas, yet an AI system learns from millions of previous examples—photos, medical records, court rulings, texts, or voices—known as **datasets**. If that data carries errors, leaves out whole segments of the population, or was gathered without permission, the machine ends up reproducing those flaws at full speed.",
+      "heading": "No matter how modern the oven is, expired ingredients won't make good bread"
+    },
+    "humanistic": {
+      "content": "Sometimes the word \"data\" sounds cold, as if we were talking about empty spreadsheets or abstract numbers. In real life, though, almost all the data used to train artificial intelligence systems consists of traces left by real people: their faces, their medical visits, their writing, their jobs, their habits, and their vulnerabilities.\n\nThat is why the idea of requiring **datasheets** has such deep ethical roots: it reminds us that fair technology cannot be built on carelessness. Just as in any honest craft you take care of your raw materials and stand behind what you deliver, in the digital age documenting the origin and limits of data is a concrete way to respect the dignity and privacy of the entire community.",
+      "heading": "Caring for data ultimately means caring for the people behind it"
+    },
+    "transparency": {
+      "content": "- **Article prepared with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J. W., Wallach, H., Daumé III, H., & Crawford, K. (2018). *Datasheets for Datasets*. Preprint on arXiv (`arXiv:1803.09010`; published in *Communications of the ACM*, Vol. 64, No. 12, pp. 86–92, December 2021). Available at [arXiv — arXiv:1803.09010](https://arxiv.org/abs/1803.09010).",
+      "heading": "Verified reference and transparency"
+    }
+  },
+  "slug": "si-la-harina-esta-vencida-hojas-de-datos-en-la-ia",
+  "source_hash": "162318633f37be08",
+  "summary": "Why every dataset used to train an AI system needs a 'datasheet' detailing its origin, consent, and limits of use—just like checking the freshness of your ingredients before kneading bread.",
+  "tags": [
+    "datasheets",
+    "Datasheets for Datasets",
+    "data quality",
+    "bias",
+    "arXiv"
+  ],
+  "title": "If the Flour Is Expired, the Bread Won't Rise: Why 'Datasheets' Matter in AI",
+  "widget": {
+    "controlsLabel": "Select a stage of the data lifecycle",
+    "items": [
+      {
+        "avoidList": [
+          "Treating millions of records downloaded from the internet as if they were a fair and neutral sample of society."
+        ],
+        "doList": [
+          "Ask whether the data feeding a school or medical app was obtained with clear consent.",
+          "Check whether people of our age, region, or language are well represented."
+        ],
+        "heading": "Knowing where the data came from and whether consent was given",
+        "label": "Origin & permission",
+        "metaphor": "Before cooking, check which farm the flour came from and whether it arrived in good condition.",
+        "status": "Stages 1 to 3 · Motivation, composition, and collection",
+        "summary": "Documenting who funded the collection, who the sample represents, and whether people authorized the use of their information.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Assuming an AI system learns purely from raw facts without human intervention."
+        ],
+        "doList": [
+          "Value projects that explain how they filtered and classified their data before training.",
+          "Remember that labeling often involves cultural judgments that deserve scrutiny."
+        ],
+        "heading": "Behind every 'clean dataset' lie human criteria and labor",
+        "label": "Cleaning & labeling",
+        "metaphor": "Sifting an ingredient poorly or changing a measurement without writing it down transforms the entire recipe.",
+        "status": "Stage 4 · Preprocessing and human classification",
+        "summary": "Deciding which examples get deleted or how an image is labeled introduces subjective criteria that shape how the system ultimately behaves.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Recycling an old database to make critical decisions in healthcare, justice, or employment without auditing it."
+        ],
+        "doList": [
+          "Demand clear channels to report flaws or request corrections to inaccurate data.",
+          "Verify that identifiable maintainers are responsible for looking after the dataset over time."
+        ],
+        "heading": "A database useful for one task can be dangerous in another",
+        "label": "Uses & care",
+        "metaphor": "An ingredient that works wonderfully in a cake is no good for making medicine.",
+        "status": "Stages 5 to 7 · Prohibited uses, distribution, and maintenance",
+        "summary": "Reusing old data outside its original context causes preventable harm when no one takes responsibility for updating it or fixing errors.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Datasheets Framework · See full reference at the end",
+    "subtitle": "Explore three key stages of Datasheets to see which questions help protect people.",
+    "title": "How AI's 'data kitchen' is kept in check",
+    "type": "interactive-matrix"
+  }
+}

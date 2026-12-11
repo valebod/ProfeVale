@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Opening the Black Box: How an Algorithm Is Audited Before It Affects Rights in Government | AI Articles · ProfeVale.IA</title>
+  <meta name="description" content="Not all algorithm reviews are created equal: here are the four key tools for inspecting automated systems before and after governments deploy them, and why voluntary ethics aren&#39;t enough.">
+  <link rel="canonical" href="https://profevale.com.ar/articulos/en/abrir-la-caja-negra-auditoria-algoritmos-estado/">
+  <link rel="alternate" hreflang="es" href="https://profevale.com.ar/articulos/abrir-la-caja-negra-auditoria-algoritmos-estado/">
+  <link rel="alternate" hreflang="en" href="https://profevale.com.ar/articulos/en/abrir-la-caja-negra-auditoria-algoritmos-estado/">
+  <link rel="alternate" hreflang="it" href="https://profevale.com.ar/articulos/it/abrir-la-caja-negra-auditoria-algoritmos-estado/">
+  <link rel="alternate" hreflang="fr" href="https://profevale.com.ar/articulos/fr/abrir-la-caja-negra-auditoria-algoritmos-estado/">
+  <link rel="alternate" hreflang="x-default" href="https://profevale.com.ar/articulos/abrir-la-caja-negra-auditoria-algoritmos-estado/">
+  <meta name="author" content="Valeria Alejandra Bodnar">
+  <meta name="theme-color" content="#005388">
+  <meta name="google-adsense-account" content="ca-pub-2853501498139214">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2853501498139214" crossorigin="anonymous"></script>
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+  <link rel="icon" type="image/png" href="../../../LogoProfeVale.png">
+  <link rel="alternate" type="application/rss+xml" title="ProfeVale.IA · AI Articles (English)" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="AI Articles · ProfeVale.IA">
+  <meta property="og:title" content="Opening the Black Box: How an Algorithm Is Audited Before It Affects Rights in Government">
+  <meta property="og:description" content="Not all algorithm reviews are created equal: here are the four key tools for inspecting automated systems before and after governments deploy them, and why voluntary ethics aren&#39;t enough.">
+  <meta property="og:url" content="https://profevale.com.ar/articulos/en/abrir-la-caja-negra-auditoria-algoritmos-estado/">
+  <meta property="og:image" content="https://profevale.com.ar/articulos/img/abrir-la-caja-negra-auditoria-algoritmos-estado.jpg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta property="og:image:alt" content="35mm editorial photograph of a public engineering desk with unfolded architectural blueprints of a bridge, a metal ruler, a magnifying glass, an inspection hard hat, and audit folders in natural window light.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Opening the Black Box: How an Algorithm Is Audited Before It Affects Rights in Government","description":"Not all algorithm reviews are created equal: here are the four key tools for inspecting automated systems before and after governments deploy them, and why voluntary ethics aren't enough.","datePublished":"2026-12-05","dateModified":"2026-12-05","inLanguage":"en","mainEntityOfPage":"https://profevale.com.ar/articulos/en/abrir-la-caja-negra-auditoria-algoritmos-estado/","image":["https://profevale.com.ar/articulos/img/abrir-la-caja-negra-auditoria-algoritmos-estado.jpg"],"author":{"@type":"Person","name":"Valeria Alejandra Bodnar","alternateName":"Profe Vale","url":"https://profevale.com.ar/"},"publisher":{"@type":"Organization","name":"ProfeVale.IA","logo":{"@type":"ImageObject","url":"https://profevale.com.ar/LogoProfeVale.png"}},"citation":{"@type":"ScholarlyArticle","name":"Examining the Black Box: Tools for Assessing Algorithmic Systems","url":"https://www.adalovelaceinstitute.org/report/examining-the-black-box-tools-for-assessing-algorithmic-systems/","identifier":"watchdog:adalovelace-examining-black-box-2020"}}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/redaccion.css">
+  
+  <script type="module" src="../../assets/redaccion.js"></script>
+</head>
+<body class="page-article">
+  <div id="reading-progress" class="reading-progress"></div>
+  <a href="#contenido-principal" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+  <div class="header-inner">
+    <a class="site-logo" href="../">
+      <svg class="site-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="10 30 226 180" aria-hidden="true">
+  <defs>
+    <mask id="pv-cel" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M101 123V135L88 148V152" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="88" cy="159" r="6.5" fill="none" stroke="#000" stroke-width="5"/>
+      <path d="M72 123V131" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="72" cy="136.5" r="3.6" fill="#000"/>
+    </mask>
+    <mask id="pv-up" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M176 65.5L187.3 72L187.3 85L176 91.5L164.7 85L164.7 72Z" fill="#000"/>
+      <line x1="176" y1="65.5" x2="124" y2="35.5" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="72" x2="187.3" y2="12" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="85" x2="239.2" y2="55" stroke="#000" stroke-width="5"/>
+      <line x1="176" y1="91.5" x2="228" y2="121.5" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="85" x2="164.7" y2="145" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="72" x2="112.8" y2="102" stroke="#000" stroke-width="5"/>
+    </mask>
+    <mask id="pv-low" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M112 192C148 160 182 140 214 128C186 146 156 166 120 196Z" fill="#000"/>
+    </mask>
+  </defs>
+  <path d="M20 40H62L88 101.2 114 40H156L123.3 117H52.7Z" fill="#005388"/>
+  <path d="M55.3 123H120.7L88 200Z" fill="#23AEDD" mask="url(#pv-cel)"/>
+  <path d="M162 40H182A38.5 38.5 0 0 1 182 117H129.3Z" fill="#EE6E0B" mask="url(#pv-up)"/>
+  <path d="M126.7 123H226C220 164 206 200 168 200H94Z" fill="#75A90F" mask="url(#pv-low)"/>
+</svg>
+      <span class="site-logo-text">
+        <span class="site-logo-brand">ProfeVale.IA</span>
+        <span class="site-logo-sub">AI Articles · Ethics &amp; Society</span>
+      </span>
+    </a>
+
+    <div class="header-controls">
+      <nav class="lang-switch" aria-label="Switch language"><a href="../../abrir-la-caja-negra-auditoria-algoritmos-estado/" lang="es" hreflang="es" data-set-lang="es" title="Español">ES</a><a href="./" lang="en" hreflang="en" data-set-lang="en" title="English" aria-current="page">EN</a><a href="../../it/abrir-la-caja-negra-auditoria-algoritmos-estado/" lang="it" hreflang="it" data-set-lang="it" title="Italiano">IT</a><a href="../../fr/abrir-la-caja-negra-auditoria-algoritmos-estado/" lang="fr" hreflang="fr" data-set-lang="fr" title="Français">FR</a></nav>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="../../../en/">ProfeVale.IA</a></li>
+          <li><a href="../">AI Articles</a></li>
+          <li><a href="../#fuentes-verificadas">Verified sources</a></li>
+          <li><a href="../feed.xml">RSS</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+  <main class="article-main">
+    <article class="article-shell">
+      <header class="article-hero container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="../../../en/">Home</a></li>
+            <li><a href="../">AI Articles</a></li>
+            <li aria-current="page">Bias &amp; Digital Rights</li>
+          </ol>
+        </nav>
+
+        <div class="article-meta-top">
+          <span class="cat-badge cat-badge--azul">Bias &amp; Digital Rights</span>
+          <time datetime="2026-12-05">December 5, 2026</time>
+          <span class="read-time">Read time: 3 min</span>
+        </div>
+
+        <h1 id="contenido-principal" tabindex="-1">Opening the Black Box: How an Algorithm Is Audited Before It Affects Rights in Government</h1>
+        <p class="article-summary">Not all algorithm reviews are created equal: here are the four key tools for inspecting automated systems before and after governments deploy them, and why voluntary ethics aren&#39;t enough.</p>
+
+        <div class="article-toolbar">
+          <div class="author-byline">
+            <span>By <strong>Profe Vale (Vale Bodnar)</strong></span>
+          </div>
+
+          <div class="reader-tools" role="group" aria-label="Reading tools">
+            <button
+              type="button"
+              class="tool-btn"
+              data-font-scale="toggle"
+              data-msg-on="Larger comfortable text enabled."
+              data-msg-off="Standard text size restored."
+              aria-pressed="false"
+            >
+              <span aria-hidden="true">A+</span> Larger text
+            </button>
+          </div>
+        </div>
+
+        <figure class="article-cover">
+          <img
+            src="../../img/abrir-la-caja-negra-auditoria-algoritmos-estado.jpg"
+            alt="35mm editorial photograph of a public engineering desk with unfolded architectural blueprints of a bridge, a metal ruler, a magnifying glass, an inspection hard hat, and audit folders in natural window light."
+            width="1376"
+            height="768"
+            fetchpriority="high"
+            decoding="async"
+          >
+          <figcaption>Illustrative image generated with Artificial Intelligence.</figcaption>
+        </figure>
+      </header>
+
+      <div class="article-body container">
+        <section class="prose-block prose-block--hook" aria-labelledby="sec-hook">
+          <h2 id="sec-hook" class="section-kicker-heading">Would you cross a new bridge if nobody ran a technical inspection before opening it?</h2>
+          <p>When a highway bridge is built or a building&#39;s elevator is cleared for use, no one settles for the construction company saying, &#39;Trust us, it turned out great.&#39; Before the first family crosses, independent engineers inspect the blueprints, test how much weight the structure can carry, and, once it&#39;s in service, come back periodically to catch cracks early.</p>
+<p>With the algorithms that decide scholarships, assign medical priorities, screen social benefits, or evaluate credit, the opposite often happens: they are rolled out first as a closed &#39;black box,&#39; and only when a scandal erupts does anyone ask how they were making decisions. When people talk about &#39;auditing an algorithm,&#39; everything often gets lumped together, and a light internal check ends up disguised as independent oversight. Understanding what real tools exist to open that black box is essential to protecting our rights.</p>
+        </section>
+
+        <section class="prose-block" aria-labelledby="sec-breakdown">
+          <h2 id="sec-breakdown">Four concrete tools for inspecting an algorithm, in plain language</h2>
+          <p>Governments, companies, and institutions often use terms like &#39;audit&#39; or &#39;impact assessment&#39; as if they meant the same thing. That confusion isn&#39;t just a dictionary quibble: when everything goes by the same name, it becomes all too easy to mistake a well-meaning internal check for a rigorous public inspection.</p>
+<p>To restore clarity, algorithmic oversight can be organized into <strong>two broad families</strong> encompassing <strong>four distinct tools</strong>, each with its own timing and purpose:</p>
+<p>The first family is <strong>algorithmic audits</strong>, which focus on examining the system and its concrete outputs. Within this group are <strong>bias audits</strong>, which are targeted tests to detect whether an algorithm discriminates unfairly based on gender, origin, age, or socioeconomic status; and <strong>regulatory inspections</strong>, which are far broader reviews carried out by public oversight bodies to verify whether a system complies with existing laws, privacy rules, and rights.</p>
+<p>The second family is <strong>algorithmic impact assessments</strong>, which look beyond the code to ask how a system affects community life. Here we find <strong>prior risk assessments</strong> (<em>ex-ante</em>), conducted before launching the tool to anticipate potential harms and adjust its design—like checking the bridge blueprints before opening traffic—and <strong>post-deployment impact evaluations</strong> (<em>ex-post</em>), which examine what actually happened to people once the system was already operating in the real world.</p>
+<p>In practice, there are three timely warnings worth keeping in mind: voluntary self-checks by companies themselves are not enough; regulators need real legal powers and technical capacity to inspect systems; and post-deployment evaluations of real-world social impact remain the least mature, meaning they require open collaboration and transparency about the flaws uncovered.</p>
+        </section>
+
+        
+<section class="editorial-widget editorial-widget--matrix" aria-labelledby="widget-matrix-abrir-la-caja-negra-auditoria-algoritmos-estado-title">
+  <div class="widget-header">
+    <span class="widget-kicker">Interactive practical guide</span>
+    <h3 id="widget-matrix-abrir-la-caja-negra-auditoria-algoritmos-estado-title">Four ways to evaluate an algorithmic system in government</h3>
+    <p class="widget-subtitle">Explore each tool to tell apart what it checks, who carries it out, and when it should be applied.</p>
+  </div>
+
+  <div class="matrix-controls" role="group" aria-label="Choose an evaluation type">
+    <button
+        type="button"
+        class="matrix-pill is-active"
+        data-matrix-trigger="widget-matrix-abrir-la-caja-negra-auditoria-algoritmos-estado"
+        data-matrix-index="0"
+        aria-pressed="true"
+      >
+        <span class="matrix-dot matrix-dot--naranja" aria-hidden="true"></span>
+        <span>Bias audit</span>
+      </button>
+<button
+        type="button"
+        class="matrix-pill"
+        data-matrix-trigger="widget-matrix-abrir-la-caja-negra-auditoria-algoritmos-estado"
+        data-matrix-index="1"
+        aria-pressed="false"
+      >
+        <span class="matrix-dot matrix-dot--azul" aria-hidden="true"></span>
+        <span>Regulatory inspection</span>
+      </button>
+<button
+        type="button"
+        class="matrix-pill"
+        data-matrix-trigger="widget-matrix-abrir-la-caja-negra-auditoria-algoritmos-estado"
+        data-matrix-index="2"
+        aria-pressed="false"
+      >
+        <span class="matrix-dot matrix-dot--celeste" aria-hidden="true"></span>
+        <span>Prior risk (ex-ante)</span>
+      </button>
+<button
+        type="button"
+        class="matrix-pill"
+        data-matrix-trigger="widget-matrix-abrir-la-caja-negra-auditoria-algoritmos-estado"
+        data-matrix-index="3"
+        aria-pressed="false"
+      >
+        <span class="matrix-dot matrix-dot--verde" aria-hidden="true"></span>
+        <span>Post-deployment impact (ex-post)</span>
+      </button>
+  </div>
+
+  <div class="matrix-stage" aria-live="polite">
+    <div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-abrir-la-caja-negra-auditoria-algoritmos-estado"
+        data-matrix-index="0"
+        
+      >
+        <div class="matrix-badge matrix-badge--naranja">Targeted technical audit · Checks for unfair treatment</div>
+        <h4>Testing whether the system discriminates against certain groups</h4>
+        <p>Examines the algorithm&#39;s inputs and outputs with specific tests to check whether it produces more serious errors or unfavorable decisions against particular segments of the population.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>What to prioritize</h5>
+            <ul><li>Require tests disaggregated by age, gender, and background before accepting automated results.</li><li>Publish error margins in plain language the public can understand.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>What to avoid</h5>
+            <ul><li>Assuming a system is neutral just because it uses math.</li><li>Mistaking a one-off bias check for comprehensive approval.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>In plain words:</strong> Like checking whether a neighborhood grocery scale weighs fairly for everyone or reads differently depending on who is buying.</p>
+      </div>
+<div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-abrir-la-caja-negra-auditoria-algoritmos-estado"
+        data-matrix-index="1"
+        hidden
+      >
+        <div class="matrix-badge matrix-badge--azul">Independent public oversight · Legal compliance</div>
+        <h4>Verifying with legal authority that rules are respected</h4>
+        <p>A comprehensive review conducted by a regulator or official auditor with legal authority to access the system&#39;s documentation, internal processes, and results.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>What to prioritize</h5>
+            <ul><li>Equip public agencies with budgets and independent technical teams.</li><li>Guarantee meaningful access to actual policies and operations, not just brochures.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>What to avoid</h5>
+            <ul><li>Letting the same company that sells the algorithm grade its own homework.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>In plain words:</strong> Like a municipal health and safety inspection: it&#39;s carried out by a public authority, not the shop owner.</p>
+      </div>
+<div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-abrir-la-caja-negra-auditoria-algoritmos-estado"
+        data-matrix-index="2"
+        hidden
+      >
+        <div class="matrix-badge matrix-badge--celeste">Impact assessment · Before launch</div>
+        <h4>Anticipating social harms before people are affected</h4>
+        <p>Analyzes during design and prior to deployment which rights could be infringed, who might be left out, and what human safeguards are needed.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>What to prioritize</h5>
+            <ul><li>Consult affected communities and workers before rolling out the tool.</li><li>Keep the option of not using an algorithm if the risks outweigh the benefits.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>What to avoid</h5>
+            <ul><li>Launching a public-sector system in &#39;trial mode&#39; on vulnerable citizens without notice.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>In plain words:</strong> Like load-testing a bridge before raising the barrier and letting cars and pedestrians cross.</p>
+      </div>
+<div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-abrir-la-caja-negra-auditoria-algoritmos-estado"
+        data-matrix-index="3"
+        hidden
+      >
+        <div class="matrix-badge matrix-badge--verde">Impact assessment · Once the system is in use</div>
+        <h4>Measuring what happened in real life after deployment</h4>
+        <p>Evaluates on the ground whether expectations held up, whether unexpected effects emerged for the public, and whether applied fixes actually worked.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>What to prioritize</h5>
+            <ul><li>Maintain ongoing monitoring and open channels for citizen complaints.</li><li>Share lessons learned and flaws uncovered to improve future oversight.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>What to avoid</h5>
+            <ul><li>Running an initial review and forgetting about the algorithm for years while reality changes.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>In plain words:</strong> Like periodic inspections of a bridge after heavy rain and traffic to repair any cracks.</p>
+      </div>
+  </div>
+
+  <p class="widget-caption"><span class="widget-source">Based on: Map of algorithmic assessment tools · See full reference at the end</span></p>
+</section>
+
+        <section class="prose-block prose-block--humanistic" aria-labelledby="sec-humanistic">
+          <span class="humanistic-label">Humanistic &amp; ethical perspective</span>
+          <h2 id="sec-humanistic">Demanding accountability means caring for democracy</h2>
+          <p>When a public or institutional decision affects a family&#39;s health, education, or livelihood, the right to understand <em>why</em> that decision was made is inseparable from human dignity. No citizen should ever be handed &#39;the system said no&#39; as a final answer.</p>
+<p>Opening the black box doesn&#39;t mean we all have to learn how to code. It means building strong institutions that inspect digital bridges before and after opening them, using clear language and visible lines of responsibility. In a democracy, trust is never imposed by decree or technological prestige: it is earned through accountability to the people.</p>
+        </section>
+
+        <aside class="transparency-box" aria-labelledby="sec-transparency">
+          <h2 id="sec-transparency">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            Footnote, transparency, and verified source
+          </h2>
+          <div class="transparency-badges">
+            <span class="t-badge">Article prepared with Artificial Intelligence assistance.</span>
+            <span class="t-badge">Illustrative image generated with Nano Banana Pro in Antigravity.</span>
+          </div>
+          <div class="transparency-citation">
+            <ul>
+<li><strong>Full citation:</strong> Ada Lovelace Institute &amp; DataKind UK. (2020). <em>Examining the Black Box: Tools for Assessing Algorithmic Systems</em>. London: Ada Lovelace Institute. Available at <a href="https://www.adalovelaceinstitute.org/report/examining-the-black-box-tools-for-assessing-algorithmic-systems/" target="_blank" rel="noopener noreferrer">Ada Lovelace Institute — Examining the Black Box</a>.</li>
+</ul>
+          </div>
+          <p class="source-direct-cta">
+            <a class="btn-outline" href="https://www.adalovelaceinstitute.org/report/examining-the-black-box-tools-for-assessing-algorithmic-systems/" target="_blank" rel="noopener noreferrer">
+              Read original document at Ada Lovelace Institute
+              <span class="visually-hidden"> (opens in a new tab)</span>
+            </a>
+          </p>
+        </aside>
+
+        <ul class="tag-list" role="list" aria-label="Article tags">
+          <li class="tag-chip">#algorithmic auditing</li><li class="tag-chip">#transparency</li><li class="tag-chip">#government</li><li class="tag-chip">#digital rights</li><li class="tag-chip">#Ada Lovelace Institute</li>
+        </ul>
+      </div>
+    </article>
+
+    <section class="related-section" aria-labelledby="related-heading">
+      <div class="container">
+        <h2 id="related-heading">Keep reading in the Newsroom</h2>
+        <div class="related-grid"><article class="related-card">
+        <a href="../carteles-privacidad-aceptar-todo-diseno-manipulador/">
+          <span class="cat-badge cat-badge--celeste">Surveillance &amp; Privacy</span>
+          <h3>The Trap Behind &quot;Accept All&quot;: Why Privacy Pop-Ups Are Designed to Make You Give Up</h3>
+          <p>Many privacy notices follow the letter of the law while hiding choices or wearing users down until they click &quot;Accept all.&quot; A new evaluation framework examines these four traps from the real-world perspective of everyday people.</p>
+          <span class="related-meta">3 min · arXiv (cs.CY &amp; cs.AI)</span>
+        </a>
+      </article>
+<article class="related-card">
+        <a href="../curriculums-con-ia-desorden-ranking-laboral/">
+          <span class="cat-badge cat-badge--naranja">Work &amp; Human Dignity</span>
+          <h3>AI-Written Resumes and Automated Filters: When Everyone Sounds the Same and Rankings Get Scrambled</h3>
+          <p>When job seekers use language models to rewrite their resumes and companies screen by automated similarity, more than 50% of the top spots change places and unsupported claims appear.</p>
+          <span class="related-meta">3 min · arXiv (cs.CY &amp; cs.AI)</span>
+        </a>
+      </article></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">ProfeVale.IA · AI Articles</p>
+      <p class="footer-desc">
+        Articles backed by verified sources to understand artificial intelligence without jargon and strengthen critical thinking. Every piece links directly to peer-reviewed research or independent watchdogs.
+      </p>
+    </div>
+    <nav class="footer-nav" aria-label="Site links">
+      <ul>
+        <li><a href="../../../en/">ProfeVale.IA Home</a></li>
+        <li><a href="../">AI Articles Index</a></li>
+        <li><a href="../#fuentes-verificadas">Verified Sources Charter</a></li>
+        <li><a href="../feed.xml">Subscribe via RSS</a></li>
+        <li><a href="mailto:profevalebod@gmail.com">Editorial contact</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 Valeria Alejandra Bodnar · Esquel / Montevideo · Artificial intelligence with a human perspective.</p>
+  </div>
+</footer>
+</body>
+</html>

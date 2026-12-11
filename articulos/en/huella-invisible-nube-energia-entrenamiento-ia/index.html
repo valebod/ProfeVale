@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Invisible Footprint of the Cloud: How Much Energy It Takes to Train Artificial Intelligence | AI Articles · ProfeVale.IA</title>
+  <meta name="description" content="The artificial intelligence &quot;cloud&quot; doesn&#39;t float in thin air: training and tuning a single large language model can emit nearly five times the CO2 of a car&#39;s entire lifetime.">
+  <link rel="canonical" href="https://profevale.com.ar/articulos/en/huella-invisible-nube-energia-entrenamiento-ia/">
+  <link rel="alternate" hreflang="es" href="https://profevale.com.ar/articulos/huella-invisible-nube-energia-entrenamiento-ia/">
+  <link rel="alternate" hreflang="en" href="https://profevale.com.ar/articulos/en/huella-invisible-nube-energia-entrenamiento-ia/">
+  <link rel="alternate" hreflang="it" href="https://profevale.com.ar/articulos/it/huella-invisible-nube-energia-entrenamiento-ia/">
+  <link rel="alternate" hreflang="fr" href="https://profevale.com.ar/articulos/fr/huella-invisible-nube-energia-entrenamiento-ia/">
+  <link rel="alternate" hreflang="x-default" href="https://profevale.com.ar/articulos/huella-invisible-nube-energia-entrenamiento-ia/">
+  <meta name="author" content="Valeria Alejandra Bodnar">
+  <meta name="theme-color" content="#005388">
+  <meta name="google-adsense-account" content="ca-pub-2853501498139214">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2853501498139214" crossorigin="anonymous"></script>
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+  <link rel="icon" type="image/png" href="../../../LogoProfeVale.png">
+  <link rel="alternate" type="application/rss+xml" title="ProfeVale.IA · AI Articles (English)" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="AI Articles · ProfeVale.IA">
+  <meta property="og:title" content="The Invisible Footprint of the Cloud: How Much Energy It Takes to Train Artificial Intelligence">
+  <meta property="og:description" content="The artificial intelligence &quot;cloud&quot; doesn&#39;t float in thin air: training and tuning a single large language model can emit nearly five times the CO2 of a car&#39;s entire lifetime.">
+  <meta property="og:url" content="https://profevale.com.ar/articulos/en/huella-invisible-nube-energia-entrenamiento-ia/">
+  <meta property="og:image" content="https://profevale.com.ar/articulos/img/huella-invisible-nube-energia-entrenamiento-ia.jpg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta property="og:image:alt" content="35mm editorial photograph in warm afternoon light showing a modest brick house among green meadows and trees in the foreground, with power transmission towers and an understated data center building in the background under a blue sky with real white clouds.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"The Invisible Footprint of the Cloud: How Much Energy It Takes to Train Artificial Intelligence","description":"The artificial intelligence \"cloud\" doesn't float in thin air: training and tuning a single large language model can emit nearly five times the CO2 of a car's entire lifetime.","datePublished":"2026-12-06","dateModified":"2026-12-06","inLanguage":"en","mainEntityOfPage":"https://profevale.com.ar/articulos/en/huella-invisible-nube-energia-entrenamiento-ia/","image":["https://profevale.com.ar/articulos/img/huella-invisible-nube-energia-entrenamiento-ia.jpg"],"author":{"@type":"Person","name":"Valeria Alejandra Bodnar","alternateName":"Profe Vale","url":"https://profevale.com.ar/"},"publisher":{"@type":"Organization","name":"ProfeVale.IA","logo":{"@type":"ImageObject","url":"https://profevale.com.ar/LogoProfeVale.png"}},"citation":{"@type":"ScholarlyArticle","name":"Energy and Policy Considerations for Deep Learning in NLP","url":"https://arxiv.org/abs/1906.02243","identifier":"arXiv:1906.02243"}}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/redaccion.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js" defer></script>
+  <script type="module" src="../../assets/redaccion.js"></script>
+</head>
+<body class="page-article">
+  <div id="reading-progress" class="reading-progress"></div>
+  <a href="#contenido-principal" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+  <div class="header-inner">
+    <a class="site-logo" href="../">
+      <svg class="site-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="10 30 226 180" aria-hidden="true">
+  <defs>
+    <mask id="pv-cel" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M101 123V135L88 148V152" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="88" cy="159" r="6.5" fill="none" stroke="#000" stroke-width="5"/>
+      <path d="M72 123V131" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="72" cy="136.5" r="3.6" fill="#000"/>
+    </mask>
+    <mask id="pv-up" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M176 65.5L187.3 72L187.3 85L176 91.5L164.7 85L164.7 72Z" fill="#000"/>
+      <line x1="176" y1="65.5" x2="124" y2="35.5" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="72" x2="187.3" y2="12" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="85" x2="239.2" y2="55" stroke="#000" stroke-width="5"/>
+      <line x1="176" y1="91.5" x2="228" y2="121.5" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="85" x2="164.7" y2="145" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="72" x2="112.8" y2="102" stroke="#000" stroke-width="5"/>
+    </mask>
+    <mask id="pv-low" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M112 192C148 160 182 140 214 128C186 146 156 166 120 196Z" fill="#000"/>
+    </mask>
+  </defs>
+  <path d="M20 40H62L88 101.2 114 40H156L123.3 117H52.7Z" fill="#005388"/>
+  <path d="M55.3 123H120.7L88 200Z" fill="#23AEDD" mask="url(#pv-cel)"/>
+  <path d="M162 40H182A38.5 38.5 0 0 1 182 117H129.3Z" fill="#EE6E0B" mask="url(#pv-up)"/>
+  <path d="M126.7 123H226C220 164 206 200 168 200H94Z" fill="#75A90F" mask="url(#pv-low)"/>
+</svg>
+      <span class="site-logo-text">
+        <span class="site-logo-brand">ProfeVale.IA</span>
+        <span class="site-logo-sub">AI Articles · Ethics &amp; Society</span>
+      </span>
+    </a>
+
+    <div class="header-controls">
+      <nav class="lang-switch" aria-label="Switch language"><a href="../../huella-invisible-nube-energia-entrenamiento-ia/" lang="es" hreflang="es" data-set-lang="es" title="Español">ES</a><a href="./" lang="en" hreflang="en" data-set-lang="en" title="English" aria-current="page">EN</a><a href="../../it/huella-invisible-nube-energia-entrenamiento-ia/" lang="it" hreflang="it" data-set-lang="it" title="Italiano">IT</a><a href="../../fr/huella-invisible-nube-energia-entrenamiento-ia/" lang="fr" hreflang="fr" data-set-lang="fr" title="Français">FR</a></nav>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="../../../en/">ProfeVale.IA</a></li>
+          <li><a href="../">AI Articles</a></li>
+          <li><a href="../#fuentes-verificadas">Verified sources</a></li>
+          <li><a href="../feed.xml">RSS</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+  <main class="article-main">
+    <article class="article-shell">
+      <header class="article-hero container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="../../../en/">Home</a></li>
+            <li><a href="../">AI Articles</a></li>
+            <li aria-current="page">Humanism &amp; Society</li>
+          </ol>
+        </nav>
+
+        <div class="article-meta-top">
+          <span class="cat-badge cat-badge--azul">Humanism &amp; Society</span>
+          <time datetime="2026-12-06">December 6, 2026</time>
+          <span class="read-time">Read time: 3 min</span>
+        </div>
+
+        <h1 id="contenido-principal" tabindex="-1">The Invisible Footprint of the Cloud: How Much Energy It Takes to Train Artificial Intelligence</h1>
+        <p class="article-summary">The artificial intelligence &quot;cloud&quot; doesn&#39;t float in thin air: training and tuning a single large language model can emit nearly five times the CO2 of a car&#39;s entire lifetime.</p>
+
+        <div class="article-toolbar">
+          <div class="author-byline">
+            <span>By <strong>Profe Vale (Vale Bodnar)</strong></span>
+          </div>
+
+          <div class="reader-tools" role="group" aria-label="Reading tools">
+            <button
+              type="button"
+              class="tool-btn"
+              data-font-scale="toggle"
+              data-msg-on="Larger comfortable text enabled."
+              data-msg-off="Standard text size restored."
+              aria-pressed="false"
+            >
+              <span aria-hidden="true">A+</span> Larger text
+            </button>
+          </div>
+        </div>
+
+        <figure class="article-cover">
+          <img
+            src="../../img/huella-invisible-nube-energia-entrenamiento-ia.jpg"
+            alt="35mm editorial photograph in warm afternoon light showing a modest brick house among green meadows and trees in the foreground, with power transmission towers and an understated data center building in the background under a blue sky with real white clouds."
+            width="1376"
+            height="768"
+            fetchpriority="high"
+            decoding="async"
+          >
+          <figcaption>Illustrative image generated with Artificial Intelligence.</figcaption>
+        </figure>
+      </header>
+
+      <div class="article-body container">
+        <section class="prose-block prose-block--hook" aria-labelledby="sec-hook">
+          <h2 id="sec-hook" class="section-kicker-heading">We call it &quot;the cloud,&quot; but it runs on cables, electric meters, and real cooling</h2>
+          <p>When we save photos or ask an artificial intelligence assistant a question, we tend to picture something weightless floating in the air, like water vapor or laundry on a line. The word &quot;cloud&quot; sounds so gentle that it makes us forget the engine room.</p>
+<p>Yet behind every instant reply on your phone are massive warehouses packed with computers running day and night, powered by real electrical grids and kept from overheating by continuous cooling systems that consume both energy and water. In 2019, a university team decided to do something almost no one had done before: read artificial intelligence&#39;s electric meter and translate it into comparisons any family can understand.</p>
+        </section>
+
+        <section class="prose-block" aria-labelledby="sec-breakdown">
+          <h2 id="sec-breakdown">How Heavy AI Training Really Is, in Everyday Comparisons</h2>
+          <p>A pioneering scientific study precisely measured how much electricity, how many carbon dioxide equivalent (CO₂e) emissions, and how much cloud-computing cost it takes to train and tune modern language-processing models.</p>
+<p>To keep the numbers from feeling abstract, it helps to compare them with everyday benchmarks. A round-trip flight from New York to San Francisco per passenger represents about <strong>1,984 pounds of CO₂</strong> (around 900 kilograms), while a single isolated training run of a model like BERT-base generates about <strong>1,438 pounds</strong> (roughly 652 kilograms). The average annual footprint of one person worldwide is around <strong>11,023 pounds</strong> (nearly 5 metric tons), and the entire lifetime of an average car—including manufacturing and the fuel it burns until it leaves the road—comes to about <strong>126,000 pounds</strong> (around 57 metric tons).</p>
+<p>The jump becomes striking when you look at what actually happens during intensive research and tuning. Training a Transformer model using <em>Neural Architecture Search</em> (a technique that trains thousands of trial variants to squeeze out extra tenths of accuracy) reached roughly <strong>626,155 pounds of CO₂e</strong> (close to 284 metric tons): nearly <strong>five times the lifetime emissions of a car</strong>.</p>
+<p>Confronted with this race toward ever-larger models, the way forward isn&#39;t to shut down technology, but to change the rules of the game with three concrete proposals: <strong>always report training time, hardware used, and energy consumption</strong> for every development; <strong>reward more efficient algorithms and hardware</strong> instead of relying solely on brute force for tiny gains; and <strong>build shared public infrastructure</strong> so universities and smaller-budget teams aren&#39;t shut out of science by major corporations.</p>
+        </section>
+
+        
+<section class="editorial-widget" aria-labelledby="widget-chart-huella-invisible-nube-energia-entrenamiento-ia-title">
+  <div class="widget-header">
+    <span class="widget-kicker">Interactive visualization of verified data</span>
+    <h3 id="widget-chart-huella-invisible-nube-energia-entrenamiento-ia-title">The Invisible Footprint at Everyday Scale: Estimated CO2e Emissions</h3>
+    <p class="widget-subtitle">Estimated emissions in pounds of CO2 equivalent (with metric ton equivalents in the table).</p>
+  </div>
+
+  <figure class="widget-figure">
+    <div class="chart-canvas-wrap">
+      <canvas id="widget-chart-huella-invisible-nube-energia-entrenamiento-ia" role="img" aria-label="Horizontal bar chart comparing estimated emissions in pounds of CO2e: single training run of BERT-base (1,438 lb), round-trip New York–San Francisco flight per passenger (1,984 lb), average annual footprint of one person (11,023 lb), full lifetime of an average car (126,000 lb), and training a Transformer with Neural Architecture Search NAS (626,155 lb)."></canvas>
+    </div>
+    <figcaption class="widget-caption">
+      While a single training run equals less than a long-haul flight, exhaustive architecture search multiplies emissions to nearly five whole cars.
+       <span class="widget-source">Source: Energy consumption measurements in language models · Full reference at the bottom</span>
+    </figcaption>
+  </figure>
+
+  <script type="application/json" class="pv-chart-data" data-target="widget-chart-huella-invisible-nube-energia-entrenamiento-ia">{"type":"bar","data":{"labels":["BERT-base (1 training run)","NY–SF flight (1 passenger)","1 person (1 year)","1 car (full lifetime)","Transformer with NAS"],"datasets":[{"label":"Pounds of CO2e","data":[1438,1984,11023,126000,626155],"backgroundColor":["#75A90F","#23AEDD","#005388","#EE6E0B","#B91C1C"],"borderRadius":8,"maxBarThickness":42}]},"options":{"indexAxis":"y","responsive":true,"maintainAspectRatio":false,"plugins":{"legend":{"display":false}},"scales":{"x":{"beginAtZero":true,"ticks":{"color":"#13263A"},"grid":{"color":"#E5DFD5"}},"y":{"ticks":{"color":"#13263A"},"grid":{"display":false}}}}}</script>
+
+  <details class="widget-accessible-table">
+    <summary>View the same data in an accessible table</summary>
+    <div class="table-scroll">
+      <table>
+        <caption>The Invisible Footprint at Everyday Scale: Estimated CO2e Emissions</caption>
+        <thead><tr><th scope="col">Measured activity or training run</th><th scope="col">Pounds of CO2e</th><th scope="col">Approximate equivalent</th></tr></thead>
+        <tbody>
+          <tr>
+        <th scope="row">Single training run of BERT-base</th>
+        <td>1,438 lb</td><td>~0.65 metric tons</td>
+      </tr>
+<tr>
+        <th scope="row">Round-trip NY–San Francisco flight (1 passenger)</th>
+        <td>1,984 lb</td><td>~0.90 metric tons</td>
+      </tr>
+<tr>
+        <th scope="row">Average annual footprint of one person</th>
+        <td>11,023 lb</td><td>~5.0 metric tons</td>
+      </tr>
+<tr>
+        <th scope="row">Full lifetime of 1 car (manufacturing + fuel)</th>
+        <td>126,000 lb</td><td>~57.2 metric tons</td>
+      </tr>
+<tr>
+        <th scope="row">Transformer with Neural Architecture Search (NAS)</th>
+        <td>626,155 lb</td><td>~284 metric tons (~5 cars)</td>
+      </tr>
+        </tbody>
+      </table>
+    </div>
+  </details>
+</section>
+
+        <section class="prose-block prose-block--humanistic" aria-labelledby="sec-humanistic">
+          <span class="humanistic-label">Humanistic &amp; ethical perspective</span>
+          <h2 id="sec-humanistic">Caring for Our Common Home Includes Our Screens Too</h2>
+          <p>At home, we learned years ago to turn off the lights when we leave a room and not to leave the tap running for no reason. With artificial intelligence, we still haven&#39;t developed that same material awareness, because the servers are far away and no one sends us the environmental bill at the end of the month for each massive training run.</p>
+<p>Remembering that the digital world is part of nature—and consumes real electricity, materials, and cooling—helps us use technology with restraint and common sense. It isn&#39;t about individual guilt, but informed citizenship: demanding energy transparency from platforms, valuing efficient solutions over oversized giants, and caring together for the common home we will leave to those who come after us.</p>
+        </section>
+
+        <aside class="transparency-box" aria-labelledby="sec-transparency">
+          <h2 id="sec-transparency">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            Footnote, transparency, and verified source
+          </h2>
+          <div class="transparency-badges">
+            <span class="t-badge">Article prepared with Artificial Intelligence assistance.</span>
+            <span class="t-badge">Illustrative image generated with Nano Banana Pro in Antigravity.</span>
+          </div>
+          <div class="transparency-citation">
+            <ul>
+<li><strong>Full citation:</strong> Strubell, E., Ganesh, A., &amp; McCallum, A. (2019). <em>Energy and Policy Considerations for Deep Learning in NLP</em>. Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics (ACL 2019). Available at <a href="https://arxiv.org/abs/1906.02243" target="_blank" rel="noopener noreferrer">arXiv:1906.02243</a>.</li>
+</ul>
+          </div>
+          <p class="source-direct-cta">
+            <a class="btn-outline" href="https://arxiv.org/abs/1906.02243" target="_blank" rel="noopener noreferrer">
+              Read original document at arXiv (cs.CY &amp; cs.AI)
+              <span class="visually-hidden"> (opens in a new tab)</span>
+            </a>
+          </p>
+        </aside>
+
+        <ul class="tag-list" role="list" aria-label="Article tags">
+          <li class="tag-chip">#environment</li><li class="tag-chip">#energy</li><li class="tag-chip">#carbon footprint</li><li class="tag-chip">#data centers</li><li class="tag-chip">#arXiv</li>
+        </ul>
+      </div>
+    </article>
+
+    <section class="related-section" aria-labelledby="related-heading">
+      <div class="container">
+        <h2 id="related-heading">Keep reading in the Newsroom</h2>
+        <div class="related-grid"><article class="related-card">
+        <a href="../carteles-privacidad-aceptar-todo-diseno-manipulador/">
+          <span class="cat-badge cat-badge--celeste">Surveillance &amp; Privacy</span>
+          <h3>The Trap Behind &quot;Accept All&quot;: Why Privacy Pop-Ups Are Designed to Make You Give Up</h3>
+          <p>Many privacy notices follow the letter of the law while hiding choices or wearing users down until they click &quot;Accept all.&quot; A new evaluation framework examines these four traps from the real-world perspective of everyday people.</p>
+          <span class="related-meta">3 min · arXiv (cs.CY &amp; cs.AI)</span>
+        </a>
+      </article>
+<article class="related-card">
+        <a href="../curriculums-con-ia-desorden-ranking-laboral/">
+          <span class="cat-badge cat-badge--naranja">Work &amp; Human Dignity</span>
+          <h3>AI-Written Resumes and Automated Filters: When Everyone Sounds the Same and Rankings Get Scrambled</h3>
+          <p>When job seekers use language models to rewrite their resumes and companies screen by automated similarity, more than 50% of the top spots change places and unsupported claims appear.</p>
+          <span class="related-meta">3 min · arXiv (cs.CY &amp; cs.AI)</span>
+        </a>
+      </article></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">ProfeVale.IA · AI Articles</p>
+      <p class="footer-desc">
+        Articles backed by verified sources to understand artificial intelligence without jargon and strengthen critical thinking. Every piece links directly to peer-reviewed research or independent watchdogs.
+      </p>
+    </div>
+    <nav class="footer-nav" aria-label="Site links">
+      <ul>
+        <li><a href="../../../en/">ProfeVale.IA Home</a></li>
+        <li><a href="../">AI Articles Index</a></li>
+        <li><a href="../#fuentes-verificadas">Verified Sources Charter</a></li>
+        <li><a href="../feed.xml">Subscribe via RSS</a></li>
+        <li><a href="mailto:profevalebod@gmail.com">Editorial contact</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 Valeria Alejandra Bodnar · Esquel / Montevideo · Artificial intelligence with a human perspective.</p>
+  </div>
+</footer>
+</body>
+</html>

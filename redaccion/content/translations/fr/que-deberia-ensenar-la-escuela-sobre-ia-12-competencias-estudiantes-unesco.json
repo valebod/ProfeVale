@@ -1,0 +1,93 @@
+{
+  "image_alt": "Photographie éditoriale en 35 mm d'une enseignante discutant avec des élèves du secondaire autour de tables de classe garnies de livres papier, de cahiers et d'une tablette partagée.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Contrairement à bien des formations à la mode, ce référentiel de l'**UNESCO** n'est lié à aucune marque ni à aucune entreprise technologique commerciale. Il a été conçu pour aider les écoles et les ministères à intégrer progressivement l'apprentissage de l'intelligence artificielle tout au long de la scolarité, en combinant **4 piliers essentiels** et **3 niveaux de progression**, pour aboutir à **12 compétences clés**.\n\nLes **4 piliers** montrent ce qu'il importe vraiment de cultiver chez les enfants et les jeunes :\n\n1. **Un état d'esprit centré sur l'humain :** comprendre que ce sont les personnes — et non les machines — qui portent la dignité, le jugement et la responsabilité finale des décisions importantes.\n2. **L'éthique de l'IA :** aborder la vie privée, la sécurité, la non-discrimination, l'empreinte environnementale et l'idée de concevoir la technologie de manière éthique dès le départ.\n3. **Les techniques et applications de l'IA :** acquérir des notions claires et transférables sur la façon dont les algorithmes apprennent à partir de données, et savoir utiliser les outils avec discernement.\n4. **La conception de systèmes d'IA :** oser réfléchir à des problèmes de la communauté et prototyper ses propres solutions, en mettant la technique au service du bien commun.\n\nCes quatre piliers se déploient en **3 étapes progressives** : **Comprendre** (repérer où se trouve l'IA dans la vie quotidienne, comment elle opère et quels risques elle comporte), **Appliquer** (utiliser ces outils de manière responsable dans différentes matières, repérer les erreurs ou les biais et savoir quand il vaut mieux s'en passer) et **Créer** (concevoir de petits projets ou prototypes inclusifs et durables).\n\nVoyez cela comme l'éducation routière ou l'éducation à la nutrition à l'école. On n'apprend pas seulement aux jeunes à ouvrir un paquet de biscuits ; on leur apprend à lire la liste des ingrédients, à distinguer un aliment sain d'une publicité trompeuse et, avec le temps, à préparer leur propre repas. Avec l'intelligence artificielle, c'est exactement la même chose : l'objectif de l'école n'est pas de former des « presse-boutons » plus dociles, mais des jeunes capables de demander *d'où vient cette donnée*, *qui cet algorithme laisse de côté* et *quelle part de ce travail je dois accomplir par moi-même pour apprendre vraiment*.",
+      "heading": "Ce que chaque élève devrait apprendre sur l'IA, en termes simples"
+    },
+    "hook": {
+      "content": "On entend souvent dire que les enfants et les adolescents d'aujourd'hui sont des « natifs du numérique », simplement parce qu'ils font défiler un écran plus vite que n'importe quel adulte. Mais savoir tapoter sur son téléphone pour demander à un chatbot de résumer une histoire ne veut pas dire comprendre comment fonctionne cet outil, quels biais il véhicule, ni ce qu'il advient de notre propre capacité de réflexion lorsque nous déléguons tout en pilote automatique.\n\nPour répondre à ce que l'école devrait enseigner aujourd'hui — sans tomber ni dans l'interdiction aveugle ni dans l'enthousiasme naïf —, l'**UNESCO** a publié en 2024 son **Référentiel de compétences en IA pour les élèves**. Son pari est aussi simple que fondamental : **passer de consommateurs passifs à citoyens conscients et co-créateurs responsables**.",
+      "heading": "Suffit-il que les jeunes sachent utiliser une application, ou doivent-ils comprendre ce qui se cache derrière ?"
+    },
+    "humanistic": {
+      "content": "Notre époque nous tend un piège bien tentant : confondre rapidité et intelligence. Si un élève obtient un résumé en deux secondes, mais perd en chemin la patience de lire, le doute fécond qui éveille la curiosité et la fierté de trouver ses propres mots, alors l'outil ne l'a pas rendu plus libre : il l'a rendu plus dépendant.\n\nLes 12 compétences proposées par l'UNESCO nous invitent à défendre une école qui forme des personnes à part entière. Des filles et des garçons capables d'utiliser la technologie avec habileté, certes, mais surtout avec **conscience éthique, empathie envers autrui et courage de penser par eux-mêmes**.",
+      "heading": "Éduquer la liberté avant la vitesse"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l'assistance de l'intelligence artificielle.**\n- **Image d'illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Miao, F., Shiohira, K., & Lao, N. (2024). *AI competency framework for students*. Paris : UNESCO. ISBN 978-92-3-100709-5. Disponible dans la [Bibliothèque numérique de l'UNESCO (UNESDOC)](https://unesdoc.unesco.org/ark:/48223/pf0000391105) · DOI : [10.54675/JKJB9835](https://doi.org/10.54675/JKJB9835).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "que-deberia-ensenar-la-escuela-sobre-ia-12-competencias-estudiantes-unesco",
+  "source_hash": "66447edc70826fd2",
+  "summary": "Bien au-delà de la simple prise en main d'une application, l'école doit aider à forger un véritable sens critique : 12 compétences réparties en 4 domaines et 3 niveaux — Comprendre, Appliquer et Créer — proposées par l'UNESCO pour passer d'utilisateurs en pilote automatique à citoyens éclairés.",
+  "tags": [
+    "élèves",
+    "UNESCO",
+    "école",
+    "citoyenneté numérique",
+    "esprit critique"
+  ],
+  "title": "Que devrait enseigner l'école sur l'IA : les 12 compétences clés pour les élèves selon l'UNESCO",
+  "widget": {
+    "controlsLabel": "Sélectionnez une étape d'apprentissage des élèves",
+    "items": [
+      {
+        "avoidList": [
+          "Présenter l'IA comme une voix magique qui « sait tout ».",
+          "Supposer que savoir utiliser les réseaux sociaux équivaut à avoir un esprit critique numérique."
+        ],
+        "doList": [
+          "Identifier des exemples quotidiens d'IA à la maison et à l'école (cartes, systèmes de recommandation, filtres).",
+          "Échanger sur les données personnelles qu'il convient de toujours protéger.",
+          "Comprendre qu'une machine traite des régularités statistiques, mais ne ressent ni ne raisonne comme un être humain."
+        ],
+        "heading": "Repérer où se trouve l'IA et comprendre qu'elle n'est ni magique ni neutre",
+        "label": "1. Comprendre",
+        "metaphor": "Comme ouvrir le boîtier arrière d'une montre mécanique pour voir les engrenages et cesser de croire qu'elle avance toute seule.",
+        "status": "Socle citoyen · Regarder derrière l'écran",
+        "summary": "Les élèves découvrent comment l'IA intervient dans les recommandations, les moteurs de recherche ou les traducteurs, et assimilent les bases de la vie privée, des données et de l'agentivité humaine.",
+        "tone": "celeste"
+      },
+      {
+        "avoidList": [
+          "Copier-coller des devoirs sans lire, sans comprendre ni être capable d'expliquer ses idées à l'oral.",
+          "Utiliser des chatbots pour remplacer le dialogue avec ses camarades, ses enseignants ou des adultes de confiance."
+        ],
+        "doList": [
+          "Confronter toute réponse générée par une IA à des livres, des notes de cours ou des sources vérifiables.",
+          "Repérer les stéréotypes, les erreurs factuelles ou les omissions culturelles dans les textes et images automatisés.",
+          "Décider consciemment à quelles étapes recourir à une aide numérique et à quelles étapes réfléchir sans assistance."
+        ],
+        "heading": "Utiliser les outils avec discernement, repérer les biais et vérifier les sources",
+        "label": "2. Appliquer",
+        "metaphor": "Comme apprendre à lire les étiquettes nutritionnelles au supermarché avant de choisir ce que l'on met sur la table.",
+        "status": "Usage responsable · Vérifier avant de faire confiance",
+        "summary": "Les jeunes utilisent des outils dans des matières précises sans remplacer leur propre effort, évaluent les réponses de façon critique et appliquent des règles éthiques convenues ensemble.",
+        "tone": "verde"
+      },
+      {
+        "avoidList": [
+          "Réduire la création technologique à la répétition de tutoriels fermés sans réflexion éthique.",
+          "Attacher l'enseignement scolaire à une seule plateforme commerciale."
+        ],
+        "doList": [
+          "Formuler de vraies questions liées à l'école ou au quartier avant même de songer à un outil.",
+          "Évaluer l'impact social, inclusif et environnemental de ce que l'on conçoit.",
+          "Travailler en équipe en croisant les savoirs des sciences, des arts, des langues et de l'éducation civique."
+        ],
+        "heading": "Passer de consommateur à co-créateur responsable et solidaire",
+        "label": "3. Créer",
+        "metaphor": "Comme passer de l'achat systématique de plats préparés à la création en équipe d'une recette saine à partager avec le quartier.",
+        "status": "Participation active · Concevoir avec un sens social",
+        "summary": "À des niveaux plus avancés, les élèves conçoivent de petits projets ou prototypes qui répondent à des problèmes concrets, dans le respect des droits humains, de la diversité culturelle et de l'environnement.",
+        "tone": "naranja"
+      }
+    ],
+    "sourceNote": "UNESCO · Référentiel de compétences en IA pour les élèves (2024) · Référence complète en bas de page",
+    "subtitle": "Sélectionnez chaque niveau (Comprendre, Appliquer, Créer) pour découvrir ce qu'apprennent les enfants et les jeunes, et comment les accompagner à l'école comme à la maison.",
+    "title": "D'utilisateur en pilote automatique à citoyen critique : les 3 étapes d'apprentissage",
+    "type": "interactive-matrix"
+  }
+}

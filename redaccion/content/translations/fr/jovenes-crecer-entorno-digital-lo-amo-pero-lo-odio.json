@@ -1,0 +1,91 @@
+{
+  "image_alt": "Photographie éditoriale sur pellicule 35 mm d'un banc de cour d'école sous des arbres verts dans la lumière de l'après-midi, où reposent des écouteurs filaires, un carnet de croquis, un sac à dos bleu et un téléphone éteint retourné face contre le banc.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Loin des questionnaires à choix multiples impersonnels, l'enquête s'est appuyée sur des ateliers créatifs et des groupes de discussion animés avec de jeunes pairs. De ces échanges ont émergé quatre alertes concrètes pour les parents et les enseignants :\n\n- **Adultisation numérique prématurée :** alors que la société a repoussé d'autres étapes vers l'âge adulte, le monde en ligne pousse des enfants toujours plus jeunes dans des espaces sans règles claires ni accompagnement. Beaucoup ont raconté que, dès le début de l'adolescence, ils ont été confrontés à des contenus violents, discriminatoires ou sexualisés avant même d'avoir les ressources émotionnelles pour les assimiler.\n- **Surveillance commerciale et lassitude :** les participants ont exprimé leur malaise face à des plateformes conçues pour capter leur attention à tout prix. Ils reconnaissent l'utilité de l'intelligence artificielle pour étudier ou créer, mais se méfient de son intégration sans filtres ni tests de sécurité préalables dans les salles de classe, les jeux et les réseaux.\n- **La contradiction du monde adulte :** ils ressentent de la frustration lorsque les institutions leur demandent de « lâcher les écrans », alors que l'école, les démarches administratives et même les premières recherches d'emploi fonctionnent exclusivement en mode numérique.\n- **Scepticisme face aux interdictions miracles :** même s'ils s'accordent à dire que les plus jeunes ont besoin d'une protection solide, ils doutent qu'interdire les réseaux ou les téléphones par décret résolve le problème si la conception des plateformes reste nocive et s'il manque des lieux de rencontre en personne, gratuits et sûrs, dans le quartier.\n\nLa demande centrale des jeunes eux-mêmes est claire : **ne pas faire peser toute la responsabilité de la protection sur les familles ou sur chaque adolescent**, mais exiger des entreprises technologiques une sécurité intégrée dès la conception.",
+      "heading": "Ce que ressentent et réclament celles et ceux qui grandissent dans un environnement numérique"
+    },
+    "hook": {
+      "content": "Bien souvent, nous les adultes regardons les enfants et les jeunes le téléphone à la main en supposant qu'ils profitent sans réserve de tout ce qui s'y passe. Ou, à l'extrême opposé, nous proposons de tout couper d'un coup, comme si la vie scolaire, professionnelle et sociale d'aujourd'hui ne passait pas aussi par le numérique.\n\nPourtant, lorsqu'on prend le temps d'écouter véritablement des **jeunes âgés de 14 à 24 ans**, une phrase revient et résume toute une époque : **« Je l'aime, mais je le déteste »**. Une étude participative publiée en mai 2026 au Royaume-Uni montre que les nouvelles générations sont loin d'être naïves face aux plateformes et à l'intelligence artificielle : elles savent exactement ce que cela leur apporte et ce que cela leur retire.",
+      "heading": "Les adolescents sont-ils vraiment « enchantés » par leurs écrans, ou ressentent-ils eux aussi le poids d'un monde sans freins ?"
+    },
+    "humanistic": {
+      "content": "Derrière le « je l'aime, mais je le déteste », il y a une génération qui ne demande pas à revenir en arrière, mais quelque chose de bien plus sensé : grandir sans se sentir chair à canon des algorithmes commerciaux et sans rester seule face à des risques qu'aucun adulte n'a affrontés à treize ans.\n\nEn tant qu'enseignants, parents ou grands-parents, notre rôle n'est ni de rivaliser avec le téléphone ni de diaboliser chaque nouvel outil. Il est de maintenir une présence humaine, d'écouter sans juger et d'exiger, aux côtés des jeunes eux-mêmes, des règles publiques qui placent la santé et la dignité de l'enfance au-dessus des profits de n'importe quelle plateforme.",
+      "heading": "Accompagner sans faire la morale : leur rendre un contrat social juste"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l'assistance de l'Intelligence Artificielle.**\n- **Image d'illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Hollis, H., Jupp Kina, V., Samson, R., Parker, I., & Field Reid, O. (2026). *'I love it, but I hate it' – Young people's experiences and expectations of growing up digital*. Londres : Ada Lovelace Institute & Nuffield Foundation. Disponible sur [Ada Lovelace Institute — 'I love it, but I hate it'](https://www.adalovelaceinstitute.org/report/i-love-it-but-i-hate-it/).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "jovenes-crecer-entorno-digital-lo-amo-pero-lo-odio",
+  "source_hash": "2be47ee424de16bc",
+  "summary": "Une étude participative menée auprès de jeunes de 14 à 24 ans révèle un mélange d'enthousiasme et de lassitude : ils apprécient leurs communautés numériques, mais réclament une conception sûre dès l'origine plutôt que des interdictions simplistes.",
+  "tags": [
+    "jeunesse",
+    "enfance",
+    "réseaux sociaux",
+    "éducation",
+    "sécurité numérique",
+    "intelligence artificielle"
+  ],
+  "title": "« Je l'aime, mais je le déteste » : ce que disent les jeunes de 14 à 24 ans qui grandissent entourés d'algorithmes et d'IA",
+  "widget": {
+    "controlsLabel": "Choisissez une stratégie d'accompagnement",
+    "items": [
+      {
+        "avoidList": [
+          "Croire qu'un arrêté scolaire remplace l'éducation au numérique et le dialogue.",
+          "Exiger la déconnexion alors que les devoirs et les démarches obligent à rester connecté."
+        ],
+        "doList": [
+          "Convenir de règles claires adaptées à chaque âge à la maison et à l'école, en expliquant le sens de cette protection.",
+          "Distinguer l'accompagnement de la surveillance punitive."
+        ],
+        "heading": "Interdire sans changer l'environnement ni proposer d'alternatives",
+        "label": "Interdiction isolée",
+        "metaphor": "Comme fermer la porte d'une rue sombre sans installer ni éclairage ni trottoirs sûrs à l'extérieur.",
+        "status": "Insuffisante à elle seule · Suscite de la méfiance",
+        "summary": "Les jeunes préviennent que les restrictions totales sans contrôle sur les plateformes sont faciles à contourner et ne corrigent pas une conception addictive.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Blâmer uniquement les adolescents de se laisser piéger par des interfaces pensées pour retenir leur attention.",
+          "Adopter des applications d'IA en classe sans en vérifier les conditions d'utilisation ni la confidentialité."
+        ],
+        "doList": [
+          "Exiger des tests de sécurité préalables pour les chatbots et les outils éducatifs utilisés par des mineurs.",
+          "Soutenir les réglementations qui limitent la collecte commerciale de données et la captation compulsive de l'attention."
+        ],
+        "heading": "Exiger des plateformes et des IA pensées pour protéger les jeunes",
+        "label": "Sécurité dès la conception",
+        "metaphor": "Comme exiger des ceintures et des freins testés en usine au lieu de demander au passager d'apprendre à sauter en marche.",
+        "status": "Revendication centrale · Responsabilité des entreprises",
+        "summary": "Le poids de la sécurité ne peut pas reposer uniquement sur les jeunes et les parents : les entreprises doivent tester leurs systèmes d'IA et leurs algorithmes avant de les déployer.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Juger les amitiés en ligne sans chercher à comprendre quels liens réels ils y trouvent.",
+          "Laisser seuls ceux qui montrent déjà des signes de fatigue ou d'anxiété numérique."
+        ],
+        "doList": [
+          "Entretenir et financer des activités sportives, artistiques et jeunesse dans le quartier et à l'école.",
+          "Inclure la voix des élèves lors de l'élaboration des règles de vie numérique."
+        ],
+        "heading": "Retrouver des lieux sûrs hors des écrans",
+        "label": "Espaces réels",
+        "metaphor": "Si nous voulons qu'ils retournent jouer dehors sur le trottoir, nous devons d'abord veiller à ce que ce trottoir reste accueillant.",
+        "status": "Base communautaire · Liens en personne",
+        "summary": "Beaucoup de jeunes se réfugient dans le numérique faute de clubs, de parcs entretenus et d'ateliers en présentiel où passer du temps sans dépenser d'argent.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Étude qualitative auprès de jeunes de 14 à 24 ans au Royaume-Uni (mai 2026) · Référence en bas de page",
+    "subtitle": "Touchez chaque réponse pour comparer les attentes des jeunes de 14 à 24 ans aux solutions habituelles.",
+    "title": "Trois réponses face à la vie numérique des jeunes : limites, conception et communauté",
+    "type": "interactive-matrix"
+  }
+}

@@ -41,8 +41,17 @@ async function syncArchiveRedirects(slug, action) {
     content = "# Cloudflare Pages redirects\n# ARCHIVED_START\n# ARCHIVED_END\n";
   }
 
-  const ruleLine = `/articulos/${slug} /articulos/ 301`;
-  const ruleLineSlash = `/articulos/${slug}/ /articulos/ 301`;
+  const ruleLines = [
+    `/articulos/${slug} /articulos/ 301`,
+    `/articulos/${slug}/ /articulos/ 301`,
+    `/articulos/en/${slug} /articulos/en/ 301`,
+    `/articulos/en/${slug}/ /articulos/en/ 301`,
+    `/articulos/it/${slug} /articulos/it/ 301`,
+    `/articulos/it/${slug}/ /articulos/it/ 301`,
+    `/articulos/fr/${slug} /articulos/fr/ 301`,
+    `/articulos/fr/${slug}/ /articulos/fr/ 301`
+  ];
+  const ruleSet = new Set(ruleLines);
   const startMarker = "# ARCHIVED_START";
   const endMarker = "# ARCHIVED_END";
 
@@ -56,9 +65,9 @@ async function syncArchiveRedirects(slug, action) {
     .map((l) => l.trim())
     .filter(Boolean);
 
-  const filtered = existingBlock.filter((l) => l !== ruleLine && l !== ruleLineSlash);
+  const filtered = existingBlock.filter((l) => !ruleSet.has(l));
   if (action === "archive") {
-    filtered.push(ruleLine, ruleLineSlash);
+    filtered.push(...ruleLines);
   }
 
   const updated =
@@ -99,6 +108,9 @@ async function main() {
     }
     await fs.rename(path.join(ARTICLES_DIR, file), path.join(ARCHIVE_DIR, file));
     await fs.rm(path.join(OUT_DIR, slug), { recursive: true, force: true });
+    for (const lang of ["en", "it", "fr"]) {
+      await fs.rm(path.join(OUT_DIR, lang, slug), { recursive: true, force: true });
+    }
     await syncArchiveRedirects(slug, "archive");
     console.log(`Artículo archivado en redaccion/archivo/${file} y redirigido 301 en _redirects.`);
   }

@@ -1,0 +1,93 @@
+{
+  "image_alt": "35mm editorial photograph of a teacher talking with high school students around classroom tables with paper books, notebooks, and a shared tablet.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Unlike many trendy courses, this **UNESCO** framework is not tied to any commercial brand or tech company. It is designed to help schools and education ministries weave artificial intelligence learning gradually throughout schooling, combining **4 essential pillars** with **3 progression levels**, resulting in **12 key competencies**.\n\nThe **4 pillars** show what truly matters when educating children and young people:\n\n1. **A human-centered mindset:** understanding that people—not machines—hold dignity, judgment, and ultimate responsibility for important decisions.\n2. **Ethics of AI:** learning about privacy, safety, non-discrimination, environmental footprint, and the idea of building technology ethically by design.\n3. **AI techniques and applications:** gaining clear, transferable concepts about how algorithms learn from data and how to use tools with discernment.\n4. **AI system design:** feeling confident to examine community problems and prototype their own solutions, putting technical skills in service of the common good.\n\nThose four pillars unfold across **3 progressive stages**: **Understand** (identifying where AI appears in everyday life, how it operates, and what risks it carries), **Apply** (using tools responsibly across different subjects, spotting errors or biases, and deciding when it is better not to use them), and **Create** (designing small, inclusive, and sustainable projects or prototypes).\n\nThink of it like learning road safety or nutrition at school. We don't just teach kids how to open a package of cookies; we teach them how to read ingredient labels, tell healthy food apart from misleading ads, and eventually prepare their own meals. With artificial intelligence, it is exactly the same: the goal of school is not to train more obedient \"button-pushers,\" but young people able to ask *where this piece of data came from*, *who this algorithm leaves out*, and *which part of this assignment I need to do with my own mind in order to truly learn*.",
+      "heading": "What every student should learn about AI, in plain language"
+    },
+    "hook": {
+      "content": "We often hear that today's kids and teens are \"digital natives\" because they swipe across a phone faster than any adult. But knowing how to tap a screen to ask a chatbot to summarize a story is not the same as understanding how that tool works, what biases it hides, or what happens to our own ability to think when we hand everything over on autopilot.\n\nTo answer what schools should teach today—without falling into either blind bans or naive enthusiasm—**UNESCO** published its **AI Competency Framework for Students** in 2024. Its core goal is as simple as it is profound: **to move students from passive consumers to conscious citizens and responsible co-creators**.",
+      "heading": "Is it enough for kids to know how to use an app, or do they need to understand what it does behind the scenes?"
+    },
+    "humanistic": {
+      "content": "There is a very tempting trap in our era: mistaking speed for intelligence. If a student gets a summary in two seconds, yet along the way loses the patience to read, the fertile doubt that sparks curiosity, and the pride of finding their own words, then the tool has not made them freer—it has made them more dependent.\n\nThe 12 competencies proposed by UNESCO invite us to stand up for schools that educate whole human beings: young people who can use technology skillfully, yes, but above all with **ethical awareness, empathy for others, and the courage to think for themselves**.",
+      "heading": "Educating for freedom before speed"
+    },
+    "transparency": {
+      "content": "- **Article prepared with Artificial Intelligence assistance.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Miao, F., Shiohira, K., & Lao, N. (2024). *AI competency framework for students*. Paris: UNESCO. ISBN 978-92-3-100709-5. Available at [UNESCO Digital Library (UNESDOC)](https://unesdoc.unesco.org/ark:/48223/pf0000391105) · DOI: [10.54675/JKJB9835](https://doi.org/10.54675/JKJB9835).",
+      "heading": "Verified reference and transparency"
+    }
+  },
+  "slug": "que-deberia-ensenar-la-escuela-sobre-ia-12-competencias-estudiantes-unesco",
+  "source_hash": "66447edc70826fd2",
+  "summary": "Beyond knowing how to use an app, schools need to build independent judgment: 12 competencies across 4 areas and 3 levels—Understand, Apply, and Create—proposed by UNESCO to help students move from autopilot users to critical citizens.",
+  "tags": [
+    "students",
+    "UNESCO",
+    "schools",
+    "digital citizenship",
+    "critical thinking"
+  ],
+  "title": "What Schools Should Teach About AI: UNESCO's 12 Key Competencies for Students",
+  "widget": {
+    "controlsLabel": "Select a student learning stage",
+    "items": [
+      {
+        "avoidList": [
+          "Presenting AI as a magical voice that \"knows everything.\"",
+          "Assuming that using social media equals having digital critical thinking."
+        ],
+        "doList": [
+          "Identify everyday examples of AI at home and at school (maps, recommendation feeds, filters).",
+          "Talk about which personal data should always be protected.",
+          "Understand that a machine processes statistical patterns, but does not feel or reason like a person."
+        ],
+        "heading": "Recognizing where AI is used and understanding it is neither magic nor neutral",
+        "label": "1. Understand",
+        "metaphor": "Like opening the back cover of a wind-up watch to see the gears and stop thinking it moves on its own.",
+        "status": "Civic foundation · Looking behind the screen",
+        "summary": "Students discover how AI shapes recommendations, searches, or translators, and grasp foundational concepts of privacy, data, and human agency.",
+        "tone": "celeste"
+      },
+      {
+        "avoidList": [
+          "Copying and pasting assignments without reading, understanding, or being able to explain the ideas aloud.",
+          "Using chatbots to replace real conversations with classmates, teachers, or trusted adults."
+        ],
+        "doList": [
+          "Cross-check any AI-generated answer against books, class notes, or verifiable sources.",
+          "Spot stereotypes, factual errors, or cultural omissions in automated text and images.",
+          "Decide consciously which steps call for digital support and which require thinking without assistance."
+        ],
+        "heading": "Using tools with judgment, spotting biases, and checking sources",
+        "label": "2. Apply",
+        "metaphor": "Like learning to read nutrition labels at the grocery store before deciding what to bring to the table.",
+        "status": "Responsible use · Verify before trusting",
+        "summary": "Young people use tools in specific school subjects without replacing their own effort, critically evaluate outputs, and follow agreed-upon ethical rules.",
+        "tone": "verde"
+      },
+      {
+        "avoidList": [
+          "Reducing tech creation to following closed tutorials without ethical reflection.",
+          "Tying school instruction to a single commercial platform."
+        ],
+        "doList": [
+          "Ask real questions from the school or neighborhood before reaching for any tool.",
+          "Assess the social, inclusive, and environmental impact of whatever is being designed.",
+          "Work in teams combining knowledge from science, art, language, and civics."
+        ],
+        "heading": "Moving from consumer to responsible, community-minded co-creator",
+        "label": "3. Create",
+        "metaphor": "Like moving from always buying pre-made meals to designing a healthy recipe together to share with the neighborhood.",
+        "status": "Active participation · Designing with social purpose",
+        "summary": "At more advanced levels, students design small projects or prototypes that address real-world problems while respecting human rights, cultural diversity, and the environment.",
+        "tone": "naranja"
+      }
+    ],
+    "sourceNote": "UNESCO · AI Competency Framework for Students (2024) · Full reference below",
+    "subtitle": "Tap each level (Understand, Apply, Create) to see what children and teens learn and how to support them at school and at home.",
+    "title": "From autopilot user to critical citizen: the 3 stages of learning",
+    "type": "interactive-matrix"
+  }
+}

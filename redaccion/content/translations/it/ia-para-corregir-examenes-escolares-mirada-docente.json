@@ -1,0 +1,89 @@
+{
+  "image_alt": "Fotografia editoriale su pellicola 35 mm della cattedra di un docente in un'aula soleggiata, con verifiche scritte a mano su carta, una penna rossa accanto a una blu, occhiali da lettura, una tazza di ceramica e un registro aperto.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Per evitare promesse di laboratorio scollegate dalla scuola reale, è stato svolto un progetto pilota di co-progettazione con **19 docenti di scuola** utilizzando una piattaforma di valutazione assistita dall'intelligenza artificiale. Sono stati analizzati i registri d'uso, i questionari e le interviste sia agli insegnanti sia agli studenti.\n\nI risultati hanno tracciato un confine molto chiaro tra **feedback formativo** e **voto finale**:\n\n- **Sì come bozza per i commenti:** i docenti hanno apprezzato la rapidità dello strumento nel redigere **riscontri discorsivi personalizzati** basati sulle griglie di valutazione. Questa prima bozza veloce aiutava a segnalare punti di forza e suggerimenti concreti mentre i ragazzi stavano ancora lavorando sull'argomento, risparmiando tempo meccanico senza perdere ricchezza pedagogica.\n- **Diffidenza verso il voto automatico:** al momento di assegnare punteggi numerici o valutazioni definitive, gli insegnanti hanno espresso una profonda sfiducia verso l'automazione. Hanno sottolineato che una macchina non conosce il percorso particolare di ciascuno studente, l'impegno precedente né le sfumature di una risposta originale, e hanno richiesto una **supervisione umana obbligatoria**.\n- **Lo sguardo degli studenti:** gli alunni hanno apprezzato ricevere commenti rapidi utili per rivedere e migliorare le proprie bozze, ma si sono mostrati altrettanto scettici all'idea di essere valutati unicamente da un algoritmo senza l'intervento del proprio professore.\n\nLa conclusione pedagogica è preziosa per qualsiasi scuola: quando uno strumento è progettato mettendo al centro il docente, può alleviare il peso ripetitivo di scrivere i suggerimenti iniziali; quando pretende di sostituire il giudizio umano, perde fiducia e senso educativo.",
+      "heading": "Cosa succede quando insegnanti e studenti provano la correzione assistita dall'IA"
+    },
+    "hook": {
+      "content": "Qualsiasi insegnante conosce bene quella scena: una pila di compiti sul tavolo di casa, le lancette che corrono e la certezza che ogni studente meriti qualcosa di più di un numero freddo a margine. Nel mezzo di questo carico di lavoro reale, oggi molte piattaforme promettono di «correggere automaticamente le verifiche con l'intelligenza artificiale in pochi secondi».\n\nLa tentazione è comprensibile, ma la domanda pedagogica è profonda: **l'IA aiuta a dare feedback migliori o finisce per spezzare il legame educativo quando pretende di assegnare i voti?** Un'esperienza pilota con docenti della scuola primaria e secondaria offre spunti concreti direttamente dall'interno della classe.",
+      "heading": "Quando la domenica sera restano quaranta verifiche da correggere, affideresti il voto finale a una macchina?"
+    },
+    "humanistic": {
+      "content": "Valutare non è mai stato contare le risposte giuste su un foglio: significa leggere tra le righe dove un ragazzo si è bloccato, cogliere una scintilla di comprensione in un paragrafo disordinato e accompagnarlo perché continui a provarci. Quel gesto mescola mestiere, memoria condivisa e cura educativa che nessuna macchina possiede.\n\nSe l'intelligenza artificiale può far risparmiare ore di scrittura ripetitiva per restituire all'insegnante tempo reale di ascolto in classe, ben venga come strumento di supporto sotto il controllo umano. Ma se punta a trasformare l'istruzione in un nastro trasportatore di punteggi automatici, conviene dirlo con chiarezza: a scuola, l'ultima parola sull'apprendimento spetta sempre al docente.",
+      "heading": "Correggere significa anche guardare negli occhi chi sta imparando"
+    },
+    "transparency": {
+      "content": "- **Articolo redatto con l'assistenza dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro su Antigravity.**\n- **Citazione completa:** Tian, Z., Liu, A., Esbenshade, L., Sarkar, S., Zhang, Z., He, K., & Sun, M. (2025). *Implementation Considerations for Automated AI Grading of Student Work*. University of Washington & Hensun Innovation. Disponibile su [arXiv (arXiv:2506.07955)](https://arxiv.org/abs/2506.07955).",
+      "heading": "Riferimento verificato e trasparenza"
+    }
+  },
+  "slug": "ia-para-corregir-examenes-escolares-mirada-docente",
+  "source_hash": "39472cb4ca533297",
+  "summary": "In un'esperienza pilota con 19 docenti scolastici, gli insegnanti hanno apprezzato la rapidità dell'IA nello scrivere commenti orientativi, ma hanno diffidato dei voti assegnati dalle macchine e chiesto di mantenere il giudizio umano.",
+  "tags": [
+    "docenti",
+    "valutazione",
+    "scuola",
+    "correzione",
+    "pedagogia",
+    "IA in classe"
+  ],
+  "title": "Può un'IA correggere le verifiche scolastiche? Cosa hanno scoperto 19 docenti provandola in classe",
+  "widget": {
+    "controlsLabel": "Scegli una fase della valutazione",
+    "items": [
+      {
+        "avoidList": [
+          "Copiare e incollare risposte automatiche senza aver letto il lavoro reale dello studente.",
+          "Caricare elaborati con nomi o dati personali di minori su piattaforme prive di garanzie istituzionali."
+        ],
+        "doList": [
+          "Leggere, correggere e adattare ogni commento automatico con la voce e il giudizio del docente.",
+          "Usare i riscontri come spunto di dialogo in classe, mai come sentenza definitiva."
+        ],
+        "heading": "Bozze rapide per orientare i miglioramenti in tempo",
+        "label": "Feedback formativo",
+        "metaphor": "Come una lavagna di supporto su cui annotare idee preliminari prima di parlare faccia a faccia con ogni alunno.",
+        "status": "Contributo utile · Sempre rivisto dal docente",
+        "summary": "Nel progetto pilota, docenti e studenti hanno apprezzato i commenti descrittivi rapidi durante il percorso, utili per rivedere le bozze prima della consegna finale.",
+        "tone": "verde"
+      },
+      {
+        "avoidList": [
+          "Accettare punteggi numerici automatici senza una revisione completa della verifica.",
+          "Penalizzare risposte creative o originali solo perché si discostano da uno schema standard."
+        ],
+        "doList": [
+          "Riservare sempre e solo al docente la decisione di promuovere, assegnare il voto e pesare i criteri.",
+          "Spiegare con chiarezza a studenti e famiglie come avviene la valutazione e quali strumenti vengono usati."
+        ],
+        "heading": "Il voto non dovrebbe mai essere lasciato al pilota automatico",
+        "label": "Voto finale",
+        "metaphor": "Un termometro misura la temperatura, ma non può decidere di cosa ha bisogno un paziente; in classe succede lo stesso con un voto.",
+        "status": "Limite invalicabile · Valutazione esclusivamente umana",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Acquistare piattaforme chiuse che impongono come insegnare e cosa misurare.",
+          "Dare per scontato che correggere più velocemente equivalga automaticamente a imparare meglio."
+        ],
+        "doList": [
+          "Concordare regole comuni in ogni scuola su privacy, trasparenza e criteri di valutazione.",
+          "Dare priorità a politiche che migliorino le condizioni di lavoro dei docenti anziché cercare scorciatoie miracolose."
+        ],
+        "heading": "La tecnologia al servizio del progetto scolastico, non il contrario",
+        "label": "Griglie e tempo",
+        "metaphor": "Il martello aiuta il falegname, ma non decide mai la forma né il pregio del tavolo.",
+        "status": "Condizione preliminare · Autonomia pedagogica",
+        "tone": "azul"
+      }
+    ],
+    "sourceNote": "Progetto pilota scolastico di co-progettazione con 19 docenti (2025) · Riferimento completo in fondo",
+    "subtitle": "Tocca ogni fase della valutazione per distinguere quali compiti possono ricevere un supporto tecnico e quali appartengono al giudizio irrinunciabile dell'insegnante.",
+    "title": "La mappa del docente davanti alla correzione assistita dall'IA",
+    "type": "interactive-matrix"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "image_alt": "Fotografia editoriale in 35 mm di un tavolo di ingegneria pubblica con planimetrie architettoniche spiegate di un ponte, un righello metallico, una lente d'ingrandimento, un caschetto da ispezione e fascicoli di verifica sotto la luce naturale di una finestra.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Governi, aziende ed enti usano spesso parole come «audit» o «valutazione d'impatto» come se fossero sinonimi. Questa confusione non è un semplice dettaglio da dizionario: quando tutto viene chiamato allo stesso modo, diventa facilissimo scambiare un controllo interno di buona volontà per un'ispezione pubblica rigorosa.\n\nPer fare chiarezza, il controllo algoritmico si può organizzare in **due grandi famiglie** che raggruppano **quattro strumenti diversi**, ciascuno con un momento e uno scopo precisi:\n\nLa prima famiglia è quella degli **audit algoritmici**, concentrati sull'esame del sistema e dei suoi risultati concreti. Al suo interno si distinguono gli **audit sui bias**, che sono test mirati per verificare se un algoritmo discrimina in modo ingiusto in base a genere, origine, età o condizione socioeconomica, e le **ispezioni regolatorie**, molto più ampie, condotte da autorità pubbliche di controllo per verificare che il sistema rispetti le leggi, le norme sulla privacy e i diritti vigenti.\n\nLa seconda famiglia è quella delle **valutazioni d'impatto algoritmico**, che guardano oltre il codice e si chiedono come il sistema influisca sulla vita della comunità. Qui troviamo le **valutazioni preventive del rischio** (*ex-ante*), svolte prima di lanciare lo strumento per anticipare possibili danni e correggere la progettazione — proprio come controllare i progetti del ponte prima di aprire il traffico —, e le **valutazioni d'impatto successive** (*ex-post*), che analizzano che cosa è successo davvero alle persone una volta che il sistema è ormai operativo nella vita di tutti i giorni.\n\nNella pratica, ci sono tre avvertenze molto attuali da non perdere di vista: i controlli volontari delle stesse aziende non bastano; le autorità di regolazione hanno bisogno di poteri legali reali e di competenze tecniche adeguate per ispezionare i sistemi; e le valutazioni successive sull'impatto sociale reale sono ancora le meno mature, motivo per cui richiedono collaborazione aperta e trasparenza sugli errori individuati.",
+      "heading": "Quattro strumenti concreti per esaminare un algoritmo, spiegati con parole semplici"
+    },
+    "hook": {
+      "content": "Quando si costruisce un ponte su una strada o si attiva un ascensore in un edificio, nessuno si accontenta che l'impresa costruttrice dica «fidati di noi, è venuto benissimo». Prima che passi la prima famiglia, ingegneri indipendenti controllano i progetti, verificano quanto peso regge la struttura e, una volta in esercizio, tornano a ispezionarla periodicamente per individuare per tempo eventuali crepe.\n\nCon gli algoritmi che decidono borse di studio, assegnano priorità sanitarie, filtrano sussidi sociali o valutano richieste di credito succede spesso il contrario: prima vengono messi in funzione come una «scatola nera» chiusa e solo quando scoppia uno scandalo qualcuno chiede come prendessero le loro decisioni. Quando si parla di «fare l'audit di un algoritmo», spesso si mette tutto nello stesso calderone e un controllo interno leggero finisce per essere spacciato per una verifica indipendente. Capire quali strumenti reali esistano per aprire quella scatola nera è fondamentale per tutelare i nostri diritti.",
+      "heading": "Attraverseresti un ponte nuovo se nessuno avesse fatto il collaudo tecnico prima dell'apertura?"
+    },
+    "humanistic": {
+      "content": "Quando una decisione statale o istituzionale tocca la salute, l'istruzione o il sostentamento di una famiglia, il diritto di capire *perché* è stata presa quella decisione è inseparabile dalla dignità umana. Nessun cittadino dovrebbe ricevere un «il sistema ha detto di no» come risposta definitiva.\n\nAprire la scatola nera non significa che tutti dobbiamo metterci a studiare programmazione. Significa costruire istituzioni solide che controllino i ponti digitali prima e dopo la loro apertura, con parole chiare e responsabilità visibili. In democrazia, la fiducia non si impone mai per decreto né per prestigio tecnologico: si conquista rendendo conto alle persone.",
+      "heading": "Chiedere conto significa prendersi cura della democrazia"
+    },
+    "transparency": {
+      "content": "- **Articolo realizzato con il supporto dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro su Antigravity.**\n- **Citazione completa:** Ada Lovelace Institute & DataKind UK. (2020). *Examining the Black Box: Tools for Assessing Algorithmic Systems*. Londra: Ada Lovelace Institute. Disponibile su [Ada Lovelace Institute — Examining the Black Box](https://www.adalovelaceinstitute.org/report/examining-the-black-box-tools-for-assessing-algorithmic-systems/).",
+      "heading": "Riferimento verificato e trasparenza"
+    }
+  },
+  "slug": "abrir-la-caja-negra-auditoria-algoritmos-estado",
+  "source_hash": "2752e7f28fdc330f",
+  "summary": "Non tutte le verifiche sugli algoritmi sono uguali: ecco i quattro strumenti chiave per esaminare i sistemi automatici prima e dopo il loro utilizzo nello Stato, e perché l'etica volontaria non basta.",
+  "tags": [
+    "audit algoritmico",
+    "trasparenza",
+    "Stato",
+    "diritti digitali",
+    "Ada Lovelace Institute"
+  ],
+  "title": "Aprire la scatola nera: come si controlla un algoritmo prima che incida sui diritti nello Stato",
+  "widget": {
+    "controlsLabel": "Scegli un tipo di valutazione",
+    "items": [
+      {
+        "avoidList": [
+          "Credere che un sistema sia neutrale solo perché usa la matematica.",
+          "Confondere un test puntuale sui bias con un'abilitazione completa."
+        ],
+        "doList": [
+          "Esigere test disaggregati per età, genere e contesto prima di accettare risultati automatici.",
+          "Pubblicare i margini di errore in un linguaggio comprensibile per il pubblico."
+        ],
+        "heading": "Verificare se il sistema discrimina determinati gruppi",
+        "label": "Audit sui bias",
+        "metaphor": "Come controllare se la bilancia di un negozio pesa allo stesso modo per tutti i clienti o segna diverso a seconda di chi compra.",
+        "status": "Audit tecnico mirato · Cerca trattamenti ingiusti",
+        "summary": "Esamina input e risultati dell'algoritmo con test specifici per verificare se produce errori più gravi o decisioni sfavorevoli verso determinate fasce della popolazione.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Lasciare che la stessa azienda che vende l'algoritmo si dia il voto da sola."
+        ],
+        "doList": [
+          "Dotare le agenzie pubbliche di risorse finanziarie e team tecnici indipendenti.",
+          "Garantire l'accesso effettivo alle regole e al funzionamento reale, non solo agli opuscoli."
+        ],
+        "heading": "Verificare con potere legale il rispetto delle norme",
+        "label": "Ispezione regolatoria",
+        "metaphor": "Come un'ispezione comunale di sicurezza e igiene: la fa un ente pubblico, non il proprietario del locale.",
+        "status": "Controllo statale indipendente · Conformità legale",
+        "summary": "È una verifica completa condotta da un'autorità di regolazione o da un revisore ufficiale con il potere di accedere a documentazione, processi interni e risultati del sistema.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Lanciare un sistema pubblico in «modalità test» su cittadini vulnerabili senza avvisare."
+        ],
+        "doList": [
+          "Consultare le comunità e i lavoratori interessati prima di introdurre lo strumento.",
+          "Prevedere l'opzione di non usare un algoritmo se i rischi superano i benefici."
+        ],
+        "heading": "Anticipare i danni sociali prima di colpire le persone",
+        "label": "Rischio preventivo (ex-ante)",
+        "metaphor": "Come la prova di carico di un ponte prima di alzare la sbarra e far passare auto e pedoni.",
+        "status": "Valutazione d'impatto · Prima della messa in servizio",
+        "summary": "Analizza durante la progettazione e prima dell'attivazione quali diritti potrebbero essere violati, chi rischierebbe di restare escluso e quali tutele umane servono.",
+        "tone": "celeste"
+      },
+      {
+        "avoidList": [
+          "Fare una verifica iniziale e dimenticarsi dell'algoritmo per anni mentre la realtà cambia."
+        ],
+        "doList": [
+          "Mantenere un monitoraggio continuo e canali aperti per i reclami dei cittadini.",
+          "Condividere quanto appreso e gli errori individuati per migliorare i controlli futuri."
+        ],
+        "heading": "Misurare che cosa è successo nella vita reale dopo l'avvio",
+        "label": "Impatto successivo (ex-post)",
+        "metaphor": "Come i controlli periodici del ponte dopo piogge e traffico intenso per riparare qualsiasi fessura.",
+        "status": "Valutazione d'impatto · Con il sistema già in uso",
+        "summary": "Valuta sul campo se le previsioni si sono avverate, se sono emersi effetti imprevisti sui cittadini e se le correzioni applicate hanno davvero funzionato.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Mappa degli strumenti di valutazione algoritmica · Vedi il riferimento completo in fondo",
+    "subtitle": "Esplora ciascuno strumento per distinguere che cosa controlla, chi lo esegue e in quale momento va applicato.",
+    "title": "Quattro modi per valutare un sistema algoritmico nello Stato",
+    "type": "interactive-matrix"
+  }
+}

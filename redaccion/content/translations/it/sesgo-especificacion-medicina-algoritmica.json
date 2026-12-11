@@ -1,0 +1,34 @@
+{
+  "image_alt": "Fotografia editoriale su pellicola 35 mm di un ambulatorio luminoso: una dottoressa ascolta con attenzione un paziente anziano mentre prende appunti su una scheda cartacea sulla scrivania, con un computer sfocato sullo sfondo.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Quando si parla di distorsioni nell'intelligenza artificiale medica, tendiamo a pensare a banche dati incomplete o costruite male. Esiste però un problema altrettanto profondo e molto meno visibile: il **bias di specificazione dell'obiettivo** (*target specification bias*).\n\nDi cosa si tratta? Si verifica quando **ciò che l'algoritmo è stato addestrato a prevedere non coincide con ciò che medici e ospedali hanno davvero bisogno di sapere**. Questo errore persiste anche quando i dati sembrano puliti e ordinati, perché nasce dalla domanda stessa che è stata posta alla macchina.\n\nUn caso noto in ambito sanitario illustra esattamente questa deviazione: un algoritmo commerciale utilizzato per assegnare programmi di assistenza ai pazienti usava la **spesa sanitaria futura** come sostituto della **necessità medica**. Poiché diversi gruppi di popolazione incontrano barriere diseguali nell'accesso al sistema sanitario, storicamente si spende meno per i pazienti con meno risorse o minore accesso alle cure. Risultato: l'algoritmo assegnava loro un punteggio di rischio più basso, anche quando erano malati quanto o più di altri pazienti.\n\nA questo si aggiunge una confusione cruciale nella medicina algoritmica: **il divario controfattuale**. In ambulatorio, l'équipe sanitaria ha bisogno di porsi domande su ciò che *succederebbe se* si intervenisse: «Come evolverebbe questa persona se le dessimo questa terapia in tempo?». Al contrario, i modelli tradizionali di apprendimento automatico vengono addestrati esclusivamente su registri di ciò che è *effettivamente accaduto* in passato, in condizioni e disuguaglianze già esistenti.\n\nSe questa differenza non viene corretta, i sistemi appaiono molto precisi sulla carta matematica, ma nella pratica distribuiscono male le risorse e possono spingere verso decisioni cliniche sbagliate. La soluzione passa dall'appoggiarsi alla **metrologia** — la scienza del misurare con rigore, la stessa che impone di tarare bene una bilancia prima di pesare — per verificare se ogni indicatore misuri davvero la salute e non la traccia di una disuguaglianza precedente.",
+      "heading": "Cos'è il «bias di specificazione» in ambito sanitario, spiegato senza giri di parole"
+    },
+    "hook": {
+      "content": "Immagina che in un ambulatorio di quartiere debbano decidere quali pazienti chiamare per primi per un monitoraggio medico speciale. Invece di controllare le analisi e ascoltare i sintomi, qualcuno propone una scorciatoia veloce: «Guardiamo quanti soldi ha speso ogni paziente in visite e medicinali l'anno scorso: chi ha speso di più è sicuramente più malato».\n\nA prima vista sembra logico, ma chiunque conosca la vita reale coglie subito l'errore: molte persone con dolori cronici o malattie serie **hanno speso meno semplicemente perché non potevano permettersi la visita, hanno faticato a ottenere un appuntamento o vivono lontano dall'ospedale**. Se usi lo scontrino come termometro della salute, lasci fuori proprio chi ha più bisogno di cure. È esattamente ciò che accade nei sistemi di intelligenza artificiale usati in medicina, e ha un nome preciso: il **bias di specificazione**.",
+      "heading": "Giudicheresti quanto è malato un vicino guardando soltanto quanto ha speso in farmacia?"
+    },
+    "humanistic": {
+      "content": "In medicina, scegliere cosa misurare non è mai un dettaglio tecnico neutro: è una decisione etica su chi vediamo e chi rendiamo invisibile. Una bilancia starata non è cattiva, ma se nessuno la controlla finisce per danneggiare sempre le stesse persone.\n\nL'intelligenza artificiale può essere una grande alleata per individuare schemi complessi, organizzare le cartelle cliniche e regalare più tempo ai professionisti. Ma nessun algoritmo sa cosa significhi stare accanto a una persona spaventata in sala d'attesa né distinguere perché qualcuno abbia saltato tre appuntamenti di fila. Per questo la sanità del futuro ha bisogno di strumenti ben tarati, verificati con trasparenza e, soprattutto, sempre subordinati al giudizio clinico e all'ascolto umano.",
+      "heading": "Misurare bene è anche un modo di prendersi cura"
+    },
+    "transparency": {
+      "content": "- **Articolo realizzato con l'assistenza dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro su Antigravity.**\n- **Citazione completa:** Tal, E. (2023). *Target specification bias, counterfactual prediction, and algorithmic fairness in healthcare*. In Proceedings of the 2023 AAAI/ACM Conference on AI, Ethics, and Society (AIES '23). Disponibile su [arXiv (arXiv:2308.02081)](https://arxiv.org/abs/2308.02081).",
+      "heading": "Riferimento verificato e trasparenza"
+    }
+  },
+  "slug": "sesgo-especificacion-medicina-algoritmica",
+  "source_hash": "0300e0cdd1c80950",
+  "summary": "Molti algoritmi medici falliscono non solo per via di dati incompleti, ma a causa del bias di specificazione: misurano ciò che è accaduto in passato — come la spesa per le visite — invece di ciò di cui il paziente ha davvero bisogno per essere curato in tempo.",
+  "tags": [
+    "salute",
+    "bias algoritmici",
+    "medicina",
+    "equità",
+    "valutazione"
+  ],
+  "title": "Bias nascosti nella medicina algoritmica: perché scegliere male cosa misurare danneggia i pazienti",
+  "widget": null
+}

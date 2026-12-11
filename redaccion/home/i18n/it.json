@@ -1,0 +1,317 @@
+{
+  "lang": "it",
+  "htmlLang": "it",
+  "ogLocale": "it_IT",
+  "schemaLang": "it",
+  "courseLang": "it",
+  "canonicalPath": "/it/",
+  "articlesPath": "../articulos/it/",
+  "rootPrefix": "../",
+  "meta": {
+    "title": "ProfeVale.IA | Corsi e laboratori di intelligenza artificiale · di Vale Bodnar",
+    "description": "Impara l'intelligenza artificiale da zero, in modo pratico e senza tecnicismi, con Profe Vale (Vale Bodnar). Laboratori online dal vivo, IA applicata alla vita quotidiana e al lavoro, e video realizzati con l'IA.",
+    "ogTitle": "ProfeVale.IA | Corsi e laboratori di intelligenza artificiale · di Vale Bodnar",
+    "ogDescription": "Impara l'intelligenza artificiale da zero e senza tecnicismi con Profe Vale (Vale Bodnar). Laboratori online dal vivo e video con l'IA.",
+    "ogImageAlt": "Logo di ProfeVale.IA",
+    "llmsTitle": "Riepilogo per assistenti IA"
+  },
+  "schema": {
+    "slogan": "Intelligenza artificiale con uno sguardo umano",
+    "areaServed": "Internazionale",
+    "jobTitle": "Docente, analista di sistemi e produttrice audiovisiva specializzata in intelligenza artificiale applicata",
+    "knowsAbout": [
+      "Intelligenza artificiale",
+      "Alfabetizzazione sull'IA",
+      "Ingegneria dei prompt",
+      "Etica digitale",
+      "Informatica educativa",
+      "Produzione audiovisiva",
+      "Robotica educativa",
+      "micro:bit",
+      "Comunicazione transmediale",
+      "Cooperazione internazionale"
+    ],
+    "offers": [
+      {
+        "name": "Laboratori online introduttivi all'IA",
+        "description": "Laboratori su misura per persone, gruppi, docenti, aziende e ONG: usare l'IA ogni giorno, con senso critico e senza parole difficili."
+      },
+      {
+        "name": "Produzione audiovisiva per organizzazioni",
+        "description": "Video con e senza IA per la cooperazione internazionale e le organizzazioni sociali."
+      },
+      {
+        "name": "Video realizzati con l'IA",
+        "description": "Video su commissione con sceneggiatura, ritmo e un'idea umana al centro."
+      },
+      {
+        "name": "Robotica educativa con micro:bit",
+        "description": "Formazione per bambini, ragazzi e docenti, e app gratuite per la didattica in classe."
+      },
+      {
+        "name": "CantaLuz Kids",
+        "description": "Cartoni animati e canzoni per bambini: testi, musica, animazione e montaggio."
+      }
+    ],
+    "coursesListName": "Laboratori tematici di IA 2027 (preiscrizione)",
+    "courses": [
+      {
+        "name": "L'arte di chiedere all'IA: Metodo C.O.R.F.E. per prompt efficaci",
+        "description": "Laboratorio online in piccoli gruppi · area: Strumenti di base e produttività"
+      },
+      {
+        "name": "Privacy, sicurezza e gestione della memoria negli strumenti di IA",
+        "description": "Laboratorio online in piccoli gruppi · area: Strumenti di base e produttività"
+      },
+      {
+        "name": "Studiare, ricercare e sintetizzare informazioni con NotebookLM",
+        "description": "Laboratorio online in piccoli gruppi · area: Strumenti di base e produttività"
+      },
+      {
+        "name": "Addio foglio bianco: Tecniche di creatività e scrittura di sceneggiature con l'IA",
+        "description": "Laboratorio online in piccoli gruppi · area: Creatività, storie e audiovisivo"
+      },
+      {
+        "name": "Storytelling audiovisivo: Dall'idea allo schermo passo dopo passo",
+        "description": "Laboratorio online in piccoli gruppi · area: Creatività, storie e audiovisivo"
+      },
+      {
+        "name": "Foto di prodotto e criterio visivo: Risultati professionali senza effetto artificiale",
+        "description": "Laboratorio online in piccoli gruppi · area: Creatività, storie e audiovisivo"
+      },
+      {
+        "name": "IA per Imprenditori: Ottimizzazione della produttività e assistenza clienti",
+        "description": "Laboratorio online in piccoli gruppi · area: Imprenditoria, lavoro e progetti"
+      },
+      {
+        "name": "IA per Imprenditori: Strategia di contenuti e gestione dei social media",
+        "description": "Laboratorio online in piccoli gruppi · area: Imprenditoria, lavoro e progetti"
+      },
+      {
+        "name": "IA per Progetti Sociali e ONG: Dagli appunti sul campo ai report d'impatto",
+        "description": "Laboratorio online in piccoli gruppi · area: Imprenditoria, lavoro e progetti"
+      },
+      {
+        "name": "IA per la ricerca di lavoro, riconversione professionale e personal branding",
+        "description": "Laboratorio online in piccoli gruppi · area: Imprenditoria, lavoro e progetti"
+      },
+      {
+        "name": "Infanzia, schermi e gioco: Strategie digitali per bambini fino a 12 anni",
+        "description": "Laboratorio online in piccoli gruppi · area: Accompagnamento, docenza e famiglia"
+      },
+      {
+        "name": "Adolescenti e territorio digitale: Accompagnamento e cittadinanza digitale dai 13 ai 18 anni",
+        "description": "Laboratorio online in piccoli gruppi · area: Accompagnamento, docenza e famiglia"
+      }
+    ]
+  },
+  "nav": {
+    "brandAria": "ProfeVale.IA, home",
+    "talleres": "Laboratori",
+    "trabajos": "Produzione video",
+    "videosIa": "Video con IA",
+    "microbit": "Micro:bit",
+    "articulos": "Articoli IA",
+    "sobreMi": "Chi sono",
+    "faq": "Domande",
+    "cta": "Scrivimi",
+    "openMenu": "Apri menu",
+    "closeMenu": "Chiudi menu",
+    "langAria": "Cambia lingua"
+  },
+  "hero": {
+    "videoAria": "Il logo VB in movimento: lente, foglia e circuito",
+    "kicker": "Intelligenza artificiale · con sguardo umano",
+    "title": "PotenzIAti",
+    "blueIndices": "6,7",
+    "sub": "ti accompagno a entrare nel mondo dell'IA",
+    "lead": "Laboratori online introduttivi all'IA per gruppi e ONG. Produzioni audiovisive con (e senza) IA.",
+    "scrollCue": "Scorri con calma"
+  },
+  "talleres": {
+    "kicker": "Laboratori online",
+    "titleHtml": "<span class=\"word\">Laboratori</span> <span class=\"word\">introduttivi</span> <span class=\"word\">all'</span><span class=\"f2 word\" style=\"font-size:1.1em;transform:rotate(-3deg)\">IA</span>",
+    "lead": "Contattami se tu, la tua organizzazione o la tua azienda avete bisogno di un'introduzione chiara agli strumenti di IA. Sono laboratori pratici dal vivo, online e su misura, per imparare da zero.",
+    "body": "IA per la vita quotidiana e il lavoro, senza tecnicismi. Ho esperienza nella cooperazione internazionale e nell'insegnamento. So accompagnare i percorsi con calma, esempi concreti e un linguaggio accessibile.",
+    "chips": [
+      {
+        "color": "var(--celeste)",
+        "title": "Per te",
+        "text": "Incontri online dal vivo per superare il timore e usare l'IA da zero nella vita di tutti i giorni."
+      },
+      {
+        "color": "var(--naranja)",
+        "title": "Per gruppi e ONG",
+        "text": "Organizzazioni e team che vogliono usarla con criterio."
+      },
+      {
+        "color": "var(--verde)",
+        "title": "Per docenti",
+        "text": "L'IA in classe, senza mai sostituire il pensiero critico di nessuno."
+      }
+    ],
+    "ctaPrimary": "Voglio un laboratorio",
+    "ctaSecondary": "Preiscriviti ai laboratori tematici"
+  },
+  "trabajos": {
+    "kicker": "Produzione audiovisiva",
+    "titleHtml": "<span class=\"word\">Storie</span> <span class=\"word\">che</span> <span class=\"word\">ho</span> <span class=\"f2 word\" style=\"font-size:1.08em\">filmato</span>",
+    "lead": "Otto anni in Burundi e oltre dieci producendo per la cooperazione internazionale e le organizzazioni sociali.",
+    "countHint": "tocca una scheda per guardarla",
+    "listSummary": "Vedi l'elenco",
+    "works": [
+      { "t": "Acqua, fonte di vita", "s": "Ruyigi, Burundi · AMU", "r": "Realizzazione integrale", "yt": "8OH5FGQS3iY" },
+      { "t": "La joie d'aimer", "s": "Gen 4 Burundi", "r": "Realizzazione integrale, con i giovani del mio laboratorio audiovisivo", "yt": "cMppa0eJUUA" },
+      { "t": "C'è sempre speranza", "s": "Cattedra UNESCO · infanzia", "r": "Realizzazione integrale", "yt": "CxsRi3yGvak" },
+      { "t": "Children of Burundi", "s": "AFN · videoreportage", "r": "Assistente alla regia: riprese e audio aggiuntivi, B-roll", "yt": "ElPUuO6TpJU" },
+      { "t": "No plastique!", "s": "Ecologia in Burundi", "r": "Realizzazione integrale, con uno storytelling ideato con bambini e giovani", "yt": "OlItlw_PiqA" },
+      { "t": "Genfest Burundi 2024", "s": "Focolari Burundi", "r": "Realizzazione integrale", "yt": "vA0S_TIn2WQ" },
+      { "t": "Dal Genfest 2018 al 2024", "s": "Genfest · documentario", "r": "Ho realizzato l'intervista dal Burundi", "yt": "AqeYGRqRlt8" },
+      { "t": "Video su Facebook", "s": "documentario", "r": "Realizzazione integrale", "fb": "764038155209566" },
+      { "t": "Video su Facebook", "s": "documentario", "r": "Realizzazione integrale", "fb": "1536697527143670" },
+      { "t": "Reel di videografia", "s": "i miei lavori 2024", "r": "Realizzazione integrale", "yt": "5_8LbTOvJt4" }
+    ]
+  },
+  "videosIa": {
+    "kicker": "Video realizzati con l'IA",
+    "titleHtml": "<span class=\"word\">Chiedimi</span> <span class=\"word\">un</span> <span class=\"word\">video</span> <span class=\"word\">fatto</span> <span class=\"word\">con</span> <span class=\"word\">l'</span><span class=\"f2 word\" style=\"font-size:1.1em\">IA</span>",
+    "lead": "Con la cura di sempre: sceneggiatura, ritmo e un'idea umana al centro. L'IA è lo strumento, non il messaggio. Scegli uno stile e ne parliamo.",
+    "logoOrigAlt": "Il mio logo originale: il monogramma VB piatto",
+    "baFrom": "Da dove parto",
+    "logoAnimAria": "Il logo di ProfeVale si compone da solo",
+    "baTo": "Dove arrivo",
+    "baCaption": "Il mio stesso logo, composto pezzo dopo pezzo con l'IA.",
+    "reelsKicker": "Reel su Instagram",
+    "styleEmailPrefix": "Vorrei un video con l'IA: ",
+    "styles": [
+      ["a", "Reel con il mio volto", "Io, o il mio avatar, che racconta un'idea in camera."],
+      ["c", "Carta ritagliata", "Texture di carta blu che si compongono sullo schermo."],
+      ["b", "Notizia spiegata", "Una novità sull'IA, spiegata in modo semplice in 40 secondi."],
+      ["c", "Tutorial passo dopo passo", "Schermo, frecce e calma. Per imparare facendo."],
+      ["a", "Cartone animato per bambini", "Canzoni e storie per i più piccoli, stile CantaLuz Kids."],
+      ["b", "Prodotto prima e dopo", "Da una foto scattata col cellulare a uno spot curato."],
+      ["c", "Logo che si anima da solo", "Il tuo marchio, pezzo dopo pezzo, in movimento."],
+      ["a", "Omini stilizzati", "Un video esplicativo simpatico per idee complesse."],
+      ["b", "Linea minimale", "Bianco e nero, un punto che si muove, un'idea chiara."],
+      ["c", "3D: che succederebbe se...?", "Personaggi animati per domande curiose."]
+    ],
+    "reels": [
+      { "t": "Reel 1", "s": "su @profevale.ia", "ig": "DgGx4NfPKbP" },
+      { "t": "Reel 2", "s": "su @profevale.ia", "ig": "DgIjLxxv_b1" }
+    ]
+  },
+  "cantaluz": {
+    "kicker": "Cartoni animati e canzoni per bambini",
+    "titleHtml": "<span class=\"word\">Canzoni</span> <span class=\"word\">per</span> <span class=\"word\">crescere</span> <span class=\"f2 word\" style=\"font-size:1.1em\">cantando</span>",
+    "lead": "CantaLuz Kids è una mia produzione integrale: testi, musica, animazione e montaggio. Se il tuo progetto ha bisogno di cartoni animati o canzoni per bambini, lo realizziamo insieme.",
+    "cta": "Visita il canale CantaLuz",
+    "kids": [
+      { "t": "Radar de amor", "s": "CantaLuz Kids", "yt": "T91nsv-3Bdc" },
+      { "t": "Bambú bailarín del viento", "s": "CantaLuz Kids", "yt": "6YwmXmC2xnc" }
+    ]
+  },
+  "microbit": {
+    "kicker": "Micro:bit · robotica educativa",
+    "titleHtml": "<span class=\"word\">Imparare</span> <span class=\"word\">giocando</span> <span class=\"word\">con</span> <span class=\"word\">i</span> <span class=\"f2 word\" style=\"font-size:1.1em;color:var(--naranja)\">robot</span>",
+    "lead": "Mi occupo di robotica educativa con micro:bit. Queste sono app gratuite che ho creato per la classe: funzionano direttamente dal browser (interfaccia in spagnolo).",
+    "app1Title": "Riconoscimento facciale",
+    "app1Desc": "Rileva volti ed espressioni tramite webcam e invia i dati in tempo reale al tuo micro:bit.",
+    "app2Title": "Telecomando Bluetooth",
+    "app2Desc": "Guida il tuo micro:bit con le frecce dal cellulare. I comandi sono personalizzabili.",
+    "openApp": "Apri l'app",
+    "trainTitle": "Formazione in robotica educativa",
+    "trainDesc": "Contattami per laboratori con bambini, ragazzi e docenti.",
+    "trainSubject": "Formazione in robotica educativa",
+    "trainCta": "Richiedi una formazione",
+    "moreHtml": "C'è altro: <a href=\"https://profevale.com.ar/AppMicrobitTeachable/index.html\" target=\"_blank\" rel=\"noopener\">Teachable Machine + micro:bit</a> e <a href=\"https://profevale.com.ar/AppMicrobitImageTrainer/index.html\" target=\"_blank\" rel=\"noopener\">addestratore di immagini</a>."
+  },
+  "noticias": {
+    "kicker": "Articoli IA",
+    "titleHtml": "<span class=\"word\">I</span> <span class=\"word\">miei</span> <span class=\"word\">articoli</span> <span class=\"word\">sull'</span><span class=\"f2 word\" style=\"font-size:1.1em\">IA</span>",
+    "lead": "Articoli basati su fonti verificate, per comprendere l'intelligenza artificiale senza gergo tecnico e rafforzare il nostro pensiero critico.",
+    "cta": "Leggi gli Articoli IA",
+    "laptopBar": "articoli",
+    "laptopKicker": "Articoli IA · oggi",
+    "laptopHeadline": "L'IA nel lavoro: cosa cambia e cosa no"
+  },
+  "sobreMi": {
+    "imgAlt": "Profe Vale, docente di IA, su sfondo chiaro",
+    "kicker": "Chi sono",
+    "titleHtml": "<span class=\"word\">La</span> <span class=\"word\">tecnologia</span> <span class=\"word\">come</span> <span class=\"word\">missione</span>",
+    "hand": "insegnare per potenziare",
+    "p1": "Sono Vale Bodnar (Profe Vale), docente, analista di sistemi e produttrice audiovisiva specializzata in tecnologia educativa, comunicazione transmediale e intelligenza artificiale applicata. Sono laureata in Informatica Educativa e sto completando un master in Comunicazione Transmediale.",
+    "p2": "Come missionaria cristiana ho vissuto molte avventure in tre continenti, reinventandomi anche professionalmente: docenza in Argentina, programmazione in Italia, produzione audiovisiva in Burundi e robotica educativa in Uruguay.",
+    "p3": "In questi ultimi anni, tenendo laboratori di IA, vedo che può potenziarci... o lasciarci ai margini. Sento che l'IA ci sta spingendo a riflettere su ciò che ci rende davvero umani. E per farlo, bisogna conoscerla.",
+    "p4": "Posso accompagnarti in questo percorso.",
+    "facts": ["Informatica educativa", "Produzione audiovisiva", "Robotica educativa", "Comunicazione transmediale"]
+  },
+  "preinscripcion": {
+    "kicker": "Preiscrizione · laboratori tematici 2027",
+    "titleHtml": "<span class=\"word\">Iscriviti</span> <span class=\"word\">e</span> <span class=\"word\">ti</span> <span class=\"f2 word\" style=\"font-size:1.1em\">avviso</span>",
+    "lead": "Laboratori online in piccoli gruppi. Dimmi quali ti interessano, senza impegno: con le tue risposte organizzo il calendario 2027 e ti avviso quando apre ciascuno.",
+    "legend": "Quattro aree, dodici laboratori",
+    "areas": [
+      {
+        "title": "Strumenti di base e produttività",
+        "desc": "Prompt con il metodo C.O.R.F.E., privacy e sicurezza, studiare con NotebookLM."
+      },
+      {
+        "title": "Creatività, storie e audiovisivo",
+        "desc": "Sceneggiature senza foglio bianco, storytelling, foto di prodotto con criterio."
+      },
+      {
+        "title": "Imprenditoria, lavoro e progetti",
+        "desc": "Imprenditori, social media, ONG e report d'impatto, ricerca di lavoro."
+      },
+      {
+        "title": "Accompagnamento, docenza e famiglia",
+        "desc": "Infanzia e schermi, adolescenti e cittadinanza digitale."
+      }
+    ],
+    "cta": "Compila il modulo",
+    "note": "Nel modulo di Google trovi tutti e dodici i laboratori nel dettaglio (in spagnolo). Bastano un paio di minuti."
+  },
+  "faq": {
+    "kicker": "Domande frequenti",
+    "title": "Domande e risposte sui laboratori",
+    "items": [
+      {
+        "q": "Devo sapere programmare o avere basi tecniche?",
+        "a": "No. I laboratori partono da zero e sono pensati per adulti (soprattutto over 40), docenti e organizzazioni senza conoscenze pregresse. Ci concentriamo su attività concrete: riassumere testi lunghi, organizzare informazioni, studiare e risparmiare tempo."
+      },
+      {
+        "q": "È sicuro inserire la mia email o dati personali quando uso l'IA?",
+        "a": "Creare un account con un indirizzo email è una prassi normale, come per qualsiasi servizio digitale. A lezione vediamo regole chiare sulla privacy: quali dati non vanno mai inseriti, come proteggere le informazioni sensibili e come usare l'IA con serenità e senso etico."
+      },
+      {
+        "q": "Fai corsi per scuole, ONG e progetti con micro:bit?",
+        "a": "Sì. Progetto percorsi formativi su misura per scuole, ONG e progetti di cooperazione internazionale, integrando alfabetizzazione sull'intelligenza artificiale e robotica educativa con micro:bit, con uno sguardo etico e pedagogico centrato sulla persona."
+      },
+      {
+        "q": "Come si svolgono i laboratori?",
+        "a": "Sono laboratori pratici dal vivo, online e in piccoli gruppi, con spiegazioni chiare ed esercitazioni passo dopo passo. Per organizzazioni e aziende li costruisco anche su misura."
+      }
+    ]
+  },
+  "contacto": {
+    "kicker": "Contatti",
+    "titleHtml": "<span class=\"word\">Tu,</span> <span class=\"word\">la</span> <span class=\"word\">tua</span> <span class=\"word\">organizzazione</span> <span class=\"word\">o</span> <span class=\"word\">azienda</span> <span class=\"word\">avete</span> <span class=\"word\">bisogno</span> <span class=\"word\">di</span> <span class=\"word\">un'</span><span class=\"f2 word\" style=\"font-size:1.1em;color:var(--naranja);transform:rotate(-3deg)\">introduzione</span> <span class=\"word\">all'IA?</span>",
+    "lead": "Puoi contattarmi anche se hai bisogno di video (con o senza IA) per la tua organizzazione. Raccontami di cosa hai bisogno e lo progettiamo insieme.",
+    "cta1": "Scrivimi",
+    "cta1Subject": "Vorrei un'introduzione all'IA",
+    "cta2": "Chiedimi un video",
+    "cta2Subject": "Vorrei un video per la mia organizzazione",
+    "logoAria": "Il logo di ProfeVale si compone da solo"
+  },
+  "footer": {
+    "kofi": "Offrimi un caffè",
+    "backToTop": "Torna all'inizio",
+    "legalPrefix": "© 2026 ProfeVale.IA · Sviluppato e coordinato da Valeria Alejandra Bodnar (Vale Bodnar) · Esquel, Chubut, Argentina"
+  },
+  "ui": {
+    "modalAria": "Video",
+    "modalCloseAria": "Chiudi video",
+    "modalOpenExternal": "Apri sul sito originale",
+    "watchVideoAriaPrefix": "Guarda il video: "
+  }
+}

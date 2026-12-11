@@ -1,0 +1,90 @@
+{
+  "image_alt": "Photographie éditoriale au 35 mm des mains d'une illustratrice travaillant avec des aquarelles, des pinceaux et des croquis au crayon sur une table en bois baignée par la lumière naturelle d'une fenêtre.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "En examinant les outils proposés aujourd'hui pour freiner la collecte automatique d'images et de textes — comme le fichier `robots.txt`, les balises `NoAI` et les blocages actifs sur le réseau — ainsi qu'une enquête détaillée menée auprès de **203 artistes professionnels**, un fossé immense apparaît entre ce que promettent les solutions techniques volontaires et ce que vivent les travailleurs créatifs au quotidien.\n\nCe fossé se résume à trois obstacles très concrets :\n\n- **Le manque d'information claire (sensibilisation) :** alors que plus de 97 % des artistes interrogés souhaitaient disposer d'un outil pour bloquer les robots d'indexation de l'IA, **59 % n'avaient jamais entendu parler de `robots.txt`**, ce vieux fichier texte créé il y a des décennies pour indiquer quelles parties d'un site les moteurs de recherche peuvent lire. Demander à un dessinateur de configurer des règles techniques cachées, c'est comme exiger d'un boulanger qu'il conçoive lui-même sa serrure électronique pour empêcher qu'on entre dans sa boutique la nuit.\n- **Le manque de pouvoir réel sur les plateformes (capacité d'agir) :** la plupart des illustrateurs ne gèrent pas leur propre serveur, mais publient leurs portfolios sur des plateformes commerciales populaires. Beaucoup de ces services ne permettent tout simplement pas de modifier le fichier `robots.txt` et n'offrent pas non plus de bouton simple pour s'opposer à la collecte par l'IA, laissant le créateur sans véritable capacité de décision sur son œuvre.\n- **Les limites des accords volontaires (efficacité) :** même lorsqu'un site pose le panneau « défense d'entrer » grâce à `robots.txt`, le protocole repose entièrement sur la bonne volonté de celui qui collecte les données. Des mesures à grande échelle sur le web ont révélé que plusieurs robots liés à des outils d'IA ignorent purement et simplement ces signaux administratifs, ce qui oblige à recourir à des blocages techniques plus complexes que peu d'artistes individuels peuvent maintenir seuls.\n\nEn somme, le problème n'est pas que les créateurs « refusent de s'adapter » : le problème est que le système actuel fait peser toute la charge de la défense sur la partie la plus vulnérable, tandis que les grandes plateformes extraient le travail humain à l'échelle industrielle.",
+      "heading": "Ce qui se passe vraiment quand 203 artistes tentent de protéger leurs œuvres"
+    },
+    "hook": {
+      "content": "Lorsqu'un illustrateur, une photographe ou un écrivain montre son travail sur internet pour trouver des clients, il fait exactement comme un artisan qui dispose ses pièces dans la vitrine de sa boutique : il invite à regarder, à découvrir son style et à apprécier un savoir-faire construit au fil des années. Personne n'imagine qu'exposer une œuvre en public autorise une usine automatisée à passer au petit matin, à photocopier tout le catalogue et à entraîner une machine pour imiter ce style sans permission ni rémunération.\n\nDans le débat sur l'intelligence artificielle générative, on entend souvent dire que les machines « apprennent exactement comme une personne qui visite un musée ». Mais dès qu'on observe ce qui se passe concrètement sur le web — en interrogeant plus de deux cents artistes professionnels et en mesurant le comportement des robots d'indexation automatique de l'IA (*AI crawlers*) —, la réalité dément aussitôt cette comparaison.",
+      "heading": "Si vous accrochiez vos dessins dans la vitrine de votre atelier, cela voudrait-il dire que n'importe qui pourrait les copier pour les revendre ?"
+    },
+    "humanistic": {
+      "content": "Un dessin, une chronique ou une photographie ne naissent pas de rien : ils condensent des heures de pratique, des essais, des erreurs, un regard singulier et le gagne-pain d'une famille. Comparer l'apprentissage lent et situé d'un être humain à l'absorption industrielle de millions d'œuvres d'autrui efface une différence essentielle : lorsqu'une personne s'inspire d'une autre, elle dialogue avec une tradition ; lorsqu'un système commercial aspire des œuvres sans permission ni crédit pour concurrencer leurs propres auteurs, il porte atteinte à la dignité du travail.\n\nDéfendre les créateurs ne signifie pas freiner l'innovation technologique, mais rappeler une règle élémentaire de vivre-ensemble équitable : on ne construit pas l'avenir en s'appropriant gratuitement l'effort de celles et ceux qui rendent possible la culture dont nous profitons chaque jour.",
+      "heading": "Derrière chaque trait, il y a du temps de vie et un métier"
+    },
+    "transparency": {
+      "content": "- **Article élaboré avec l'assistance de l'Intelligence Artificielle.**\n- **Image d'illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Liu, E., Luo, E., Shan, S., Voelker, G. M., Zhao, B. Y., & Savage, S. (2024). *Somesite I Used To Crawl: Awareness, Agency and Efficacy in Protecting Content Creators From AI Crawlers*. Accepté à l'ACM Internet Measurement Conference (IMC). Disponible sur [arXiv (arXiv:2411.15091)](https://arxiv.org/abs/2411.15091).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "derechos-autor-ilustradores-rastreadores-ia",
+  "source_hash": "7399cebb35700d25",
+  "summary": "Même si la grande majorité des artistes professionnels souhaite protéger ses œuvres contre les robots d'indexation de l'IA, une enquête menée auprès de 203 créateurs montre que les barrières techniques, les plateformes fermées et les accords volontaires sans contrôle les privent d'un réel pouvoir.",
+  "tags": [
+    "droits d'auteur",
+    "artistes",
+    "métier créatif",
+    "robots.txt",
+    "IA generativa"
+  ],
+  "title": "Droits d'auteur et illustrateurs face à l'IA générative : inspiration humaine ou copie massive ?",
+  "widget": {
+    "controlsLabel": "Choisissez un obstacle",
+    "items": [
+      {
+        "avoidList": [
+          "Supposer que la personne qui n'a pas configuré une règle technique a donné son consentement pour entraîner des modèles.",
+          "Faire peser sur l'artiste individuel des tâches d'ingénierie informatique pour défendre son gagne-pain."
+        ],
+        "doList": [
+          "Expliquer en langage simple quelles options existent aujourd'hui sur chaque plateforme avant de mettre en ligne des créations originales.",
+          "Exiger des avis clairs et compréhensibles par défaut sur les sites où publient les créateurs."
+        ],
+        "heading": "Des outils pensés pour des techniciens, pas pour des créateurs",
+        "label": "1. Sensibilisation",
+        "metaphor": "C'est comme accrocher un panneau « entrée interdite » rédigé en code postal et caché derrière la porte.",
+        "status": "59 % des 203 artistes ne connaissaient pas robots.txt",
+        "summary": "Les mécanismes actuels d'exclusion exigent de connaître des fichiers et des balises de programmation très éloignés du métier quotidien d'un illustrateur ou d'un enseignant.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Accepter comme une fatalité que montrer son travail sur internet revienne à le céder sans condition.",
+          "Laisser les décisions de consentement uniquement entre les mains d'intermédiaires commerciaux."
+        ],
+        "doList": [
+          "Vérifier les conditions d'utilisation et les options de confidentialité avant de concentrer toute une œuvre sur une seule plateforme.",
+          "Soutenir les revendications collectives des associations d'illustrateurs, de photographes et d'auteurs pour exiger de véritables contrôles."
+        ],
+        "heading": "Publier sur un portfolio tiers fait perdre le contrôle",
+        "label": "2. Capacité d'agir",
+        "metaphor": "Comme louer un local dans une galerie où le propriétaire vous empêche de baisser le rideau quand vous fermez.",
+        "status": "De nombreuses plateformes empêchent l'auteur de décider",
+        "summary": "Beaucoup de grands services de portfolios et d'hébergement web ne permettent tout simplement pas de modifier les règles anti-collecte ni d'activer des interrupteurs clairs.",
+        "tone": "celeste"
+      },
+      {
+        "avoidList": [
+          "Confondre l'inspiration personnelle d'un apprenti humain avec l'extraction automatisée et massive de milliers d'œuvres.",
+          "Se fier uniquement à des codes de conduite volontaires sans audit."
+        ],
+        "doList": [
+          "Promouvoir des cadres légaux qui exigent le consentement préalable (opt-in), la transparence sur les données d'entraînement et une rémunération juste.",
+          "Valoriser et commander des œuvres humaines originales dans les écoles, les maisons d'édition et les projets locaux."
+        ],
+        "heading": "Sans règles obligatoires, demander la permission ne suffit pas",
+        "label": "3. Efficacité",
+        "metaphor": "Comme peindre une ligne sur le trottoir sans aucun règlement municipal pour sanctionner celui qui se gare dessus.",
+        "status": "Les panneaux volontaires sont ignorés sans contrôle",
+        "summary": "Les mesures web ont montré que plusieurs robots d'indexation désobéissent tout simplement aux signaux volontaires d'exclusion, rendant l'autorégulation insuffisante.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Enquête auprès de 203 artistes et mesures web (2024) · Voir la référence complète ci-dessous",
+    "subtitle": "Touchez chaque obstacle pour comprendre ce qui dysfonctionne aujourd'hui sur internet et quels changements de fond sont nécessaires.",
+    "title": "Pourquoi il est aujourd'hui si difficile de protéger une œuvre sur internet face aux robots de l'IA",
+    "type": "interactive-matrix"
+  }
+}

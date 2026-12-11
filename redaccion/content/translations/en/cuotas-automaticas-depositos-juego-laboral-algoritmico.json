@@ -1,0 +1,88 @@
+{
+  "image_alt": "35mm editorial film photograph of a break area inside a warehouse with shelves of cardboard boxes in the background: resting on a wooden pallet are a metal thermos with mate, a powered-off handheld scanner, and a pair of work gloves lit by warm window light.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Over **two years of interviews with workers and observation of their online communities** at **Amazon** fulfillment centers, it became clear that algorithmic management is not an abstract screen: it is a physical and digital web made up of handheld scanners, internal apps like *A-to-Z*, and strict real-time productivity metrics, such as time between scans and the expected pace per task (*takt time*).\n\nThe first major feature of this system is **quantified objectification**: the platform tends to view the worker primarily as a data point on a spreadsheet. If someone's physical pace shifts due to fatigue, a misplaced box, or simply the hours wearing on, the algorithm does not see the human effort behind the delay; it only logs a drop in score.\n\nThink of it like a treadmill that never asks if your knees hurt, yet grades you on how many steps you took per minute. Faced with that constant pressure, workers are not passive cogs: they turn to what the sociology of work calls **\"work games.\"** They invent everyday micro-strategies, small practical shortcuts, and their own ways of organizing tasks to meet the system's quotas, earn brief physical breathers, and hold onto some margin of control over their own bodies and time.\n\nYet an important paradox emerges: while these workarounds help people get through the shift, they can also end up legitimizing the rules of the game if the underlying design is never questioned. That is why it is urgent for those who build workplace technology and those who set labor standards to stop optimizing solely for delivery speed and start listening to the real physical and human conditions inside the warehouse.",
+      "heading": "What two years of listening to warehouse workers reveal"
+    },
+    "hook": {
+      "content": "Every time we buy something online and the box shows up at our doorstep the very next day, we rarely see the human work that made that delivery possible. Behind that click lie massive warehouses where real people walk miles, lift heavy loads, and sort merchandise for entire shifts. Now imagine doing all that physical work while a scanner in your hand tracks your speed second by second, calculates your target pace, and alerts a central system if you slow down for a few minutes to drink water or stretch your back.\n\nInside modern fulfillment centers, a quiet reality unfolds out of public view: algorithmic management behind closed doors. Two years of interviews and observation alongside Amazon warehouse workers shifted the spotlight away from street-level delivery apps to listen to what the people keeping the whole machine running experience from the inside.",
+      "heading": "What goes through your mind when a package arrives at your door the next day—and someone had to race against a clock that never gets tired to get it there?"
+    },
+    "humanistic": {
+      "content": "When a system turns an entire shift's physical effort into a race against the stopwatch, it is worth returning to wisdom that precedes us by more than a century. In 1891, the social encyclical *Rerum Novarum* set down a golden rule that carries renewed force in the age of scanners and algorithms: you cannot demand a workload from a worker that exceeds their strength, nor treat their labor as a mere commodity detached from their person. Rest, health, and respect for human pacing are not optional perks—they are an inseparable part of justice.\n\nWithin that same humanist horizon, the vision that inspires *Magnifica Humanitas* invites us to safeguard the irreducible greatness of every man and woman who works. Behind every shipped box are tired hands, families waiting at home, and a dignity that no automated score can ever measure or replace. True innovation in logistics is not about squeezing seconds out of the human body, but about putting machines at the service of a healthier, fairer life for those who keep our everyday world moving.",
+      "heading": "The working body is not a scoreboard"
+    },
+    "transparency": {
+      "content": "- **Article prepared with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Cheon, E., & Erickson, I. (2025). *Fulfillment of the Work Games: Warehouse Workers' Experiences with Algorithmic Management*. *Proceedings of the ACM on Human-Computer Interaction* (CSCW). Preprint available at [arXiv:2508.09438](https://arxiv.org/abs/2508.09438).",
+      "heading": "Verified reference and transparency"
+    }
+  },
+  "slug": "cuotas-automaticas-depositos-juego-laboral-algoritmico",
+  "source_hash": "20d92fcadbac8fd1",
+  "summary": "In large fulfillment centers, handheld scanners and automated quotas turn physical effort into a second-by-second score. Here is how workers experience this pressure and the strategies they create to protect their health and autonomy.",
+  "tags": [
+    "work",
+    "logistics",
+    "algorithmic management",
+    "human dignity",
+    "Rerum Novarum",
+    "arXiv"
+  ],
+  "title": "Working Under Automated Quotas in a Warehouse: What the Voices of Those Living the 'Work Game' Reveal",
+  "widget": {
+    "controlsLabel": "Select a dimension",
+    "items": [
+      {
+        "avoidList": [
+          "Treating a machine's constant output as if it were the natural standard for a human being."
+        ],
+        "doList": [
+          "Set work paces compatible with physical health, rest breaks, and workers of different ages.",
+          "Ensure human supervision capable of understanding unexpected obstacles and real effort."
+        ],
+        "heading": "When the scanner turns a tired body into a score",
+        "label": "Second-by-second tracking",
+        "metaphor": "Asking a runner to hold their starting sprint speed for eight hours straight without ever looking at the terrain.",
+        "status": "Key finding · Quantified objectification",
+        "summary": "Tracking systems log strict intervals between scans and fixed speed targets, reducing complex physical labor to automated numbers.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Responding to workers' attempts to catch their breath by tightening automated control even further."
+        ],
+        "doList": [
+          "Listen to the practical experience of people who know the warehouse from the inside before changing workflows.",
+          "Recognize that workers' ingenuity deserves formal dialogue rather than being forced underground."
+        ],
+        "heading": "Human ingenuity finds breathing room inside a rigid system",
+        "label": "Work games",
+        "metaphor": "When house rules are too rigid, people learn to walk on tiptoe instead of being able to talk openly at the table.",
+        "status": "Everyday response · Worker micro-strategies",
+        "summary": "Workers develop local tactics to keep up their metrics, reclaim a few brief minutes of rest, and ease the pressure of constant monitoring.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Assuming that all workplace automation is neutral or inevitable in its current design."
+        ],
+        "doList": [
+          "Promote clear transparency standards around metrics and performance evaluation in warehouses and factories.",
+          "Value reasonable delivery windows as consumers that do not demand inhumane work paces."
+        ],
+        "heading": "Logistical efficiency cannot come at the expense of the worker's health",
+        "label": "Redesigning with dignity",
+        "metaphor": "Organizing a workshop so the job gets done well without breaking the back of the person doing it.",
+        "status": "Core proposal · Technology at the service of the person",
+        "summary": "Rethinking workplace software means examining the economic forces behind the metrics and designing tools that protect well-being and autonomy.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Ethnographic evidence in fulfillment centers (2025) · See full reference below",
+    "subtitle": "Explore three everyday keys to algorithmic management to understand what happens behind the scenes in logistics.",
+    "title": "How algorithmic management works in a warehouse—and what its workers learn",
+    "type": "interactive-matrix"
+  }
+}

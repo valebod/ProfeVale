@@ -2,28 +2,30 @@
 // Generador de widgets interactivos accesibles (Chart.js + tabla semántica alternativa, o matriz HTML/CSS interactiva).
 
 import { escapeHtml } from "./markdown.mjs";
+import { UI_STRINGS } from "./i18n.mjs";
 
 /**
  * Renderiza el widget definido en la sección [widget] (JSON).
  * Cumple WCAG 1.1.1: todo gráfico Chart.js incluye una tabla de datos semántica desplegable accesible.
  */
-export function renderInteractiveWidget(widgetConfig, slug) {
+export function renderInteractiveWidget(widgetConfig, slug, lang = "es") {
   if (!widgetConfig || !widgetConfig.type) return "";
+  const wStrings = (UI_STRINGS[lang] || UI_STRINGS.es).widget;
 
   if (widgetConfig.type === "chartjs") {
-    return renderChartJsWidget(widgetConfig, slug);
+    return renderChartJsWidget(widgetConfig, slug, wStrings);
   }
   if (widgetConfig.type === "interactive-matrix") {
-    return renderInteractiveMatrixWidget(widgetConfig, slug);
+    return renderInteractiveMatrixWidget(widgetConfig, slug, wStrings);
   }
   if (widgetConfig.type === "bar-comparison") {
-    return renderCssBarComparison(widgetConfig, slug);
+    return renderCssBarComparison(widgetConfig, slug, wStrings);
   }
 
   return "";
 }
 
-function renderChartJsWidget(cfg, slug) {
+function renderChartJsWidget(cfg, slug, wStrings) {
   const widgetId = `widget-chart-${slug}`;
   const tableRows = (cfg.tableRows || [])
     .map(
@@ -34,7 +36,7 @@ function renderChartJsWidget(cfg, slug) {
     )
     .join("\n");
 
-  const tableHeaders = (cfg.tableHeaders || ["Indicador", "Valor"])
+  const tableHeaders = (cfg.tableHeaders || wStrings.defaultHeaders)
     .map((h) => `<th scope="col">${escapeHtml(h)}</th>`)
     .join("");
 
@@ -43,7 +45,7 @@ function renderChartJsWidget(cfg, slug) {
   return `
 <section class="editorial-widget" aria-labelledby="${widgetId}-title">
   <div class="widget-header">
-    <span class="widget-kicker">Visualización interactiva de datos verificados</span>
+    <span class="widget-kicker">${escapeHtml(wStrings.chartKicker)}</span>
     <h3 id="${widgetId}-title">${escapeHtml(cfg.title)}</h3>
     ${cfg.subtitle ? `<p class="widget-subtitle">${escapeHtml(cfg.subtitle)}</p>` : ""}
   </div>
@@ -54,7 +56,7 @@ function renderChartJsWidget(cfg, slug) {
     </div>
     <figcaption class="widget-caption">
       ${escapeHtml(cfg.caption || "")}
-      ${cfg.sourceNote ? ` <span class="widget-source">Fuente: ${escapeHtml(cfg.sourceNote)}</span>` : ""}
+      ${cfg.sourceNote ? ` <span class="widget-source">${escapeHtml(wStrings.sourceLabel)} ${escapeHtml(cfg.sourceNote)}</span>` : ""}
     </figcaption>
   </figure>
 
@@ -63,7 +65,7 @@ function renderChartJsWidget(cfg, slug) {
   ${
     tableRows
       ? `<details class="widget-accessible-table">
-    <summary>Ver los mismos datos en tabla accesible</summary>
+    <summary>${escapeHtml(wStrings.accessibleTableSummary)}</summary>
     <div class="table-scroll">
       <table>
         <caption>${escapeHtml(cfg.title)}</caption>
@@ -79,7 +81,7 @@ function renderChartJsWidget(cfg, slug) {
 </section>`;
 }
 
-function renderInteractiveMatrixWidget(cfg, slug) {
+function renderInteractiveMatrixWidget(cfg, slug, wStrings) {
   const widgetId = `widget-matrix-${slug}`;
   const items = cfg.items || [];
 
@@ -111,15 +113,15 @@ function renderInteractiveMatrixWidget(cfg, slug) {
         <p>${escapeHtml(item.summary)}</p>
         <div class="matrix-grid">
           <div class="matrix-box">
-            <h5>Qué conviene priorizar</h5>
+            <h5>${escapeHtml(wStrings.matrixDo)}</h5>
             <ul>${(item.doList || []).map((li) => `<li>${escapeHtml(li)}</li>`).join("")}</ul>
           </div>
           <div class="matrix-box matrix-box--caution">
-            <h5>Qué conviene evitar</h5>
+            <h5>${escapeHtml(wStrings.matrixAvoid)}</h5>
             <ul>${(item.avoidList || []).map((li) => `<li>${escapeHtml(li)}</li>`).join("")}</ul>
           </div>
         </div>
-        ${item.metaphor ? `<p class="matrix-metaphor"><strong>En palabras simples:</strong> ${escapeHtml(item.metaphor)}</p>` : ""}
+        ${item.metaphor ? `<p class="matrix-metaphor"><strong>${escapeHtml(wStrings.matrixMetaphor)}</strong> ${escapeHtml(item.metaphor)}</p>` : ""}
       </div>`
     )
     .join("\n");
@@ -127,12 +129,12 @@ function renderInteractiveMatrixWidget(cfg, slug) {
   return `
 <section class="editorial-widget editorial-widget--matrix" aria-labelledby="${widgetId}-title">
   <div class="widget-header">
-    <span class="widget-kicker">Guía práctica interactiva</span>
+    <span class="widget-kicker">${escapeHtml(wStrings.matrixKicker)}</span>
     <h3 id="${widgetId}-title">${escapeHtml(cfg.title)}</h3>
     ${cfg.subtitle ? `<p class="widget-subtitle">${escapeHtml(cfg.subtitle)}</p>` : ""}
   </div>
 
-  <div class="matrix-controls" role="group" aria-label="${escapeHtml(cfg.controlsLabel || "Seleccioná un escenario")}">
+  <div class="matrix-controls" role="group" aria-label="${escapeHtml(cfg.controlsLabel || wStrings.matrixControlsFallback)}">
     ${buttonsHtml}
   </div>
 
@@ -140,11 +142,11 @@ function renderInteractiveMatrixWidget(cfg, slug) {
     ${panelsHtml}
   </div>
 
-  ${cfg.sourceNote ? `<p class="widget-caption"><span class="widget-source">Basado en: ${escapeHtml(cfg.sourceNote)}</span></p>` : ""}
+  ${cfg.sourceNote ? `<p class="widget-caption"><span class="widget-source">${escapeHtml(wStrings.basedOnLabel)} ${escapeHtml(cfg.sourceNote)}</span></p>` : ""}
 </section>`;
 }
 
-function renderCssBarComparison(cfg, slug) {
+function renderCssBarComparison(cfg, slug, wStrings) {
   const widgetId = `widget-bars-${slug}`;
   const bars = (cfg.items || [])
     .map(
@@ -164,11 +166,11 @@ function renderCssBarComparison(cfg, slug) {
   return `
 <section class="editorial-widget" aria-labelledby="${widgetId}-title">
   <div class="widget-header">
-    <span class="widget-kicker">Comparativa visual verificada</span>
+    <span class="widget-kicker">${escapeHtml(wStrings.barsKicker)}</span>
     <h3 id="${widgetId}-title">${escapeHtml(cfg.title)}</h3>
     ${cfg.subtitle ? `<p class="widget-subtitle">${escapeHtml(cfg.subtitle)}</p>` : ""}
   </div>
   <div class="css-bars">${bars}</div>
-  ${cfg.sourceNote ? `<p class="widget-caption"><span class="widget-source">Fuente: ${escapeHtml(cfg.sourceNote)}</span></p>` : ""}
+  ${cfg.sourceNote ? `<p class="widget-caption"><span class="widget-source">${escapeHtml(wStrings.sourceLabel)} ${escapeHtml(cfg.sourceNote)}</span></p>` : ""}
 </section>`;
 }

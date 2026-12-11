@@ -1,0 +1,89 @@
+{
+  "image_alt": "35 mm editorial photograph in soft morning light showing solar panels and a small transformer station surrounded by wild grasslands and green hills with wind turbines in the distance.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "The starting point is a very clear critique: many “AI ethics” codes from big tech companies stop at cosmetic good intentions while ignoring the full material and social impact of what they build. In response, the **SustAIn** index brings together a public set of **concrete criteria and indicators** aligned with the UN Sustainable Development Goals and the planet's ecological limits.\n\nThink of it like checking the entire recipe for a meal, not just a pretty photo of the finished dish. SustAIn evaluates an AI system across **its entire life cycle**: from mining minerals to manufacture chips and the electricity consumption of data centers, to how models are trained, how they are used in everyday life, and what happens when they are retired.\n\nTo achieve this holistic view, the index rests on three inseparable pillars:\n\n- **Environmental sustainability:** measures energy consumption, greenhouse gas emissions, and natural resource use. Practical case studies analyzed in sectors such as energy, mobility, and e-commerce reveal a key risk known as the *rebound effect*: sometimes an AI system saves a bit of energy on a power grid, but the massive leap in computing power it needs to run ends up eating away those savings.\n- **Social sustainability:** looks at whether the system respects human rights, avoids automated discrimination, and ensures decent working conditions for the people labeling data behind the scenes—tasks that are often invisible and poorly paid.\n- **Economic sustainability:** watches to make sure artificial intelligence does not concentrate economic power even further in a handful of giant corporations, squeezing out small projects, cooperatives, or local initiatives.\n\nAlongside these criteria, SustAIn also published an **open self-assessment tool** using a traffic-light logic, designed so organizations, governments, and developers can audit their own systems before boasting about sustainability.",
+      "heading": "What the SustAIn Index Measures, in Plain Terms"
+    },
+    "hook": {
+      "content": "Whenever we buy a home appliance, we check that color-coded energy label that tells us whether it saves electricity or will send our utility bill soaring at the end of the month. Nobody settles for a salesperson saying “it's very green” without showing a single number. Yet when it comes to artificial intelligence, many companies promise their systems will save the climate, optimize harvests, and protect the planet, while sweeping under the rug how much electricity, water, and precarious labor it takes to keep those machines running.\n\nTo pull back that curtain and dismantle empty green marketing—what is now known as *greenwashing*—**SustAIn** was created in Europe: the first Sustainability Index designed specifically for artificial intelligence systems.",
+      "heading": "If someone sold you an “eco-friendly” refrigerator but never showed how much electricity it uses, would you believe them?"
+    },
+    "humanistic": {
+      "content": "Behind the technical debate over chips and servers lies a deeply human, everyday question: what are we using our ingenuity for? When we reduce sustainability to an ad campaign with green leaves on a screen, we only fool ourselves. Caring for our common home means recognizing that we live on a planet with finite resources and in communities made up of real flesh-and-blood people.\n\nThe value of the SustAIn index is that it hands us back a sensible compass for everyday civic common sense. It does not call for rejecting science or turning back the clock, but for setting reasonable limits: using artificial intelligence only when it delivers genuine good, honestly measuring what it costs in energy and human dignity, and remembering that no promise of future efficiency justifies neglecting water, the climate, and our neighbors today.",
+      "heading": "Caring for Our Common Home Starts with Asking Uncomfortable Questions"
+    },
+    "transparency": {
+      "content": "- **Article drafted with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Rohde, F., Wagner, J., Meyer, A., Reinhard, P., Voss, M., Petschow, U., & Mollen, A. (2021–2023). *SustAIn: The Sustainability Index for Artificial Intelligence* (SCAIS Framework). Berlin: AlgorithmWatch, Institute for Ecological Economy Research (IÖW), and DAI-Labor (TU Berlin). Available at [AlgorithmWatch — SustAIn: The Sustainability Index for Artificial Intelligence](https://algorithmwatch.org/en/sustain/).",
+      "heading": "Verified Reference and Transparency"
+    }
+  },
+  "slug": "ia-y-crisis-climatica-que-mide-indice-sustain",
+  "source_hash": "21e43b2f7061e663",
+  "summary": "Behind promises of “green AI,” the SustAIn index offers concrete criteria and indicators to assess whether an artificial intelligence system truly cares for the environment, human labor, and social justice.",
+  "tags": [
+    "sustainability",
+    "climate",
+    "AlgorithmWatch",
+    "SustAIn",
+    "greenwashing",
+    "AI ethics"
+  ],
+  "title": "Will AI Save the Planet or Deepen the Climate Crisis? What the SustAIn Index Measures",
+  "widget": {
+    "controlsLabel": "Select a sustainability pillar",
+    "items": [
+      {
+        "avoidList": [
+          "Taking eco-friendly slogans at face value without verifiable end-to-end measurements.",
+          "Assuming the digital cloud is weightless and has no physical impact on local land and resources."
+        ],
+        "doList": [
+          "Ask whether the problem truly needs a massive AI model or can be solved with a simpler, low-energy tool.",
+          "Demand public data on emissions and energy consumption from data centers."
+        ],
+        "heading": "Look at the real bill for electricity, water, and minerals",
+        "label": "Environmental pillar",
+        "metaphor": "Like buying a car that brags about great highway mileage while needing a full engine replacement every two months.",
+        "status": "Planetary limits · Energy and life cycle",
+        "summary": "Assesses the full footprint of hardware, training, and everyday use, warning about the rebound effect when computing costs cancel out promised savings.",
+        "tone": "verde"
+      },
+      {
+        "avoidList": [
+          "Separating environmental care from fair working conditions and social cohesion."
+        ],
+        "doList": [
+          "Verify who controls decisions and whether clear human accountability exists.",
+          "Bring into the conversation the invisible labor that sustains model training."
+        ],
+        "heading": "No technology is sustainable if it harms people",
+        "label": "Social pillar",
+        "metaphor": "Organic fruit loses its meaning if the people who harvested it were exploited on the land.",
+        "status": "Human rights · Fair labor and non-discrimination",
+        "summary": "Examines transparency, human autonomy, the absence of discriminatory bias, and the working conditions of those who train and moderate data.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Confusing technological innovation with total dependence on a single giant provider."
+        ],
+        "doList": [
+          "Value open standards, independent audits, and fair competition.",
+          "Support public procurement rules that require verified sustainability criteria."
+        ],
+        "heading": "Preventing a handful of platforms from cornering the whole board",
+        "label": "Economic pillar",
+        "metaphor": "Like a healthy neighborhood where different local shops and trades thrive together, rather than relying on a single corporate storefront.",
+        "status": "Fair markets · Limits on concentration",
+        "summary": "Examines whether an AI system strengthens diverse, open ecosystems or reinforces tech monopolies that shut out local actors.",
+        "tone": "naranja"
+      }
+    ],
+    "sourceNote": "SustAIn Index · sustainability criteria for AI (reference at the end)",
+    "subtitle": "Explore the three dimensions worth checking across an AI system's entire life cycle.",
+    "title": "How to Dismantle AI Greenwashing According to SustAIn",
+    "type": "interactive-matrix"
+  }
+}

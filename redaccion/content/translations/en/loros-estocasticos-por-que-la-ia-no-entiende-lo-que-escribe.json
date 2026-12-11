@@ -1,0 +1,88 @@
+{
+  "image_alt": "35 mm editorial photograph of a wood-paneled study lit by window light: a real green parrot perched on the back of a chair looks at an oak desk holding a classic mechanical typewriter with blank paper, eyeglasses, and stacks of old books.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "For years, one idea went almost unquestioned in the tech industry: gathering more internet data and multiplying computing power always produces better systems. The **stochastic parrot** metaphor was coined precisely to challenge that race and explain, in plain words, what a large language model does—and what it doesn't.\n\nWhy use the image of a **stochastic parrot**? Because \"stochastic\" means based on probabilities. A large language model stitches pieces of text together according to which word tends to follow another across millions of web pages, yet **it has no real-world experience, no communicative intent, and no grasp of meaning**. When a human reader sees a fluent answer, they project sense onto those words—an illusion of understanding—and risk trusting false, fabricated, or misleading claims generated at massive scale.\n\nBehind that surface fluency lie three more concrete risks that rarely show up in advertisements:\n\n- **Environmental costs and inequality:** Training gigantic models demands huge amounts of electricity and servers. Climate-related emissions hit the most vulnerable communities first—people who almost never benefit from these tools and who rarely speak the few dominant languages these systems are trained on.\n- **Garbage piled into the data:** When the internet is scraped in bulk without careful curation, sheer volume makes it impossible to check what gets included. Hate speech, gender or racial stereotypes, and personal data slip right in, while the perspectives of minority communities remain underrepresented or erased altogether.\n- **Languages and cultures frozen in the past:** Because systems repeat patterns already published online, they tend to reproduce historical prejudices as if they were present-day truths and concentrate technological development in the hands of a few companies with multibillion-dollar budgets.\n\nInstead of the \"bigger is always better\" race, a far more sensible path opens up: **assessing environmental and social costs before training**, investing in **smaller, curated, well-documented datasets**, and designing technology with the people affected in mind rather than chasing size records.",
+      "heading": "Why People Talk About 'Stochastic Parrots'—and What Risks Hide Behind the Race for Scale"
+    },
+    "hook": {
+      "content": "Imagine a radio host with a warm, unhurried, and crystal-clear voice. They read a long passage in Finnish or Japanese aloud without stumbling once, honoring every comma and inflection. Anyone listening from the kitchen immediately thinks: *\"They really know this subject inside out.\"* Yet if you ask them afterward what the second paragraph meant, the host looks at you honestly and admits they don't speak a single word of that language—they simply trained their ear to pronounce sequences of sounds with remarkable precision.\n\nThe exact same thing happens to us almost every day when we chat with a chatbot. Because its replies sound polished, confident, and well written, our human brain fills in the gaps and assumes there is someone on the other side who understands, reasons, and checks the truth. In ethical debates about artificial intelligence, that mix-up earned an unforgettable name: **stochastic parrots**.",
+      "heading": "A Radio Host Reading Fluently in a Language They Don't Understand"
+    },
+    "humanistic": {
+      "content": "In our everyday lives, words aren't statistical tokens stacked one after another. When a grandparent tells a story, when a teacher patiently walks through a mistake, or when two friends disagree with respect, someone stands behind what they say because they share a history, a body, and a world with the other person. Human communication grows out of encounter and responsibility.\n\nRemembering that a machine is a **stochastic parrot** isn't about dismissing digital tools or turning our backs on them—it's about putting them in their rightful place. Language makes us a community; that's why clarity, truth, and care for voices less often heard remain tasks only people can carry.",
+      "heading": "Truthful Speech Requires a Shared World, a Body, and Responsibility"
+    },
+    "transparency": {
+      "content": "- **Article drafted with Artificial Intelligence assistance.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Bender, E. M., Gebru, T., McMillan-Major, A., & Shmitchell, S. (2021). *On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?* In *Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency (FAccT '21)*, pp. 610–623. Available at [ACM Digital Library — DOI 10.1145/3442188.3445922](https://dl.acm.org/doi/10.1145/3442188.3445922).",
+      "heading": "Verified Reference and Transparency"
+    }
+  },
+  "slug": "loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe",
+  "source_hash": "35b76e6086326a32",
+  "summary": "Why large language models write fluently without understanding the world, where the 'stochastic parrots' metaphor comes from, and what environmental and cultural costs lie behind the race to build ever-larger systems.",
+  "tags": [
+    "language models",
+    "stochastic parrots",
+    "bias",
+    "environment",
+    "ACM FAccT"
+  ],
+  "title": "Stochastic Parrots: Why Flawless AI Writing Doesn't Mean the Machine 'Understands'",
+  "widget": {
+    "controlsLabel": "Select a key alert",
+    "items": [
+      {
+        "avoidList": [
+          "Assuming it has intent, moral judgment, or genuine knowledge just because it writes with a confident tone.",
+          "Sharing AI-generated text without reviewing it line by line."
+        ],
+        "doList": [
+          "Always verify health facts, dates, laws, or quotes against reliable sources.",
+          "Use the chatbot as a rough draft or idea starter, never as the final authority."
+        ],
+        "heading": "Writing well doesn't mean knowing if something is true",
+        "label": "Illusion of meaning",
+        "metaphor": "A radio host reading a script flawlessly in a language they don't speak: the voice sounds convincing, but it doesn't guarantee understanding.",
+        "status": "Communication risk · Fluency without understanding",
+        "summary": "A probabilistic model combines plausible language patterns with no contact with reality. We are the ones who construct meaning as we read.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Assuming that a model trained on millions of web pages represents all of humanity equally."
+        ],
+        "doList": [
+          "Ask what data and which languages an educational or workplace tool was trained on.",
+          "Support projects that document their sources and protect linguistic diversity."
+        ],
+        "heading": "Scraping the whole internet amplifies existing prejudices",
+        "label": "Uncurated data",
+        "metaphor": "Loading an entire truck full of books without opening a single cover doesn't guarantee you have a good library.",
+        "status": "Cultural risk · Size is not diversity",
+        "summary": "When a training archive is so massive that nobody can inspect it, it sweeps in historical bias, hate speech, and cultural blind spots.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Believing that the only possible progress in AI is multiplying servers and electricity consumption."
+        ],
+        "doList": [
+          "Choose tools proportional to the real problem instead of automating everything just because it's trendy.",
+          "Support public standards and regulations for environmental and data-documentation transparency."
+        ],
+        "heading": "Bigger isn't always better—or fairer",
+        "label": "Footprint and limits",
+        "metaphor": "You don't need to fire up an industrial oven just to toast two slices of bread at home.",
+        "status": "Ethical proposal · Evaluate before scaling",
+        "summary": "It pays to weigh the energy, climate, and social costs before training ever-more-massive models.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Stochastic parrots concept · See full reference at the end",
+    "subtitle": "Explore each dimension to see why fluent writing does not equal understanding or neutrality.",
+    "title": "Three Key Alerts for Using Chatbots Wisely",
+    "type": "interactive-matrix"
+  }
+}

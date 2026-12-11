@@ -1,0 +1,88 @@
+{
+  "image_alt": "Fotografia editoriale su pellicola 35 mm di una scrivania in legno in un ufficio pubblico luminoso con faldoni di pratiche cartacee legati con fettuccia di cotone, moduli stampati e una penna sul tavolo, accanto a una pianta verde e a uno schermo di computer spento su un lato.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Con la promessa di risparmiare risorse e «modernizzare» lo Stato, diversi enti pubblici hanno adottato algoritmi opachi che hanno finito per penalizzare proprio chi aveva più bisogno di tutela. Tre casi reali illustrano il problema con chiarezza:\n\n- **Paesi Bassi e il sistema SyRI:** dal 2014, lo Stato olandese ha utilizzato *Systeem Risico Indicatie* (SyRI), uno strumento segreto che incrociava banche dati su fisco, lavoro, abitazione, istruzione e assicurazione sanitaria per segnalare profili e quartieri con un presunto «rischio di frode» negli aiuti sociali. Nella pratica, l'attenzione è ricaduta in modo sproporzionato sui quartieri a basso reddito e sulle famiglie migranti. In seguito a un'azione legale di sindacati e organizzazioni per i diritti civili, nel febbraio 2020 un tribunale dell'Aia ha dichiarato illegittima la normativa di SyRI per violazione del diritto alla vita privata sancito dalla Convenzione europea dei diritti dell'uomo.\n- **Polonia e il punteggio di disoccupazione:** dal 2014 un sistema automatico classificava le persone disoccupate in profili rigidi che stabilivano a quale tipo di aiuto statale potessero accedere. Un controllo dell'Ufficio supremo di audit polacco e iniziative legali della società civile ne hanno messo in luce la mancanza di trasparenza e hanno dimostrato che **discriminava sistematicamente le madri sole e le persone con disabilità**, portando infine il governo a smantellarlo dopo le sentenze giudiziarie.\n- **Austria e l'algoritmo del servizio per l'impiego (AMS):** ha progettato un modello per prevedere le probabilità di reinserimento lavorativo in base a età, genere, nazionalità, salute e storia pregressa, concentrando il sostegno sul gruppo «intermedio». Nella pratica, l'algoritmo trasformava vecchie disuguaglianze in una regola automatica, assegnando un punteggio inferiore — e quindi meno aiuti — a donne, persone anziane, persone con disabilità e cittadini stranieri.\n\nUsando un paragone quotidiano, è come se un pronto soccorso smettesse di curare il paziente più grave perché le sue statistiche dicono che «costa di più farlo guarire». Questi tre episodi dimostrano qualcosa di altrettanto importante: quando i cittadini, i giornalisti e la giustizia chiedono spiegazioni, questi sistemi ingiusti possono essere fermati e smantellati.",
+      "heading": "Cosa è successo nei Paesi Bassi, in Polonia e in Austria quando lo Stato ha automatizzato gli aiuti"
+    },
+    "hook": {
+      "content": "Pensa a una situazione che qualsiasi famiglia può trovarsi ad affrontare: perdere il lavoro, crescere un figlio da sola o aver bisogno di un sostegno sociale per arrivare a fine mese. A quello sportello pubblico ci si aspetta procedure chiare e uno sguardo umano capace di comprendere il contesto. Ora immagina che, prima ancora di salutarti, un programma segreto incroci i tuoi dati su tasse, casa, salute e quartiere, e ti appiccichi un'etichetta invisibile di «sospetto» o di «caso poco conveniente» senza che nessuno ti spieghi il perché.\n\nLungi dall'essere una storia di fantascienza, questo è già successo in diversi paesi europei. Un'indagine approfondita su oltre un centinaio di sistemi decisionali automatizzati in **16 paesi d'Europa** ha mostrato come funzionano questi strumenti nella pratica — e i casi legati all'assistenza sociale e al lavoro lasciano una lezione urgente per tutto il mondo.",
+      "heading": "Se chiedi aiuto perché hai perso il lavoro, chi decide se meriti sostegno: una persona che ti ascolta o un punteggio segreto?"
+    },
+    "humanistic": {
+      "content": "Quando uno Stato tratta chi attraversa una difficoltà economica come un presunto colpevole sotto sospetto statistico, si spezza il patto più elementare della vita in comunità: prenderci cura gli uni degli altri quando qualcuno inciampa. Un numero non potrà mai cogliere l'impegno di una madre sola che riorganizza la propria vita, né il percorso di un lavoratore anziano che cerca di reinventarsi.\n\nLa buona notizia che lasciano questi casi è profondamente incoraggiante: niente di tutto questo è inevitabile. Dove ci sono stati cittadini organizzati, sindacati, giornalisti d'inchiesta e giudici attenti ai diritti umani, le scatole nere sono state aperte e i sistemi abusivi sono stati fermati. La tecnologia nello Stato serve solo se amplia la giustizia e lascia sempre aperta la porta all'ascolto umano.",
+      "heading": "La dignità non si calcola con una tabella del rischio"
+    },
+    "transparency": {
+      "content": "- **Articolo realizzato con l'assistenza dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro in Antigravity.**\n- **Citazione completa:** Chiusi, F., Fischer, S., Kayser-Bril, N., & Spielkamp, M. (Eds.) (2020). *Automating Society Report 2020*. Berlino e Gütersloh: AlgorithmWatch & Bertelsmann Stiftung. Disponibile su [AlgorithmWatch — Automating Society Report 2020](https://algorithmwatch.org/en/automating-society-2020/).",
+      "heading": "Riferimenti verificati e trasparenza"
+    }
+  },
+  "slug": "algoritmos-en-ayudas-sociales-confundir-pobreza-con-sospecha",
+  "source_hash": "e07bf91639c5680a",
+  "summary": "Oltre 100 sistemi automatizzati analizzati in 16 paesi europei mostrano il rischio di affidare gli aiuti sociali ad algoritmi opachi: nei Paesi Bassi, in Polonia e in Austria hanno finito per stigmatizzare famiglie vulnerabili, madri sole e persone con disabilità.",
+  "tags": [
+    "stato",
+    "aiuti sociali",
+    "pregiudizi",
+    "AlgorithmWatch",
+    "diritti umani",
+    "SyRI"
+  ],
+  "title": "Quando un algoritmo valuta gli aiuti sociali: il pericolo di confondere la povertà con il sospetto",
+  "widget": {
+    "controlsLabel": "Seleziona un caso europeo",
+    "items": [
+      {
+        "avoidList": [
+          "Accettare sistemi statali di punteggio la cui formula o i cui criteri restino segreti."
+        ],
+        "doList": [
+          "Esigere leggi chiare e controllo giudiziario prima di incrociare banche dati personali dello Stato.",
+          "Difendere la presunzione di innocenza: avere bisogno di un aiuto sociale non può mai essere motivo di sospetto."
+        ],
+        "heading": "Incrociare banche dati segrete sui quartieri popolari ha violato i diritti umani",
+        "label": "Paesi Bassi · SyRI",
+        "metaphor": "Mettere posti di blocco della polizia solo all'ingresso dei quartieri più poveri e chiamare tutto questo statistica oggettiva.",
+        "status": "Sentenza storica · Febbraio 2020",
+        "summary": "SyRI profilava i cittadini per individuare presunte frodi sociali combinando dati fiscali, abitativi e sanitari senza trasparenza. Il tribunale dell'Aia ne ha dichiarato illegittimo il quadro normativo.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Legare diritti sociali fondamentali a un'etichetta automatica rigida senza ascoltare la storia della famiglia."
+        ],
+        "doList": [
+          "Garantire che ogni valutazione sociale preveda una reale revisione umana e la possibilità di ricorso.",
+          "Effettuare audit indipendenti d'impatto prima e durante l'utilizzo di tecnologie pubbliche."
+        ],
+        "heading": "Un algoritmo di classificazione ha lasciato indietro madri sole e persone con disabilità",
+        "label": "Polonia · Disoccupazione",
+        "metaphor": "Respingere una richiesta a uno sportello chiuso dove nessuno può leggere le note esplicative del modulo.",
+        "status": "Sistema smantellato · Discriminazione accertata",
+        "summary": "Il sistema automatico decideva chi poteva accedere ai programmi di assistenza al lavoro. L'Ufficio supremo di audit e le sentenze giudiziarie ne hanno dimostrato l'inefficacia e il pregiudizio discriminatorio.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Confondere il risparmio di bilancio immediato con la giustizia sociale o l'efficienza pubblica."
+        ],
+        "doList": [
+          "Usare le politiche pubbliche per compensare gli svantaggi reali, non per aggravarli.",
+          "Pubblicare registri aperti di tutti gli algoritmi utilizzati dalla pubblica amministrazione."
+        ],
+        "heading": "Copiare i dati del passato senza criterio riproduce le stesse ingiustizie",
+        "label": "Austria · AMS",
+        "metaphor": "Dare meno coperte a chi ha già più freddo perché storicamente ha fatto più fatica a scaldarsi.",
+        "status": "Allerta pregiudizi · Automatizzare la disuguaglianza",
+        "summary": "Calcolando le possibilità di reinserimento lavorativo tramite età, genere o nazionalità, il modello abbassava il punteggio di donne, anziani e stranieri, riducendone l'accesso al sostegno attivo.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Indagine sui sistemi pubblici automatizzati in 16 paesi europei · Riferimento completo in fondo",
+    "subtitle": "Esplora tre casi reali documentati in Europa e le garanzie che tutelano le famiglie.",
+    "title": "Cosa è successo quando lo Stato ha affidato gli aiuti sociali ad algoritmi opachi",
+    "type": "interactive-matrix"
+  }
+}

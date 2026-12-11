@@ -1,0 +1,145 @@
+{
+  "image_alt": "35mm editorial photograph in warm afternoon light showing a modest brick house among green meadows and trees in the foreground, with power transmission towers and an understated data center building in the background under a blue sky with real white clouds.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "A pioneering scientific study precisely measured how much electricity, how many carbon dioxide equivalent (CO₂e) emissions, and how much cloud-computing cost it takes to train and tune modern language-processing models.\n\nTo keep the numbers from feeling abstract, it helps to compare them with everyday benchmarks. A round-trip flight from New York to San Francisco per passenger represents about **1,984 pounds of CO₂** (around 900 kilograms), while a single isolated training run of a model like BERT-base generates about **1,438 pounds** (roughly 652 kilograms). The average annual footprint of one person worldwide is around **11,023 pounds** (nearly 5 metric tons), and the entire lifetime of an average car—including manufacturing and the fuel it burns until it leaves the road—comes to about **126,000 pounds** (around 57 metric tons).\n\nThe jump becomes striking when you look at what actually happens during intensive research and tuning. Training a Transformer model using *Neural Architecture Search* (a technique that trains thousands of trial variants to squeeze out extra tenths of accuracy) reached roughly **626,155 pounds of CO₂e** (close to 284 metric tons): nearly **five times the lifetime emissions of a car**.\n\nConfronted with this race toward ever-larger models, the way forward isn't to shut down technology, but to change the rules of the game with three concrete proposals: **always report training time, hardware used, and energy consumption** for every development; **reward more efficient algorithms and hardware** instead of relying solely on brute force for tiny gains; and **build shared public infrastructure** so universities and smaller-budget teams aren't shut out of science by major corporations.",
+      "heading": "How Heavy AI Training Really Is, in Everyday Comparisons"
+    },
+    "hook": {
+      "content": "When we save photos or ask an artificial intelligence assistant a question, we tend to picture something weightless floating in the air, like water vapor or laundry on a line. The word \"cloud\" sounds so gentle that it makes us forget the engine room.\n\nYet behind every instant reply on your phone are massive warehouses packed with computers running day and night, powered by real electrical grids and kept from overheating by continuous cooling systems that consume both energy and water. In 2019, a university team decided to do something almost no one had done before: read artificial intelligence's electric meter and translate it into comparisons any family can understand.",
+      "heading": "We call it \"the cloud,\" but it runs on cables, electric meters, and real cooling"
+    },
+    "humanistic": {
+      "content": "At home, we learned years ago to turn off the lights when we leave a room and not to leave the tap running for no reason. With artificial intelligence, we still haven't developed that same material awareness, because the servers are far away and no one sends us the environmental bill at the end of the month for each massive training run.\n\nRemembering that the digital world is part of nature—and consumes real electricity, materials, and cooling—helps us use technology with restraint and common sense. It isn't about individual guilt, but informed citizenship: demanding energy transparency from platforms, valuing efficient solutions over oversized giants, and caring together for the common home we will leave to those who come after us.",
+      "heading": "Caring for Our Common Home Includes Our Screens Too"
+    },
+    "transparency": {
+      "content": "- **Article prepared with Artificial Intelligence assistance.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Strubell, E., Ganesh, A., & McCallum, A. (2019). *Energy and Policy Considerations for Deep Learning in NLP*. Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics (ACL 2019). Available at [arXiv:1906.02243](https://arxiv.org/abs/1906.02243).",
+      "heading": "Verified Reference and Transparency"
+    }
+  },
+  "slug": "huella-invisible-nube-energia-entrenamiento-ia",
+  "source_hash": "009f1c58839f65cd",
+  "summary": "The artificial intelligence \"cloud\" doesn't float in thin air: training and tuning a single large language model can emit nearly five times the CO2 of a car's entire lifetime.",
+  "tags": [
+    "environment",
+    "energy",
+    "carbon footprint",
+    "data centers",
+    "arXiv"
+  ],
+  "title": "The Invisible Footprint of the Cloud: How Much Energy It Takes to Train Artificial Intelligence",
+  "widget": {
+    "ariaLabel": "Horizontal bar chart comparing estimated emissions in pounds of CO2e: single training run of BERT-base (1,438 lb), round-trip New York–San Francisco flight per passenger (1,984 lb), average annual footprint of one person (11,023 lb), full lifetime of an average car (126,000 lb), and training a Transformer with Neural Architecture Search NAS (626,155 lb).",
+    "caption": "While a single training run equals less than a long-haul flight, exhaustive architecture search multiplies emissions to nearly five whole cars.",
+    "chart": {
+      "data": {
+        "datasets": [
+          {
+            "backgroundColor": [
+              "#75A90F",
+              "#23AEDD",
+              "#005388",
+              "#EE6E0B",
+              "#B91C1C"
+            ],
+            "borderRadius": 8,
+            "data": [
+              1438,
+              1984,
+              11023,
+              126000,
+              626155
+            ],
+            "label": "Pounds of CO2e",
+            "maxBarThickness": 42
+          }
+        ],
+        "labels": [
+          "BERT-base (1 training run)",
+          "NY–SF flight (1 passenger)",
+          "1 person (1 year)",
+          "1 car (full lifetime)",
+          "Transformer with NAS"
+        ]
+      },
+      "options": {
+        "indexAxis": "y",
+        "maintainAspectRatio": false,
+        "plugins": {
+          "legend": {
+            "display": false
+          }
+        },
+        "responsive": true,
+        "scales": {
+          "x": {
+            "beginAtZero": true,
+            "grid": {
+              "color": "#E5DFD5"
+            },
+            "ticks": {
+              "color": "#13263A"
+            }
+          },
+          "y": {
+            "grid": {
+              "display": false
+            },
+            "ticks": {
+              "color": "#13263A"
+            }
+          }
+        }
+      },
+      "type": "bar"
+    },
+    "sourceNote": "Energy consumption measurements in language models · Full reference at the bottom",
+    "subtitle": "Estimated emissions in pounds of CO2 equivalent (with metric ton equivalents in the table).",
+    "tableHeaders": [
+      "Measured activity or training run",
+      "Pounds of CO2e",
+      "Approximate equivalent"
+    ],
+    "tableRows": [
+      {
+        "label": "Single training run of BERT-base",
+        "values": [
+          "1,438 lb",
+          "~0.65 metric tons"
+        ]
+      },
+      {
+        "label": "Round-trip NY–San Francisco flight (1 passenger)",
+        "values": [
+          "1,984 lb",
+          "~0.90 metric tons"
+        ]
+      },
+      {
+        "label": "Average annual footprint of one person",
+        "values": [
+          "11,023 lb",
+          "~5.0 metric tons"
+        ]
+      },
+      {
+        "label": "Full lifetime of 1 car (manufacturing + fuel)",
+        "values": [
+          "126,000 lb",
+          "~57.2 metric tons"
+        ]
+      },
+      {
+        "label": "Transformer with Neural Architecture Search (NAS)",
+        "values": [
+          "626,155 lb",
+          "~284 metric tons (~5 cars)"
+        ]
+      }
+    ],
+    "title": "The Invisible Footprint at Everyday Scale: Estimated CO2e Emissions",
+    "type": "chartjs"
+  }
+}

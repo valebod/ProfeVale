@@ -1,0 +1,46 @@
+{
+  "image_alt": "Photographie éditoriale en 35 mm d'un bureau lumineux où deux femmes adultes — une candidate d'une cinquantaine d'années et une recruteuse — échangent face à face autour d'une table en bois, avec un CV imprimé, un stylo et deux tasses de café, dans une atmosphère d'écoute respectueuse.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "En analysant les pratiques et les déclarations publiques de **18 fournisseurs commerciaux** d'outils d'évaluation préalable à l'embauche — des plateformes qui passent au crible CV, questionnaires, jeux cognitifs et entretiens vidéo —, plusieurs failles apparaissent derrière la promesse technologique.\n\nLe premier constat est révélateur : bien que de nombreuses entreprises affirment dans leur communication que leurs systèmes sont « impartiaux » ou qu'ils « éliminent les biais », leurs algorithmes et bases de données restent protégés comme des **secrets commerciaux**. Cela empêche les auditeurs indépendants, les travailleurs ou les candidats de vérifier si ces promesses sont tenues dans la réalité. De plus, il n'existe pas de norme commune dans le secteur pour définir ce que signifient exactement « justice » ou « validité » dans un processus de recrutement.\n\nLe deuxième point clé tient à **la manière dont le programme apprend**. Pour prédire qui fera un « bon employé », le logiciel s'appuie sur des données historiques : par exemple, les évaluations d'anciens responsables ou l'ancienneté à un poste. Voyez cela comme si l'on choisissait les prochains enseignants d'une école en regardant uniquement une vieille photo des personnes qui ont reçu des prix il y a vingt ans. Si, par le passé, une entreprise a recruté moins de femmes, écarté des personnes plus âgées ou évalué certains groupes avec des préjugés, l'algorithme assimile ces mêmes schémas et les reproduit sous l'apparence d'un calcul mathématique neutre.\n\nIl existe en outre un nœud juridique et technique difficile à démêler. Certains fournisseurs tentent de corriger l'**impact disproportionné** — c'est-à-dire lorsqu'un filtre pénalise excessivement un groupe protégé — en retirant des variables liées au genre ou à l'âge, ou en ajustant le modèle. Toutefois, pour mesurer si un système discrimine, il faut recueillir des données démographiques sensibles, ce qui se heurte souvent aux lois sur la vie privée et aux réglementations antidiscriminatoires. C'est pourquoi les biais dans le recrutement ne se règlent pas d'un simple clic : ils exigent une **transparence vérifiable, des audits externes et une responsabilité humaine** à chaque étape.",
+      "heading": "Comment fonctionnent les filtres automatiques d'emploi et pourquoi ils peuvent faillir"
+    },
+    "hook": {
+      "content": "Chercher un emploi après quarante ou cinquante ans est déjà suffisamment éprouvant pour qu'on y ajoute une porte invisible. Vous envoyez votre CV avec soin, vous mettez à jour vos références, vous vous préparez à expliquer votre parcours… et, au bout de quelques minutes, un courriel automatique vous annonce que votre profil « ne correspond pas à la recherche ». Personne ne vous a écouté, personne ne vous a interrogé sur cette année passée à accompagner un proche ni sur le savoir-faire que vous avez acquis sur le terrain.\n\nDe plus en plus d'entreprises utilisent des logiciels automatisés pour présélectionner les candidats à partir de CV, de jeux numériques ou d'enregistrements vidéo. Leurs concepteurs les présentent souvent comme plus rapides et « dépourvus de préjugés humains ». Mais un algorithme choisit-il vraiment avec plus de justice qu'une personne ?",
+      "heading": "Avant même que quelqu'un lise votre nom, un filtre silencieux a déjà décidé si vous passez"
+    },
+    "humanistic": {
+      "content": "Lorsqu'un CV reste bloqué dans un filtre opaque, l'enjeu dépasse largement une simple formalité administrative : c'est la possibilité concrète de faire vivre un foyer, d'exercer un métier et de se sentir utile à la communauté. Il y a plus d'un siècle, en 1891, l'encyclique sociale *Rerum Novarum* rappelait une vérité qui éclaire toujours notre époque : le travail humain ne peut jamais être traité comme une simple marchandise soumise uniquement à l'intérêt ou au calcul mécanique.\n\nDans l'esprit humaniste de *Magnifica Humanitas*, chaque candidat porte en lui une histoire irremplaçable : des années d'expérience, une vocation, des responsabilités familiales et la capacité d'apprendre de nouvelles choses. Un programme peut aider à classer des dossiers ou à planifier des rendez-vous, mais il ne devrait jamais remplacer le regard attentif et juste d'un autre être humain capable de reconnaître la dignité de celui ou celle qui vient proposer son travail.",
+      "heading": "Une personne qui cherche un emploi n'est pas un dossier à écarter"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l'assistance de l'Intelligence Artificielle.**\n- **Image d'illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Raghavan, M., Barocas, S., Kleinberg, J., & Levy, K. (2020). *Mitigating Bias in Algorithmic Hiring: Evaluating Claims and Practices*. Dans *Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency (FAT\\* '20)*, Barcelona, pp. 469–481. Disponible sur [ACM Digital Library — DOI 10.1145/3351095.3372828](https://dl.acm.org/doi/10.1145/3351095.3372828).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral",
+  "source_hash": "a7c225bf37afa474",
+  "summary": "De plus en plus d'entreprises utilisent des logiciels automatisés pour trier les CV et les entretiens, mais une analyse portant sur 18 fournisseurs montre pourquoi leurs promesses de « zéro biais » restent difficiles à vérifier et peuvent reproduire d'anciennes injustices.",
+  "tags": [
+    "recrutement",
+    "CV",
+    "biais algorithmiques",
+    "dignité humaine",
+    "Rerum Novarum",
+    "ACM FAccT"
+  ],
+  "title": "Quand un algorithme trie votre CV : ce que cachent les outils automatisés de recrutement",
+  "widget": {
+    "controlsLabel": "Sélectionnez un aspect du processus",
+    "items": [
+      true,
+      true,
+      true
+    ],
+    "sourceNote": "Analyse de 18 fournisseurs de logiciels de recrutement · Voir la référence complète en fin d'article",
+    "subtitle": "Découvrez pourquoi les outils automatisés des ressources humaines ont besoin d'un contrôle humain et de règles claires.",
+    "title": "Trois clés pour comprendre les filtres automatisés de recrutement",
+    "type": "interactive-matrix"
+  }
+}

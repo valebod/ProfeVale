@@ -1,0 +1,96 @@
+{
+  "image_alt": "35 mm editorial photograph of a wooden table lit by afternoon sunlight, with natural wood blocks, an open notebook showing children's drawings made with colored pencils, and an analog clock in the foreground, while a tablet sits closed and face down in the background.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "When commercial tools built for adults suddenly land in schools and homes, they bring risks that are not always obvious at first glance. The first safeguard is straightforward: **before age 13, children should not be left chatting alone with generative AI systems**, and that baseline needs to be backed up by clear rules on consent and data protection.\n\nWhy does an age limit matter so much? Think of learning to ride a bicycle. Nobody sends a child out onto a busy avenue full of buses before they have balance, reflexes, and a sense of traffic signs. Today's chatbots imitate human tone remarkably well: they sound confident even when making things up, and they mirror the style of whoever is writing to them. We still do not know the long-term psychological and cognitive effects of these near-human bonds—known as parasocial relationships—on young brains that are still developing empathy, frustration tolerance, and critical thinking.\n\nThe second pillar focuses on **children's privacy**. The vast majority of mainstream chatbots were never designed for classrooms: when a child shares their interests, worries, or school details in a commercial chat window, that information can be stored, profiled, or used to train future systems without real safeguards for minors. That is why any tool must prove both its educational value and its compliance with child-protection standards *before* entering the classroom.\n\nFinally, there is a truth every teacher knows by heart: **technology never replaces the human connection that teaches us how to think**. Learning is not just getting neat answers in two seconds; it is making mistakes, debating with classmates, hearing a teacher's perspective, and building judgment of your own. Investing in teacher training lets educators lead critical conversations about AI, instead of scrambling to keep up with the latest trending apps.",
+      "heading": "Why the Age-13 Limit Matters, in Plain Language"
+    },
+    "hook": {
+      "content": "At any park or family gathering, if a nine-year-old starts chatting alone with a stranger who speaks sweetly, never gets upset, does their homework, and quietly takes notes on everything the child shares about home, we step in right away to see what is going on. Nobody would call that overreacting: paying attention to who children talk to is plain common sense for any caring adult.\n\nYet when that same conversation happens on a screen with an artificial intelligence chatbot, we often let our guard down because it looks like a modern encyclopedia. Faced with this common misconception, international education bodies like **UNESCO** have drawn a clear, pedagogically grounded line: setting **13 as the minimum age** for children to interact independently with generative AI platforms.",
+      "heading": "Would You Leave a Nine-Year-Old Alone with a Stranger Who Always Says Yes?"
+    },
+    "humanistic": {
+      "content": "We grow as people through real encounters with other human beings: with attentive eyes listening to us, boundaries that keep us safe, and conversations where the other person also has needs, pauses, and disagreements. When an automated system is built to please at every turn and reply on demand, it risks making the patience required for true friendship feel uncomfortable.\n\nStanding up for a minimum age of 13 and adult guidance is not being \"anti-technology.\" Quite the opposite: it is affirming that childhood has a dignity of its own that should never be turned into a testing ground for commercial products. People first, tools second.",
+      "heading": "Protecting Time to Grow"
+    },
+    "transparency": {
+      "content": "- **Article prepared with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Verified source:** Miao, F., & Holmes, W. (2023). *Guidance for generative AI in education and research*. Paris: UNESCO. ISBN 978-92-3-100612-8. Available at [UNESCO Digital Library (UNESDOC)](https://unesdoc.unesco.org/ark:/48223/pf0000386693) · DOI: [10.54675/EWZM9535](https://doi.org/10.54675/EWZM9535).",
+      "heading": "Verified Source and Transparency"
+    }
+  },
+  "slug": "infancias-y-chatbots-por-que-unesco-propone-esperar-hasta-los-13",
+  "source_hash": "f6ed3aaa28e515cb",
+  "summary": "Why it is best to wait until age 13 before letting children interact unsupervised with AI chatbots, and how to protect their privacy, empathy, and the teacher's role.",
+  "tags": [
+    "childhood",
+    "UNESCO",
+    "school",
+    "privacy",
+    "digital safety"
+  ],
+  "title": "Children and Chatbots: Why Waiting Until Age 13 Is Recommended for Independent AI Use",
+  "widget": {
+    "controlsLabel": "Choose an age group or role",
+    "items": [
+      {
+        "avoidList": [
+          "Letting a chatbot act as a friend, confidant, or solo tutor.",
+          "Uploading photos, full names, or school details of children into open chats.",
+          "Rewarding quick AI answers over a child's own effort."
+        ],
+        "doList": [
+          "Prioritize physical play, shared reading, drawing, and asking questions out loud.",
+          "Explain in simple terms that the machine combines words, but does not think or feel.",
+          "Avoid creating personal accounts for minors on commercial chat platforms."
+        ],
+        "heading": "Play, real connection, and shared curiosity come first",
+        "label": "Up to age 12",
+        "metaphor": "Like a hot stove in the kitchen: kids can watch and learn right beside an adult, but they do not handle the burner on their own yet.",
+        "status": "Always adult-mediated (no independent use)",
+        "summary": "Before age 13, children should not have independent conversations with generative chatbots. If AI is explored at school or at home, an adult should lead the way and show how it works behind the scenes.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Copying and pasting assignments without reading or understanding the text.",
+          "Turning to a chatbot for deep emotional dilemmas instead of trusted adults.",
+          "Assuming that well-written text automatically means accurate information."
+        ],
+        "doList": [
+          "Always verify every fact AI produces against books or reliable sources.",
+          "Agree at home and in school when AI use is allowed and when it is not.",
+          "Review privacy settings together and turn off training history whenever possible."
+        ],
+        "heading": "Learning to fact-check, ask sharper questions, and protect their own voice",
+        "label": "Ages 13 to 17",
+        "metaphor": "Like a calculator in math class: it only helps once you understand the operation you are doing and can tell when an answer makes no sense.",
+        "status": "Guided use with critical literacy and clear agreements",
+        "summary": "Starting at age 13, with clear privacy rules and school guidance in place, AI can be studied directly: comparing answers, spotting bias, and checking sources.",
+        "tone": "celeste"
+      },
+      {
+        "avoidList": [
+          "Adopting apps simply because they are trendy or pushed by tech marketing.",
+          "Outsourcing human feedback and care for students to automated systems.",
+          "Assuming that because kids are comfortable with screens, they already have digital judgment."
+        ],
+        "doList": [
+          "Build simple school-wide guidelines that everyone in the community knows.",
+          "Learn together as a team to understand real limits, biases, and opportunities.",
+          "Assess students' thinking process, not just the finished product."
+        ],
+        "heading": "Demand guarantees before adopting any tool",
+        "label": "Teachers and families",
+        "metaphor": "Like choosing books for the school library: before putting them on the shelf, a team of educators reads them and decides whether they truly serve students.",
+        "status": "Human agency and institutional safeguards first",
+        "summary": "School systems and families should require proven privacy, transparency, and educational value before bringing commercial tools into learning spaces.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "UNESCO · Guidance for generative AI in education and research (DOI: 10.54675/EWZM9535)",
+    "subtitle": "Select a stage to see practical safeguards for families and educators.",
+    "title": "How to Guide AI Use Across Each Stage of Growth",
+    "type": "interactive-matrix"
+  }
+}

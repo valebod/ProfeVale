@@ -1,0 +1,87 @@
+{
+  "image_alt": "Fotografia editoriale in 35 mm di una cucina di casa illuminata dalla luce naturale del mattino: su un piano di lavoro in legno poggiano un sacchetto di carta kraft di farina con un'etichetta semplice, un quaderno di ricette scritto a mano aperto, un mattarello di legno, ciotole in ceramica e un canovaccio di lino.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Nell'industria elettronica, perfino il componente più piccolo è accompagnato da una **scheda tecnica** (*datasheet*) che spiega come è stato testato, quale voltaggio regge e in quali condizioni smette di funzionare. Al contrario, per anni gli insiemi di dati usati per addestrare sistemi di intelligenza artificiale sono stati condivisi e riutilizzati alla cieca, perfino in ambiti delicati come la sanità, la giustizia o il lavoro.\n\nPer colmare questo vuoto è nata la proposta delle **schede dei dati**: fare in modo che ogni insieme di dati sia accompagnato da una scheda standardizzata, costruita a partire da domande chiare su **sette momenti del suo ciclo di vita**:\n\n1. **Motivazione:** perché è stata creata questa banca dati e chi ha finanziato il lavoro?\n2. **Composizione:** cosa rappresentano le voci raccolte (persone, documenti, immagini), quante sono e se includono informazioni personali sensibili?\n3. **Processo di raccolta:** come sono stati ottenuti i dati — sono stati raccolti direttamente o estratti dal web — e c'è stato un **consenso informato** quando riguardavano delle persone?\n4. **Pre-elaborazione, pulizia ed etichettatura:** cosa è stato cancellato, modificato o classificato, e chi ha svolto questo lavoro?\n5. **Usi:** per quali compiti conviene usare questi dati e per quali **non dovrebbero essere utilizzati** a causa dei loro limiti tecnici o etici?\n6. **Distribuzione:** chi vi ha accesso, con quali licenze e con quali vincoli legali?\n7. **Manutenzione:** chi aggiorna la banca dati, corregge gli errori e riceve le segnalazioni se emergono problemi?\n\nLa lezione di fondo è culturale prima ancora che informatica: i dati **non sono mai neutri né cadono dal cielo**. Ogni archivio riflette scelte umane su chi includere, chi lasciare fuori e cosa ritenere importante. Imporre di rispondere a queste domande prima di pubblicare un insieme di dati evita che i guasti emergano solo quando qualcuno ha già subito un danno, e costruisce inoltre un ponte di responsabilità tra chi prepara i dati e chi poi ci addestra i sistemi.",
+      "heading": "Cosa sono le “schede dei dati” e a quali sette domande dovrebbero rispondere"
+    },
+    "hook": {
+      "content": "Chiunque abbia impastato il pane in casa o cucinato per la famiglia conosce una regola elementare: puoi avere il forno più costoso sul mercato, ma se la farina è umida, scaduta o conservata male, il pane non lieviterà bene. Il segreto sta raramente solo nell'elettrodomestico; quasi sempre comincia dalla qualità, dalla freschezza e dall'origine degli ingredienti.\n\nNel mondo dell'intelligenza artificiale succede esattamente la stessa cosa. Siamo abituati a parlare di algoritmi sofisticati come se fossero formule magiche, ma un sistema di IA impara da milioni di esempi precedenti — foto, cartelle cliniche, sentenze, testi o voci — chiamati **insiemi di dati** (*dataset*). Se quei dati si portano dietro errori, se mancano intere fasce della popolazione o se sono stati raccolti senza permesso, la macchina finisce per riprodurre quei difetti a tutta velocità.",
+      "heading": "Per quanto moderno sia il forno, con ingredienti scaduti non viene un buon pane"
+    },
+    "humanistic": {
+      "content": "A volte la parola “dati” suona fredda, come se parlassimo di tabelle vuote o numeri astratti. Ma nella vita reale, quasi tutti i dati che addestrano i sistemi di intelligenza artificiale sono tracce di persone in carne e ossa: i loro volti, le visite mediche, gli scritti, il lavoro, le abitudini e le fragilità.\n\nEcco perché l'idea di richiedere **schede dei dati** ha una radice profondamente etica: ci ricorda che non esiste una tecnologia giusta costruita sulla trascuratezza. Proprio come in qualsiasi mestiere onesto ci si prende cura della materia prima e si risponde di ciò che si consegna, nell'era digitale documentare l'origine e i limiti dei dati è un modo concreto per rispettare la dignità e la privacy di tutta la comunità.",
+      "heading": "Prendersi cura dei dati significa, in fondo, prendersi cura delle persone che ci sono dietro"
+    },
+    "transparency": {
+      "content": "- **Articolo realizzato con l'assistenza dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro in Antigravity.**\n- **Citazione completa:** Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J. W., Wallach, H., Daumé III, H., & Crawford, K. (2018). *Datasheets for Datasets*. Preprint su arXiv (`arXiv:1803.09010`; pubblicato su *Communications of the ACM*, vol. 64, n. 12, pp. 86–92, dicembre 2021). Disponibile su [arXiv — arXiv:1803.09010](https://arxiv.org/abs/1803.09010).",
+      "heading": "Riferimento verificato e trasparenza"
+    }
+  },
+  "slug": "si-la-harina-esta-vencida-hojas-de-datos-en-la-ia",
+  "source_hash": "162318633f37be08",
+  "summary": "Perché ogni insieme di dati usato per addestrare un'intelligenza artificiale ha bisogno di una 'scheda dei dati' che ne indichi origine, consenso e limiti d'uso — proprio come controllare la freschezza degli ingredienti prima di impastare il pane.",
+  "tags": [
+    "schede dei dati",
+    "Datasheets for Datasets",
+    "qualità dei dati",
+    "pregiudizi",
+    "arXiv"
+  ],
+  "title": "Se la farina è scaduta, il pane viene male: perché contano le 'schede dei dati' nell'IA",
+  "widget": {
+    "controlsLabel": "Seleziona una fase del ciclo dei dati",
+    "items": [
+      {
+        "avoidList": [
+          "Trattare milioni di dati scaricati da internet come se fossero un campione equo e neutrale della società."
+        ],
+        "doList": [
+          "Chiedere se i dati che alimentano un'app scolastica o medica siano stati ottenuti con un consenso chiaro.",
+          "Verificare se le persone della nostra età, area geografica o lingua siano ben rappresentate."
+        ],
+        "heading": "Sapere da dove arrivano i dati e se c'è stato consenso",
+        "label": "Origine e consenso",
+        "metaphor": "Prima di cucinare, controllare da quale campo proviene la farina e se è arrivata in buone condizioni.",
+        "status": "Fasi da 1 a 3 · Motivazione, composizione e raccolta",
+        "summary": "Documentare chi ha finanziato la raccolta, chi rappresenta il campione e se le persone hanno autorizzato l'uso delle proprie informazioni.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Credere che un sistema di IA impari solo da fatti puri senza alcun intervento umano."
+        ],
+        "doList": [
+          "Apprezzare i progetti che spiegano come hanno filtrato e classificato i propri dati prima dell'addestramento.",
+          "Ricordare che l'etichettatura comporta spesso scelte culturali che meritano una verifica."
+        ],
+        "heading": "Dietro ogni 'dato pulito' ci sono criteri e lavoro umano",
+        "label": "Pulizia ed etichette",
+        "metaphor": "Setacciare male un ingrediente o cambiare una dose senza annotarlo trasforma completamente la ricetta.",
+        "status": "Fase 4 · Pre-elaborazione e classificazione umana",
+        "summary": "Decidere quali esempi eliminare o come etichettare un'immagine introduce criteri soggettivi che segnano il comportamento finale del sistema.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Riciclare una vecchia banca dati per prendere decisioni delicate in sanità, giustizia o lavoro senza prima verificarla."
+        ],
+        "doList": [
+          "Richiedere canali chiari per segnalare anomalie o chiedere la correzione di dati errati.",
+          "Accertarsi che ci siano responsabili riconoscibili della manutenzione nel tempo."
+        ],
+        "heading": "Una base utile per un compito può diventare pericolosa in un altro",
+        "label": "Usi e tutela",
+        "metaphor": "Un ingrediente ottimo per una torta non serve per preparare una medicina.",
+        "status": "Fasi da 5 a 7 · Usi vietati, distribuzione e manutenzione",
+        "summary": "Riutilizzare vecchi dati fuori dal loro contesto originale genera danni evitabili se nessuno si fa carico di aggiornarli o correggere gli errori.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Quadro delle Schede dei Dati · Vedi il riferimento completo in fondo",
+    "subtitle": "Esplora tre momenti chiave delle Schede dei Dati per capire quali domande proteggono le persone.",
+    "title": "Come si cura la 'cucina dei dati' nell'intelligenza artificiale",
+    "type": "interactive-matrix"
+  }
+}

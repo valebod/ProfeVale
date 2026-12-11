@@ -1,0 +1,90 @@
+{
+  "image_alt": "Photographie éditoriale sur pellicule 35 mm d'un établi en chêne éclairé par la lumière naturelle d'une fenêtre : trois pièces de puzzle en bois massif bleu profond, orange terre cuite et vert olive emboîtées les unes dans les autres, à côté de carnets en lin vierges, de croquis géométriques, d'un crayon à dessin, d'un pied à coulisse en laiton et d'une tasse en céramique.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "De nombreuses organisations tombent dans l'un des deux extrêmes, tout aussi inefficaces l'un que l'autre. D'un côté, l'**éthique de vitrine**, qui s'arrête aux belles formules sans portée pratique. De l'autre, l'**éthique policière** (*ethics policing*), qui traite les spécialistes en éthique comme des inspecteurs n'arrivant qu'en toute fin de projet, armés d'une grille bureaucratique pour apposer un tampon « validé » quand le produit est déjà terminé et que plus rien ou presque ne peut être modifié.\n\nPour sortir de ce faux dilemme, le laboratoire interdisciplinaire **AI Ethics Lab** a proposé le **modèle PiE** (*Puzzle-solving in Ethics*, soit « résolution de casse-tête en éthique »). L'idée est aussi concrète que de monter un meuble ou de concevoir une maison sûre : l'éthique n'est pas le vernis passé à la toute fin, mais un élément de la structure dès le premier plan. Ingénieurs, philosophes, juristes et utilisateurs collaborent tout au long du cycle de vie d'un système, en résolvant les dilemmes comme autant de pièces de puzzle avant qu'ils ne puissent nuire à qui que ce soit.\n\nEt comment savoir si une entreprise ou une institution tient réellement ses engagements au lieu de faire du simple marketing ? L'outil visuel **The Box** traduit les grands principes abstraits en **trois piliers mesurables** :\n\n- **Autonomie :** examine si les personnes gardent un contrôle et une supervision humaine, si elles reçoivent une information compréhensible, s'il existe une véritable transparence, un consentement éclairé et un respect de la vie privée.\n- **Dommages et bénéfices :** évalue si l'outil est précis, fiable et sûr, et quel impact concret il produit sur le bien-être quotidien de celles et ceux qui l'utilisent ou le subissent.\n- **Justice :** analyse comment sont répartis les bénéfices et les risques, si le système évite les discriminations, s'il protège les populations vulnérables et, surtout, s'il existe une **reddition de comptes et un droit de contestation** (*contestability*) lorsque le système se trompe.\n\nVoyez cela comme le fait de vérifier l'étiquette et les contrôles réels d'un aliment, plutôt que de se fier au sourire affiché sur l'emballage. Lorsqu'une entreprise parle d'« IA éthique », ces trois questions permettent de séparer immédiatement l'engagement vérifiable de la simple communication.",
+      "heading": "De la brochure à l'atelier : l'approche PiE et les trois piliers de « The Box »"
+    },
+    "hook": {
+      "content": "Ces dernières années, presque toutes les grandes entreprises technologiques ont publié des pages très soignées affirmant que leur intelligence artificielle est « juste, transparente, responsable et centrée sur l'humain ». Les mots sonnent si juste que personne ne saurait s'y opposer. Pourtant, lorsqu'un outil discrimine lors d'une demande de crédit, collecte des données sans prévenir ou laisse un citoyen sans réponse, ce prospectus de bonnes intentions ne sert pas à grand-chose.\n\nDans le domaine de l'éthique technologique, cette pratique porte un nom : l'***ethics washing*** ou **éthique de vitrine** (et son proche cousin, l'*AI-washing*). Il s'agit d'exhiber de belles listes de grands principes généraux pour soigner son image publique ou freiner les régulations, sans changer concrètement la manière dont un système est conçu ni audité. Pourtant, faire descendre l'éthique de la déclaration d'intention à l'atelier du quotidien est tout à fait possible si l'on dispose d'outils pratiques pour regarder ce qui se passe en coulisses.",
+      "heading": "Si un restaurant affiche une pancarte « cuisine irréprochable », mais refuse toujours de vous montrer son agrément sanitaire et les dates de péremption, lui faites-vous confiance ?"
+    },
+    "humanistic": {
+      "content": "N'importe quelle belle affiche fait bon effet au mur quand elle ne coûte rien à accrocher. La véritable épreuve d'un engagement éthique survient lorsque la protection des personnes exige de freiner un lancement précipité, de corriger un biais coûteux ou de renoncer à un profit rapide parce que la conception porte atteinte à la dignité de quelqu'un.\n\nEn tant que citoyens, enseignants et familles, apprendre à poser les bonnes questions nous redonne un rôle actif face à la technologie. Il n'est pas nécessaire de savoir programmer pour démasquer l'éthique de vitrine : il suffit de demander où se trouve le contrôle humain, quelles preuves réelles de sécurité existent et qui répond de ses actes si quelque chose tourne mal.",
+      "heading": "La véritable éthique se reconnaît quand elle bouscule le modèle économique"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l'assistance de l'Intelligence Artificielle.**\n- **Image d'illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Canca, C. & AI Ethics Lab. *Dynamics of AI Principles (\"The Box\") & Puzzle-solving in Ethics (PiE) Model*. Boston: AI Ethics Lab. Disponible sur [AI Ethics Lab — The Big Picture](https://aiethicslab.com/big-picture/).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "ai-washing-etica-vitrina-the-box-pie",
+  "source_hash": "e35602d56b707e50",
+  "summary": "Comment distinguer l'éthique de vitrine d'un véritable engagement en intelligence artificielle : trois piliers concrets — autonomie, dommages et bénéfices, et justice — pour évaluer tout système au-delà du discours marketing.",
+  "tags": [
+    "éthique de l'IA",
+    "ethics washing",
+    "AI Ethics Lab",
+    "transparence",
+    "esprit critique"
+  ],
+  "title": "AI-Washing et éthique de vitrine : comment distinguer un engagement réel d'une opération de marketing",
+  "widget": {
+    "controlsLabel": "Choisissez un pilier éthique",
+    "items": [
+      {
+        "avoidList": [
+          "Faire confiance à des systèmes qui dissimulent leur fonctionnement derrière des textes juridiques impossibles à lire.",
+          "Accepter des démarches fermées où il est impossible d'obtenir un interlocuteur humain."
+        ],
+        "doList": [
+          "Rechercher des mentions claires d'utilisation de l'IA, des options simples de confidentialité et une véritable supervision humaine.",
+          "Demander quelles données sont conservées et s'il est possible de désactiver leur usage commercial ou pour l'entraînement."
+        ],
+        "heading": "Pouvez-vous comprendre ce que fait le système et choisir d'y participer ?",
+        "label": "1. Autonomie",
+        "metaphor": "Comme un bail d'habitation bien rédigé : vous comprenez chaque clause avant de signer, sans petites lignes trompeuses.",
+        "status": "Contrôle humain, consentement et vie privée",
+        "summary": "L'autonomie est préservée lorsque l'utilisateur conserve un réel pouvoir de décision : il sait qu'il interagit avec une IA, comprend ses limites et peut dire non.",
+        "tone": "celeste"
+      },
+      {
+        "avoidList": [
+          "Adopter une application uniquement parce qu'elle vante une « IA de dernière génération » sans montrer de résultats vérifiés.",
+          "Minimiser des erreurs fréquentes en les présentant comme des « effets secondaires mineurs »."
+        ],
+        "doList": [
+          "Exiger des preuves indépendantes d'efficacité avant d'adopter des outils dans les écoles, les hôpitaux ou les banques.",
+          "Évaluer si le bénéfice profite aux personnes ou sert uniquement à réduire les coûts au détriment de la qualité."
+        ],
+        "heading": "Apporte-t-il un bénéfice prouvé sans exposer à des risques évitables ?",
+        "label": "2. Dommages et bénéfices",
+        "metaphor": "Comme une passerelle piétonne : avant de couper le ruban d'inauguration, on teste réellement le poids qu'elle supporte.",
+        "status": "Précision, sécurité et bien-être réel",
+        "summary": "Ce pilier exige de démontrer que la technologie est fiable et sûre en conditions réelles, et pas uniquement lors d'une démonstration commerciale en laboratoire.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Croire qu'un système est « neutre » simplement parce qu'il repose sur des mathématiques.",
+          "Tolérer des réponses automatisées qui empêchent de faire appel d'une décision injuste."
+        ],
+        "doList": [
+          "Demander qui est juridiquement et humainement responsable si l'algorithme commet une erreur.",
+          "Exiger des évaluations de biais portant sur des groupes d'âge, de niveau d'éducation et de situation socio-économique variés."
+        ],
+        "heading": "À qui profite-t-il, à qui nuit-il et auprès de qui peut-on contester ?",
+        "label": "3. Justice",
+        "metaphor": "Comme un tribunal ou une école juste : il doit toujours y avoir une porte ouverte pour se faire entendre.",
+        "status": "Équité, protection des plus vulnérables et recours",
+        "summary": "La justice impose de vérifier que les charges ne pèsent pas toujours sur les plus vulnérables et de garantir un canal humain et réactif pour contester les erreurs.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Cadre pratique The Box & PiE · AI Ethics Lab (voir référence complète ci-dessous)",
+    "subtitle": "Cliquez sur chaque pilier de The Box pour distinguer une promesse marketing de garanties vérifiables pour les personnes.",
+    "title": "Trois questions clés pour évaluer n'importe quel système d'IA",
+    "type": "interactive-matrix"
+  }
+}

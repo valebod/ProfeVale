@@ -1,0 +1,90 @@
+{
+  "image_alt": "35mm editorial photograph at dawn on a Latin American railway platform in warm golden light, where teachers, students, and workers calmly approach a train arriving at the station.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "The first step is to let go of a very common illusion: **new technology does not close gaps by itself**. Think of it like a newly paved highway between two towns. If one town has trucks, repair shops, and trained drivers, its trade multiplies; if the other barely has bicycles and frequent power outages, that same highway can end up making it even more dependent.\n\nWithout deliberate policies, artificial intelligence could widen the distance between wealthy and developing countries, and even displace remote or service jobs that our region currently exports. However, both the economic analysis on developing countries and UNESCO readiness assessments already applied in countries across the region, such as **Chile**, point to a concrete way forward: Latin America does not need to compete to manufacture the world’s most expensive chip, but rather **make the technology its own to solve real problems for its people**.\n\nWhat does getting on the train from here actually mean? The economic study models four levers (more AI-complementary workers, computing subsidies, faster technology diffusion, and income transfers), and from a regional perspective we can translate them into **seven very down-to-earth lines of action**: strengthening **complementary human capabilities** (digital literacy, critical judgment, and management skills, which don’t expire every six months like an app); securing **reliable basic infrastructure** (electricity, internet, and shared access to computing power); promoting **tools adapted to our language, laws, and local economies**; making it easier for **SMEs, schools, and hospitals** to adopt useful solutions without red tape; **redesigning teacher and professional training**; cooperating regionally on computing capacity and our own data; and sustaining **social safety nets and workforce reskilling** so that no one is left stranded on the shoulder during the transition.",
+      "heading": "Why AI won’t level the playing field on its own—and what Latin America can do"
+    },
+    "hook": {
+      "content": "In many conversations across Argentina, Uruguay, and the rest of Latin America, almost the same question comes up with a hint of weariness: *“With how fast the United States, China, or Europe are moving in artificial intelligence, haven’t we already been left behind by this wave?”* It is a very genuine concern. When it is already hard to maintain internet connectivity in rural schools or keep a neighborhood small business afloat, hearing about multibillion-dollar supercomputers sounds like something from another planet.\n\nThe most recent economic evidence and regional assessments in Latin America answer that question without hype or resignation: **we are not automatically on board, nor are we doomed to be left behind**. Everything depends on what we build at home today.",
+      "heading": "Are we watching the train pass from the platform, or can we still choose which car to board?"
+    },
+    "humanistic": {
+      "content": "Seen from Latin America, the real debate is not an empty race to see who reaches a finish line designed in Silicon Valley first. The deeper question—the one that challenges us as educators, workers, and citizens—is **what we want artificial intelligence to do in our communities**.\n\nIn the humanist tradition that upholds the dignity of work (*Rerum Novarum*) and the irreplaceable value of every person (*Magnifica Humanitas*), technical progress only deserves to be called development when it includes everyone and looks after those most exposed to change. We can still catch the train: not by chasing someone else’s locomotive, but by laying our own tracks toward stronger education, more dignified work, and an engaged citizenry.",
+      "heading": "Getting on the train without losing our human compass"
+    },
+    "transparency": {
+      "content": "- **Article prepared with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Verified sources:**\n  - UNESCO (2023/2026). *Readiness Assessment Methodology (RAM): A tool of the Recommendation on the Ethics of Artificial Intelligence* (implementation in Latin America and the Caribbean). Available at [UNESCO Digital Library (UNESDOC)](https://unesdoc.unesco.org/ark:/48223/pf0000385198) · DOI: [10.54678/YHAA4429](https://doi.org/10.54678/YHAA4429).\n  - Björkegren, D., Lagakos, D., & VanVuren, M. (November 2026). *Will AI Growth Reach the Developing World?* National Bureau of Economic Research (NBER), Working Paper No. 36035 · DOI: [10.3386/w36035](https://doi.org/10.3386/w36035).",
+      "heading": "Verified references and transparency"
+    }
+  },
+  "slug": "ia-en-america-latina-ya-perdimos-el-tren-o-podemos-subirnos",
+  "source_hash": "fe0271ba08c92b14",
+  "summary": "Artificial intelligence does not automatically narrow gaps in Latin America, but seven concrete decisions in education, infrastructure, and local language can keep the region from being left watching from the platform.",
+  "tags": [
+    "Latin America",
+    "developing countries",
+    "education",
+    "NBER",
+    "UNESCO"
+  ],
+  "title": "AI in Latin America: Have We Already Missed the Train, or Can We Still Get On Board on Our Own Terms?",
+  "widget": {
+    "controlsLabel": "Choose a regional pillar",
+    "items": [
+      {
+        "avoidList": [
+          "Limiting tech education to memorizing the buttons of a commercial platform.",
+          "Assuming that handing out devices without pedagogical support closes the gap."
+        ],
+        "doList": [
+          "Invest in ongoing teacher training and digital literacy for both adults and young people.",
+          "Teach how to verify sources, spot biases, and use AI to support real-world trades and professions."
+        ],
+        "heading": "Educating people to think with AI, not race against it on speed",
+        "label": "Education and judgment",
+        "metaphor": "There is little point buying the most modern oven in the neighborhood if no one teaches the craft of kneading dough and judging the bake.",
+        "status": "Priority 1 · Complementary capabilities",
+        "summary": "Apps change every quarter, but critical thinking, deep reading, problem-solving, and ethical judgment remain decisive human advantages.",
+        "tone": "verde"
+      },
+      {
+        "avoidList": [
+          "Concentrating all investment in showcase projects with no impact on the everyday economy.",
+          "Leaving small businesses and community organizations without practical guidance."
+        ],
+        "doList": [
+          "Ensure real connectivity in schools, municipalities, and rural areas.",
+          "Foster regional and university partnerships to share computing capacity and open models."
+        ],
+        "heading": "Electricity, connectivity, and shared computing so progress doesn’t stay in just three neighborhoods",
+        "label": "Infrastructure and SMEs",
+        "metaphor": "It is like a clean water network: if it only reaches the main avenue, the rest of the city stays thirsty.",
+        "status": "Priority 2 · Material foundations and diffusion",
+        "summary": "Without reliable infrastructure and outreach to SMEs and local services, the benefits of AI end up concentrated in a small minority.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Importing systems trained on foreign realities without assessing cultural or legal biases.",
+          "Accepting the role of mere passive consumers or precarious data labor."
+        ],
+        "doList": [
+          "Create public datasets and tools designed for healthcare, agriculture, education, and local public services.",
+          "Support workforce reskilling with care networks and social dialogue."
+        ],
+        "heading": "Technology adapted to Latin America and support networks through labor transitions",
+        "label": "Local language and dignified work",
+        "metaphor": "It isn’t about copying a coat made for another climate, but tailoring one that fits our own winter.",
+        "status": "Priority 3 · Cultural sovereignty and social care",
+        "summary": "Building our own datasets, protecting linguistic diversity (regional Spanish, Portuguese, and Indigenous languages), and supporting displaced workers makes all the difference.",
+        "tone": "naranja"
+      }
+    ],
+    "sourceNote": "NBER Working Paper 36035 (2026) + UNESCO RAM in Latin America (DOI: 10.54678/YHAA4429)",
+    "subtitle": "Tap each pillar to compare the risk of passive adoption against concrete decisions with our own direction.",
+    "title": "What determines whether Latin America is left behind or makes the most of AI?",
+    "type": "interactive-matrix"
+  }
+}

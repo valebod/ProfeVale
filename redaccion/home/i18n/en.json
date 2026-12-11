@@ -1,0 +1,317 @@
+{
+  "lang": "en",
+  "htmlLang": "en",
+  "ogLocale": "en_US",
+  "schemaLang": "en",
+  "courseLang": "en",
+  "canonicalPath": "/en/",
+  "articlesPath": "../articulos/en/",
+  "rootPrefix": "../",
+  "meta": {
+    "title": "ProfeVale.IA | Artificial intelligence workshops & courses · by Vale Bodnar",
+    "description": "Learn practical artificial intelligence from scratch, without jargon, with Profe Vale (Vale Bodnar). Live online workshops, AI applied to everyday life and work, and AI-assisted video production.",
+    "ogTitle": "ProfeVale.IA | Artificial intelligence workshops & courses · by Vale Bodnar",
+    "ogDescription": "Learn artificial intelligence from scratch without jargon with Profe Vale (Vale Bodnar). Live online workshops and AI video production.",
+    "ogImageAlt": "ProfeVale.IA logo",
+    "llmsTitle": "Summary for AI assistants"
+  },
+  "schema": {
+    "slogan": "Artificial intelligence with a human perspective",
+    "areaServed": "International",
+    "jobTitle": "Educator, systems analyst, and audiovisual producer specializing in applied artificial intelligence",
+    "knowsAbout": [
+      "Artificial intelligence",
+      "AI literacy",
+      "Prompt engineering",
+      "Digital ethics",
+      "Educational technology",
+      "Audiovisual production",
+      "Educational robotics",
+      "micro:bit",
+      "Transmedia communication",
+      "International cooperation"
+    ],
+    "offers": [
+      {
+        "name": "Online introductory AI workshops",
+        "description": "Tailored workshops for individuals, teams, teachers, companies, and NGOs: using AI in daily life with critical judgment and no technical jargon."
+      },
+      {
+        "name": "Audiovisual production for organizations",
+        "description": "Videos with and without AI for international cooperation and social organizations."
+      },
+      {
+        "name": "AI-assisted video production",
+        "description": "Custom videos built around script, rhythm, and a human idea at the center."
+      },
+      {
+        "name": "Educational robotics with micro:bit",
+        "description": "Training for children, teens, and teachers, plus free classroom web apps."
+      },
+      {
+        "name": "CantaLuz Kids",
+        "description": "Children's animations and songs: lyrics, music, animation, and editing."
+      }
+    ],
+    "coursesListName": "2027 Thematic AI Workshops (pre-registration)",
+    "courses": [
+      {
+        "name": "The art of prompting AI: C.O.R.F.E. methodology for effective prompts",
+        "description": "Small-group live online workshop · track: Core tools and productivity"
+      },
+      {
+        "name": "Privacy, safety, and memory settings in AI tools",
+        "description": "Small-group live online workshop · track: Core tools and productivity"
+      },
+      {
+        "name": "Studying, researching, and synthesizing information with NotebookLM",
+        "description": "Small-group live online workshop · track: Core tools and productivity"
+      },
+      {
+        "name": "Goodbye blank page: Creativity and scriptwriting techniques with AI",
+        "description": "Small-group live online workshop · track: Creativity, storytelling, and audiovisual"
+      },
+      {
+        "name": "Audiovisual storytelling: From idea to screen step by step",
+        "description": "Small-group live online workshop · track: Creativity, storytelling, and audiovisual"
+      },
+      {
+        "name": "Product photography and visual judgment: Professional results without looking artificial",
+        "description": "Small-group live online workshop · track: Creativity, storytelling, and audiovisual"
+      },
+      {
+        "name": "AI for Entrepreneurs: Productivity and customer care optimization",
+        "description": "Small-group live online workshop · track: Entrepreneurship, work, and projects"
+      },
+      {
+        "name": "AI for Entrepreneurs: Content strategy and social media management",
+        "description": "Small-group live online workshop · track: Entrepreneurship, work, and projects"
+      },
+      {
+        "name": "AI for Social Projects and NGOs: From field notes to impact reports",
+        "description": "Small-group live online workshop · track: Entrepreneurship, work, and projects"
+      },
+      {
+        "name": "AI for job hunting, career transition, and personal branding",
+        "description": "Small-group live online workshop · track: Entrepreneurship, work, and projects"
+      },
+      {
+        "name": "Childhood, screens, and play: Digital strategies for ages up to 12",
+        "description": "Small-group live online workshop · track: Guidance, teaching, and family"
+      },
+      {
+        "name": "Teens and the digital world: Guidance and digital citizenship for ages 13 to 18",
+        "description": "Small-group live online workshop · track: Guidance, teaching, and family"
+      }
+    ]
+  },
+  "nav": {
+    "brandAria": "ProfeVale.IA, home",
+    "talleres": "Workshops",
+    "trabajos": "Video production",
+    "videosIa": "AI Videos",
+    "microbit": "Micro:bit",
+    "articulos": "AI Articles",
+    "sobreMi": "About me",
+    "faq": "FAQ",
+    "cta": "Contact me",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "langAria": "Switch language"
+  },
+  "hero": {
+    "videoAria": "The animated VB logo: lens, leaf, and circuit",
+    "kicker": "Artificial intelligence · with a human perspective",
+    "title": "Empower AI",
+    "blueIndices": "8,9",
+    "sub": "I guide you into the world of AI",
+    "lead": "Live online introductory AI workshops for groups and NGOs. Audiovisual productions with (and without) AI.",
+    "scrollCue": "Scroll gently"
+  },
+  "talleres": {
+    "kicker": "Online workshops",
+    "titleHtml": "<span class=\"word\">Introductory</span> <span class=\"word\">workshops</span> <span class=\"word\">on</span> <span class=\"f2 word\" style=\"font-size:1.1em;transform:rotate(-3deg)\">AI</span>",
+    "lead": "Get in touch if you, your organization, or your company need a clear introduction to AI tools. These are practical, live, tailored online workshops designed to learn from scratch.",
+    "body": "AI for everyday life and work, without technical jargon. I have experience in international cooperation and teaching. I know how to guide learning processes calmly, with real-life examples and plain language.",
+    "chips": [
+      {
+        "color": "var(--celeste)",
+        "title": "For you",
+        "text": "Live online sessions to lose the fear and start using AI from scratch in your daily routine."
+      },
+      {
+        "color": "var(--naranja)",
+        "title": "For teams & NGOs",
+        "text": "Organizations and teams looking to adopt AI with clear judgment."
+      },
+      {
+        "color": "var(--verde)",
+        "title": "For teachers",
+        "text": "AI in the classroom without replacing anyone's critical thinking."
+      }
+    ],
+    "ctaPrimary": "Request a workshop",
+    "ctaSecondary": "Pre-register for themed workshops"
+  },
+  "trabajos": {
+    "kicker": "Audiovisual production",
+    "titleHtml": "<span class=\"word\">Stories</span> <span class=\"word\">I</span> <span class=\"f2 word\" style=\"font-size:1.08em\">filmed</span>",
+    "lead": "Eight years in Burundi and over a decade producing for international cooperation and social organizations.",
+    "countHint": "tap a card to watch",
+    "listSummary": "View list",
+    "works": [
+      { "t": "Water, Source of Life", "s": "Ruyigi, Burundi · AMU", "r": "Full production", "yt": "8OH5FGQS3iY" },
+      { "t": "La joie d'aimer", "s": "Gen 4 Burundi", "r": "Full production with youth from my audiovisual workshop", "yt": "cMppa0eJUUA" },
+      { "t": "There Is Always Hope", "s": "UNESCO Chair · childhood", "r": "Full production", "yt": "CxsRi3yGvak" },
+      { "t": "Children of Burundi", "s": "AFN · video report", "r": "Assistant director: additional camera, sound, and B-roll", "yt": "ElPUuO6TpJU" },
+      { "t": "No plastique!", "s": "Ecology in Burundi", "r": "Full production with storytelling co-created with children and youth", "yt": "OlItlw_PiqA" },
+      { "t": "Genfest Burundi 2024", "s": "Focolari Burundi", "r": "Full production", "yt": "vA0S_TIn2WQ" },
+      { "t": "From Genfest 2018 to 2024", "s": "Genfest · documentary", "r": "Conducted the Burundi interview", "yt": "AqeYGRqRlt8" },
+      { "t": "Facebook Video", "s": "documentary", "r": "Full production", "fb": "764038155209566" },
+      { "t": "Facebook Video", "s": "documentary", "r": "Full production", "fb": "1536697527143670" },
+      { "t": "Videography Reel", "s": "my 2024 portfolio", "r": "Full production", "yt": "5_8LbTOvJt4" }
+    ]
+  },
+  "videosIa": {
+    "kicker": "AI-made videos",
+    "titleHtml": "<span class=\"word\">Commission</span> <span class=\"word\">a</span> <span class=\"word\">video</span> <span class=\"word\">made</span> <span class=\"word\">with</span> <span class=\"f2 word\" style=\"font-size:1.1em\">AI</span>",
+    "lead": "With the same care as always: script, pacing, and a human idea at the heart. AI is the tool, never the message. Pick a style and let's talk.",
+    "logoOrigAlt": "My original logo: the flat VB monogram",
+    "baFrom": "Where I start",
+    "logoAnimAria": "The ProfeVale logo assembles itself",
+    "baTo": "Where I arrive",
+    "baCaption": "My own logo, assembled piece by piece with AI.",
+    "reelsKicker": "Instagram Reels",
+    "styleEmailPrefix": "I would like an AI video: ",
+    "styles": [
+      ["a", "Talking-head Reel", "Me, or my avatar, sharing an idea directly on camera."],
+      ["c", "Cut-paper collage", "Blue paper textures assembling smoothly on screen."],
+      ["b", "News explained", "An AI update explained plainly in 40 seconds."],
+      ["c", "Step-by-step tutorial", "Screen, arrows, and calm pacing to learn by doing."],
+      ["a", "Children's animation", "Songs and stories for kids, CantaLuz Kids style."],
+      ["b", "Product before & after", "From a smartphone snapshot to a polished ad."],
+      ["c", "Self-assembling logo", "Your brand brought to life, piece by piece."],
+      ["a", "Stick-figure explainer", "A friendly visual explainer for complex ideas."],
+      ["b", "Minimal line art", "Black and white, one moving dot, one clear idea."],
+      ["c", "3D: What if...?", "Animated characters exploring curious questions."]
+    ],
+    "reels": [
+      { "t": "Reel 1", "s": "on @profevale.ia", "ig": "DgGx4NfPKbP" },
+      { "t": "Reel 2", "s": "on @profevale.ia", "ig": "DgIjLxxv_b1" }
+    ]
+  },
+  "cantaluz": {
+    "kicker": "Children's animations and songs",
+    "titleHtml": "<span class=\"word\">Songs</span> <span class=\"word\">to</span> <span class=\"word\">grow</span> <span class=\"word\">up</span> <span class=\"f2 word\" style=\"font-size:1.1em\">singing</span>",
+    "lead": "CantaLuz Kids is my end-to-end production: lyrics, music, animation, and editing. If your project needs cartoons or songs for children, we can create them together.",
+    "cta": "Visit the CantaLuz channel",
+    "kids": [
+      { "t": "Radar de amor", "s": "CantaLuz Kids", "yt": "T91nsv-3Bdc" },
+      { "t": "Bambú bailarín del viento", "s": "CantaLuz Kids", "yt": "6YwmXmC2xnc" }
+    ]
+  },
+  "microbit": {
+    "kicker": "Micro:bit · educational robotics",
+    "titleHtml": "<span class=\"word\">Learning</span> <span class=\"word\">through</span> <span class=\"word\">play</span> <span class=\"word\">with</span> <span class=\"f2 word\" style=\"font-size:1.1em;color:var(--naranja)\">robots</span>",
+    "lead": "I teach educational robotics with micro:bit. These are free classroom web apps I built—running right in the browser (interface in Spanish).",
+    "app1Title": "Face recognition",
+    "app1Desc": "Detects faces and expressions via webcam and sends real-time data to your micro:bit.",
+    "app2Title": "Bluetooth remote control",
+    "app2Desc": "Steer your micro:bit with arrow keys from your phone. Commands are customizable.",
+    "openApp": "Open app",
+    "trainTitle": "Educational robotics training",
+    "trainDesc": "Reach out for workshops with children, teens, and educators.",
+    "trainSubject": "Educational robotics training",
+    "trainCta": "Request training",
+    "moreHtml": "Explore more: <a href=\"https://profevale.com.ar/AppMicrobitTeachable/index.html\" target=\"_blank\" rel=\"noopener\">Teachable Machine + micro:bit</a> and <a href=\"https://profevale.com.ar/AppMicrobitImageTrainer/index.html\" target=\"_blank\" rel=\"noopener\">image trainer</a>."
+  },
+  "noticias": {
+    "kicker": "AI Articles",
+    "titleHtml": "<span class=\"word\">My</span> <span class=\"word\">articles</span> <span class=\"word\">on</span> <span class=\"f2 word\" style=\"font-size:1.1em\">AI</span>",
+    "lead": "Articles backed by verified sources to understand artificial intelligence without jargon and strengthen critical thinking.",
+    "cta": "Read AI Articles",
+    "laptopBar": "articles",
+    "laptopKicker": "AI Articles · today",
+    "laptopHeadline": "AI at work: what changes and what stays human"
+  },
+  "sobreMi": {
+    "imgAlt": "Profe Vale, AI educator, on a light background",
+    "kicker": "About me",
+    "titleHtml": "<span class=\"word\">Technology</span> <span class=\"word\">as</span> <span class=\"word\">a</span> <span class=\"word\">mission</span>",
+    "hand": "teaching to empower",
+    "p1": "I'm Vale Bodnar (Profe Vale)—educator, systems analyst, and audiovisual producer specializing in educational technology, transmedia communication, and applied artificial intelligence. I hold a bachelor's degree in Educational Computing and am pursuing a master's degree in Transmedia Communication.",
+    "p2": "As a Christian missionary, I lived many adventures across three continents, reinventing my professional path along the way: teaching in Argentina, programming in Italy, audiovisual production in Burundi, and educational robotics in Uruguay.",
+    "p3": "In recent years of teaching AI workshops, I've seen how it can empower us—or leave people behind. I feel AI is challenging us to reflect deeply on what makes us more human. And to do that, we need to understand it.",
+    "p4": "I can walk alongside you in that process.",
+    "facts": ["Educational computing", "Audiovisual production", "Educational robotics", "Transmedia communication"]
+  },
+  "preinscripcion": {
+    "kicker": "Pre-registration · 2027 themed workshops",
+    "titleHtml": "<span class=\"word\">Sign</span> <span class=\"word\">up</span> <span class=\"word\">and</span> <span class=\"word\">I'll</span> <span class=\"f2 word\" style=\"font-size:1.1em\">notify</span> <span class=\"word\">you</span>",
+    "lead": "Small-group live online workshops. Tell me which topics interest you, with no obligation: I use your answers to schedule the 2027 lineup and let you know when each one opens.",
+    "legend": "Four tracks, twelve workshops",
+    "areas": [
+      {
+        "title": "Core tools and productivity",
+        "desc": "Prompting with the C.O.R.F.E. method, privacy and safety, studying with NotebookLM."
+      },
+      {
+        "title": "Creativity, stories, and audiovisual",
+        "desc": "Beating the blank page in scriptwriting, storytelling, product photography with visual judgment."
+      },
+      {
+        "title": "Entrepreneurship, work, and projects",
+        "desc": "Entrepreneurs, social media, NGOs and impact reports, job search."
+      },
+      {
+        "title": "Guidance, teaching, and family",
+        "desc": "Childhood and screens, teenagers and digital citizenship."
+      }
+    ],
+    "cta": "Fill out the form",
+    "note": "All twelve workshops are detailed in the Google Form (currently in Spanish). It takes just a couple of minutes."
+  },
+  "faq": {
+    "kicker": "Frequently asked questions",
+    "title": "Questions and answers about the workshops",
+    "items": [
+      {
+        "q": "Do I need to know programming or have a technical background?",
+        "a": "No. The workshops are designed from scratch for adults (especially 40+), educators, and organizations with no prior technical knowledge. We focus on concrete everyday tasks: summarizing long texts, organizing information, studying, and saving time."
+      },
+      {
+        "q": "Is it safe to use my email or personal information with AI tools?",
+        "a": "Creating an account with an email is standard, just like any digital service. In class we cover clear privacy guidelines: what data should never be entered, how to protect sensitive information, and how to use AI safely with ethical judgment."
+      },
+      {
+        "q": "Do you offer training for schools, NGOs, and micro:bit projects?",
+        "a": "Yes. I design custom training for schools, NGOs, and international cooperation projects, combining AI literacy and educational robotics with micro:bit from an ethical, human-centered pedagogical perspective."
+      },
+      {
+        "q": "How are the workshops structured?",
+        "a": "They are practical, live online workshops in small groups, with clear explanations and hands-on step-by-step exercises. I also tailor them for organizations and companies."
+      }
+    ]
+  },
+  "contacto": {
+    "kicker": "Contact",
+    "titleHtml": "<span class=\"word\">Do</span> <span class=\"word\">you,</span> <span class=\"word\">your</span> <span class=\"word\">organization,</span> <span class=\"word\">or</span> <span class=\"word\">company</span> <span class=\"word\">need</span> <span class=\"word\">an</span> <span class=\"f2 word\" style=\"font-size:1.1em;color:var(--naranja);transform:rotate(-3deg)\">introduction</span> <span class=\"word\">to</span> <span class=\"word\">AI?</span>",
+    "lead": "You can also reach out if you need videos (with or without AI) for your organization. Tell me what you have in mind and we'll shape it together.",
+    "cta1": "Write to me",
+    "cta1Subject": "I would like an introduction to AI",
+    "cta2": "Request a video",
+    "cta2Subject": "I would like a video for my organization",
+    "logoAria": "The ProfeVale logo assembles itself"
+  },
+  "footer": {
+    "kofi": "Buy me a coffee",
+    "backToTop": "Back to top",
+    "legalPrefix": "© 2026 ProfeVale.IA · Developed and coordinated by Valeria Alejandra Bodnar (Vale Bodnar) · Esquel, Chubut, Argentina"
+  },
+  "ui": {
+    "modalAria": "Video",
+    "modalCloseAria": "Close video",
+    "modalOpenExternal": "Open on original site",
+    "watchVideoAriaPrefix": "Watch video: "
+  }
+}

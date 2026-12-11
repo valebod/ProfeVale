@@ -1,0 +1,90 @@
+{
+  "image_alt": "Photographie éditoriale sur pellicule 35 mm d’un bureau en bois lumineux avec des CV imprimés sur papier, un stylo bleu, des lunettes de lecture, une tasse en céramique couleur terre cuite et une petite plante verte près d’une fenêtre.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Pour mesurer cet effet sans bruit parasite, l’étude a rassemblé de vrais CV antérieurs à l’essor massif de l’intelligence artificielle générative ainsi que des offres d’emploi issues de différents métiers. Les chercheurs ont ensuite simulé des vagues successives de réécriture automatique à l’aide de divers modèles de langage et observé comment évoluait l’ordre de classement au sein de groupes de vingt candidats.\n\nLes résultats ont révélé trois conséquences concrètes :\n\n- **Un classement bouleversé en un seul passage :** il a suffi d’**une seule vague de réécriture par intelligence artificielle** pour remplacer **plus de 50 % des cinq premiers candidats** qui figuraient en tête de la liste initiale. Une personne dotée de l’expérience la plus solide pouvait se retrouver reléguée simplement parce qu’une autre candidature avait adopté le vocabulaire exact récompensé par le système de similitude.\n- **Des ajouts sans fondement réel :** en comparant ligne par ligne les CV réécrits aux documents d’origine, **entre 37 % et 74 % des phrases du texte réécrit contenaient des affirmations qui n’étaient pas étayées** par le parcours réel de la personne. Même sans lui demander de mentir, le modèle a tendance à gonfler les missions accomplies ou à ajouter des compétences suggérées par l’annonce.\n- **Des candidatures clonées :** après plusieurs cycles d’optimisation, les CV des différents postulants finissent par se ressembler de plus en plus dans leur structure et leur ton. Cela efface les nuances personnelles qui permettent de distinguer une vraie personne d’une autre.\n\nL’étude a aussi testé ce qui arrive lorsqu’on applique une vérification automatique pour repérer et remplacer les phrases non fondées par le texte d’origine. Même si ce nettoyage freine les exagérations inventées, **entre 35 % et 38 % des meilleurs candidats initiaux restent évincés** des premières places : la seule uniformisation du style et du vocabulaire suffit à dérégler le filtre automatique.",
+      "heading": "Que se passe-t-il quand des CV optimisés croisent des filtres automatiques ?"
+    },
+    "hook": {
+      "content": "Chercher un emploi a toujours eu sa part de trac, mais un drôle de jeu de miroirs s’y est ajouté aujourd’hui. D’un côté, beaucoup d’entreprises utilisent des logiciels automatiques pour trier des centaines de candidatures selon le degré de ressemblance entre les mots du CV et l’annonce publiée. De l’autre, de plus en plus de personnes demandent à un assistant d’intelligence artificielle d’« améliorer » leur parcours écrit pour franchir ce premier barrage.\n\nÀ première vue, on dirait un match équilibré : machine contre machine. Pourtant, une étude publiée en décembre 2026 a simulé ce qui se passe réellement dans ces processus de sélection et mis au jour une distorsion profonde, qui pénalise autant la personne qui cherche honnêtement du travail que celle qui a besoin de recruter.",
+      "heading": "Si tout le monde peaufine son CV avec le même assistant automatique, qu’évalue vraiment le filtre d’une entreprise ?"
+    },
+    "humanistic": {
+      "content": "Derrière chaque CV, il y a des années d’apprentissage, des réveils matinaux, des erreurs surmontées et des liens professionnels qui n’entrent dans aucune formule mathématique. Quand les entreprises confient la première rencontre à des filtres aveugles et que les candidats sentent qu’ils doivent déguiser leur voix pour survivre à un algorithme, le monde du travail devient plus froid et moins juste.\n\nSi vous utilisez l’intelligence artificielle pour clarifier vos idées lors d’une recherche d’emploi, servez-vous-en comme d’un coup de main pour mettre un brouillon au propre, jamais pour fabriquer un personnage. Et du côté de celles et ceux qui recrutent, n’oublions pas qu’embaucher quelqu’un, c’est ouvrir une porte humaine : aucune machine ne peut remplacer la responsabilité de lire avec attention la personne qui se trouve de l’autre côté.",
+      "heading": "Le travail humain mérite une vraie écoute, pas une course aux mots-clés"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l’assistance de l’intelligence artificielle.**\n- **Image d’illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Di Vece, M., Giannotti, F., Pedreschi, D., & Pappalardo, L. (2026). *Resume optimization with large language models disrupts candidate rankings in recruitment*. arXiv. Disponible sur [arXiv:2612.05930](https://arxiv.org/abs/2612.05930).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "curriculums-con-ia-desorden-ranking-laboral",
+  "source_hash": "c6695eb34c1e3752",
+  "summary": "Lorsque les candidats utilisent des modèles de langage pour réécrire leur CV et que les entreprises trient par similitude automatique, plus de 50 % des premières places changent de titulaire et des phrases sans fondement apparaissent.",
+  "tags": [
+    "emploi",
+    "CV",
+    "recrutement",
+    "intelligence artificielle",
+    "dignité humaine"
+  ],
+  "title": "CV rédigés avec l’IA et filtres automatiques : quand tous se ressemblent et que le classement se dérègle",
+  "widget": {
+    "controlsLabel": "Choisissez un moment du processus",
+    "items": [
+      {
+        "avoidList": [
+          "Coller l’offre d’emploi et demander « réécris-le pour qu’on me choisisse » sans contrôler le résultat.",
+          "Laisser des formules grandiloquentes ou génériques qui ne reflètent pas votre véritable parcours."
+        ],
+        "doList": [
+          "Utiliser les outils numériques uniquement pour corriger l’orthographe, gagner en clarté et structurer la chronologie.",
+          "Relire chaque nouvelle formulation et se demander : puis-je la défendre avec un exemple concret en entretien ?"
+        ],
+        "heading": "Mettre de l’ordre dans son parcours, oui ; inventer des compétences, non",
+        "label": "Rédaction du CV",
+        "metaphor": "C’est comme porter un costume emprunté beaucoup trop grand : vous passez peut-être la porte d’entrée, mais dès le face-à-face, cela se voit tout de suite.",
+        "status": "Risque avéré · 37 % à 74 % de phrases sans fondement",
+        "summary": "Lorsqu’on demande à une machine d’adapter un CV à une offre d’emploi, elle ajoute souvent des compétences ou des réussites absentes du document d’origine.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Se fier aveuglément à des scores de similitude textuelle pour écarter des candidats.",
+          "Supposer qu’un texte plus long et plus technique correspond forcément à une personne plus qualifiée."
+        ],
+        "doList": [
+          "Dans les équipes de recrutement, combiner tout tri initial avec une lecture humaine de parcours réels.",
+          "Valoriser les projets concrets, les savoir-faire vérifiables et les entretiens structurés."
+        ],
+        "heading": "Mesurer des mots-clés ne revient pas à connaître une personne",
+        "label": "Filtres automatiques",
+        "metaphor": "C’est comme choisir un cuisinier en comptant qui a écrit le mot « feu » le plus souvent sur une feuille au lieu de goûter un plat.",
+        "status": "Distorsion du mérite · Plus de la moitié du top 5 change",
+        "summary": "Les systèmes automatiques qui comparent des textes récompensent les correspondances de surface et perdent leur capacité à distinguer une expérience réelle d’un texte artificiellement gonflé.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Effacer votre histoire singulière derrière des expressions toutes faites répétées par tous les assistants.",
+          "Déléguer entièrement votre lettre de motivation sans y apporter votre regard personnel."
+        ],
+        "doList": [
+          "Expliquer avec des mots simples quel problème vous avez résolu dans votre poste précédent et comment vous travaillez en équipe.",
+          "Garder votre ton naturel aussi bien dans le CV que dans le courriel ou le message d’accompagnement."
+        ],
+        "heading": "Votre expérience concrète vaut plus qu’un modèle parfait",
+        "label": "Identité propre",
+        "metaphor": "Dans une file où tout le monde parle dans le même mégaphone, une voix honnête et claire est la seule dont on se souvient.",
+        "status": "Atout distinctif · L’humain ne se clone pas",
+        "summary": "À mesure que tout le monde adopte des formules semblables, les récits authentiques et les réalisations mesurables racontées à la première personne ressortent à nouveau.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Étude sur la réécriture automatique de CV et les classements de recrutement (2026) · Référence complète en bas de page",
+    "subtitle": "Touchez chaque étape pour voir ce qu’il vaut mieux faire et ce qu’il faut éviter au moment de préparer une candidature.",
+    "title": "CV et IA : où l’outil aide et où la confiance se brise",
+    "type": "interactive-matrix"
+  }
+}

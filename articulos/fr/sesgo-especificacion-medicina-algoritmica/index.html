@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biais cachés dans la médecine algorithmique : pourquoi mal choisir ce que l&#39;on mesure nuit aux patients | Articles IA · ProfeVale.IA</title>
+  <meta name="description" content="Beaucoup d&#39;algorithmes médicaux échouent non pas seulement à cause de données incomplètes, mais en raison du biais de spécification : ils mesurent ce qui s&#39;est passé par le passé — comme les dépenses en consultations — au lieu de ce dont le patient a réellement besoin pour être soigné à temps.">
+  <link rel="canonical" href="https://profevale.com.ar/articulos/fr/sesgo-especificacion-medicina-algoritmica/">
+  <link rel="alternate" hreflang="es" href="https://profevale.com.ar/articulos/sesgo-especificacion-medicina-algoritmica/">
+  <link rel="alternate" hreflang="en" href="https://profevale.com.ar/articulos/en/sesgo-especificacion-medicina-algoritmica/">
+  <link rel="alternate" hreflang="it" href="https://profevale.com.ar/articulos/it/sesgo-especificacion-medicina-algoritmica/">
+  <link rel="alternate" hreflang="fr" href="https://profevale.com.ar/articulos/fr/sesgo-especificacion-medicina-algoritmica/">
+  <link rel="alternate" hreflang="x-default" href="https://profevale.com.ar/articulos/sesgo-especificacion-medicina-algoritmica/">
+  <meta name="author" content="Valeria Alejandra Bodnar">
+  <meta name="theme-color" content="#005388">
+  <meta name="google-adsense-account" content="ca-pub-2853501498139214">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2853501498139214" crossorigin="anonymous"></script>
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+  <link rel="icon" type="image/png" href="../../../LogoProfeVale.png">
+  <link rel="alternate" type="application/rss+xml" title="ProfeVale.IA · Articles IA (Français)" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Articles IA · ProfeVale.IA">
+  <meta property="og:title" content="Biais cachés dans la médecine algorithmique : pourquoi mal choisir ce que l&#39;on mesure nuit aux patients">
+  <meta property="og:description" content="Beaucoup d&#39;algorithmes médicaux échouent non pas seulement à cause de données incomplètes, mais en raison du biais de spécification : ils mesurent ce qui s&#39;est passé par le passé — comme les dépenses en consultations — au lieu de ce dont le patient a réellement besoin pour être soigné à temps.">
+  <meta property="og:url" content="https://profevale.com.ar/articulos/fr/sesgo-especificacion-medicina-algoritmica/">
+  <meta property="og:image" content="https://profevale.com.ar/articulos/img/sesgo-especificacion-medicina-algoritmica.jpg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta property="og:image:alt" content="Photographie éditoriale sur pellicule 35 mm d&#39;un cabinet médical lumineux : une médecin écoute attentivement un patient âgé tout en prenant des notes sur une fiche papier posée sur le bureau, avec un ordinateur flou à l&#39;arrière-plan.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Biais cachés dans la médecine algorithmique : pourquoi mal choisir ce que l'on mesure nuit aux patients","description":"Beaucoup d'algorithmes médicaux échouent non pas seulement à cause de données incomplètes, mais en raison du biais de spécification : ils mesurent ce qui s'est passé par le passé — comme les dépenses en consultations — au lieu de ce dont le patient a réellement besoin pour être soigné à temps.","datePublished":"2026-12-08","dateModified":"2026-12-08","inLanguage":"fr","mainEntityOfPage":"https://profevale.com.ar/articulos/fr/sesgo-especificacion-medicina-algoritmica/","image":["https://profevale.com.ar/articulos/img/sesgo-especificacion-medicina-algoritmica.jpg"],"author":{"@type":"Person","name":"Valeria Alejandra Bodnar","alternateName":"Profe Vale","url":"https://profevale.com.ar/"},"publisher":{"@type":"Organization","name":"ProfeVale.IA","logo":{"@type":"ImageObject","url":"https://profevale.com.ar/LogoProfeVale.png"}},"citation":{"@type":"ScholarlyArticle","name":"Target specification bias, counterfactual prediction, and algorithmic fairness in healthcare","url":"https://arxiv.org/abs/2308.02081","identifier":"arXiv:2308.02081"}}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/redaccion.css">
+  
+  <script type="module" src="../../assets/redaccion.js"></script>
+</head>
+<body class="page-article">
+  <div id="reading-progress" class="reading-progress"></div>
+  <a href="#contenido-principal" class="skip-link visually-hidden">Aller au contenu principal</a>
+
+  <header class="site-header">
+  <div class="header-inner">
+    <a class="site-logo" href="../">
+      <svg class="site-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="10 30 226 180" aria-hidden="true">
+  <defs>
+    <mask id="pv-cel" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M101 123V135L88 148V152" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="88" cy="159" r="6.5" fill="none" stroke="#000" stroke-width="5"/>
+      <path d="M72 123V131" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="72" cy="136.5" r="3.6" fill="#000"/>
+    </mask>
+    <mask id="pv-up" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M176 65.5L187.3 72L187.3 85L176 91.5L164.7 85L164.7 72Z" fill="#000"/>
+      <line x1="176" y1="65.5" x2="124" y2="35.5" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="72" x2="187.3" y2="12" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="85" x2="239.2" y2="55" stroke="#000" stroke-width="5"/>
+      <line x1="176" y1="91.5" x2="228" y2="121.5" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="85" x2="164.7" y2="145" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="72" x2="112.8" y2="102" stroke="#000" stroke-width="5"/>
+    </mask>
+    <mask id="pv-low" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M112 192C148 160 182 140 214 128C186 146 156 166 120 196Z" fill="#000"/>
+    </mask>
+  </defs>
+  <path d="M20 40H62L88 101.2 114 40H156L123.3 117H52.7Z" fill="#005388"/>
+  <path d="M55.3 123H120.7L88 200Z" fill="#23AEDD" mask="url(#pv-cel)"/>
+  <path d="M162 40H182A38.5 38.5 0 0 1 182 117H129.3Z" fill="#EE6E0B" mask="url(#pv-up)"/>
+  <path d="M126.7 123H226C220 164 206 200 168 200H94Z" fill="#75A90F" mask="url(#pv-low)"/>
+</svg>
+      <span class="site-logo-text">
+        <span class="site-logo-brand">ProfeVale.IA</span>
+        <span class="site-logo-sub">Articles IA · Éthique et Société</span>
+      </span>
+    </a>
+
+    <div class="header-controls">
+      <nav class="lang-switch" aria-label="Changer de langue"><a href="../../sesgo-especificacion-medicina-algoritmica/" lang="es" hreflang="es" data-set-lang="es" title="Español">ES</a><a href="../../en/sesgo-especificacion-medicina-algoritmica/" lang="en" hreflang="en" data-set-lang="en" title="English">EN</a><a href="../../it/sesgo-especificacion-medicina-algoritmica/" lang="it" hreflang="it" data-set-lang="it" title="Italiano">IT</a><a href="./" lang="fr" hreflang="fr" data-set-lang="fr" title="Français" aria-current="page">FR</a></nav>
+
+      <nav class="site-nav" aria-label="Navigation principale">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="../../../fr/">ProfeVale.IA</a></li>
+          <li><a href="../">Articles IA</a></li>
+          <li><a href="../#fuentes-verificadas">Sources vérifiées</a></li>
+          <li><a href="../feed.xml">RSS</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+  <main class="article-main">
+    <article class="article-shell">
+      <header class="article-hero container">
+        <nav class="breadcrumb" aria-label="Fil d&#39;Ariane">
+          <ol>
+            <li><a href="../../../fr/">Accueil</a></li>
+            <li><a href="../">Articles IA</a></li>
+            <li aria-current="page">Biais et Droits Numériques</li>
+          </ol>
+        </nav>
+
+        <div class="article-meta-top">
+          <span class="cat-badge cat-badge--azul">Biais et Droits Numériques</span>
+          <time datetime="2026-12-08">8 décembre 2026</time>
+          <span class="read-time">Lecture : 3 min</span>
+        </div>
+
+        <h1 id="contenido-principal" tabindex="-1">Biais cachés dans la médecine algorithmique : pourquoi mal choisir ce que l&#39;on mesure nuit aux patients</h1>
+        <p class="article-summary">Beaucoup d&#39;algorithmes médicaux échouent non pas seulement à cause de données incomplètes, mais en raison du biais de spécification : ils mesurent ce qui s&#39;est passé par le passé — comme les dépenses en consultations — au lieu de ce dont le patient a réellement besoin pour être soigné à temps.</p>
+
+        <div class="article-toolbar">
+          <div class="author-byline">
+            <span>Par <strong>Profe Vale (Vale Bodnar)</strong></span>
+          </div>
+
+          <div class="reader-tools" role="group" aria-label="Outils de lecture">
+            <button
+              type="button"
+              class="tool-btn"
+              data-font-scale="toggle"
+              data-msg-on="Taille de texte agrandie activée."
+              data-msg-off="Taille de texte standard rétablie."
+              aria-pressed="false"
+            >
+              <span aria-hidden="true">A+</span> Texte agrandi
+            </button>
+          </div>
+        </div>
+
+        <figure class="article-cover">
+          <img
+            src="../../img/sesgo-especificacion-medicina-algoritmica.jpg"
+            alt="Photographie éditoriale sur pellicule 35 mm d&#39;un cabinet médical lumineux : une médecin écoute attentivement un patient âgé tout en prenant des notes sur une fiche papier posée sur le bureau, avec un ordinateur flou à l&#39;arrière-plan."
+            width="1376"
+            height="768"
+            fetchpriority="high"
+            decoding="async"
+          >
+          <figcaption>Image illustrative générée par Intelligence Artificielle.</figcaption>
+        </figure>
+      </header>
+
+      <div class="article-body container">
+        <section class="prose-block prose-block--hook" aria-labelledby="sec-hook">
+          <h2 id="sec-hook" class="section-kicker-heading">Jugeriez-vous de la gravité de la maladie d&#39;un voisin en regardant uniquement combien il a dépensé à la pharmacie ?</h2>
+          <p>Imaginez que dans un dispensaire de quartier, l&#39;équipe doive décider quels habitants appeler en priorité pour un suivi médical particulier. Au lieu d&#39;examiner les analyses et d&#39;écouter les symptômes, quelqu&#39;un propose un raccourci rapide : « Regardons combien chaque patient a dépensé en consultations et en médicaments l&#39;an dernier ; celui qui a le plus dépensé est sûrement le plus malade ».</p>
+<p>À première vue, cela semble logique, mais quiconque connaît la réalité du terrain repère tout de suite l&#39;erreur : bien des personnes souffrant de douleurs chroniques ou de maladies graves <strong>ont moins dépensé tout simplement parce qu&#39;elles n&#39;avaient pas les moyens de payer la consultation, qu&#39;elles ont eu du mal à obtenir un rendez-vous ou qu&#39;elles habitent loin de l&#39;hôpital</strong>. Si vous utilisez la facture comme thermomètre de la santé, vous laissez de côté précisément celles et ceux qui ont le plus besoin de soins. C&#39;est exactement ce qui se produit dans des systèmes d&#39;intelligence artificielle utilisés en médecine, et cela porte un nom précis : le <strong>biais de spécification</strong>.</p>
+        </section>
+
+        <section class="prose-block" aria-labelledby="sec-breakdown">
+          <h2 id="sec-breakdown">Qu&#39;est-ce que le « biais de spécification » en santé, expliqué simplement</h2>
+          <p>Lorsqu&#39;on parle de biais dans l&#39;intelligence artificielle médicale, on pense généralement à des bases de données incomplètes ou mal construites. Pourtant, il existe un problème tout aussi profond et beaucoup moins visible : le <strong>biais de spécification de l&#39;objectif</strong> (<em>target specification bias</em>).</p>
+<p>De quoi s&#39;agit-il ? Il apparaît lorsque <strong>ce que l&#39;algorithme a été entraîné à prédire ne correspond pas à ce que les médecins et les hôpitaux ont réellement besoin de savoir</strong>. Cette erreur persiste même quand les données semblent propres et bien ordonnées, car elle naît de la question même qui a été posée à la machine.</p>
+<p>Un cas célèbre dans le domaine de la santé illustre parfaitement cette dérive : un algorithme commercial utilisé pour attribuer des programmes de suivi aux patients se servait des <strong>dépenses de santé futures</strong> comme substitut du <strong>besoin médical</strong>. Comme différents groupes de population font face à des obstacles inégaux pour accéder au système de santé, on dépense historiquement moins pour les patients disposant de moins de ressources ou d&#39;un accès plus restreint. Résultat : l&#39;algorithme leur attribuait un score de risque plus faible, même s&#39;ils étaient tout aussi malades, voire davantage, que d&#39;autres patients.</p>
+<p>À cela s&#39;ajoute une confusion majeure dans la médecine algorithmique : <strong>le fossé contrefactuel</strong>. En consultation, l&#39;équipe soignante doit se demander ce qui <em>se passerait si</em> l&#39;on intervenait : « Comment évoluerait cette personne si nous lui donnions ce traitement à temps ? ». À l&#39;inverse, les modèles habituels d&#39;apprentissage automatique sont entraînés uniquement à partir de registres de ce qui <em>s&#39;est effectivement produit</em> par le passé, dans des conditions et avec des inégalités déjà existantes.</p>
+<p>Si cette différence n&#39;est pas corrigée, les systèmes paraissent très précis sur le papier mathématique, mais dans la pratique ils répartissent mal les ressources et peuvent orienter vers de mauvaises décisions cliniques. La solution consiste à s&#39;appuyer sur la <strong>métrologie</strong> — la science de la mesure rigoureuse, celle-là même qui exige de bien calibrer une balance avant de peser — afin de vérifier si chaque indicateur mesure véritablement la santé et non la trace d&#39;une inégalité préalable.</p>
+        </section>
+
+        
+
+        <section class="prose-block prose-block--humanistic" aria-labelledby="sec-humanistic">
+          <span class="humanistic-label">Regard humaniste et éthique</span>
+          <h2 id="sec-humanistic">Bien mesurer, c&#39;est aussi une façon de prendre soin</h2>
+          <p>En médecine, choisir ce que l&#39;on mesure n&#39;est jamais un détail technique neutre : c&#39;est une décision éthique sur qui nous rendons visible et qui nous laissons dans l&#39;ombre. Une balance déréglée n&#39;est pas malveillante, mais si personne ne la vérifie, elle finit toujours par pénaliser les mêmes personnes.</p>
+<p>L&#39;intelligence artificielle peut être une formidable alliée pour repérer des schémas complexes, organiser les dossiers médicaux et redonner du temps aux soignants. Mais aucun algorithme ne sait ce que signifie accompagner une personne inquiète dans une salle d&#39;attente, ni comprendre pourquoi quelqu&#39;un a manqué trois rendez-vous de suite. C&#39;est pourquoi la santé de demain a besoin d&#39;outils bien calibrés, audités en toute transparence et, par-dessus tout, toujours subordonnés au jugement clinique et à l&#39;écoute humaine.</p>
+        </section>
+
+        <aside class="transparency-box" aria-labelledby="sec-transparency">
+          <h2 id="sec-transparency">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            Note de bas de page, transparence et source vérifiée
+          </h2>
+          <div class="transparency-badges">
+            <span class="t-badge">Article élaboré avec l&#39;assistance de l&#39;Intelligence Artificielle.</span>
+            <span class="t-badge">Image illustrative générée avec Nano Banana Pro dans Antigravity.</span>
+          </div>
+          <div class="transparency-citation">
+            <ul>
+<li><strong>Référence complète :</strong> Tal, E. (2023). <em>Target specification bias, counterfactual prediction, and algorithmic fairness in healthcare</em>. Dans Proceedings of the 2023 AAAI/ACM Conference on AI, Ethics, and Society (AIES &#39;23). Disponible sur <a href="https://arxiv.org/abs/2308.02081" target="_blank" rel="noopener noreferrer">arXiv (arXiv:2308.02081)</a>.</li>
+</ul>
+          </div>
+          <p class="source-direct-cta">
+            <a class="btn-outline" href="https://arxiv.org/abs/2308.02081" target="_blank" rel="noopener noreferrer">
+              Lire le document original sur arXiv (cs.CY &amp; cs.AI)
+              <span class="visually-hidden"> (s&#39;ouvre dans un nouvel onglet)</span>
+            </a>
+          </p>
+        </aside>
+
+        <ul class="tag-list" role="list" aria-label="Mots-clés de l&#39;article">
+          <li class="tag-chip">#santé</li><li class="tag-chip">#biais algorithmiques</li><li class="tag-chip">#médecine</li><li class="tag-chip">#équité</li><li class="tag-chip">#évaluation</li>
+        </ul>
+      </div>
+    </article>
+
+    <section class="related-section" aria-labelledby="related-heading">
+      <div class="container">
+        <h2 id="related-heading">Poursuivre la lecture</h2>
+        <div class="related-grid"><article class="related-card">
+        <a href="../carteles-privacidad-aceptar-todo-diseno-manipulador/">
+          <span class="cat-badge cat-badge--celeste">Surveillance et Vie Privée</span>
+          <h3>Le piège derrière « Tout accepter » : pourquoi les bandeaux de confidentialité sont pensés pour vous faire céder</h3>
+          <p>De nombreux bandeaux de confidentialité respectent la loi en apparence, mais dissimulent les choix ou épuisent les internautes jusqu&#39;à les pousser à tout accepter. Un nouveau cadre d&#39;évaluation analyse ces quatre pièges à partir de l&#39;expérience réelle des personnes.</p>
+          <span class="related-meta">3 min · arXiv (cs.CY &amp; cs.AI)</span>
+        </a>
+      </article>
+<article class="related-card">
+        <a href="../curriculums-con-ia-desorden-ranking-laboral/">
+          <span class="cat-badge cat-badge--naranja">Travail et Dignité Humaine</span>
+          <h3>CV rédigés avec l’IA et filtres automatiques : quand tous se ressemblent et que le classement se dérègle</h3>
+          <p>Lorsque les candidats utilisent des modèles de langage pour réécrire leur CV et que les entreprises trient par similitude automatique, plus de 50 % des premières places changent de titulaire et des phrases sans fondement apparaissent.</p>
+          <span class="related-meta">3 min · arXiv (cs.CY &amp; cs.AI)</span>
+        </a>
+      </article></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">ProfeVale.IA · Articles IA</p>
+      <p class="footer-desc">
+        Des articles appuyés sur des sources vérifiées pour comprendre l&#39;intelligence artificielle sans jargon et renforcer notre esprit critique. Chaque publication renvoie directement vers des recherches évaluées par des pairs ou des observatoires indépendants.
+      </p>
+    </div>
+    <nav class="footer-nav" aria-label="Liens du site">
+      <ul>
+        <li><a href="../../../fr/">Accueil ProfeVale.IA</a></li>
+        <li><a href="../">Index des Articles IA</a></li>
+        <li><a href="../#fuentes-verificadas">Charte des Sources Vérifiées</a></li>
+        <li><a href="../feed.xml">S&#39;abonner par RSS</a></li>
+        <li><a href="mailto:profevalebod@gmail.com">Contact éditorial</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 Valeria Alejandra Bodnar · Esquel / Montevideo · L&#39;intelligence artificielle avec un regard humain.</p>
+  </div>
+</footer>
+</body>
+</html>

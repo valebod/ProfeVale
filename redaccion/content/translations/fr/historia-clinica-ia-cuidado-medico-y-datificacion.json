@@ -1,0 +1,87 @@
+{
+  "image_alt": "Photographie éditoriale en 35 mm d'un bureau en bois dans un cabinet médical, éclairé par la lumière naturelle du matin, où coexistent un dossier médical en papier, un stéthoscope métallique, un stylo et une montre connectée posée à côté d'un téléphone éteint.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Ce qui se passe porte un nom précis : la **mise en données**. C'est le processus qui consiste à transformer chaque geste du quotidien et chaque signal corporel en données quantifiables pour des ordinateurs, en effaçant peu à peu les frontières traditionnelles de la santé.\n\nLe premier changement profond, c'est que les données de santé ne vivent plus uniquement dans les hôpitaux, les laboratoires ou les dossiers médicaux réglementés. Smartphones, bracelets d'activité, capteurs de sommeil et applications de bien-être captent un flux continu d'informations physiologiques et comportementales. Le problème, c'est que beaucoup de ces outils évoluent dans une **zone grise réglementaire** : ils sont vendus comme des produits de « bien-être » ou de « mode de vie » plutôt que comme des dispositifs médicaux. Ils échappent ainsi aux essais cliniques rigoureux et aux contrôles sanitaires, alors même qu'ils influencent directement l'anxiété, les habitudes et les décisions médicales de celles et ceux qui les utilisent.\n\nLa deuxième alerte concerne la **commercialisation et les déductions invisibles**. Contrairement à un système de santé public ou à une consultation protégée par le secret médical, les données recueillies par des applications privées sont souvent exposées à des accords commerciaux, à la publicité ciblée et à des transferts vers des tiers dissimulés derrière des conditions d'utilisation illisibles. Plus encore : grâce à des algorithmes d'apprentissage automatique, une entreprise peut déduire des signaux sensibles — comme des indices de détresse émotionnelle, des changements neurologiques ou des pathologies chroniques — en croisant des traces numériques quotidiennes que la personne n'imaginait pas partager comme des informations médicales.\n\nEnfin, le risque d'**inégalité** grandit. Un modèle de santé de plus en plus fondé sur des appareils payants et de grands volumes de données peut creuser les écarts existants et créer de nouvelles formes d'exclusion numérique ou de « pauvreté en données » pour les personnes âgées ou les groupes moins représentés. C'est pourquoi de plus en plus de spécialistes en santé numérique demandent de combler les vides juridiques autour des applications de bien-être, d'exiger une réelle transparence au-delà des petits caractères, de définir des responsabilités claires lorsqu'une application donne de mauvais conseils et de garantir une gouvernance orientée vers le bien public.",
+      "heading": "Comment la mise en données efface les frontières de la santé"
+    },
+    "hook": {
+      "content": "Pendant des décennies, la frontière était assez claire : lorsque vous parliez à votre médecin traitant, votre dossier médical restait protégé par le secret professionnel, entre les murs d'un cabinet et soumis à des règles sanitaires strictes. Aujourd'hui, une montre à votre poignet compte vos heures de sommeil, une application sur votre téléphone note vos symptômes ou votre cycle menstruel, et un moteur de recherche enregistre à deux heures du matin la douleur qui vous inquiète.\n\nTout cela promet confort et prévention, et dans bien des cas, cela peut aider. Mais cela soulève aussi une question que nous nous posons rarement au moment d'appuyer sur « Accepter » à l'écran : *où s'arrête le soin et où commence le commerce discret des données les plus intimes de notre corps ?* Dès lors que chaque signal corporel devient une information numérique traitée par des plateformes privées, c'est toute la manière dont on prend soin de notre santé — et l'identité de ceux qui l'utilisent — qui change du tout au tout.",
+      "heading": "Votre dossier médical sous clé… et la montre qui confie votre pouls à des inconnus"
+    },
+    "humanistic": {
+      "content": "La médecine la plus précieuse associe une science rigoureuse à quelque chose qu'aucun capteur n'enregistre dans un tableau : un regard attentif, le contexte de votre vie, vos craintes, vos liens et le temps d'une conversation sincère. Lorsque nous réduisons le bien-être à un flot de notifications et de graphiques quotidiens, nous risquons de transformer le soin en surveillance et la santé en un marché de données.\n\nTirer parti des atouts de l'intelligence artificielle en matière de diagnostic ou de prévention n'exige pas de renoncer à notre intimité. Cela exige de retracer une ligne éthique très claire : les données de votre corps appartiennent à votre dignité et au soin partagé, jamais à un commerce opaque dissimulé derrière d'interminables petits caractères.",
+      "heading": "Prendre soin ne se résume pas à mesurer"
+    },
+    "transparency": {
+      "content": "- **Article élaboré avec l'assistance de l'Intelligence Artificielle.**\n- **Image d'illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Ada Lovelace Institute. (2020). *The Data Will See You Now: Datafication and the Boundaries of Health*. Londres : Ada Lovelace Institute. Disponible sur [Ada Lovelace Institute — The Data Will See You Now](https://www.adalovelaceinstitute.org/report/the-data-will-see-you-now/).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "historia-clinica-ia-cuidado-medico-y-datificacion",
+  "source_hash": "0a94339723be2e55",
+  "summary": "Montres connectées, applications de bien-être et intelligence artificielle effacent la frontière entre le suivi médical encadré et l'exploitation commerciale des données les plus intimes de votre corps.",
+  "tags": [
+    "santé",
+    "vie privée",
+    "données médicales",
+    "applications de bien-être",
+    "Ada Lovelace Institute"
+  ],
+  "title": "Votre dossier médical à l'ère de l'IA : où finit le soin médical et où commence la mise en données",
+  "widget": {
+    "controlsLabel": "Choisissez une frontière de santé",
+    "items": [
+      {
+        "avoidList": [
+          "Se fier aveuglément à un score automatique de sommeil, de stress ou de santé sans validation médicale."
+        ],
+        "doList": [
+          "Considérer les alertes des montres et des applications comme un repère complémentaire, jamais comme un diagnostic définitif.",
+          "Toujours consulter des professionnels de santé avant de modifier un traitement ou vos habitudes."
+        ],
+        "heading": "Des applis qui conseillent comme des médecins mais sont encadrées comme des divertissements",
+        "label": "Zone grise juridique",
+        "metaphor": "Comme une brochure de magasin diététique qui donnerait un avis sur votre tension artérielle sans vous avoir pris le pouls ni avoir de diplôme de médecine.",
+        "status": "Réglementation incomplète · Bien-être vs médecine",
+        "summary": "De nombreuses applications de sommeil, de suivi des symptômes ou d'exercice sont classées dans la catégorie « mode de vie » et évitent ainsi les évaluations cliniques exigées pour les véritables dispositifs médicaux.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Téléverser des examens médicaux, des ordonnances ou des dossiers complets dans des messageries ou applications commerciales sans garanties de confidentialité."
+        ],
+        "doList": [
+          "Vérifier les autorisations de localisation, de santé et de partage de données avant d'installer des applications gratuites.",
+          "Se méfier des applications qui réclament des données intimes en échange de fonctionnalités basiques."
+        ],
+        "heading": "Ce qu'un algorithme déduit sans que vous le lui ayez dit",
+        "label": "Traces et déductions",
+        "metaphor": "Comme laisser des notes sur vos symptômes sur le panneau d'affichage du couloir en pensant que seul votre médecin les lit.",
+        "status": "Vie privée intime · Au-delà du dossier médical",
+        "summary": "Le croisement de vos recherches, de vos horaires de sommeil, de vos déplacements et d'applications gratuites permet de déduire des états physiques ou émotionnels sensibles et de les exposer à des usages commerciaux.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Croire qu'avoir plus de graphiques sur son téléphone équivaut automatiquement à être mieux soigné."
+        ],
+        "doList": [
+          "Défendre la consultation en présentiel et l'écoute clinique comme cœur du soin.",
+          "Soutenir des règles claires afin que les données de santé servent l'intérêt général et non le seul profit."
+        ],
+        "heading": "Les données peuvent aider, mais elles ne remplacent pas l'écoute humaine",
+        "label": "Lien humain et équité",
+        "metaphor": "Un thermomètre sert à mesurer la fièvre, mais il ne remplacera jamais la personne qui s'assoit au bord du lit et vous demande comment vous vous sentez.",
+        "status": "Droit à la santé · Un soin sans exclusion",
+        "summary": "Une médecine centrée uniquement sur les objets connectés risque de creuser les inégalités et de laisser de côté les personnes qui n'utilisent pas ou ne peuvent pas s'offrir cette technologie.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Repères sur la mise en données de la santé · Référence complète en bas de page",
+    "subtitle": "Appuyez sur chaque frontière pour comprendre ce qui change lorsque notre santé passe par des applications commerciales et des algorithmes.",
+    "title": "Soin médical ou mise en données : ce qui change avec les applis et les algorithmes",
+    "type": "interactive-matrix"
+  }
+}

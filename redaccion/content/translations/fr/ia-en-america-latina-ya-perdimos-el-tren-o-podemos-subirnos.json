@@ -1,0 +1,90 @@
+{
+  "image_alt": "Photographie éditoriale en 35 mm à l'aube sur un quai de gare latino-américain baigné d'une chaude lumière dorée, où des enseignants, des étudiants et des travailleurs s'approchent d'un pas serein d'un train entrant en gare.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "La première chose à faire est de dissiper une illusion très répandue : **une nouvelle technologie ne comble pas les écarts à elle seule**. Imaginez une route fraîchement asphaltée entre deux villages. Si l'un dispose de camions, d'ateliers et de chauffeurs formés, il multiplie ses échanges commerciaux ; si l'autre n'a guère que des vélos et subit des coupures d'électricité, cette même route risque de le rendre encore plus dépendant.\n\nSans politiques volontaristes, l'intelligence artificielle pourrait creuser le fossé entre pays riches et pays en développement, et même fragiliser des emplois à distance ou de services que notre région exporte aujourd'hui. Pourtant, tant l'analyse économique sur les pays en développement que les évaluations de préparation de l'UNESCO déjà appliquées dans des pays de la région, comme le **Chili**, montrent une voie concrète : l'Amérique latine n'a pas besoin d'entrer dans la course pour fabriquer la puce la plus chère du monde, mais de **s'approprier la technologie pour résoudre les problèmes réels de sa population**.\n\nQue signifie monter dans le train d'ici ? L'étude économique simule quatre leviers (des compétences humaines plus complémentaires de l'IA, le subventionnement de la puissance de calcul, une diffusion plus rapide de la technologie et des transferts de revenus). D'un point de vue régional, nous pouvons les traduire en **sept axes d'action très concrets** : renforcer les **compétences humaines complémentaires** (culture numérique, esprit critique et gestion, qui ne deviennent pas obsolètes tous les six mois comme une application) ; garantir des **infrastructures de base fiables** (électricité, internet et accès partagé à la puissance de calcul) ; promouvoir des **outils adaptés à nos langues, à nos lois et à nos économies locales** ; permettre aux **PME, écoles et hôpitaux** d'adopter des solutions utiles sans lourdeurs bureaucratiques ; **repenser la formation des enseignants et des professionnels** ; coopérer à l'échelle régionale autour du calcul et de nos propres données ; et maintenir des **filets de protection sociale et de reconversion professionnelle** afin que personne ne reste sur le bas-côté pendant la transition.",
+      "heading": "Pourquoi l'IA n'égalise pas les chances toute seule et ce que peut faire l'Amérique latine"
+    },
+    "hook": {
+      "content": "Dans de nombreuses discussions en Argentine, en Uruguay et dans le reste de l'Amérique latine, presque la même question revient avec une pointe de lassitude : *« Au rythme où avancent les États-Unis, la Chine ou l'Europe dans l'intelligence artificielle, ne sommes-nous pas déjà hors jeu face à cette vague ? »* C'est une interrogation tout à fait légitime. Quand il est déjà difficile de maintenir la connexion dans les écoles rurales ou d'équilibrer le budget d'une PME de quartier, entendre parler de supercalculateurs à plusieurs milliards semble venir d'une autre planète.\n\nLes données économiques les plus récentes et les diagnostics régionaux menés en Amérique latine répondent à cette question sans illusions ni résignation : **nous ne sommes pas automatiquement intégrés, mais nous ne sommes pas non plus condamnés à rester sur la touche**. Tout dépend de ce que nous construisons aujourd'hui chez nous.",
+      "heading": "Sommes-nous en train de regarder passer le train depuis le quai, ou pouvons-nous encore choisir notre wagon ?"
+    },
+    "humanistic": {
+      "content": "Vu d'Amérique latine, le véritable débat n'est pas une course stérile pour savoir qui franchira en premier une ligne d'arrivée dessinée dans la Silicon Valley. La question de fond — celle qui nous interpelle en tant qu'éducateurs, travailleurs et citoyens — est de savoir **à quoi nous voulons que serve l'intelligence artificielle dans nos communautés**.\n\nDans la tradition humaniste qui défend la dignité du travail (*Rerum Novarum*) et la valeur irremplaçable de chaque personne (*Magnifica Humanitas*), le progrès technique ne mérite le nom de développement que lorsqu'il inclut tout le monde et protège celles et ceux qui risquent d'être les plus exposés au changement. Nous pouvons encore attraper le train : non pas en courant derrière la locomotive d'un autre, mais en posant nos propres rails vers une éducation plus solide, un travail plus digne et une citoyenneté éclairée.",
+      "heading": "Monter dans le train sans perdre le cap humain"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l'assistance de l'Intelligence Artificielle.**\n- **Image d'illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Sources vérifiées :**\n  - UNESCO (2023/2026). *Readiness Assessment Methodology (RAM): A tool of the Recommendation on the Ethics of Artificial Intelligence* (mise en œuvre en Amérique latine et dans les Caraïbes). Disponible sur [UNESCO Digital Library (UNESDOC)](https://unesdoc.unesco.org/ark:/48223/pf0000385198) · DOI : [10.54678/YHAA4429](https://doi.org/10.54678/YHAA4429).\n  - Björkegren, D., Lagakos, D., & VanVuren, M. (novembre 2026). *Will AI Growth Reach the Developing World?* National Bureau of Economic Research (NBER), Working Paper n° 36035 · DOI : [10.3386/w36035](https://doi.org/10.3386/w36035).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "ia-en-america-latina-ya-perdimos-el-tren-o-podemos-subirnos",
+  "source_hash": "fe0271ba08c92b14",
+  "summary": "L'intelligence artificielle ne réduit pas automatiquement les écarts en Amérique latine, mais sept décisions concrètes en matière d'éducation, d'infrastructures et de langues locales permettent à la région de ne pas rester à quai.",
+  "tags": [
+    "Amérique latine",
+    "pays en développement",
+    "éducation",
+    "NBER",
+    "UNESCO"
+  ],
+  "title": "L'IA en Amérique latine : avons-nous déjà raté le train ou pouvons-nous encore y monter en gardant notre propre cap ?",
+  "widget": {
+    "controlsLabel": "Choisissez un pilier régional",
+    "items": [
+      {
+        "avoidList": [
+          "Réduire l'éducation technologique à la mémorisation des boutons d'une plateforme commerciale.",
+          "Croire que distribuer des appareils sans accompagnement pédagogique suffit à combler le fossé."
+        ],
+        "doList": [
+          "Investir dans la formation continue des enseignants et dans la culture numérique des jeunes et des adultes.",
+          "Apprendre à vérifier les sources, repérer les biais et utiliser l'IA en appui de vrais métiers."
+        ],
+        "heading": "Former des personnes capables de penser avec l'IA, pas de rivaliser de vitesse avec elle",
+        "label": "Éducation et esprit critique",
+        "metaphor": "À quoi bon acheter le four le plus moderne du quartier si personne n'apprend le métier de pétrir la pâte et de surveiller la cuisson ?",
+        "status": "Priorité 1 · Compétences complémentaires",
+        "summary": "Les applications changent chaque trimestre, mais l'esprit critique, la lecture approfondie, la résolution de problèmes et le jugement éthique restent des atouts humains décisifs.",
+        "tone": "verde"
+      },
+      {
+        "avoidList": [
+          "Concentrer tous les investissements dans des projets vitrines sans impact sur l'économie du quotidien.",
+          "Laisser les petites entreprises et les associations sans accompagnement pratique."
+        ],
+        "doList": [
+          "Garantir une connectivité réelle dans les écoles, les municipalités et les zones rurales.",
+          "Nouer des alliances régionales et universitaires pour mutualiser la puissance de calcul et les modèles ouverts."
+        ],
+        "heading": "Électricité, connectivité et calcul partagé pour que le progrès ne profite pas qu'à trois quartiers",
+        "label": "Infrastructures et PME",
+        "metaphor": "C'est comme le réseau d'eau potable : s'il n'alimente que l'avenue principale, toute la ville continue d'avoir soif.",
+        "status": "Priorité 2 · Bases matérielles et diffusion",
+        "summary": "Sans infrastructures fiables ni diffusion vers les PME et les services locaux, les bénéfices de l'IA se concentrent entre les mains d'une minorité.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Importer des systèmes entraînés sur d'autres réalités sans évaluer leurs biais culturels ou juridiques.",
+          "Accepter un rôle de simples consommateurs passifs ou de main-d'œuvre précaire de la donnée."
+        ],
+        "doList": [
+          "Créer des jeux de données publics et des outils pensés pour la santé, l'agriculture, l'éducation et les démarches locales.",
+          "Accompagner la reconversion professionnelle par des réseaux de solidarité et le dialogue social."
+        ],
+        "heading": "Une technologie adaptée à l'Amérique latine et des filets de soutien pendant la transition professionnelle",
+        "label": "Langue locale et travail digne",
+        "metaphor": "Il ne s'agit pas de copier le costume d'un autre climat, mais de coudre un manteau sur mesure pour notre propre hiver.",
+        "status": "Priorité 3 · Souveraineté culturelle et protection sociale",
+        "summary": "Construire nos propres données, préserver la diversité linguistique (espagnol régional, portugais et langues autochtones) et protéger les travailleurs déplacés font toute la différence.",
+        "tone": "naranja"
+      }
+    ],
+    "sourceNote": "NBER Working Paper 36035 (2026) + UNESCO RAM en Amérique latine (DOI : 10.54678/YHAA4429)",
+    "subtitle": "Cliquez sur chaque axe pour comparer les risques d'une adoption passive et des décisions concrètes portées par une vision propre.",
+    "title": "Qu'est-ce qui décide si l'Amérique latine reste à quai ou tire parti de l'IA ?",
+    "type": "interactive-matrix"
+  }
+}

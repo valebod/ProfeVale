@@ -1,0 +1,91 @@
+{
+  "image_alt": "Photographie éditoriale sur pellicule 35 mm du bureau d'un enseignant dans une salle de classe ensoleillée, avec des copies manuscrites sur papier, un stylo rouge à côté d'un stylo bleu, des lunettes de lecture, une tasse en céramique et un carnet de notes ouvert.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Pour éviter les promesses de laboratoire déconnectées de la réalité scolaire, un projet pilote de co-conception a été mené auprès de **19 enseignants en milieu scolaire** utilisant une plateforme d'évaluation assistée par intelligence artificielle. Les journaux d'utilisation, les questionnaires et les entretiens réalisés auprès des professeurs comme des élèves ont été analysés.\n\nLes résultats ont tracé une frontière très nette entre **retour formatif** et **notation** :\n\n- **Oui comme brouillon de commentaires :** les enseignants ont apprécié la rapidité de l'outil pour rédiger des **retours narratifs personnalisés** à partir de grilles d'évaluation. Ce premier jet rapide aidait à souligner les points forts et à proposer des pistes concrètes pendant que les élèves travaillaient encore sur le sujet, économisant un temps mécanique sans perdre en richesse pédagogique.\n- **Méfiance face à la note automatique :** au moment d'attribuer des notes chiffrées ou des appréciations définitives, les enseignants se sont montrés profondément méfiants envers l'automatisation. Ils ont rappelé qu'une machine ne connaît ni le parcours singulier de chaque élève, ni ses efforts passés, ni les nuances d'une réponse originale, et ont exigé une **supervision humaine obligatoire**.\n- **Le regard des élèves :** les élèves ont apprécié de recevoir des commentaires rapides qui les aidaient à relire et à améliorer leurs brouillons, mais ils se sont également montrés sceptiques à l'idée d'être notés uniquement par un algorithme sans l'intervention de leur professeur.\n\nLa conclusion pédagogique est précieuse pour toute école : lorsqu'un outil est conçu en plaçant l'enseignant au centre, il peut alléger la charge répétitive consistant à rédiger des suggestions initiales ; lorsqu'il prétend remplacer le jugement humain, il perd toute confiance et tout sens éducatif.",
+      "heading": "Ce qui se passe quand enseignants et élèves testent la correction assistée par IA"
+    },
+    "hook": {
+      "content": "Tout enseignant connaît cette scène : une pile de devoirs sur la table de la salle à manger, l'horloge qui tourne et la certitude que chaque élève mérite bien mieux qu'un chiffre froid dans la marge. Face à cette surcharge bien réelle, de nombreuses plateformes promettent aujourd'hui de « corriger automatiquement des copies en quelques secondes grâce à l'intelligence artificielle ».\n\nLa tentation est compréhensible, mais la question pédagogique est profonde : **l'IA aide-t-elle à offrir de meilleurs retours, ou finit-elle par briser le lien éducatif lorsqu'elle prétend attribuer des notes ?** Une expérience pilote menée avec des enseignants du primaire et du secondaire apporte des pistes concrètes depuis le cœur de la classe.",
+      "heading": "Quand il reste quarante copies à corriger le dimanche soir, confieriez-vous la note finale à une machine ?"
+    },
+    "humanistic": {
+      "content": "Évaluer n'a jamais consisté à compter les bonnes réponses dans un tableur : c'est lire entre les lignes où un élève a bloqué, repérer une étincelle de compréhension dans un paragraphe désordonné et l'accompagner pour qu'il continue d'essayer. Ce geste mêle métier, mémoire partagée et attention pédagogique qu'aucune machine ne possède.\n\nSi l'intelligence artificielle peut économiser des heures de rédaction répétitive pour redonner à l'enseignant un véritable temps d'écoute en classe, qu'elle soit la bienvenue comme auxiliaire sous contrôle humain. Mais si elle cherche à transformer l'éducation en une chaîne d'assemblage de notes automatiques, il convient de le dire clairement : à l'école, le dernier mot sur l'apprentissage appartient toujours à l'enseignant.",
+      "heading": "Corriger, c'est aussi regarder dans les yeux celui qui apprend"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l'assistance de l'Intelligence Artificielle.**\n- **Image d'illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Tian, Z., Liu, A., Esbenshade, L., Sarkar, S., Zhang, Z., He, K., & Sun, M. (2025). *Implementation Considerations for Automated AI Grading of Student Work*. University of Washington & Hensun Innovation. Disponible sur [arXiv (arXiv:2506.07955)](https://arxiv.org/abs/2506.07955).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "ia-para-corregir-examenes-escolares-mirada-docente",
+  "source_hash": "39472cb4ca533297",
+  "summary": "Lors d'une expérience pilote menée auprès de 19 enseignants, ces derniers ont apprécié la rapidité de l'IA pour rédiger des commentaires constructifs, mais se sont méfiés des notes attribuées par des machines et ont exigé de préserver le jugement humain.",
+  "tags": [
+    "enseignants",
+    "évaluation",
+    "école",
+    "correction",
+    "pédagogie",
+    "IA en classe"
+  ],
+  "title": "Une IA peut-elle corriger des copies scolaires ? Ce que 19 enseignants ont découvert en la testant en classe",
+  "widget": {
+    "controlsLabel": "Choisissez une étape d'évaluation",
+    "items": [
+      {
+        "avoidList": [
+          "Copier-coller des réponses automatiques sans avoir lu le véritable travail de l'élève.",
+          "Téléverser des copies contenant des noms ou des données personnelles de mineurs sur des plateformes sans garantie institutionnelle."
+        ],
+        "doList": [
+          "Lire, corriger et adapter chaque commentaire automatique avec la voix et le discernement propres de l'enseignant.",
+          "Utiliser les retours comme point de départ d'un dialogue en classe, jamais comme un verdict définitif."
+        ],
+        "heading": "Des brouillons rapides pour guider les progrès à temps",
+        "label": "Retour formatif",
+        "metaphor": "Comme un tableau d'appoint où noter des idées préliminaires avant d'échanger en face à face avec chaque élève.",
+        "status": "Apport utile · Toujours relu par l'enseignant",
+        "summary": "Dans le projet pilote, enseignants et élèves ont apprécié les commentaires descriptifs rapides en cours de travail, utiles pour améliorer les brouillons avant le rendu final.",
+        "tone": "verde"
+      },
+      {
+        "avoidList": [
+          "Accepter des notes chiffrées automatiques sans relecture complète de la copie.",
+          "Pénaliser des réponses créatives ou originales simplement parce qu'elles s'écartent d'un modèle standard."
+        ],
+        "doList": [
+          "Toujours réserver la décision de valider, noter et pondérer les critères exclusivement à l'enseignant.",
+          "Expliquer clairement aux élèves et aux familles comment s'effectue l'évaluation et quels outils sont utilisés."
+        ],
+        "heading": "La notation ne devrait jamais être mise en pilote automatique",
+        "label": "Note finale",
+        "metaphor": "Un thermomètre mesure une température, mais ne peut pas décider de ce dont un patient a besoin ; en classe, il en va de même pour une note.",
+        "status": "Ligne rouge · Notation exclusivement humaine",
+        "summary": "Enseignants comme élèves se sont méfiés des notes générées uniquement par l'IA : évaluer, c'est interpréter des parcours, des contextes et des efforts.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Acheter des plateformes fermées qui imposent comment enseigner et quoi mesurer.",
+          "Supposer qu'une correction plus rapide équivaut automatiquement à un meilleur apprentissage."
+        ],
+        "doList": [
+          "Définir des règles communes dans chaque établissement sur la confidentialité, la transparence et les critères d'évaluation.",
+          "Donner la priorité aux politiques qui améliorent les conditions de travail des enseignants plutôt qu'aux solutions miracles."
+        ],
+        "heading": "La technologie au service du projet scolaire, et non l'inverse",
+        "label": "Grilles et temps",
+        "metaphor": "Le marteau aide le menuisier, mais ne décide jamais de la forme ni de la noblesse de la table.",
+        "status": "Condition préalable · Pouvoir d'agir pédagogique",
+        "summary": "Les outils éducatifs fiables naissent à l'écoute des enseignants dans la réalité de la classe, en préservant leur autonomie professionnelle.",
+        "tone": "azul"
+      }
+    ],
+    "sourceNote": "Projet pilote scolaire de co-conception avec 19 enseignants (2025) · Référence complète en bas de page",
+    "subtitle": "Touchez chaque étape de l'évaluation pour distinguer les tâches pouvant bénéficier d'un appui technique de celles qui relèvent du jugement irremplaçable de l'enseignant.",
+    "title": "La carte de l'enseignant face à la correction assistée par IA",
+    "type": "interactive-matrix"
+  }
+}

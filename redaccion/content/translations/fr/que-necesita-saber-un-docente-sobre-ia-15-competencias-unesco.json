@@ -1,0 +1,93 @@
+{
+  "image_alt": "Photographie éditoriale en 35 mm de trois enseignants adultes réunis autour d’une table en bois dans une école lumineuse, échangeant avec des classeurs, des cahiers et un ordinateur portable ouvert.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Conçu pour guider les ministères, les instituts de formation des enseignants et les établissements scolaires, ce cadre mondial évite de dresser des listes de logiciels commerciaux périmés en six mois et organise **15 compétences** en croisant **5 dimensions fondamentales** et **3 niveaux progressifs** de développement professionnel.\n\nRegardez dans quel ordre apparaissent les **5 dimensions** — cet ordre n’a rien d’un hasard — :\n\n1. **État d’esprit centré sur l’humain :** protéger le pouvoir d’agir, le jugement professionnel et le lien irremplaçable entre enseignant et élève. La machine assiste ; la personne décide et prend soin.\n2. **Éthique de l’IA :** comprendre la confidentialité des données, les biais algorithmiques, l’inclusion, la transparence et le bien-être émotionnel des élèves.\n3. **Fondements et applications de l’IA :** comprendre sans jargon technique ce qu’est l’IA, comment elle traite les données et ce qu’elle peut — ou ne peut pas — faire.\n4. **Pédagogie avec l’IA :** intégrer des outils avec un véritable sens didactique dans la planification, l’enseignement différencié et l’évaluation, sans vider l’apprentissage de sa substance.\n5. **L’IA pour le développement professionnel :** utiliser la technologie pour apprendre entre collègues, alléger la charge administrative répétitive et préserver son propre bien-être d’enseignant.\n\nChacun de ces cinq domaines se parcourt en **3 étapes graduelles** : **Acquérir** (comprendre les bases et les règles de prudence), **Approfondir** (intégrer avec un regard critique dans la classe au quotidien) et **Créer** (concevoir ses propres propositions, piloter des accords d’établissement et veiller à ce que les outils respectent la culture et la langue locales).\n\nVoyez cela comme apprendre à cuisiner dans une école gastronomique. Personne ne commence par acheter le robot le plus cher du marché : on apprend d’abord l’hygiène, les ingrédients et pour qui l’on cuisine ; ce n’est qu’ensuite que l’on choisit l’ustensile adapté à chaque recette. De la même manière, cette approche rappelle que **les deux premières marches sont toujours le soin porté à la personne et l’éthique**, et que l’outil ne prend sens qu’à partir de là. Par ailleurs, le document insiste sur le fait que cette formation ne peut pas reposer sur les épaules isolées de chaque enseignant pendant son temps libre : elle exige des politiques publiques, du temps de formation rémunéré et un travail d’équipe.",
+      "heading": "Les 15 compétences enseignantes pour l’ère de l’IA, en termes simples"
+    },
+    "hook": {
+      "content": "Dans les salles des professeurs de tout le pays, le même sentiment d’épuisement revient : chaque semaine apparaît un nouvel outil d’intelligence artificielle qui promet de préparer des cours en trois secondes ou de corriger des piles de copies pendant que nous prenons un café. Et aussitôt surgit cette pression silencieuse : *« Vais-je devoir suivre un autre cours sur les boutons avant d’être dépassé ? »*.\n\nFace à cette course effrénée, l’**UNESCO** a publié en 2024 une feuille de route claire et apaisée, pensée tout spécialement pour les éducateurs : le **Référentiel de compétences en IA pour les enseignants**. Son message principal apporte un immense soulagement : **se former à l’IA ne consiste pas à courir après la dernière application, mais d’abord à régler sa boussole humaine et pédagogique**.",
+      "heading": "Si demain l’application à la mode change, que reste-t-il vraiment à un enseignant ?"
+    },
+    "humanistic": {
+      "content": "Aucun algorithme ne peut remarquer le silence inhabituel d’un élève arrivé préoccupé de chez lui, ni saluer d’un regard sincère le petit progrès de quelqu’un qui ne se croyait pas capable d’apprendre. Lorsque l’UNESCO place l’**état d’esprit centré sur l’humain** comme première compétence enseignante, elle défend quelque chose d’essentiel : l’éducation n’est pas une usine à bonnes réponses, mais une rencontre entre des personnes qui construisent du sens ensemble.\n\nSe former à l’intelligence artificielle ne sert pas à faire ressembler l’enseignant à une machine plus rapide. Cela sert à libérer du temps, à défendre les droits des jeunes et à protéger ce qu’aucun écran ne pourra jamais imiter : la vocation d’accompagner l’épanouissement d’un autre être humain.",
+      "heading": "Enseigner reste un métier profondément humain"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l’assistance de l’Intelligence Artificielle.**\n- **Image d’illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Miao, F., & Cukurova, M. (2024). *AI competency framework for teachers*. Paris : UNESCO. ISBN 978-92-3-100707-1. Disponible sur la [Bibliothèque numérique de l’UNESCO (UNESDOC)](https://unesdoc.unesco.org/ark:/48223/pf0000391104) · DOI : [10.54675/ZJTE2084](https://doi.org/10.54675/ZJTE2084).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "que-necesita-saber-un-docente-sobre-ia-15-competencias-unesco",
+  "source_hash": "bb497117794afdc9",
+  "summary": "Avant de courir après la dernière application à la mode, se former à l’IA en tant qu’enseignant commence par le regard humain et l’éthique : 15 compétences réparties en 5 dimensions et 3 niveaux, proposées par l’UNESCO.",
+  "tags": [
+    "enseignants",
+    "UNESCO",
+    "compétences IA",
+    "pédagogie",
+    "éthique éducative"
+  ],
+  "title": "Ce qu’un enseignant doit savoir aujourd’hui sur l’IA : les 15 compétences proposées par l’UNESCO",
+  "widget": {
+    "controlsLabel": "Choisissez un niveau de progression enseignante",
+    "items": [
+      {
+        "avoidList": [
+          "Téléverser des noms complets, des notes ou des dossiers sensibles d’élèves sur des plateformes ouvertes.",
+          "Croire qu’il faut maîtriser vingt applications avant de pouvoir donner son avis sur l’IA à l’école."
+        ],
+        "doList": [
+          "Comprendre dans les grandes lignes comment fonctionnent les modèles actuels et pourquoi ils peuvent se tromper.",
+          "Connaître les règles institutionnelles de protection des données des enfants et des adolescents.",
+          "Garder un regard serein : ni peur paralysante, ni confiance aveugle."
+        ],
+        "heading": "Comprendre ce qu’est l’IA et où se situent les limites éthiques",
+        "label": "Niveau 1 : Acquérir",
+        "metaphor": "Comme lire les panneaux de signalisation et connaître le code de la route avant de prendre la route.",
+        "status": "Étape initiale · Compréhension et repères de base",
+        "summary": "L’enseignant reconnaît les outils d’IA courants, identifie leurs risques fondamentaux liés à la confidentialité et aux erreurs, et réaffirme que son jugement professionnel prime sur toute réponse automatique.",
+        "tone": "celeste"
+      },
+      {
+        "avoidList": [
+          "Déléguer l’évaluation bienveillante ou le retour personnalisé à une note automatique.",
+          "Accepter des réponses générées sans vérifier les sources ni repérer les biais culturels."
+        ],
+        "doList": [
+          "Toujours relire et modifier les brouillons générés par l’IA pour les adapter à la réalité du groupe.",
+          "Concevoir des consignes où il importe d’expliquer, de débattre et de justifier, et pas seulement de rendre un texte soigné.",
+          "Alléger les tâches administratives répétitives pour gagner du temps d’écoute réelle avec les élèves."
+        ],
+        "heading": "Utiliser l’IA avec une intention didactique et un œil critique",
+        "label": "Niveau 2 : Approfondir",
+        "metaphor": "Comme utiliser un batteur pour gagner du temps sur une préparation, mais toujours goûter l’assaisonnement avec sa propre cuillère.",
+        "status": "Étape intermédiaire · Intégration pédagogique critique",
+        "summary": "L’éducateur adapte les supports, conçoit des activités qui évaluent la démarche de réflexion et repère les biais ou inexactitudes avant d’amener toute ressource en classe.",
+        "tone": "verde"
+      },
+      {
+        "avoidList": [
+          "Imposer des solutions technologiques sans écouter les besoins concrets de la communauté scolaire.",
+          "Perdre de vue les écarts d’accès entre les élèves disposant de ressources différentes."
+        ],
+        "doList": [
+          "Impulser des accords clairs sur l’usage de l’IA avec la direction, les collègues et les familles.",
+          "Partager de bonnes pratiques pédagogiques dans les réseaux d’enseignants et les espaces de formation continue.",
+          "Exiger que tout outil éducatif réponde aux besoins réels du territoire et de l’inclusion."
+        ],
+        "heading": "Co-concevoir des propositions et préserver la culture locale en communauté",
+        "label": "Niveau 3 : Créer",
+        "metaphor": "Comme concevoir le livre de recettes propre à l’école avec toute l’équipe, en respectant les goûts et les ingrédients du quartier.",
+        "status": "Étape avancée · Leadership et accords d’établissement",
+        "summary": "L’enseignant anime au sein de son école des échanges sur l’éthique, l’équité et les chartes d’usage, crée ses propres ressources et évalue si les outils respectent le contexte linguistique et social.",
+        "tone": "naranja"
+      }
+    ],
+    "sourceNote": "UNESCO · Référentiel de compétences en IA pour les enseignants (2024) · Référence complète en bas de page",
+    "subtitle": "Touchez chaque niveau de progression (Acquérir, Approfondir, Créer) pour voir comment les 5 dimensions s’appliquent dans la vie réelle de l’école.",
+    "title": "Les 15 compétences enseignantes en IA : pas à pas, sans se sentir dépassé",
+    "type": "interactive-matrix"
+  }
+}

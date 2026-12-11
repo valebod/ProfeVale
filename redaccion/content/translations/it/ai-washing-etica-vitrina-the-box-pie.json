@@ -1,0 +1,90 @@
+{
+  "image_alt": "Fotografia editoriale su pellicola 35 mm di un banco da lavoro in rovere illuminato dalla luce naturale di una finestra: tre pezzi di puzzle in legno massello di colore blu profondo, arancione terracotta e verde oliva incastrati tra loro, accanto a quaderni in lino senza testo, schizzi geometrici, una matita da disegno, un calibro in ottone e una tazza in ceramica.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Molte organizzazioni cadono in uno di due estremi ugualmente inefficaci. Da un lato, l'**etica di facciata**, che resta ferma a belle frasi senza conseguenze pratiche. Dall'altro, l'**etica poliziesca** (*ethics policing*), che tratta chi si occupa di etica come un ispettore che arriva solo alla fine del progetto, con un modulo burocratico per mettere un timbro di approvazione quando il prodotto è ormai finito e non si può quasi più modificare nulla.\n\nPer superare questa falsa alternativa, il laboratorio interdisciplinare **AI Ethics Lab** ha proposto il **modello PiE** (*Puzzle-solving in Ethics*, ovvero «risoluzione di puzzle nell'etica»). L'idea è concreta quanto costruire un mobile o progettare una casa sicura: l'etica non è la vernice che si passa alla fine, ma parte della struttura fin dal primo disegno. Ingegneri, filosofi, giuristi e utenti lavorano insieme lungo tutto il ciclo di vita di un sistema, affrontando i dilemmi come tasselli di un puzzle prima che possano danneggiare qualcuno.\n\nE come capire se un'azienda o un'istituzione sta facendo sul serio e non solo marketing? Lo strumento visivo **The Box** traduce i grandi principi astratti in **tre pilastri misurabili**:\n\n- **Autonomia:** verifica se le persone mantengono controllo e supervisione umana, se ricevono informazioni comprensibili, se c'è reale trasparenza, consenso autentico e rispetto per la privacy.\n- **Danno e beneficio:** valuta se lo strumento è preciso, affidabile e sicuro, e quale impatto concreto produce sul benessere quotidiano di chi lo usa o ne subisce gli effetti.\n- **Giustizia:** esamina come vengono distribuiti benefici e rischi, se evita le discriminazioni, se tutela le fasce più vulnerabili della popolazione e, soprattutto, se esistono **responsabilità chiara e diritto di ricorso** (*contestability*) quando il sistema sbaglia.\n\nPensala come controllare l'etichetta e i controlli reali di un alimento, invece di fermarti al sorriso sulla confezione. Quando un'azienda parla di «IA etica», queste tre domande permettono di separare subito l'impegno verificabile dalla propaganda.",
+      "heading": "Dall'opuscolo al banco di lavoro: l'approccio PiE e i tre pilastri di «The Box»"
+    },
+    "hook": {
+      "content": "Negli ultimi anni, quasi tutte le grandi aziende tecnologiche hanno pubblicato pagine web molto curate per dichiarare che la loro intelligenza artificiale è «giusta, trasparente, responsabile e centrata sull'essere umano». Sono parole talmente belle che nessuno potrebbe esservi contrario. Eppure, quando uno strumento discrimina nella concessione di un prestito, raccoglie dati senza preavviso o lascia un cittadino senza risposte, quell'opuscolo di buoni propositi serve a ben poco.\n\nNel mondo dell'etica tecnologica, questa pratica ha un nome preciso: ***ethics washing*** o **etica di facciata** (e il suo stretto parente, l'*AI-washing*). Consiste nell'esibire belle liste di principi generali per migliorare l'immagine pubblica o frenare eventuali regolamentazioni, senza cambiare davvero il modo in cui un sistema viene progettato o verificato. Ma portare l'etica dalle dichiarazioni d'intenti al laboratorio quotidiano è possibile, se abbiamo strumenti pratici per guardare cosa succede dietro le quinte.",
+      "heading": "Se un ristorante appende un cartello con scritto «cucina impeccabile», ma non ti lascia mai vedere né le autorizzazioni né le date di scadenza, ci credi?"
+    },
+    "humanistic": {
+      "content": "Qualsiasi cartello fa bella figura appeso al muro quando non costa nulla esporlo. La prova concreta di un impegno etico emerge quando proteggere le persone richiede di frenare un lancio affrettato, correggere una distorsione costosa o rinunciare a un guadagno rapido perché il progetto lede la dignità di qualcuno.\n\nCome cittadini, docenti e famiglie, imparare a fare le domande giuste ci restituisce un ruolo attivo davanti alla tecnologia. Non serve saper programmare per smascherare l'etica di facciata: basta chiedere dov'è il controllo umano, quali test reali di sicurezza esistano e chi risponde se qualcosa va storto.",
+      "heading": "La vera etica si vede quando mette a disagio il business"
+    },
+    "transparency": {
+      "content": "- **Articolo realizzato con l'assistenza dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro su Antigravity.**\n- **Citazione completa:** Canca, C. & AI Ethics Lab. *Dynamics of AI Principles (\"The Box\") & Puzzle-solving in Ethics (PiE) Model*. Boston: AI Ethics Lab. Disponibile su [AI Ethics Lab — The Big Picture](https://aiethicslab.com/big-picture/).",
+      "heading": "Riferimenti verificati e trasparenza"
+    }
+  },
+  "slug": "ai-washing-etica-vitrina-the-box-pie",
+  "source_hash": "e35602d56b707e50",
+  "summary": "Come distinguere tra l'etica di facciata e un impegno concreto nell'intelligenza artificiale: tre pilastri pratici — autonomia, danno e beneficio, e giustizia — per valutare qualsiasi sistema oltre il marketing.",
+  "tags": [
+    "etica nell'IA",
+    "ethics washing",
+    "AI Ethics Lab",
+    "trasparenza",
+    "pensiero critico"
+  ],
+  "title": "AI-Washing ed etica di facciata: come distinguere un impegno reale da una campagna di marketing",
+  "widget": {
+    "controlsLabel": "Scegli un pilastro etico",
+    "items": [
+      {
+        "avoidList": [
+          "Fidarsi di sistemi che nascondono il proprio funzionamento dietro testi legali impossibili da leggere.",
+          "Accettare procedure chiuse in cui non puoi scegliere l'assistenza di una persona."
+        ],
+        "doList": [
+          "Cercare avvisi chiari sull'uso dell'IA, impostazioni semplici per la privacy e una reale supervisione umana.",
+          "Chiedere quali dati vengono conservati e se è possibile disattivare l'uso commerciale o per l'addestramento."
+        ],
+        "heading": "Riesci a capire cosa fa il sistema e a scegliere se partecipare?",
+        "label": "1. Autonomia",
+        "metaphor": "Come un contratto d'affitto scritto bene: capisci ogni clausola prima di firmare, senza clausole nascoste ingannevoli.",
+        "status": "Controllo umano, consenso e privacy",
+        "summary": "L'autonomia regge quando chi usa il sistema conserva una reale capacità di scelta: sa di interagire con un'IA, ne comprende i limiti e può dire di no.",
+        "tone": "celeste"
+      },
+      {
+        "avoidList": [
+          "Adottare un'app solo perché promette «IA di ultima generazione» senza mostrare risultati verificati.",
+          "Minimizzare errori frequenti trattandoli come «effetti collaterali minori»."
+        ],
+        "doList": [
+          "Chiedere test indipendenti di efficacia prima di adottare strumenti in scuole, ospedali o banche.",
+          "Valutare se il beneficio va alle persone o serve solo a tagliare i costi a scapito della qualità."
+        ],
+        "heading": "Porta un beneficio dimostrato senza esporre a rischi evitabili?",
+        "label": "2. Danno e beneficio",
+        "metaphor": "Come un ponte pedonale: prima di tagliare il nastro all'inaugurazione, si verifica quanto peso regge davvero.",
+        "status": "Precisione, sicurezza e benessere reale",
+        "summary": "Questo pilastro richiede di dimostrare che la tecnologia è affidabile e sicura in condizioni reali, non soltanto in una presentazione commerciale di laboratorio.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Credere che un sistema sia «neutrale» solo perché usa la matematica.",
+          "Tollerare risposte automatiche che impediscono di fare ricorso contro una decisione ingiusta."
+        ],
+        "doList": [
+          "Chiedere chi si assume la responsabilità legale e umana se l'algoritmo commette un errore.",
+          "Pretendere valutazioni sui possibili pregiudizi verso fasce d'età, livelli di istruzione e contesti socioeconomici diversi."
+        ],
+        "heading": "Chi ne beneficia, chi ne viene danneggiato e a chi si può presentare reclamo?",
+        "label": "3. Giustizia",
+        "metaphor": "Come un tribunale o una scuola giusta: deve esserci sempre una porta aperta per essere ascoltati.",
+        "status": "Equità, tutela dei più vulnerabili e ricorso",
+        "summary": "La giustizia richiede di verificare che i pesi non ricadano sempre sui più vulnerabili e di garantire un canale umano e rapido per contestare gli errori.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Quadro pratico The Box & PiE · AI Ethics Lab (vedi riferimento completo in basso)",
+    "subtitle": "Tocca ogni pilastro di The Box per distinguere tra una promessa di marketing e garanzie verificabili per le persone.",
+    "title": "Tre domande chiave per valutare qualsiasi sistema di IA",
+    "type": "interactive-matrix"
+  }
+}

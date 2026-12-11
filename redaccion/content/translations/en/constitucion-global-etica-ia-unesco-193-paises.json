@@ -1,0 +1,103 @@
+{
+  "image_alt": "Warm natural-light 35mm editorial photograph over a round wooden community table, where hands of people of different ages and cultures hold an open notebook of civic agreements beside green plant leaves and a cup of coffee.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "This agreement functions as a kind of **shared ethical constitution**. While it is not a criminal treaty with automatic fines, it sets clear standards that states committed to translating into their laws, schools, hospitals, and public institutions.\n\nThe entire document rests on **4 foundational values**: respecting and promoting human rights and human dignity; caring for the environment and ecosystems; ensuring diversity and inclusion; and building peaceful, just, and interconnected societies.\n\nBuilding on those values, it establishes **10 practical principles**—including proportionality and do no harm, safety, fairness and non-discrimination, environmental sustainability, the right to privacy, transparency and explainability, accountability, public literacy, and **human oversight**. And it turns those principles into **11 concrete policy action areas**, ranging from ethical impact assessment and data protection to gender, culture, education, work, health, and communication.\n\nBut one line in the document draws an unforgettable red line: **AI systems should not be used for social scoring or mass surveillance purposes**. Put plainly: no government or company should use algorithms to indiscriminately monitor an entire population or assign every citizen a “behavior score” that determines their rights.\n\nThink of it like the house rules of a large apartment building or basic food-safety regulations. Even though every family cooks differently at home, we all agree that nobody can sell contaminated food or install cameras inside a neighbor’s apartment. In the same way, this global consensus puts in writing that **technological innovation must never override human dignity, cultural diversity, or the health of the planet**. It also gives governments practical tools such as Ethical Impact Assessment and the Readiness Assessment Methodology (RAM) to check whether a system is safe *before* deploying it.",
+      "heading": "What the 193-country agreement says, in plain words"
+    },
+    "hook": {
+      "content": "When we hear news about algorithms deciding who gets a loan, cameras recognizing faces in the street, or systems consuming vast amounts of water and electricity, it is easy to feel like we are living in the Wild West—where every giant tech company does whatever it pleases and everyday citizens can only watch from the sidelines.\n\nYet there is a landmark agreement that gets far less attention than it deserves. On **November 23, 2021**, the **193 Member States of UNESCO**—countries with vastly different cultures, languages, and political systems—unanimously adopted the **Recommendation on the Ethics of Artificial Intelligence**: the first global standard-setting framework on how AI should be designed, used, and regulated to protect people and the planet.",
+      "heading": "Is there a shared moral law for artificial intelligence, or does anything go?"
+    },
+    "humanistic": {
+      "content": "In a world where it is hard to agree on almost anything, having **193 countries** sign the same document stating that technology must serve human rights, justice, and our shared home is no small thing. It reminds us that our digital future is not a weather event that simply falls from the sky: it is a human creation shaped by values, boundaries, and collective choices.\n\nKnowing this Recommendation gives us solid ground as citizens, educators, and families. When we ask for privacy, clear explanations, or humane treatment in the face of an algorithm, we are not asking for a whimsical favor—we are standing up for an ethical consensus signed by nearly the entire planet.",
+      "heading": "When 193 countries agree to protect human dignity"
+    },
+    "transparency": {
+      "content": "- **Article prepared with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** UNESCO (2021). *Recommendation on the Ethics of Artificial Intelligence*. Adopted by the General Conference of UNESCO on November 23, 2021 (193 Member States). Paris: UNESCO. Available at [UNESCO Digital Library (UNESDOC)](https://unesdoc.unesco.org/ark:/48223/pf0000381137).",
+      "heading": "Verified reference and transparency"
+    }
+  },
+  "slug": "constitucion-global-etica-ia-unesco-193-paises",
+  "source_hash": "97806a4dbffbedb5",
+  "summary": "At UNESCO, 193 countries approved the world’s first global standard on AI ethics: 4 values, 10 principles, 11 policy areas, and a firm red line against mass surveillance and social scoring.",
+  "tags": [
+    "UNESCO",
+    "AI ethics",
+    "human rights",
+    "privacy",
+    "environment"
+  ],
+  "title": "The Global Constitution of AI Ethics: What 193 Countries Signed at UNESCO and Why It Matters",
+  "widget": {
+    "controlsLabel": "Choose a pillar of the global agreement",
+    "items": [
+      {
+        "avoidList": [
+          "Normalizing constant tracking in public spaces, schools, or workplaces.",
+          "Reducing a person’s reputation or rights to an automated score."
+        ],
+        "doList": [
+          "Demand genuine protection of personal data and informed consent in public services and apps.",
+          "Ask what information is being collected and for what purpose before accepting intrusive technologies."
+        ],
+        "heading": "Ethical prohibition on mass surveillance and social scoring",
+        "label": "No mass surveillance",
+        "metaphor": "Like the front door of your home: living together requires clear rules, not hidden eyes in every room.",
+        "status": "Explicit red line · Dignity and privacy",
+        "summary": "The text explicitly states that AI systems must not be used for mass surveillance of citizens or to rank people through social scoring.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Accepting the excuse “the system decided it” when a service or right is denied."
+        ],
+        "doList": [
+          "Ask for clear, understandable explanations whenever an automated system is involved in a decision.",
+          "Always ensure there is a real person empowered to review and correct an algorithmic mistake."
+        ],
+        "heading": "A machine can never be the final decision-maker on a high-stakes choice",
+        "label": "Human oversight",
+        "metaphor": "Like an airplane’s autopilot: it can assist during the flight, but responsibility always rests with the human crew.",
+        "status": "Core principle · Non-delegable responsibility",
+        "summary": "The agreement establishes that algorithms must never replace human judgment or accountability in matters affecting rights, health, justice, or employment.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Assuming that an AI trained on data from just a few countries represents all of humanity."
+        ],
+        "doList": [
+          "Pay attention to whether a tool overlooks local voices, minorities, or underrepresented languages.",
+          "Encourage the participation of diverse communities in designing and evaluating technologies."
+        ],
+        "heading": "Protecting our languages, accents, and identities against uniformity",
+        "label": "Diversity and culture",
+        "metaphor": "Like a public library that keeps stories from every neighborhood, not just a single translated book.",
+        "status": "Foundational value · Justice and inclusion",
+        "summary": "The agreement promotes gender equality, non-discrimination, and the protection of cultural and linguistic diversity in AI data and systems.",
+        "tone": "celeste"
+      },
+      {
+        "avoidList": [
+          "Using high-energy systems for simple tasks where they add no real value."
+        ],
+        "doList": [
+          "Remember that behind the “cloud” there is electricity, water, and finite minerals.",
+          "Support environmental impact assessments before adopting unnecessary large-scale systems."
+        ],
+        "heading": "Measuring the energy and environmental footprint across AI’s entire life cycle",
+        "label": "Planet and ecosystems",
+        "metaphor": "Like not firing up an entire industrial oven just to toast a single slice of bread.",
+        "status": "Foundational value · Real sustainability",
+        "summary": "The Recommendation calls for assessing the ecological impact of data centers, energy use, and electronic waste, prioritizing proportionate and sustainable solutions.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "UNESCO · Recommendation on the Ethics of AI (2021) · Full reference below",
+    "subtitle": "Tap each pillar of the Recommendation on the Ethics of AI (2021) to see what it protects in everyday life.",
+    "title": "What 193 countries signed at UNESCO: 4 keys to defending your rights",
+    "type": "interactive-matrix"
+  }
+}

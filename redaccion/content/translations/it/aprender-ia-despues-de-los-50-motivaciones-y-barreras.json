@@ -1,0 +1,166 @@
+{
+  "image_alt": "Fotografia editoriale dai toni caldi di un gruppo di adulti tra i cinquanta e i settant'anni riuniti attorno a un grande tavolo in un centro culturale di quartiere soleggiato, che provano con curiosità strumenti sui tablet accanto a quaderni scritti a mano, occhiali e tazze di caffè.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Quasi tutta la formazione sull'intelligenza artificiale è stata progettata pensando a ragazzi in età scolare e studenti universitari, lasciando in secondo piano milioni di persone più grandi che convivono ogni giorno con questi strumenti. Quando un'indagine ha chiesto direttamente a **103 adulti di almeno 50 anni** (con un'età media di **64 anni**; 63% donne e 37% uomini) cosa li motiva e cosa trovano difficile nell'avvicinarsi all'IA, il quadro è cambiato completamente.\n\nIl primo risultato è netto: tutt'altro che refrattari alla tecnologia, l'**83,5%** dei partecipanti ha espresso un'**alta motivazione** a imparare l'intelligenza artificiale (con una media di 4,27 su 5) e l'**82,5%** l'ha ritenuta **molto importante** (4,13 su 5). Cosa li spinge? Tre ragioni concrete e di buon senso: sfruttare applicazioni pratiche nella vita quotidiana, **proteggersi da truffe e notizie false** e mantenere la propria indipendenza per non restare indietro rispetto ai cambiamenti digitali.\n\nDi fatto, il **92,2%** aveva già provato a informarsi per conto proprio attraverso canali informali: il **57,3%** cercando su internet, il **53,4%** guardando video, il **50,5%** leggendo giornali e notizie e il **48,5%** tramite i social network. Appena il **7,8%** non aveva mai consultato alcuna fonte.\n\nAllora, perché in tanti provano frustrazione quando ci provano? Gli ostacoli principali non dipendono da una mancanza di capacità, ma da un problema pedagogico: la **difficoltà a comprendere concetti pieni di gergo tecnico** e il **non sapere da dove né come cominciare**. E nel valutare come preferiscono imparare, il **59,2%** ha scelto un approccio **pratico ed esperienziale**: imparare provando direttamente su casi reali, dialogando e mettendosi all'opera, invece di sorbirsi lezioni astratte su come funziona una rete neurale. È come imparare a cucinare una nuova ricetta: nessuno vuole due ore di chimica delle farine prima di impastare il primo panetto.",
+      "heading": "Cosa vogliono imparare gli over 50 e cosa li frena, in parole semplici"
+    },
+    "hook": {
+      "content": "In più di un pranzo in famiglia o di una chiacchierata al volo si sente lo stesso pregiudizio mascherato da finta simpatia: *“lascia stare, papà, questa roba dell'intelligenza artificiale è da ragazzi, ci penso io in un attimo”*. E anche se a volte nasce con buone intenzioni, quella frase lascia fuori milioni di adulti che gestiscono i propri conti, si prendono cura della propria salute, leggono le notizie ogni giorno e vogliono capire il mondo in cui vivono senza dipendere dagli altri.\n\nCosa succede quando, invece di parlare al posto loro, la ricerca scientifica chiede direttamente alle persone più mature cosa vogliono imparare sull'intelligenza artificiale e cosa ne ostacola il percorso? I numeri smontano del tutto il mito del disinteresse.",
+      "heading": "È vero che agli over 50 “non interessa la tecnologia”, o nessuno si è mai seduto a spiegarla senza fretta?"
+    },
+    "humanistic": {
+      "content": "Trattare le persone più mature come se la tecnologia “non facesse più per loro” è una forma silenziosa di esclusione. Chi ha cinquanta, sessanta o settant'anni non arriva a mani vuote davanti all'intelligenza artificiale: porta con sé decenni di spirito critico, memoria storica, buon senso ed esperienza umana che nessuna macchina possiede.\n\nQuando progettiamo spazi di apprendimento senza fretta, senza tecnicismi intimidatori e senza infantilismi — partendo da domande reali su pratiche quotidiane, salute, informazione affidabile e cura della famiglia — restituiamo qualcosa di essenziale: l'autonomia e il piacere di continuare a imparare in comunità, a qualsiasi età.",
+      "heading": "Imparare per tutta la vita è un diritto di cittadinanza, non un privilegio giovanile"
+    },
+    "transparency": {
+      "content": "- **Articolo redatto con il supporto dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro su Antigravity.**\n- **Citazione completa:** Tang, E. K. J., Song, T., Zhu, Z., Li, J., & Lee, Y.-C. (2025). *AI Literacy Education for Older Adults: Motivations, Challenges and Preferences*. National University of Singapore. Disponibile su [arXiv:2504.14649](https://arxiv.org/abs/2504.14649).",
+      "heading": "Riferimento verificato e trasparenza"
+    }
+  },
+  "slug": "aprender-ia-despues-de-los-50-motivaciones-y-barreras",
+  "source_hash": "1348aeaa0f274ee7",
+  "summary": "Il mito secondo cui dopo i 50 anni 'non interessa la tecnologia' crolla davanti ai dati: l'83,5% degli adulti più maturi intervistati ha una forte motivazione a imparare l'IA e il 59,2% preferisce laboratori pratici alla teoria astratta.",
+  "tags": [
+    "adulti maturi",
+    "alfabetizzazione sull'IA",
+    "educazione",
+    "autonomia digitale",
+    "apprendimento"
+  ],
+  "title": "Imparare l'IA dopo i 50 anni: cosa motiva davvero gli adulti più maturi e quali barriere li allontanano",
+  "widget": {
+    "ariaLabel": "Grafico a barre orizzontali con i risultati dell'indagine su 103 adulti di oltre 50 anni: l'83,5 per cento dichiara un'alta motivazione a imparare l'IA, l'82,5 per cento ne percepisce un'elevata importanza, il 59,2 per cento preferisce un apprendimento pratico ed esperienziale, il 57,3 per cento impara tramite motori di ricerca web, il 53,4 per cento con video, il 50,5 per cento con notizie e il 48,5 per cento sui social network.",
+    "caption": "Più di 8 adulti maturi su 10 vogliono imparare l'IA, e quasi 6 su 10 scelgono di farlo mettendo le mani in pasta con esempi concreti.",
+    "chart": {
+      "data": {
+        "datasets": [
+          {
+            "backgroundColor": [
+              "#005388",
+              "#23AEDD",
+              "#75A90F",
+              "#EE6E0B",
+              "#4F5F6E",
+              "#005388",
+              "#23AEDD"
+            ],
+            "borderRadius": 8,
+            "data": [
+              83.5,
+              82.5,
+              59.2,
+              57.3,
+              53.4,
+              50.5,
+              48.5
+            ],
+            "label": "Percentuale (%)",
+            "maxBarThickness": 40
+          }
+        ],
+        "labels": [
+          "Alta motivazione a imparare l'IA",
+          "Alta importanza percepita",
+          "Preferiscono l'apprendimento pratico",
+          "Usano motori di ricerca web",
+          "Guardano video esplicativi",
+          "Leggono giornali e notizie",
+          "Consultano i social network"
+        ]
+      },
+      "options": {
+        "indexAxis": "y",
+        "maintainAspectRatio": false,
+        "plugins": {
+          "legend": {
+            "display": false
+          }
+        },
+        "responsive": true,
+        "scales": {
+          "x": {
+            "beginAtZero": true,
+            "grid": {
+              "color": "#E5DFD5"
+            },
+            "max": 100,
+            "ticks": {
+              "color": "#13263A"
+            }
+          },
+          "y": {
+            "grid": {
+              "display": false
+            },
+            "ticks": {
+              "color": "#13263A"
+            }
+          }
+        }
+      },
+      "type": "bar"
+    },
+    "sourceNote": "Indagine su 103 adulti di oltre 50 anni (2025) · Riferimento completo a piè di pagina",
+    "subtitle": "Percentuali rilevate tra 103 adulti di oltre 50 anni (età media: 64 anni).",
+    "tableHeaders": [
+      "Indicatore rilevato (N = 103)",
+      "Percentuale",
+      "Chiave pedagogica"
+    ],
+    "tableRows": [
+      {
+        "label": "Alta motivazione a imparare l'IA",
+        "values": [
+          "83,5%",
+          "86 su 103 partecipanti"
+        ]
+      },
+      {
+        "label": "Alta importanza percepita dell'IA",
+        "values": [
+          "82,5%",
+          "85 su 103 partecipanti"
+        ]
+      },
+      {
+        "label": "Preferenza per l'apprendimento pratico ed esperienziale",
+        "values": [
+          "59,2%",
+          "Imparare facendo, senza teoria densa"
+        ]
+      },
+      {
+        "label": "Consultazione precedente su motori di ricerca web",
+        "values": [
+          "57,3%",
+          "59 su 103 partecipanti"
+        ]
+      },
+      {
+        "label": "Apprendimento guardando video",
+        "values": [
+          "53,4%",
+          "55 su 103 partecipanti"
+        ]
+      },
+      {
+        "label": "Lettura di giornali e notizie online",
+        "values": [
+          "50,5%",
+          "52 su 103 partecipanti"
+        ]
+      },
+      {
+        "label": "Informazione tramite social network",
+        "values": [
+          "48,5%",
+          "50 su 103 partecipanti"
+        ]
+      }
+    ],
+    "title": "Over 50 davanti all'intelligenza artificiale: voglia reale di imparare e modalità preferite",
+    "type": "chartjs"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "image_alt": "Photographie éditoriale sur pellicule 35 mm au crépuscule à un coin de rue de quartier : un livreur adulte en veste bleue se repose assis sur le bord du trottoir à l'ombre d'un arbre, regardant son téléphone d'un air patient à côté de son vélo équipé d'un sac isotherme orange.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "En échangeant en profondeur avec des livreurs de grandes plateformes de livraison de repas à Hyderabad — comme Swiggy et Zomato —, une contradiction quotidienne apparaît : le secteur offre un revenu vital à de nombreuses familles issues de milieux vulnérables, tout en enfermant celles et ceux qui y travaillent dans des routines épuisantes et invisibles.\n\nLe premier problème concret concerne le **temps d'attente non rémunéré**. D'après les témoignages des 14 livreurs interrogés, une part substantielle de leur temps actif sur la plateforme — qu'ils estiment entre **25 % et 30 %** — se passe à attendre : attendre qu'un restaurant finisse de préparer une commande en retard, attendre entre deux attributions de course ou rester immobilisé dans la rue à cause de la saturation des commandes dans l'algorithme. Pourtant, le système ne paie que le trajet effectif, laissant tout ce temps mort à la charge du portefeuille et de la fatigue du travailleur.\n\nLe deuxième axe correspond à ce que l'on appelle l'**« inconfort numérique »** (*digital discomfort*). Loin d'être un outil léger et facilitant, l'application exige elle-même une attention épuisante et répétitive : passer sans cesse de la carte de navigation à l'appli de livraison, valider des confirmations redondantes encore et encore, et composer avec des notifications pensées comme un jeu d'incitations qui pousse à rester en alerte permanente. Imaginez conduire un VTC pendant qu'un patron invisible change les règles du tarif en plein trajet et vous oblige à appuyer sur cinq boutons à chaque feu rouge pour prouver que vous êtes toujours là.\n\nFace à des algorithmes opaques qui appliquent des pénalités automatiques sans expliquer pourquoi, les livreurs improvisent des tactiques de survie — comme indiquer qu'ils sont arrivés à destination quelques secondes avant pour éviter des sanctions injustes. L'issue constructive ne consiste pas à supprimer la technologie, mais à changer sa boussole : concevoir des **interfaces et des automatisations centrées sur le travailleur** qui réduisent les frictions, rendent les règles transparentes et redonnent de l'autonomie au lieu de privilégier uniquement la vitesse de la plateforme.",
+      "heading": "Les charges invisibles derrière chaque commande sur application"
+    },
+    "hook": {
+      "content": "N'importe quel après-midi de pluie ou vendredi soir, on voit aux coins de nos rues des livreurs à vélo ou à scooter fixer l'écran de leur téléphone, en attendant qu'une commande sorte ou que sonne la prochaine notification. Pour la personne de l'autre côté de l'écran, le service paraît magique : on appuie sur un bouton et le repas arrive devant la porte. Pourtant, entre un clic et le suivant, il existe une immense quantité de temps, de tension et d'efforts que les plateformes ne comptabilisent ni ne rémunèrent tout simplement pas.\n\nCes « coulisses » ont été mises en lumière en écoutant de près le quotidien de livreurs de repas à domicile dans des villes d'Inde. Même si cette enquête de terrain a été menée à l'autre bout du monde, ce qu'elle décrit résonne avec une grande proximité dans les rues d'Amérique latine et de toute notre région.",
+      "heading": "Quand vous attendez une commande chez vous, avez-vous déjà pensé à qui paie les vingt minutes passées par le livreur devant la porte du restaurant ?"
+    },
+    "humanistic": {
+      "content": "Au cœur de cette réalité quotidienne bat un principe éthique aussi ancien qu'actuel. Lorsque l'encyclique *Rerum Novarum* (1891) a défendu le juste salaire et la protection face aux abus des nouvelles formes de production, elle a énoncé une vérité qui traverse les siècles : quiconque met son temps, son corps et sa disponibilité au service du travail a droit à des conditions claires et à un revenu qui honore sa vie et celle de sa famille. Ignorer des heures entières d'attente parce que l'algorithme décide de ne pas les compter, c'est rendre la personne invisible.\n\nDans ce même esprit qui anime *Magnifica Humanitas*, préserver la dignité humaine à l'ère du numérique demande de regarder au-delà de notre confort immédiat. La personne qui sonne à la porte avec un sac isotherme n'est pas le prolongement d'un téléphone portable : c'est un voisin, un père, une mère ou un jeune qui fait vivre son foyer. Exiger des règles transparentes, des outils pensés pour prendre soin de ceux qui travaillent et un accueil respectueux sur le pas de la porte est une manière concrète de redonner un visage humain à l'économie numérique.",
+      "heading": "Le temps de celui qui travaille a une valeur sacrée, même si l'appli ne le compte pas"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l'aide de l'Intelligence Artificielle.**\n- **Illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Suvarnapathaki, P., Shah, V., Negi, S., & Rangaswamy, N. (2025). *‘The Boring and the Tedious’: Invisible Labour in India’s Gig-Economy*. International Institute of Information Technology (IIIT), Hyderabad. Prépublication disponible sur [arXiv:2504.17697](https://arxiv.org/abs/2504.17697).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "trabajo-invisible-apps-reparto-esperas-no-pagas-reglas-opacas",
+  "source_hash": "94c7374f90501e6b",
+  "summary": "Derrière chaque commande de repas sur une application se cache une charge invisible : les livreurs estiment eux-mêmes que 25 % à 30 % de leur temps actif sur l'appli passe dans des attentes non rémunérées, des écrans épuisants et des algorithmes opaques qui leur font porter tout le risque.",
+  "tags": [
+    "travail",
+    "applis de livraison",
+    "travail invisible",
+    "Sud global",
+    "dignité humaine",
+    "Rerum Novarum",
+    "arXiv"
+  ],
+  "title": "Le travail invisible derrière les applis de livraison : attentes non rémunérées et règles opaques",
+  "widget": {
+    "controlsLabel": "Choisissez une charge invisible",
+    "items": [
+      {
+        "avoidList": [
+          "Sanctionner dans la note du livreur des retards survenus dans la cuisine du restaurant."
+        ],
+        "doList": [
+          "Reconnaître et indemniser les retards indépendants du livreur dans les établissements ainsi que les temps d'attente.",
+          "Traiter avec patience et respect humain la personne qui apporte une commande, surtout les jours de pluie ou de forte demande."
+        ],
+        "heading": "Rester disponible au coin de la rue, c'est aussi travailler",
+        "label": "Attentes non payées",
+        "metaphor": "C'est comme faire venir un plombier et refuser de lui payer l'heure passée à attendre qu'on lui ouvre la porte de l'immeuble.",
+        "status": "Temps invisible · ~25 % à 30 % du temps actif (estimation des livreurs)",
+        "summary": "Les retards dans les restaurants et les creux entre commandes consomment près d'un tiers de la journée, mais ce temps reste hors rémunération et pèse entièrement sur le livreur.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Utiliser des incitations façon jeu vidéo qui poussent à enchaîner les courses sans pause ou à regarder l'écran en conduisant."
+        ],
+        "doList": [
+          "Concevoir des applications plus simples, avec moins d'étapes répétitives et pensées avec les livreurs eux-mêmes.",
+          "Faire passer la sécurité routière avant la collecte obsessionnelle de microdonnées."
+        ],
+        "heading": "Une interface pleine de frictions ajoute de l'épuisement mental et du danger sur la route",
+        "label": "Inconfort numérique",
+        "metaphor": "Demander à quelqu'un de rouler à vélo sur une avenue tout en remplissant des formulaires sur son guidon.",
+        "status": "Fatigue quotidienne · Écrans répétitifs et alertes",
+        "summary": "Basculer sans cesse entre cartes, confirmations redondantes et alertes ludifiées crée une charge cognitive permanente tout en circulant au milieu du trafic.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Transférer 100 % de l'incertitude technologique et climatique sur la personne qui pédale."
+        ],
+        "doList": [
+          "Exiger des explications claires sur les tarifs, les attributions de courses et les motifs de toute suspension.",
+          "Garantir de véritables canaux d'assistance humaine pour résoudre les incidents du quotidien."
+        ],
+        "heading": "Personne ne devrait travailler sous des règles qui changent en silence",
+        "label": "Règles opaques",
+        "metaphor": "Jouer un match où l'arbitre est invisible et change les fautes pendant que le ballon est en jeu.",
+        "status": "Manque de transparence · Sanctions automatiques",
+        "summary": "L'opacité sur l'attribution des commandes et l'application des pénalités oblige à chercher des réflexes défensifs au lieu de pouvoir contester auprès d'une vraie personne.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Entretiens avec des livreurs sur plateformes de livraison (2025) · Voir la référence complète ci-dessous",
+    "subtitle": "Découvrez les trois charges cachées de la livraison sur application et ce qui devrait changer pour un travail plus juste.",
+    "title": "Ce que les applis de livraison ne montrent pas sur l'écran du client",
+    "type": "interactive-matrix"
+  }
+}

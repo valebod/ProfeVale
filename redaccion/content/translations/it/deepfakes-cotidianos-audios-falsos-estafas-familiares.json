@@ -1,0 +1,90 @@
+{
+  "image_alt": "Fotografia editoriale in 35 mm di un tavolo in legno illuminato dalla luce del mattino, con uno smartphone che mostra un'onda audio minimalista accanto alla cornetta nera di un telefono fisso, occhiali da lettura, una penna e un taccuino a spirale.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Tra il 2022 e il 2026 è emerso uno scarto enorme tra ciò che l'industria tecnologica aveva immaginato e ciò che è successo davvero per strada. All'incirca dal 2017, gran parte dei laboratori e delle aziende ha addestrato rilevatori con una sola ossessione in mente: scovare video con i volti sostituiti di personaggi pubblici per fermare una grande catastrofe di disinformazione politica di massa. Eppure, quella spettacolare ondata di video falsi che avrebbe dovuto far crollare le elezioni non è arrivata nella scala annunciata, nonostante gli enormi investimenti e la preparazione istituzionale.\n\nAl contrario, il danno reale è cresciuto su tre fronti molto più silenziosi, personali e sguarniti: in primo luogo, le **immagini intime generate senza consenso**, create spesso tra coetanei, che feriscono la dignità di persone comuni — inclusi adolescenti e donne —; in secondo luogo, le **chiamate con voci clonate** rivolte a famiglie e dipendenti aziendali per ottenere bonifici rapidi; e in terzo luogo, le **truffe basate sulla manipolazione emotiva**, dove non serve una superproduzione video ma un messaggio o un audio convincente proprio nel momento di maggiore vulnerabilità.\n\nIl collo di bottiglia non è più soltanto tecnico — quanto sia potente un rilevatore —, ma di **approccio**: si continuano a valutare le difese con test pensati per un problema televisivo, mentre mancano strumenti, politiche e risposte pensate per il danno interpersonale e finanziario di tutti i giorni. Come ricorda l'immagine della casa, non basta migliorare la lente d'ingrandimento se continuiamo a guardare dalla parte sbagliata.",
+      "heading": "Dallo spavento televisivo all'inganno quotidiano, in parole semplici"
+    },
+    "hook": {
+      "content": "Immagina una casa in cui tutta la famiglia spende mesi per installare una grata pesante, faretti potenti e tre serrature sul portone principale, perché le hanno detto che il pericolo sarebbe entrato da lì. Mentre tutti tengono d'occhio la strada davanti, nessuno controlla il chiavistello allentato della finestra sul retro, da cui il problema reale si intrufola ogni giorno.\n\nPer quasi un decennio, il dibattito pubblico sui *deepfake* — video o audio falsi creati con l'intelligenza artificiale — ha funzionato esattamente così. Ci siamo immaginati grandi scandali televisivi con video iperrealisti di presidenti che dicono assurdità prima di un'elezione. Ma mentre l'industria costruiva lenti d'ingrandimento costosissime per quel film, il danno quotidiano è entrato silenziosamente dal telefono delle famiglie, delle scuole e degli uffici.",
+      "heading": "Abbiamo messo l'allarme alla porta d'ingresso e ci sono entrati dalla finestra della cucina"
+    },
+    "humanistic": {
+      "content": "Questo scarto racchiude una lezione etica che va oltre gli algoritmi. Spesso l'agenda tecnologica si concentra su scenari spettacolari perché danno prestigio o fanno notizia, mentre le ferite quotidiane — la nonna truffata al telefono, la studentessa presa di mira con un'immagine falsa, la persona anziana raggirata nella propria solitudine — restano sullo sfondo.\n\nMettere la persona al centro significa girare la telecamera verso la vita reale. Abbiamo bisogno di ricerca, leggi ed educazione civica che proteggano la privacy, la reputazione e la serenità delle famiglie comuni, non soltanto la reputazione di chi appare in televisione.",
+      "heading": "Guardare dove fa davvero male, non solo dove puntano i riflettori"
+    },
+    "transparency": {
+      "content": "- **Articolo realizzato con l'assistenza dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro in Antigravity.**\n- **Fonte verificata:** Raza, S. (2026). *The Deepfakes We Missed: We Built Detectors for a Threat That Didn't Arrive*. Vector Institute for Artificial Intelligence. Disponibile su [arXiv:2605.12075](https://arxiv.org/abs/2605.12075).",
+      "heading": "Fonte verificata e trasparenza"
+    }
+  },
+  "slug": "deepfakes-cotidianos-audios-falsos-estafas-familiares",
+  "source_hash": "42a06fbf9878746d",
+  "summary": "Per anni ci si è concentrati sull'individuare video falsi di politici, mentre i danni reali sono cresciuti attraverso audio clonati, truffe affettive e immagini intime senza consenso.",
+  "tags": [
+    "deepfake",
+    "audio falso",
+    "privacy",
+    "truffe",
+    "sicurezza digitale"
+  ],
+  "title": "I deepfake che nessuno aveva visto arrivare: meno video di personaggi famosi e più raggiri quotidiani via audio",
+  "widget": {
+    "controlsLabel": "Scegli un tipo di inganno quotidiano",
+    "items": [
+      {
+        "avoidList": [
+          "Fidarsi che un audio sia autentico solo perché la voce suona identica a quella di una persona vicina.",
+          "Credere che i deepfake siano soltanto lunghi video che circolano sui social network."
+        ],
+        "doList": [
+          "Verificare sempre attraverso un secondo canale qualsiasi richiesta urgente di denaro o dati.",
+          "Concordare in famiglia e al lavoro un passaggio obbligatorio di conferma prima di effettuare un bonifico."
+        ],
+        "heading": "Non serve un video perfetto: basta un breve audio per mettere fretta",
+        "label": "Audio e voci clonate",
+        "metaphor": "Una banconota falsa viene distribuita raramente in pompa magna in TV: circola in fretta nel resto frettoloso di tutti i giorni.",
+        "status": "Fronte 1 · Truffe familiari e lavorative",
+        "summary": "Telefonate o messaggi vocali che imitano un familiare o un superiore sono diventati uno degli inganni più efficaci perché fanno leva sulla fiducia e sull'urgenza.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Inoltrare o commentare immagini sospette, anche se sembrano scherzi nei gruppi di messaggistica.",
+          "Minimizzare il danno dicendo che è solo una foto finta creata con un'app."
+        ],
+        "doList": [
+          "Parlare a scuola e in casa di consenso digitale e rispetto per l'immagine altrui.",
+          "Accompagnare senza colpevolizzare chi subisce violenza digitale e conservare le prove per denunciare."
+        ],
+        "heading": "Il danno più frequente colpisce persone comuni, non solo celebrità",
+        "label": "Immagini senza consenso",
+        "metaphor": "Anche se una calunnia è scritta su un foglio da poco, ferisce allo stesso modo il nome e la serenità della persona.",
+        "status": "Fronte 2 · Violenza digitale tra coetanei",
+        "summary": "La generazione non consensuale di immagini intime tra conoscenti è oggi una delle forme più gravi e meno affrontate di abuso con l'IA.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Tenere segrete le richieste di denaro da parte di persone conosciute soltanto attraverso uno schermo.",
+          "Pensare che capiti solo alle persone distratte: sono manovre studiate per toccare corde umane profonde."
+        ],
+        "doList": [
+          "Confrontarsi sempre con un amico o un familiare fidato quando un contatto online chiede aiuto economico.",
+          "Chiedere piattaforme e politiche pubbliche mirate a prevenire i danni quotidiani, non solo i titoli sui giornali."
+        ],
+        "heading": "Quando l'inganno punta alla solitudine e al legame, non alla politica",
+        "label": "Manipolazione emotiva",
+        "metaphor": "Non serve travestirsi da presidente per entrare in una casa; a volte basta suonare il campanello con una voce gentile.",
+        "status": "Fronte 3 · Truffe affettive e basate sulla fiducia",
+        "summary": "Le truffe affettive combinano testi, foto e voci sintetiche per costruire una falsa vicinanza nel corso di giorni o settimane prima di chiedere denaro o informazioni sensibili.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Vector Institute · arXiv:2605.12075 (2026)",
+    "subtitle": "Esplora i tre fronti reali su cui oggi colpisce l'inganno sintetico e come proteggerti meglio nella vita di tutti i giorni.",
+    "title": "Lo scarto dei deepfake: dallo spavento televisivo al danno quotidiano",
+    "type": "interactive-matrix"
+  }
+}

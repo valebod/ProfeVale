@@ -1,0 +1,34 @@
+{
+  "image_alt": "Editorial 35mm film photograph of a bright doctor's office: a female physician listens attentively to an older patient while taking notes on a paper chart on the desk, with an out-of-focus computer in the background.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "When we talk about bias in medical artificial intelligence, we usually picture incomplete or poorly built databases. Yet there is an equally deep and far less visible problem: **target specification bias**.\n\nWhat does it mean? It occurs when **what the algorithm was trained to predict does not match what doctors and hospitals actually need to know**. This flaw persists even when the data looks clean and tidy, because it begins with the very question the machine was asked.\n\nA well-known healthcare case illustrates this mismatch clearly: a commercial algorithm used to assign patients to care-management programs relied on **future healthcare spending** as a proxy for **medical need**. Because different population groups face unequal barriers to accessing the healthcare system, historically less is spent on patients with fewer resources or limited access. The result: the algorithm gave them lower risk scores even when they were just as sick as—or sicker than—other patients.\n\nAdded to this is a key confusion in algorithmic medicine: **the counterfactual gap**. In a clinic, the care team needs to ask what *would happen if* they intervene: \"How would this person progress if we provide this treatment in time?\" By contrast, standard machine-learning models are trained solely on records of what *actually happened* in the past, shaped by existing conditions and inequalities.\n\nIf that difference goes uncorrected, systems look highly accurate on paper, yet in practice they misallocate resources and can steer clinical decisions in the wrong direction. The way forward relies on **metrology**—the science of rigorous measurement, the same discipline that requires calibrating a scale before weighing—to examine whether each metric truly measures health rather than the footprint of prior inequality.",
+      "heading": "What \"specification bias\" in healthcare means, explained simply"
+    },
+    "hook": {
+      "content": "Imagine a neighborhood clinic trying to decide which residents to call first for special medical follow-up. Instead of reviewing lab results and listening to symptoms, someone suggests a quick shortcut: \"Let's check how much money each patient spent on visits and medications last year—whoever spent more must be sicker.\"\n\nAt first glance it sounds logical, yet anyone familiar with real life spots the flaw right away: many people living with chronic pain or serious illnesses **spent less simply because they couldn't afford the appointment, struggled to get scheduled, or live far from the hospital**. When you use medical bills as a thermometer for health, you leave out the very people who need care the most. The exact same thing happens in artificial intelligence systems used in medicine, and it has a precise name: **specification bias**.",
+      "heading": "Would you judge how sick a neighbor is just by looking at how much they spent at the pharmacy?"
+    },
+    "humanistic": {
+      "content": "In medicine, choosing what we measure is never a neutral technical detail—it is an ethical decision about whom we see and whom we make invisible. An uncalibrated scale isn't malicious, yet if nobody checks it, it ends up hurting the same people over and over.\n\nArtificial intelligence can be a powerful ally for spotting complex patterns, organizing medical records, and giving clinicians more time. Still, no algorithm knows what it means to sit beside someone who is frightened in a waiting room, or how to tell why a patient missed three appointments in a row. That is why the healthcare of the future needs well-calibrated tools, transparent audits, and—above all—systems that always remain subordinate to clinical judgment and human listening.",
+      "heading": "Measuring well is also a way of caring"
+    },
+    "transparency": {
+      "content": "- **Article prepared with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Tal, E. (2023). *Target specification bias, counterfactual prediction, and algorithmic fairness in healthcare*. In Proceedings of the 2023 AAAI/ACM Conference on AI, Ethics, and Society (AIES '23). Available at [arXiv (arXiv:2308.02081)](https://arxiv.org/abs/2308.02081).",
+      "heading": "Verified Reference and Transparency"
+    }
+  },
+  "slug": "sesgo-especificacion-medicina-algoritmica",
+  "source_hash": "0300e0cdd1c80950",
+  "summary": "Many medical algorithms fail not just because of incomplete data, but because of specification bias: they measure what happened in the past—such as spending on doctor visits—instead of what a patient actually needs to receive timely care.",
+  "tags": [
+    "health",
+    "algorithmic bias",
+    "medicine",
+    "equity",
+    "evaluation"
+  ],
+  "title": "Hidden Bias in Algorithmic Medicine: Why Measuring the Wrong Thing Harms Patients",
+  "widget": null
+}

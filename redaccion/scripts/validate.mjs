@@ -9,11 +9,13 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseFrontmatter, parseArticleSections, countWords, extractJsonFence } from "../lib/markdown.mjs";
 import { matchWhitelistedSource, validateSourceIdentifier } from "../lib/sources.mjs";
+import { EXTRA_LANGS, computeArticleSourceHash } from "../lib/i18n.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const CONFIG_PATH = path.join(ROOT, "config", "newsroom.config.json");
 const ARTICLES_DIR = path.join(ROOT, "content", "articulos");
+const TRANSLATIONS_DIR = path.join(ROOT, "content", "translations");
 
 const REQUIRED_FRONTMATTER = [
   "title",
@@ -229,12 +231,29 @@ export async function validateAllArticles() {
       }
     }
 
+    // 13. Verificar frescura de traducciones estáticas (EN, IT, FR) para notas publicadas o programadas
+    const sourceHash = computeArticleSourceHash(frontmatter, sections, widgetData);
+    if (frontmatter.slug && (articleStatus === "published" || articleStatus === "publicado" || articleStatus === "scheduled")) {
+      for (const lang of EXTRA_LANGS) {
+        const trPath = path.join(TRANSLATIONS_DIR, lang, `${frontmatter.slug}.json`);
+        try {
+          const tr = JSON.parse(await fs.readFile(trPath, "utf8"));
+          if (tr.source_hash && tr.source_hash !== sourceHash) {
+            warnings.push(`Traducción [${lang}] desactualizada respecto al español (${frontmatter.slug}.json).`);
+          }
+        } catch {
+          warnings.push(`Falta traducción [${lang}] para "${frontmatter.slug}" en redaccion/content/translations/${lang}/.`);
+        }
+      }
+    }
+
     totalErrors += errors.length;
     results.push({
       filename,
       frontmatter,
       sections,
       widgetData,
+      sourceHash,
       matchedSource,
       sourceIdentifier: idCheck,
       breakdownWords,

@@ -1,0 +1,166 @@
+{
+  "image_alt": "Photographie éditoriale au 35 mm d'un bureau en bois près d'une fenêtre lumineuse : des rapports imprimés empilés avec des marque-pages en papier, des lunettes de lecture et un stylo-plume posés dessus, un ordinateur portable fermé et une tasse de thé en céramique.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "L'indice de transparence de Stanford a évalué **10 grands développeurs d'intelligence artificielle** en analysant leurs modèles phares — comme Llama 2 de Meta, GPT-4 d'OpenAI, PaLM 2 de Google, Claude 2 d'Anthropic et Titan Text d'Amazon — à travers **100 indicateurs concrets** répartis sur trois grandes étapes de la vie d'un modèle :\n\n- **En amont (32 indicateurs) :** les ingrédients qui servent à bâtir l'IA — origine des données, droits d'auteur, **conditions de travail et rémunération des personnes qui annotent les données**, puissance de calcul et énergie consommée.\n- **Le modèle lui-même :** son architecture, sa taille, ses capacités réelles et les évaluations des risques.\n- **En aval :** la manière dont il est distribué, les règles d'utilisation appliquées, les pays où il a un impact et la façon dont sont protégées les personnes qui interagissent avec lui.\n\nLes résultats de cette première radiographie sont éloquents : la **moyenne générale des 10 entreprises n'a atteint que 37 points sur 100**. Même le modèle le mieux noté, **Llama 2 de Meta**, n'a obtenu que **54 sur 100** (tout juste au-dessus de la moitié), suivi de **GPT-4 d'OpenAI** avec **48**, **PaLM 2 de Google** avec **40**, **Claude 2 d'Anthropic** avec **36** et **Amazon Titan Text** avec **12 points**.\n\nLe point le plus sombre concerne précisément l'origine des ingrédients : les **32 indicateurs en amont** ont recueilli les plus mauvais scores de tout l'indice. Trois entreprises (Amazon, AI21 Labs et Inflection) ont obtenu **zéro point** sur l'ensemble de ce bloc, et **les dix entreprises évaluées ont obtenu zéro** sur les indicateurs relatifs aux créateurs des données, au statut des droits d'auteur et aux mesures prises face à l'utilisation d'œuvres protégées.\n\nPour autant, cette radiographie se conclut sur une nouvelle encourageante et concrète : **82 des 100 indicateurs ont été respectés par au moins l'une des entreprises**. Cela prouve que l'opacité n'est pas une fatalité technique, mais un choix commercial qui peut et doit changer si la société exige des règles claires.",
+      "heading": "Cent indicateurs à la loupe : ce que les grandes entreprises d'IA cachent et ce qu'elles montrent"
+    },
+    "hook": {
+      "content": "Imaginez entrer dans un restaurant très fréquenté où toute la ville vient déjeuner chaque jour. Avant de commander, vous posez une question toute simple : *d'où viennent les ingrédients, qui les a préparés en cuisine et que se passe-t-il en cas d'allergie ?* Le serveur sourit, vous tend une élégante carte et, en l'ouvrant, vous découvrez que six pages sur dix sont blanches. On vous assure que la recette est exceptionnelle, mais on vous demande de manger les yeux fermés.\n\nC'est exactement ce qui se passe aujourd'hui avec ce que l'on appelle les **modèles de fondation** — ces grands systèmes d'intelligence artificielle qui alimentent les agents conversationnels, moteurs de recherche et assistants les plus utilisés de la planète. Une évaluation indépendante menée depuis l'Université Stanford a décidé de les passer au crible et de mesurer, chiffres à l'appui, ce que les géants technologiques nous disent vraiment.",
+      "heading": "Entrer dans un restaurant réputé et recevoir une carte dont plus de la moitié des pages sont blanches"
+    },
+    "humanistic": {
+      "content": "La transparence n'est ni un caprice universitaire ni un frein à l'innovation : c'est le socle de toute vie commune saine. Lorsqu'une technologie entre dans nos écoles, nos rédactions, nos cabinets médicaux et nos administrations publiques, les citoyens ont le droit de savoir d'où proviennent les textes et les images avec lesquels elle a été entraînée, si le travail des auteurs et des annotateurs a été respecté, et quels risques ont été évalués.\n\nL'indice de Stanford nous offre une leçon civique très encourageante : nous ne demandons pas l'impossible. Si 82 pratiques de transparence sur 100 existent déjà aujourd'hui quelque part dans l'industrie, exiger de la clarté ne freine pas l'avenir ; au contraire, cela garantit que cet avenir se construise avec des règles équitables et dans le respect des personnes.",
+      "heading": "Sans lumière dans la cuisine, aucune confiance démocratique n'est possible"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l'assistance de l'Intelligence Artificielle.**\n- **Image d'illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Bommasani, R., Klyman, K., Longpre, S., Kapoor, S., Maslej, N., Xiong, B., Zhang, D., & Liang, P. (2023). *The Foundation Model Transparency Index*. Stanford Center for Research on Foundation Models (CRFM) / Stanford HAI, MIT & Princeton. Disponible sur [arXiv — arXiv:2310.12941](https://arxiv.org/abs/2310.12941).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford",
+  "source_hash": "774487d2c426e4c8",
+  "summary": "En évaluant 10 grands développeurs d'intelligence artificielle sur 100 indicateurs de transparence, la moyenne n'a atteint que 37 sur 100, et aucune entreprise n'a communiqué clairement sur les auteurs ni sur les droits d'auteur des données utilisées pour l'entraînement.",
+  "tags": [
+    "transparence",
+    "modèles de fondation",
+    "droits d'auteur",
+    "travail des données",
+    "Stanford HAI"
+  ],
+  "title": "Quelle transparence chez les grandes entreprises d'IA ? La radiographie de l'indice de Stanford",
+  "widget": {
+    "ariaLabel": "Graphique à barres horizontales présentant les scores sur 100 de l'indice de transparence de Stanford : Meta Llama 2 avec 54, OpenAI GPT-4 avec 48, Google PaLM 2 avec 40, moyenne des 10 développeurs avec 37, Anthropic Claude 2 avec 36 et Amazon Titan Text avec 12, face aux 82 indicateurs atteints par au moins une entreprise.",
+    "caption": "La moyenne des 10 développeurs évalués était de 37/100, bien que 82 des 100 indicateurs aient déjà été respectés par au moins une entreprise.",
+    "chart": {
+      "data": {
+        "datasets": [
+          {
+            "backgroundColor": [
+              "#75A90F",
+              "#005388",
+              "#23AEDD",
+              "#23AEDD",
+              "#4F5F6E",
+              "#EE6E0B",
+              "#B91C1C"
+            ],
+            "borderRadius": 8,
+            "data": [
+              82,
+              54,
+              48,
+              40,
+              37,
+              36,
+              12
+            ],
+            "label": "Indicateurs respectés (sur 100)",
+            "maxBarThickness": 40
+          }
+        ],
+        "labels": [
+          "Plafond viable (au moins 1 entreprise)",
+          "Meta · Llama 2",
+          "OpenAI · GPT-4",
+          "Google · PaLM 2",
+          "Moyenne (10 développeurs)",
+          "Anthropic · Claude 2",
+          "Amazon · Titan Text"
+        ]
+      },
+      "options": {
+        "indexAxis": "y",
+        "maintainAspectRatio": false,
+        "plugins": {
+          "legend": {
+            "display": false
+          }
+        },
+        "responsive": true,
+        "scales": {
+          "x": {
+            "beginAtZero": true,
+            "grid": {
+              "color": "#E5DFD5"
+            },
+            "max": 100,
+            "ticks": {
+              "color": "#13263A"
+            }
+          },
+          "y": {
+            "grid": {
+              "display": false
+            },
+            "ticks": {
+              "color": "#13263A"
+            }
+          }
+        }
+      },
+      "type": "bar"
+    },
+    "sourceNote": "Indice de transparence des modèles · Stanford (2023) · Voir la référence complète en fin d'article",
+    "subtitle": "Scores initiaux sur 100 indicateurs de transparence évalués par Stanford.",
+    "tableHeaders": [
+      "Modèle / Référence évaluée",
+      "Score (sur 100)",
+      "Lecture clé"
+    ],
+    "tableRows": [
+      {
+        "label": "Indicateurs respectés par au moins 1 entreprise",
+        "values": [
+          "82 / 100",
+          "Démontre qu'une plus grande transparence est viable"
+        ]
+      },
+      {
+        "label": "Meta · Llama 2",
+        "values": [
+          "54 / 100",
+          "Score le plus élevé de l'indice initial"
+        ]
+      },
+      {
+        "label": "OpenAI · GPT-4",
+        "values": [
+          "48 / 100",
+          "En dessous de la moitié des indicateurs"
+        ]
+      },
+      {
+        "label": "Google · PaLM 2",
+        "values": [
+          "40 / 100",
+          "Transparence partielle"
+        ]
+      },
+      {
+        "label": "Moyenne des 10 développeurs",
+        "values": [
+          "37 / 100",
+          "Opacité généralisée dans l'industrie"
+        ]
+      },
+      {
+        "label": "Anthropic · Claude 2",
+        "values": [
+          "36 / 100",
+          "Proche de la moyenne du secteur"
+        ]
+      },
+      {
+        "label": "Amazon · Amazon Titan Text",
+        "values": [
+          "12 / 100",
+          "Zéro point sur les 32 indicateurs d'origine"
+        ]
+      }
+    ],
+    "title": "Quel est le degré de transparence des grands modèles d'IA (sur 100 indicateurs)",
+    "type": "chartjs"
+  }
+}

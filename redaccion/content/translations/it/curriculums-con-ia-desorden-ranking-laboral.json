@@ -1,0 +1,90 @@
+{
+  "image_alt": "Fotografia editoriale su pellicola 35 mm di una scrivania in legno luminosa con curriculum stampati su carta, una penna blu, occhiali da lettura, una tazza in ceramica terracotta e una piccola pianta verde vicino a una finestra.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Per misurare l'effetto senza interferenze esterne, lo studio ha preso curriculum reali precedenti alla diffusione di massa dell'intelligenza artificiale generativa e annunci di lavoro di diverse professioni. Poi ha simulato turni successivi di riscrittura automatica usando diversi modelli linguistici e ha valutato come cambiavano le graduatorie in gruppi di venti candidati.\n\nI risultati hanno mostrato tre conseguenze concrete:\n\n- **Una graduatoria stravolta in un solo passaggio:** è bastato **un unico turno di riscrittura con intelligenza artificiale** per sostituire **oltre il 50% dei primi cinque candidati** che guidavano la lista originale. Chi aveva l'esperienza più solida poteva scivolare indietro semplicemente perché un'altra candidatura aveva adottato il vocabolario esatto premiato dal sistema di somiglianza.\n- **Ritocchi privi di riscontro reale:** confrontando riga per riga i curriculum riscritti con i documenti originali, **tra il 37% e il 74% delle frasi del testo riscritto conteneva affermazioni non supportate** dal percorso effettivo della persona. Anche senza ricevere la richiesta di mentire, il modello tende a gonfiare le mansioni o ad aggiungere competenze suggerite dall'annuncio.\n- **Candidati clonati:** dopo vari passaggi di ottimizzazione, i curriculum di persone diverse cominciano ad assomigliarsi sempre di più per struttura e tono. Questo cancella le sfumature personali che permettono di distinguere una persona reale dall'altra.\n\nLo studio ha anche verificato che cosa succede se si applica un controllo automatico per filtrare e sostituire le frasi prive di riscontro con il testo originale. Sebbene questa pulizia freni le esagerazioni inventate, **tra il 35% e il 38% dei migliori candidati originali resta comunque escluso** dalle prime posizioni: la sola omologazione dello stile e del lessico basta a mandare in confusione il filtro automatico.",
+      "heading": "Che cosa succede quando i curriculum ottimizzati incrociano i filtri automatici"
+    },
+    "hook": {
+      "content": "Cercare lavoro ha sempre comportato una certa tensione, ma oggi si è aggiunto un curioso gioco di specchi. Da un lato, molte aziende usano software automatici per ordinare centinaia di candidature in base a quanto le parole del curriculum assomigliano a quelle dell'annuncio pubblicato. Dall'altro, sempre più persone chiedono a un assistente di intelligenza artificiale di «migliorare» il proprio profilo per superare quel primo sbarramento.\n\nA prima vista sembra una sfida alla pari: macchina contro macchina. Tuttavia, una ricerca pubblicata nel dicembre 2026 ha simulato che cosa accade davvero all'interno di questi processi di selezione, scoprendo una distorsione profonda che danneggia sia chi cerca lavoro con onestà sia chi ha bisogno di assumere.",
+      "heading": "Se tutti rifiniscono il curriculum con lo stesso assistente automatico, che cosa finisce per valutare il filtro di un'azienda?"
+    },
+    "humanistic": {
+      "content": "Dietro ogni curriculum ci sono anni di apprendimento, sveglie all'alba, errori superati e relazioni professionali che non entrano in una formula matematica. Quando le aziende affidano il primo incontro a filtri ciechi e chi si candida sente di dover camuffare la propria voce per sopravvivere a un algoritmo, il mondo del lavoro diventa più freddo e meno giusto.\n\nSe usi l'intelligenza artificiale per riordinare le idee quando cerchi lavoro, fallo come chi chiede una mano per mettere in bella copia una brutta, mai per fabbricare un personaggio. E dalla parte di chi seleziona, vale la pena ricordare che assumere qualcuno significa aprire una porta umana: nessuna macchina può sostituire la responsabilità di leggere con attenzione la persona che sta dall'altra parte.",
+      "heading": "Il lavoro umano merita ascolto, non una corsa alle parole chiave"
+    },
+    "transparency": {
+      "content": "- **Articolo realizzato con il supporto dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro su Antigravity.**\n- **Riferimento completo:** Di Vece, M., Giannotti, F., Pedreschi, D., & Pappalardo, L. (2026). *Resume optimization with large language models disrupts candidate rankings in recruitment*. arXiv. Disponibile su [arXiv:2612.05930](https://arxiv.org/abs/2612.05930).",
+      "heading": "Fonte verificata e trasparenza"
+    }
+  },
+  "slug": "curriculums-con-ia-desorden-ranking-laboral",
+  "source_hash": "c6695eb34c1e3752",
+  "summary": "Quando chi cerca lavoro usa modelli linguistici per riscrivere il proprio curriculum e le aziende filtrano per somiglianza automatica, oltre il 50% dei primi posti cambia posizione e compaiono frasi prive di riscontro.",
+  "tags": [
+    "lavoro",
+    "curriculum",
+    "selezione del personale",
+    "intelligenza artificiale",
+    "dignità umana"
+  ],
+  "title": "Curriculum scritti con l'IA e filtri automatici: quando tutti suonano uguali e la graduatoria si stravolge",
+  "widget": {
+    "controlsLabel": "Scegli un momento del percorso",
+    "items": [
+      {
+        "avoidList": [
+          "Incollare l'annuncio di lavoro e chiedere «riscrivilo perché mi scelgano» senza controllare il risultato.",
+          "Lasciare frasi altisonanti o generiche che non rispecchiano il tuo percorso autentico."
+        ],
+        "doList": [
+          "Usare gli strumenti digitali solo per correggere ortografia, chiarezza e ordine cronologico.",
+          "Rileggere ogni parola nuova e chiedersi: posso difenderla con un esempio reale durante un colloquio?"
+        ],
+        "heading": "Ordinare ciò che è tuo sì; inventare competenze no",
+        "label": "Stesura del CV",
+        "metaphor": "È come indossare un abito preso in prestito che ti sta larghissimo: magari passi la porta d'ingresso, ma nella chiacchierata faccia a faccia si nota subito.",
+        "status": "Rischio accertato · 37% - 74% di frasi prive di riscontro",
+        "summary": "Quando si chiede a una macchina di adattare un curriculum a un annuncio, tende ad aggiungere abilità o risultati mai esistiti nell'originale.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Affidarsi ciecamente ai punteggi di somiglianza testuale per scartare i candidati.",
+          "Dare per scontato che un testo più lungo e tecnico appartenga a una persona più idonea."
+        ],
+        "doList": [
+          "Nei team di selezione, affiancare sempre a qualsiasi filtro iniziale una lettura umana dei percorsi reali.",
+          "Valorizzare progetti concreti, mestieri verificabili e colloqui strutturati."
+        ],
+        "heading": "Misurare parole chiave non equivale a conoscere una persona",
+        "label": "Filtri automatici",
+        "metaphor": "È come scegliere un cuoco leggendo chi ha scritto più volte la parola «fuoco» su un foglio anziché assaggiare un piatto.",
+        "status": "Distorsione del merito · Oltre metà dei primi 5 cambia",
+        "summary": "I sistemi automatici che confrontano i testi premiano le coincidenze superficiali e perdono la capacità di distinguere l'esperienza reale da un testo gonfiato.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Cancellare la tua storia personale dietro formule fatte ripetute da tutti gli assistenti.",
+          "Delegare l'intera lettera di presentazione senza aggiungere nulla del tuo punto di vista."
+        ],
+        "doList": [
+          "Raccontare con parole semplici quale problema hai risolto nel lavoro precedente e come collabori in gruppo.",
+          "Mantenere il tuo tono naturale sia nel curriculum sia nell'email o nel messaggio di presentazione."
+        ],
+        "heading": "La tua esperienza concreta vale più di un modello perfetto",
+        "label": "Identità personale",
+        "metaphor": "In una fila in cui tutti parlano nello stesso megafono, la voce onesta e chiara è l'unica che rimane impressa.",
+        "status": "Valore distintivo · L'umano non si clona",
+        "summary": "Man mano che tutti usano formule simili, le storie autentiche e i risultati misurabili raccontati in prima persona tornano a distinguersi.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Studio sulla riscrittura automatica dei curriculum e sulle graduatorie di lavoro (2026) · Riferimento completo in fondo",
+    "subtitle": "Tocca ogni fase per vedere che cosa conviene fare e che cosa conviene evitare quando prepari una candidatura.",
+    "title": "Curriculum e IA: dove lo strumento aiuta e dove incrina la fiducia",
+    "type": "interactive-matrix"
+  }
+}

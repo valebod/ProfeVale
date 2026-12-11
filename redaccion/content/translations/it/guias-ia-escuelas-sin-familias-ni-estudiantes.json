@@ -1,0 +1,89 @@
+{
+  "image_alt": "Fotografia editoriale su pellicola 35 mm di un banco scolastico in legno chiaro con quaderni aperti, matite colorate, un righello di legno, un raccoglitore blu ad anelli e una tazza di ceramica accanto a una finestra con alberi verdi.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "La ricerca ha confrontato i contenuti, le priorità e le fonti di questi 36 documenti educativi pubblicati dopo la diffusione su larga scala dei chatbot. Il quadro che ne emerge mostra un forte accordo nei titoli, ma enormi lacune nella pratica quotidiana:\n\n- **Consenso quasi totale su aspetti legali e disciplina:** il **97 %** delle linee guida affronta la **privacy dei dati** degli studenti e il **97 %** tratta l'**integrità accademica** (cioè come comportarsi di fronte a compiti svolti con le macchine). Inoltre, il **97 %** menziona i bias algoritmici e l'**86 %** parla di equità di accesso, apprendimento personalizzato e preparazione al lavoro.\n- **Urgenza senza budget né piani concreti:** sebbene la maggior parte insista sul fatto che la scuola debba adattarsi rapidamente, quasi nessuno di questi documenti affianca alle dichiarazioni di principio budget chiari, piani concreti di formazione per i docenti o indicatori per valutare se le misure funzionino.\n- **Linee guida copiate dall'esterno, non pensate a partire dall'aula:** l'analisi delle citazioni ha mostrato che le priorità di ciascun distretto non rispondevano alle proprie realtà locali, ma dipendevano fortemente da modelli redatti da organizzazioni esterne senza scopo di lucro, replicati da diversi Stati quasi parola per parola.\n- **La grande assenza della comunità:** il dato più rivelatore riguarda chi ha firmato o collaborato alle linee guida. **Nessuno degli Stati esaminati ha incluso madri o padri come coautori formali**, e **appena cinque hanno incluso la voce degli studenti**.\n\nIn poche parole: sono stati scritti manuali per la comunità educativa, ma quasi sempre a porte chiuse tra uffici e società di consulenza esterne.",
+      "heading": "Cosa dicono i regolamenti scolastici sull'IA e cosa lasciano fuori"
+    },
+    "hook": {
+      "content": "Quando una scuola o un ministero decide di regolamentare l'uso dell'intelligenza artificiale in classe, di solito prepara un documento tecnico pieno di raccomandazioni su privacy, compiti copiati alle verifiche e preparazione per il futuro. Sulla carta suona tutto ordinato e urgente. Ma quando si scende nell'aula reale, emerge una domanda scomoda: **chi si è seduto al tavolo per scrivere quelle regole?**\n\nUno studio comparativo pubblicato nel novembre 2026 ha esaminato le linee guida ufficiali per l'istruzione primaria e secondaria pubblicate in **35 Stati degli Stati Uniti e a Porto Rico**. Ciò che è emerso funziona come uno specchio molto prezioso anche per le nostre scuole in America Latina.",
+      "heading": "Ha senso scrivere le regole sull'intelligenza artificiale a scuola senza chiedere nulla alle famiglie né ai ragazzi?"
+    },
+    "humanistic": {
+      "content": "Ogni volta che compare una nuova tecnologia, torna la tentazione di far calare ricette rapide dall'alto per dimostrare che «abbiamo già un protocollo». Ma educare è esattamente l'opposto che copiare un modello anonimo: significa dialogare a scuola, guardare i volti reali degli studenti, comprendere le preoccupazioni delle famiglie e tutelare il tempo dei docenti.\n\nUna guida sull'intelligenza artificiale vale poco se resta archiviata su un sito web ufficiale. Vale moltissimo quando aiuta un'insegnante a formulare domande migliori, una famiglia ad accompagnare con serenità i figli a casa e un ragazzo a scoprire che pensare con la propria testa resta insostituibile.",
+      "heading": "La scuola si costruisce con le porte aperte alla comunità"
+    },
+    "transparency": {
+      "content": "- **Articolo realizzato con l'assistenza dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro su Antigravity.**\n- **Citazione completa:** Memon, S. A., Gueorguieva, A.-M., Kumar, A., Wang, L. L., West, J. D., & Weber, N. (2026). *U.S. State Guidance on AI in K-12 Education: A Comparative Content and Citation Analysis*. arXiv. Disponibile su [arXiv:2611.06762](https://arxiv.org/abs/2611.06762).",
+      "heading": "Riferimento verificato e trasparenza"
+    }
+  },
+  "slug": "guias-ia-escuelas-sin-familias-ni-estudiantes",
+  "source_hash": "5907a7c98b94b53f",
+  "summary": "Un'analisi comparativa delle linee guida scolastiche ufficiali di 35 Stati e Porto Rico ha rilevato un'attenzione del 97 % su privacy e integrità accademica, ma una partecipazione quasi nulla degli studenti e nessuna inclusione di madri e padri come coautori.",
+  "tags": [
+    "scuola",
+    "famiglie",
+    "docenti",
+    "politiche educative",
+    "infanzia"
+  ],
+  "title": "Linee guida sull'IA per le scuole scritte senza genitori né studenti: cosa rivelano 36 documenti ufficiali",
+  "widget": {
+    "controlsLabel": "Scegli un pilastro del patto scolastico",
+    "items": [
+      {
+        "avoidList": [
+          "Copiare linee guida straniere parola per parola senza verificare la connettività né il contesto del quartiere.",
+          "Chiedere al docente di controllare tutto senza fornirgli criteri né risorse."
+        ],
+        "doList": [
+          "Accompagnare ogni regola con esempi concreti di attività consentite e non consentite per ciascun livello.",
+          "Garantire ore retribuite di formazione e spazi di sperimentazione per gli insegnanti."
+        ],
+        "heading": "Grandi principi che suonano bene, ma mancano gli strumenti",
+        "label": "Ciò che si ripete",
+        "metaphor": "Come consegnare un codice della strada impeccabile in una via senza semafori né marciapiedi.",
+        "status": "97 % privacy e integrità · 86 % equità",
+        "summary": "Quasi tutti i documenti concordano sul proteggere i dati ed evitare il plagio, ma spesso si fermano a dichiarazioni generiche senza supporto per i docenti.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Comunicare divieti rigidi tramite circolare senza spiegarne il senso pedagogico.",
+          "Dare per scontato che tutte le case dispongano degli stessi dispositivi o dello stesso supporto."
+        ],
+        "doList": [
+          "Organizzare brevi laboratori con le famiglie per spiegare quali strumenti si usano in classe e perché.",
+          "Ascoltare come gli adolescenti usano davvero l'IA fuori dall'orario scolastico."
+        ],
+        "heading": "Non si possono tutelare bambini e ragazzi senza ascoltarli",
+        "label": "Voci assenti",
+        "metaphor": "Come progettare il menu della mensa scolastica senza chiedere se qualche bambino ha allergie o cosa mangia a casa.",
+        "status": "0 Stati con famiglie coautrici · Solo 5 con studenti",
+        "summary": "Lasciar fuori madri, padri e studenti trasforma le linee guida in testi distanti che poi nessuno applica né a casa né in classe.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Trasformare la valutazione in una caccia poliziesca con rilevatori poco affidabili.",
+          "Lasciare che l'agenda commerciale delle aziende tecnologiche detti il ritmo della scuola."
+        ],
+        "doList": [
+          "Definire insieme quando l'IA serve come bozza o supporto e quando il lavoro deve essere al cento per cento personale.",
+          "Rivedere l'accordo a metà anno in base a ciò che ha funzionato e a ciò che ha generato dubbi."
+        ],
+        "heading": "Regole semplici, umane e pensate per l'aula reale",
+        "label": "Accordo vivo",
+        "metaphor": "Un buon patto di convivenza sta in due pagine e lo capiscono dai bambini di prima elementare fino ai nonni.",
+        "status": "Proposta comunitaria · Revisione annuale",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Analisi comparativa di linee guida ufficiali K-12 in 35 Stati e Porto Rico (novembre 2026) · Riferimento a piè di pagina",
+    "subtitle": "Tocca ogni pilastro per confrontare ciò che compare nei documenti ufficiali con ciò di cui ha bisogno una comunità educativa reale.",
+    "title": "Regolamenti scolastici sull'IA: dal manuale copiato all'accordo vivo a scuola",
+    "type": "interactive-matrix"
+  }
+}

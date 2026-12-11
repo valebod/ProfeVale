@@ -1,0 +1,156 @@
+{
+  "image_alt": "Deux enseignants d'une cinquantaine d'années discutant autour d'une table en bois dans une bibliothèque scolaire baignée par le soleil de l'après-midi, avec des cahiers manuscrits, des lunettes, une tasse en céramique et une tablette ouverte entre eux.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Les enquêtes rassemblées dans l'AI Index 2026 mettent des chiffres concrets sur ce décalage du quotidien : alors que **73 % des spécialistes en IA** pensent que ces outils vont profondément améliorer notre façon de travailler, seul **23 %** du grand public partage cet avis. Cela représente **50 points de pourcentage d'écart** face à exactement la même technologie.\n\nPour comprendre pourquoi cela arrive, pensez à une cuisine partagée où quelqu'un apporte un robot culinaire industriel ultrarapide, mais sans mode d'emploi en français et sans couvercle de sécurité. En à peine trois ans, l'adoption de l'IA générative a atteint près de **53 % des personnes dans le monde**. Pourtant, dans le même temps, les incidents documentés de défaillances et de préjudices liés à des systèmes d'IA ont augmenté — atteignant **362 cas signalés en 2025**, contre 233 en 2024 — tandis que la transparence publique des fabricants des plus grands modèles a diminué.\n\nEn classe, le constat est encore plus parlant. Aux États-Unis, **4 lycéens et étudiants sur 5** utilisent déjà l'intelligence artificielle générative pour faire des recherches, corriger des brouillons ou débloquer des idées. Mais à peine la **moitié des établissements** dispose de règles d'usage formelles et, parmi les enseignants des écoles qui en ont, seuls **6 %** estiment qu'elles sont claires. C'est un peu comme ouvrir une avenue à six voies devant une école avant même d'avoir tracé le passage piéton ou installé des feux.\n\nOn observe aussi un paradoxe qui explique la lassitude des citoyens : à l'échelle mondiale, **59 %** reconnaissent que l'IA offre des avantages pratiques, mais **52 %** admettent ressentir de l'inquiétude face à sa progression. Et lorsqu'on demande si l'État et les institutions parviennent à la réguler à temps, les États-Unis enregistrent le niveau de confiance le plus bas de tous les pays étudiés : **31 %**. Il ne s'agit pas d'une peur irrationnelle de la nouveauté, mais d'une vigilance saine face à des outils qui entrent dans nos foyers avant même que nous puissions en vérifier les ingrédients.",
+      "heading": "Pourquoi cet écart existe entre les experts et la vie quotidienne"
+    },
+    "hook": {
+      "content": "Imaginez une nouvelle voiture dotée d'un volant automatique, capable de freiner toute seule et promettant de gagner du temps sur la route. Celui qui a assemblé le moteur à l'usine monte à bord sereinement, car il en connaît chaque boulon. Mais la personne assise à l'arrière — avec ses enfants ou sur le chemin du travail — regarde par la fenêtre et pose une question tout à fait légitime : *qui est responsable si le frein lâche à un carrefour sous la pluie ?*\n\nIl se passe aujourd'hui quelque chose de très similaire avec l'intelligence artificielle. Tandis que l'actualité technologique célèbre chaque semaine de nouvelles avancées, dans les discussions de fin de repas, les salles des professeurs et les bureaux du quotidien, un autre sentiment se fait sentir : de la curiosité mêlée à de la méfiance. Exagérons-nous, ou les chiffres montrent-ils que cette prudence est fondée ?",
+      "heading": "La même voiture, deux sièges bien différents"
+    },
+    "humanistic": {
+      "content": "Lorsqu'un écart de 50 points apparaît entre ceux qui créent une technologie et ceux qui vivent avec ses effets, le problème ne vient pas d'un manque d'« adaptation » des adultes ou des enseignants. Le problème est démocratique : personne ne devrait être contraint de faire confiance aveuglément à des systèmes dont les règles, les biais et les marges d'erreur ne sont pas expliqués avec honnêteté.\n\nPréserver notre autonomie aujourd'hui implique de se réapproprier une question toute simple, valable autant à l'école qu'au travail : *cet outil nous aide-t-il à mieux réfléchir et à prendre davantage soin les uns des autres, ou se contente-t-il d'accélérer les processus en nous privant de notre voix ?* Exiger de la transparence de la part des plateformes et bâtir des accords clairs dans chaque établissement et chaque communauté est une manière concrète de défendre les droits numériques et la dignité humaine.",
+      "heading": "Le discernement citoyen avant la résignation"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l'assistance de l'Intelligence Artificielle.**\n- **Image d'illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Source vérifiée :** Stanford Institute for Human-Centered Artificial Intelligence (HAI). (2026). *Artificial Intelligence Index Report 2026* (9e édition). Stanford University. Disponible sur [Stanford HAI AI Index](https://hai.stanford.edu/ai-index/2026-ai-index-report).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "brecha-confianza-ia-trabajo-escuela-stanford-2026",
+  "source_hash": "ffe4232826272dd2",
+  "summary": "Un écart de 50 points sépare l'optimisme de ceux qui conçoivent l'IA de la prudence des citoyens, alors que 4 étudiants sur 5 aux États-Unis l'utilisent déjà et que presque aucun enseignant ne juge les règles de son établissement claires.",
+  "tags": [
+    "confiance",
+    "éducation",
+    "travail",
+    "transparence",
+    "Stanford HAI"
+  ],
+  "title": "Le fossé de confiance autour de l'IA : pourquoi ceux qui la conçoivent célèbrent pendant que l'école et les citoyens doutent",
+  "widget": {
+    "ariaLabel": "Graphique à barres comparant le pourcentage de spécialistes en IA optimistes quant au travail (73 %) face au grand public (23 %), ainsi que l'utilisation de l'IA parmi les étudiants aux États-Unis (80 %), les établissements scolaires américains dotés d'une politique sur l'IA (50 %), les enseignants de ces établissements qui la jugent claire (6 %) et les citoyens qui ressentent de l'inquiétude (52 %).",
+    "caption": "Alors que l'adoption par les étudiants et l'optimisme technique dépassent les 70 %, la clarté des règles dans les écoles atteint à peine 6 %.",
+    "chart": {
+      "data": {
+        "datasets": [
+          {
+            "backgroundColor": [
+              "#005388",
+              "#EE6E0B",
+              "#23AEDD",
+              "#75A90F",
+              "#B91C1C",
+              "#4F5F6E"
+            ],
+            "borderRadius": 8,
+            "data": [
+              73,
+              23,
+              80,
+              50,
+              6,
+              52
+            ],
+            "label": "Pourcentage (%)",
+            "maxBarThickness": 44
+          }
+        ],
+        "labels": [
+          "Spécialistes : l'IA améliore le travail",
+          "Grand public : l'IA améliore le travail",
+          "Étudiants É.-U. utilisant l'IA",
+          "Écoles avec politique sur l'IA",
+          "Enseignants : politique claire",
+          "Public inquiet face à l'IA"
+        ]
+      },
+      "options": {
+        "indexAxis": "y",
+        "maintainAspectRatio": false,
+        "plugins": {
+          "legend": {
+            "display": false
+          }
+        },
+        "responsive": true,
+        "scales": {
+          "x": {
+            "beginAtZero": true,
+            "grid": {
+              "color": "#E5DFD5"
+            },
+            "max": 100,
+            "ticks": {
+              "color": "#13263A"
+            }
+          },
+          "y": {
+            "grid": {
+              "display": false
+            },
+            "ticks": {
+              "color": "#13263A"
+            }
+          }
+        }
+      },
+      "type": "bar"
+    },
+    "sourceNote": "Stanford HAI · Artificial Intelligence Index Report 2026",
+    "subtitle": "Indicateurs mondiaux récents sur le travail, la classe et la perception citoyenne, exprimés en pourcentages.",
+    "tableHeaders": [
+      "Indicateur relevé",
+      "Pourcentage",
+      "Lecture pédagogique"
+    ],
+    "tableRows": [
+      {
+        "label": "Spécialistes en IA qui pensent qu'elle améliorera le travail",
+        "values": [
+          "73 %",
+          "Fort optimisme technique"
+        ]
+      },
+      {
+        "label": "Grand public qui pense qu'elle améliorera le travail",
+        "values": [
+          "23 %",
+          "Écart de 50 points"
+        ]
+      },
+      {
+        "label": "Étudiants aux États-Unis qui utilisent l'IA générative",
+        "values": [
+          "80 %",
+          "Adoption massive"
+        ]
+      },
+      {
+        "label": "Collèges et lycées aux États-Unis dotés d'une politique sur l'IA",
+        "values": [
+          "50 %",
+          "Couverture incomplète"
+        ]
+      },
+      {
+        "label": "Enseignants (dans les écoles dotées d'une politique) qui la jugent claire",
+        "values": [
+          "6 %",
+          "Vide pratique en classe"
+        ]
+      },
+      {
+        "label": "Citoyens dans le monde qui ressentent de l'inquiétude face à l'IA",
+        "values": [
+          "52 %",
+          "Prudence majoritaire"
+        ]
+      }
+    ],
+    "title": "Le fossé en chiffres : l'enthousiasme technique face à la vie quotidienne",
+    "type": "chartjs"
+  }
+}

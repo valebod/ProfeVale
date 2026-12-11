@@ -1,0 +1,88 @@
+{
+  "image_alt": "35mm editorial photograph of a bright family kitchen where a mother and her teenage daughter talk while looking at a small smart speaker on the counter, next to a coffee maker and fresh fruit, in a thoughtful mood.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "When examining the design of major digital voice assistants—such as Apple's **Siri**, Amazon's **Alexa**, Microsoft's **Cortana**, and **Google Assistant**—a pattern stands out that UNESCO described as **coded obedience**. For years, most of these tools launched with default female voices and docile personalities, programmed to absorb curt orders, sexist remarks, or verbal harassment with evasive, flirtatious, or submissive replies—like Siri's *“I’d blush if I could”* response to an insult.\n\nThat detail, which might seem minor at first glance, creates an enormous cultural effect: **it sends the message millions of times a day that women are obedient assistants, always available and tolerant of mistreatment**.\n\nThink of it like an everyday example in a home where kids watch how the person serving the table is treated. Even when we know rationally that the speaker is a machine made of plastic and silicon, the habit of barking abrupt orders at a female voice—and always getting a soft, submissive reply in return—trains everyday interpersonal reflexes that don't vanish when the device is turned off.\n\nWhy were these design choices made? There is a very concrete underlying reason: **the sharp gender gap in the teams that design and program technology**. When nearly everyone deciding how an artificial intelligence speaks, what it answers, and what boundaries it sets belongs to the same demographic profile, old stereotypes slip into the code without anyone speaking up to question them.\n\nIn response, UNESCO proposed three clear, achievable changes: **stop assigning a female gender by default** to assistants (offering varied or neutral voices instead), **program firm boundaries** that push back against insults and sexist language rather than responding with submission, and **strengthen digital education for girls and women**, so they can take part on equal footing in building the technology of the future.",
+      "heading": "Coded obedience: how stereotypes slip into voice assistants"
+    },
+    "hook": {
+      "content": "Notice something so everyday we barely think about it anymore: when we buy a new phone or turn on a smart speaker to ask about the weather or play music, the voice that answers almost always sounds like a woman, often carries a woman's name, and is programmed to respond in a helpful, patient, and accommodating way—even when yelled at or spoken to without saying “please.”\n\nIs that an innocent design coincidence? Not quite. For years, when a user directed a sexist insult at one of the world's most famous voice assistants, the device gave a reply as striking as it was revealing: *“I’d blush if I could.”* A **UNESCO** report took that real phrase to spark a global conversation about the stereotypes hidden inside our everyday devices.",
+      "heading": "If someone yells at a female voice in your living room and she answers sweetly, what are kids learning?"
+    },
+    "humanistic": {
+      "content": "Sometimes we assume big cultural shifts happen only through laws or solemn speeches. Yet our moral sensibility is shaped, above all, by the small gestures we repeat every day in the kitchen, in the car, or in our living room.\n\nQuestioning why a machine was designed to sound docile and blush at an insult is not an exaggeration or oversensitivity: it is exercising critical thinking about the objects we invite into our daily lives. Technology can certainly help us organize our day, but it should never recycle old inequalities disguised as modernity.",
+      "heading": "Respectful treatment is also practiced in small moments"
+    },
+    "transparency": {
+      "content": "- **Article prepared with Artificial Intelligence assistance.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** West, M., Kraut, R., & Chew, H. E. (2019). *I'd blush if I could: closing gender divides in digital skills through education*. Paris: UNESCO & EQUALS Skills Coalition. Available at [UNESCO Digital Library (UNESDOC)](https://unesdoc.unesco.org/ark:/48223/pf0000367416).",
+      "heading": "Verified source and transparency"
+    }
+  },
+  "slug": "por-que-asistentes-de-voz-tienen-voz-femenina-y-responden-con-sumision",
+  "source_hash": "0d7a9c60ce8836a7",
+  "summary": "Why most voice assistants launched with default female voices and docile replies to insults, how this reinforces old stereotypes at home, and what UNESCO proposed to change it.",
+  "tags": [
+    "gender bias",
+    "voice assistants",
+    "UNESCO",
+    "digital rights",
+    "education"
+  ],
+  "title": "Why Do Voice Assistants Almost Always Have Female Voices and Submissive Responses?",
+  "widget": {
+    "controlsLabel": "Choose a dimension to explore",
+    "items": [
+      {
+        "avoidList": [
+          "Assuming that \"since it's a machine, it doesn't matter how you talk to it\" in front of children and teenagers.",
+          "Accepting submissive replies to offensive remarks as if they were harmless humor."
+        ],
+        "doList": [
+          "Explore your phone or speaker settings to choose different voices instead of always leaving the default option.",
+          "Have a family conversation whenever a device answers in a servile way or reinforces a stereotype."
+        ],
+        "heading": "Default design is never neutral",
+        "label": "Voice and submission",
+        "metaphor": "Like school textbooks from a hundred years ago: what gets repeated every day eventually starts to seem natural.",
+        "status": "Key finding · Stereotypes in code",
+        "summary": "Giving assistants a female voice by default and programming accommodating replies to insults reinforces the old idea of women as docile assistants who tolerate mistreatment.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Reducing school tech education to \"a boys' thing\" or mere passive screen consumption."
+        ],
+        "doList": [
+          "Encourage girls' and teenagers' curiosity in science and technology without gender labels.",
+          "Highlight women role models in science, programming, ethics, and technology design."
+        ],
+        "heading": "When teams lack diversity, blind spots multiply",
+        "label": "Who designs AI",
+        "metaphor": "Like designing a house without asking half the people who will live in it: doors are bound to be missing and tripping hazards are sure to appear.",
+        "status": "Structural cause · Digital gender gap",
+        "summary": "These biases are linked to the underrepresentation of women in programming, engineering, and tech patents, and to persistent gaps in digital careers.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Believing that technological biases are inevitable: since they were programmed by people, they can be fixed."
+        ],
+        "doList": [
+          "Keep respectful speaking habits even when using voice commands in front of kids.",
+          "Support regulations and ethical standards that require inclusive design from the ground up."
+        ],
+        "heading": "Demand clear boundaries from companies and mind everyday interactions",
+        "label": "Boundaries and respect",
+        "metaphor": "Like fixing a dented cake pan: there's no need to settle for every cake coming out lopsided.",
+        "status": "UNESCO proposal · Healthier technology",
+        "summary": "UNESCO recommends that assistants not adopt a female gender by default and that they respond firmly to insults or harassment, without flirtation or submission.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "UNESCO Recommendations (2019) · See full reference at the end",
+    "subtitle": "Tap each dimension to see how everyday design shapes cultural habits and what we can change today.",
+    "title": "Three keys for looking at voice assistants at home and at school",
+    "type": "interactive-matrix"
+  }
+}

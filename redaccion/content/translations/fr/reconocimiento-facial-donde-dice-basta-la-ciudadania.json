@@ -1,0 +1,156 @@
+{
+  "image_alt": "Photographie éditoriale en lumière naturelle d'un coin de rue de quartier à midi, devant une épicerie traditionnelle à l'auvent bleu et au trottoir bordé d'arbres, où des riveraines marchent avec des sacs en tissu tandis qu'une caméra de surveillance urbaine installée en haut d'un poteau observe la rue.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Une vaste enquête représentative menée auprès de **4 109 adultes** au Royaume-Uni a mis des chiffres concrets sur ce que beaucoup pressentent dans la rue : ce que l'on sait réellement de la reconnaissance faciale et dans quels lieux du quotidien elle semble acceptable ou inacceptable.\n\nLe premier constat invite à marquer une pause et à mieux expliquer : une technologie très intrusive est en train d'être installée dans des espaces partagés alors qu'une grande partie de la population n'a presque reçu aucune information claire sur ce qu'elle fait de son visage.\n\nMalgré ce manque d'information technique, les citoyens ont tracé des frontières très nettes. Dès que les caméras biométriques sortent du cadre exceptionnel pour entrer dans la vie quotidienne ou dans les affaires privées, le rejet est massif : **77 %** des personnes interrogées se sont dites mal à l'aise avec l'utilisation de la reconnaissance faciale dans les **commerces et magasins** pour suivre les clients, et **76 %** ont exprimé un malaise face aux services de ressources humaines qui l'utilisent dans les **processus de recrutement**.\n\nLe rejet est également majoritaire dans les lieux que nous fréquentons de plein droit ou où se trouvent des mineurs : **67 %** se sont opposés à l'installation de la reconnaissance faciale dans les **écoles**, et **61 %** ont rejeté son utilisation dans les **transports en commun**. En revanche, la position vis-à-vis de la police est conditionnelle, jamais un chèque en blanc : **49 %** soutiennent un usage policier au quotidien *uniquement* s'il existe des garanties juridiques et une réglementation stricte. De plus, **55 %** souhaitent que le gouvernement fixe des limites à l'usage policier, et **70 %** approuvent le fait que les entreprises suspendent volontairement la vente de cette technologie aux écoles (**50 %** aussi à la police) en attendant une plus large consultation publique.",
+      "heading": "Ce que pensent vraiment les citoyens de la reconnaissance faciale"
+    },
+    "hook": {
+      "content": "Imaginez que vous entriez dans le supermarché du quartier pour acheter du maté et du pain, et qu'à la porte, quelqu'un vous prenne en photo en gros plan, note votre nom, enregistre l'heure de votre arrivée et les rayons que vous regardez, puis range cette fiche dans un dossier qu'il ne vous laissera jamais consulter. Vous demanderiez sans doute aussitôt : *pourquoi voulez-vous mes données et qui a autorisé cela ?*\n\nAvec la reconnaissance faciale, il se passe quelque chose de très similaire, mais en silence et sans que personne ne vous tende la main à l'entrée. On présente souvent cette technologie comme un progrès inévitable pour la sécurité. Pourtant, lorsqu'on demande directement aux citoyens ce qu'ils en pensent et jusqu'où ils sont prêts à accepter ces caméras, la réponse est bien plus nuancée — et bien plus ferme — que ce que racontent généralement les brochures commerciales.",
+      "heading": "Si on vous demandait votre pièce d'identité à l'entrée de l'épicerie, la donneriez-vous sans poser de questions ?"
+    },
+    "humanistic": {
+      "content": "Votre visage n'est pas un mot de passe que vous pouvez changer si une base de données fuit un jour. Il fait partie de votre identité la plus intime et de votre liberté de traverser une place, d'accompagner vos enfants à l'école ou d'entrer dans un magasin sans vous sentir sous surveillance permanente.\n\nCes données déconstruisent un mythe très répandu : les gens ne sont ni indifférents à leur vie privée ni prêts à accepter n'importe quelle caméra en échange d'une promesse de confort. Lorsqu'on leur pose honnêtement la question, les citoyens demandent quelque chose d'élémentaire en démocratie : des limites claires inscrites dans la loi, des moratoires là où les risques sont élevés et le respect de l'anonymat dans les espaces du quotidien. Protéger la vie privée dans la rue et en classe, c'est au fond protéger la confiance qui nous permet de vivre ensemble.",
+      "heading": "Marcher sans être fiché, c'est aussi une liberté"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l'assistance de l'Intelligence Artificielle.**\n- **Image d'illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Ada Lovelace Institute. (2019). *Beyond Face Value: Public Attitudes to Facial Recognition Technology*. Londres : Ada Lovelace Institute (en collaboration avec YouGov, n = 4 109). Disponible sur [Ada Lovelace Institute — Beyond Face Value](https://www.adalovelaceinstitute.org/report/beyond-face-value-public-attitudes-to-facial-recognition-technology/).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "reconocimiento-facial-donde-dice-basta-la-ciudadania",
+  "source_hash": "6a5048e5d92afc0e",
+  "summary": "Lorsqu'on demande aux citoyens où ils acceptent les caméras de reconnaissance faciale, la limite est très claire : la majorité les rejette dans les commerces, les recrutements, les écoles et les transports en commun.",
+  "tags": [
+    "reconnaissance faciale",
+    "vie privée",
+    "espace public",
+    "écoles",
+    "Ada Lovelace Institute"
+  ],
+  "title": "Reconnaissance faciale dans la rue, au supermarché et à l'école : où les citoyens disent « stop »",
+  "widget": {
+    "ariaLabel": "Graphique à barres horizontales présentant les résultats d'opinion publique sur la reconnaissance faciale : 77 % mal à l'aise dans les commerces, 76 % mal à l'aise dans le recrutement, 67 % opposés dans les écoles, 61 % opposés dans les transports en commun, 49 % favorables à un usage policier quotidien uniquement avec une réglementation stricte et 70 % favorables à une pause des ventes aux écoles.",
+    "caption": "Plus l'espace est commercial ou quotidien, plus le rejet citoyen du scan biométrique du visage est élevé.",
+    "chart": {
+      "data": {
+        "datasets": [
+          {
+            "backgroundColor": [
+              "#B91C1C",
+              "#EE6E0B",
+              "#005388",
+              "#23AEDD",
+              "#75A90F",
+              "#4F5F6E"
+            ],
+            "borderRadius": 8,
+            "data": [
+              77,
+              76,
+              67,
+              61,
+              49,
+              70
+            ],
+            "label": "Pourcentage (%)",
+            "maxBarThickness": 42
+          }
+        ],
+        "labels": [
+          "Mal à l'aise en commerces",
+          "Mal à l'aise en RH",
+          "Opposés à l'école",
+          "Opposés en transports",
+          "Soutien police encadré",
+          "Pause ventes aux écoles"
+        ]
+      },
+      "options": {
+        "indexAxis": "y",
+        "maintainAspectRatio": false,
+        "plugins": {
+          "legend": {
+            "display": false
+          }
+        },
+        "responsive": true,
+        "scales": {
+          "x": {
+            "beginAtZero": true,
+            "grid": {
+              "color": "#E5DFD5"
+            },
+            "max": 100,
+            "ticks": {
+              "color": "#13263A"
+            }
+          },
+          "y": {
+            "grid": {
+              "display": false
+            },
+            "ticks": {
+              "color": "#13263A"
+            }
+          }
+        }
+      },
+      "type": "bar"
+    },
+    "sourceNote": "Enquête représentative au Royaume-Uni (n = 4 109) · Référence complète en bas de page",
+    "subtitle": "Pourcentages recueillis lors d'une enquête représentative auprès de 4 109 adultes au Royaume-Uni.",
+    "tableHeaders": [
+      "Scénario évalué",
+      "Pourcentage",
+      "Lecture citoyenne"
+    ],
+    "tableRows": [
+      {
+        "label": "Malaise face à la reconnaissance faciale dans les commerces",
+        "values": [
+          "77 %",
+          "Rejet massif du suivi commercial"
+        ]
+      },
+      {
+        "label": "Malaise face à son usage dans le recrutement (RH)",
+        "values": [
+          "76 %",
+          "Forte méfiance au travail"
+        ]
+      },
+      {
+        "label": "Opposition à son usage dans les écoles",
+        "values": [
+          "67 %",
+          "Protection claire de l'enfance"
+        ]
+      },
+      {
+        "label": "Opposition à son usage dans les transports en commun",
+        "values": [
+          "61 %",
+          "Défense de l'anonymat quotidien"
+        ]
+      },
+      {
+        "label": "Soutien à un usage policier quotidien uniquement sous stricte réglementation",
+        "values": [
+          "49 %",
+          "Acceptation conditionnée à la loi"
+        ]
+      },
+      {
+        "label": "Soutien à une pause des ventes aux écoles par les entreprises",
+        "values": [
+          "70 %",
+          "Demande de consultation publique"
+        ]
+      }
+    ],
+    "title": "La reconnaissance faciale selon le lieu : où les citoyens fixent des limites",
+    "type": "chartjs"
+  }
+}

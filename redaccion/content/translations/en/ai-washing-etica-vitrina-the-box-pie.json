@@ -1,0 +1,90 @@
+{
+  "image_alt": "35 mm editorial film photograph of an oak workbench lit by natural window light: three solid wood puzzle pieces in deep blue, terracotta orange, and olive green fitted together, alongside blank linen notebooks, geometric sketches, a drafting pencil, a brass caliper, and a ceramic mug.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Many organizations fall into one of two equally ineffective extremes. On one side sits **window-dressing ethics**, which stops at nice-sounding phrases with no practical follow-through. On the other sits **ethics policing**, which treats ethics specialists like inspectors arriving only at the very end of a project, clipboard in hand, to stamp an approval form when the product is already finished and almost nothing can be changed.\n\nTo break out of that false choice, the interdisciplinary laboratory **AI Ethics Lab** proposed the **PiE model** (*Puzzle-solving in Ethics*). The idea is as concrete as building a piece of furniture or designing a safe home: ethics isn't a coat of varnish brushed on at the end, but part of the structure from the very first blueprint. Engineers, philosophers, legal experts, and users work together throughout a system's entire life cycle, solving dilemmas like interlocking puzzle pieces before they can harm anyone.\n\nSo how can you tell whether a company or institution is genuinely following through rather than just running a marketing campaign? The visual tool **The Box** translates sweeping, abstract principles into **three measurable pillars**:\n\n- **Autonomy:** checks whether people retain human control and oversight, receive clear and understandable information, and have real transparency, genuine consent, and respect for their privacy.\n- **Harm and benefit:** evaluates whether the tool is accurate, reliable, and safe, and what concrete impact it has on the everyday well-being of the people who use it or are affected by it.\n- **Justice:** examines how benefits and risks are distributed, whether the system avoids discrimination, whether it protects vulnerable populations, and—above all—whether there is **accountability and the right to contest** (*contestability*) when the system makes a mistake.\n\nThink of it like checking the nutrition label and safety inspections on food instead of relying on the smile on the package. Whenever a company talks about \"ethical AI,\" these three questions let you immediately separate verifiable commitment from hype.",
+      "heading": "From Brochure to Workshop: The PiE Approach and the Three Pillars of \"The Box\""
+    },
+    "hook": {
+      "content": "In recent years, nearly every major tech company has published sleek web pages declaring that its artificial intelligence is \"fair, transparent, responsible, and human-centered.\" The words sound so good that nobody could disagree. Yet when a tool discriminates in a loan decision, collects data without notice, or leaves a citizen with no way to respond, that brochure of good intentions counts for very little.\n\nIn the world of tech ethics, this practice has a name: ***ethics washing*** or **window-dressing ethics** (along with its close cousin, *AI-washing*). It means putting attractive lists of broad principles on display to polish a public image or head off regulation, without truly changing how a system is built or audited. Still, bringing ethics down from the press release to the everyday workshop is possible if we have practical tools to see what happens behind the scenes.",
+      "heading": "If a restaurant hangs a sign saying \"spotless kitchen,\" yet never lets you see its health permit or expiration dates, would you believe it?"
+    },
+    "humanistic": {
+      "content": "Any sign looks nice on the wall when hanging it costs nothing. The real test of an ethical commitment arrives when protecting people requires holding back a rushed launch, fixing an expensive bias, or giving up a quick profit because a design undermines someone's dignity.\n\nAs citizens, educators, and families, learning to ask good questions puts us back in an active role when facing technology. You don't need to know how to code to spot window-dressing ethics: it's enough to ask where the human control is, what real safety testing exists, and who answers if something goes wrong.",
+      "heading": "True Ethics Shows When It Inconveniences the Business"
+    },
+    "transparency": {
+      "content": "- **Article prepared with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Canca, C. & AI Ethics Lab. *Dynamics of AI Principles (\"The Box\") & Puzzle-solving in Ethics (PiE) Model*. Boston: AI Ethics Lab. Available at [AI Ethics Lab — The Big Picture](https://aiethicslab.com/big-picture/).",
+      "heading": "Verified Reference and Transparency"
+    }
+  },
+  "slug": "ai-washing-etica-vitrina-the-box-pie",
+  "source_hash": "e35602d56b707e50",
+  "summary": "How to tell the difference between window-dressing ethics and real commitment in artificial intelligence: three concrete pillars—autonomy, harm and benefit, and justice—to evaluate any system beyond the marketing.",
+  "tags": [
+    "AI ethics",
+    "ethics washing",
+    "AI Ethics Lab",
+    "transparency",
+    "critical thinking"
+  ],
+  "title": "AI-Washing and Window-Dressing Ethics: How to Tell Real Commitment Apart from a Marketing Campaign",
+  "widget": {
+    "controlsLabel": "Choose an ethical pillar",
+    "items": [
+      {
+        "avoidList": [
+          "Trusting systems that hide how they work behind unreadable legal text.",
+          "Accepting closed processes where you cannot choose human assistance."
+        ],
+        "doList": [
+          "Look for clear notices of AI use, simple privacy options, and genuine human oversight.",
+          "Ask what data is stored and whether you can opt out of commercial or training use."
+        ],
+        "heading": "Can you understand what the system does and choose whether to take part?",
+        "label": "1. Autonomy",
+        "metaphor": "Like a well-written rental lease: you understand every clause before signing, with no misleading fine print.",
+        "status": "Human control, consent, and privacy",
+        "summary": "Autonomy holds up when users keep real decision-making power: they know they are interacting with AI, understand its limits, and can say no.",
+        "tone": "celeste"
+      },
+      {
+        "avoidList": [
+          "Adopting an app just because it advertises \"cutting-edge AI\" without showing verified results.",
+          "Brushing off frequent errors as \"minor side effects.\""
+        ],
+        "doList": [
+          "Ask for independent evidence of effectiveness before adopting tools in schools, hospitals, or banks.",
+          "Evaluate whether the benefit serves people or merely cuts costs at the expense of worse quality."
+        ],
+        "heading": "Does it deliver a proven benefit without exposing people to avoidable risks?",
+        "label": "2. Harm and benefit",
+        "metaphor": "Like a footbridge: before cutting the ribbon, you test how much weight it actually holds.",
+        "status": "Accuracy, safety, and real well-being",
+        "summary": "This pillar requires proving that the technology is reliable and safe under real-world conditions, not just in a polished lab sales demo.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Believing a system is \"neutral\" just because it uses math.",
+          "Putting up with automated replies that block you from appealing an unfair decision."
+        ],
+        "doList": [
+          "Ask who is legally and personally accountable if the algorithm makes a mistake.",
+          "Demand bias evaluations across diverse age, educational, and socioeconomic groups."
+        ],
+        "heading": "Who benefits, who is harmed, and whom do you appeal to?",
+        "label": "3. Justice",
+        "metaphor": "Like a fair courtroom or school: there must always be an open door where you can be heard.",
+        "status": "Fairness, protecting the vulnerable, and recourse",
+        "summary": "Justice requires making sure burdens do not always fall on the most vulnerable, and guaranteeing a responsive, human channel to challenge errors.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "The Box & PiE practical framework · AI Ethics Lab (see full reference below)",
+    "subtitle": "Tap each pillar of The Box to tell the difference between a marketing promise and verifiable safeguards for people.",
+    "title": "Three Key Questions to Evaluate Any AI System",
+    "type": "interactive-matrix"
+  }
+}

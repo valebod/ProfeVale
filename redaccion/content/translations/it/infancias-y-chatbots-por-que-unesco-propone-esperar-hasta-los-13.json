@@ -1,0 +1,96 @@
+{
+  "image_alt": "Fotografia editoriale in 35 mm di un tavolo di legno illuminato dal sole pomeridiano, con blocchi di legno naturale, un quaderno aperto con disegni infantili fatti con le matite colorate e un orologio analogico in primo piano, mentre sullo sfondo un tablet rimane chiuso e appoggiato a faccia in giù.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Quando strumenti commerciali pensati per gli adulti approdano all'improvviso nelle scuole e nelle case, emergono rischi che non sempre si notano a prima vista. Il primo criterio di tutela è concreto: **prima dei 13 anni non conviene lasciare i bambini a conversare da soli con sistemi di IA generativa**, ed è necessario sostenere questa soglia minima con regole chiare sul consenso e sulla protezione dei dati.\n\nPerché il limite d'età conta così tanto? Pensa a quando si impara ad andare in bicicletta. Nessuno lascia un bambino su un viale trafficato dagli autobus prima che abbia sviluppato equilibrio, riflessi e conoscenza dei segnali stradali. Un chatbot attuale imita molto bene il tono umano: risponde con sicurezza anche quando inventa i dati e si adatta allo stile di chi gli scrive. Non conosciamo ancora l'impatto psicologico e cognitivo a lungo termine di questi legami quasi umani — chiamati legami parasociali — su cervelli che stanno costruendo la propria empatia, la capacità di tollerare la frustrazione e il pensiero critico.\n\nIl secondo punto riguarda la **privacy dei più piccoli**. La stragrande maggioranza dei chatbot più diffusi non è stata progettata per l'ambito scolastico: quando un bambino racconta i propri gusti, i propri dubbi o informazioni sulla sua scuola nella finestra di una chat commerciale, quei dati possono essere archiviati, profilati o usati per addestrare i sistemi senza reali garanzie per i minori. Per questo è fondamentale pretendere che qualsiasi strumento dimostri efficacia didattica e conformità agli standard di tutela dell'infanzia *prima* di entrare in classe.\n\nInfine, c'è un principio che ogni insegnante conosce a memoria: **la tecnologia non sostituisce mai la relazione umana che insegna a pensare**. Imparare non significa soltanto ricevere risposte ordinate in due secondi; significa sbagliare, confrontarsi con i compagni, ascoltare il punto di vista di un docente e costruire un proprio senso critico. Investire nella formazione degli insegnanti permette agli educatori di guidare un uso consapevole dell'IA, invece di dover rincorrere le applicazioni del momento.",
+      "heading": "Perché il limite dei 13 anni è importante, in parole semplici"
+    },
+    "hook": {
+      "content": "In qualsiasi parco o riunione di famiglia, se un bambino di nove anni si mette a chiacchierare da solo con una persona sconosciuta che gli risponde con dolcezza, non si arrabbia mai, gli fa i compiti e per di più annota tutto quello che il bambino racconta su casa sua, ci avviciniamo subito per capire cosa sta succedendo. Nessuno direbbe che stiamo esagerando: fare attenzione a con chi parlano i bambini fa parte del buon senso di qualsiasi adulto responsabile.\n\nEppure, quando questa conversazione avviene dietro uno schermo con un chatbot di intelligenza artificiale, spesso abbassiamo la guardia perché ci sembra una moderna enciclopedia. Di fronte a un equivoco così diffuso, organismi educativi internazionali come l'**UNESCO** hanno posto un segnale di stop chiaro ed educativo: fissare i **13 anni come età minima** affinché bambini e ragazzi interagiscano in modo autonomo con le piattaforme di intelligenza artificiale generativa.",
+      "heading": "Affideresti un bambino di nove anni a un adulto sconosciuto che gli dice sempre di sì?"
+    },
+    "humanistic": {
+      "content": "Cresciamo come persone nell'incontro con altri esseri umani reali: con sguardi che ci ascoltano, con limiti che ci proteggono e con conversazioni in cui anche l'altro ha bisogni, pause e opinioni diverse. Quando un sistema automatico è programmato per compiacerci sempre e rispondere all'istante, rischia di farci sembrare scomoda la pazienza che ogni vera amicizia richiede.\n\nDifendere l'età minima di 13 anni e l'accompagnamento degli adulti non significa essere «contro la tecnologia». Al contrario, vuol dire affermare che l'infanzia ha una dignità propria che non può essere messa al servizio di esperimenti commerciali. Prima la persona, poi lo strumento.",
+      "heading": "Proteggere il tempo per crescere"
+    },
+    "transparency": {
+      "content": "- **Articolo redatto con l'assistenza dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro in Antigravity.**\n- **Fonte verificata:** Miao, F., & Holmes, W. (2023). *Guidance for generative AI in education and research*. Parigi: UNESCO. ISBN 978-92-3-100612-8. Disponibile nella [Biblioteca Digitale dell'UNESCO (UNESDOC)](https://unesdoc.unesco.org/ark:/48223/pf0000386693) · DOI: [10.54675/EWZM9535](https://doi.org/10.54675/EWZM9535).",
+      "heading": "Fonte verificata e trasparenza"
+    }
+  },
+  "slug": "infancias-y-chatbots-por-que-unesco-propone-esperar-hasta-los-13",
+  "source_hash": "f6ed3aaa28e515cb",
+  "summary": "Perché conviene aspettare fino ai 13 anni prima che bambini e ragazzi interagiscano senza supervisione con i chatbot di IA e come proteggere la loro privacy, l'empatia e il ruolo dell'insegnante.",
+  "tags": [
+    "infanzia",
+    "UNESCO",
+    "scuola",
+    "privacy",
+    "sicurezza digitale"
+  ],
+  "title": "Infanzia e chatbot: perché si consiglia di aspettare i 13 anni per usare l'IA in autonomia",
+  "widget": {
+    "controlsLabel": "Scegli una fascia d'età o un ruolo",
+    "items": [
+      {
+        "avoidList": [
+          "Lasciare che il chatbot si comporti come un amico, un confidente o un tutor solitario.",
+          "Caricare foto, nomi completi o dati scolastici dei bambini nelle chat aperte.",
+          "Premiare le risposte veloci dell'IA rispetto all'impegno personale."
+        ],
+        "doList": [
+          "Dare priorità al gioco fisico, alla lettura condivisa, al disegno e alle domande a voce alta.",
+          "Spiegare con parole semplici che la macchina combina parole, ma non prova emozioni né pensa.",
+          "Evitare account personali per i minori sulle piattaforme commerciali di chat."
+        ],
+        "heading": "Prima il gioco, le relazioni reali e la curiosità condivisa",
+        "label": "Fino a 12 anni",
+        "metaphor": "Come i fornelli accesi in cucina: i bambini possono osservare e imparare con un adulto accanto, ma non gestiscono ancora il fuoco da soli.",
+        "status": "Uso sempre mediato dagli adulti (nessun uso autonomo)",
+        "summary": "Prima dei 13 anni non conviene consentire conversazioni autonome con chatbot generativi. Se si esplora l'IA in classe o a casa, è bene farlo attraverso l'adulto, mostrando come funziona dietro le quinte.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Copiare e incollare compiti senza leggere né comprendere ciò che è scritto.",
+          "Chiedere consiglio a un chatbot su dilemmi emotivi profondi al posto degli adulti di fiducia.",
+          "Credere che un testo ben scritto corrisponda automaticamente a un'informazione vera."
+        ],
+        "doList": [
+          "Verificare sempre ogni dato fornito dall'IA consultando libri o fonti affidabili.",
+          "Stabilire insieme in famiglia e a scuola quando è consentito usarla e quando no.",
+          "Controllare insieme le impostazioni sulla privacy e disattivare la cronologia di addestramento quando possibile."
+        ],
+        "heading": "Imparare a verificare, fare domande migliori e tutelare la propria voce",
+        "label": "Dai 13 ai 17 anni",
+        "metaphor": "Come la calcolatrice in matematica: è utile solo quando hai già capito quale operazione stai facendo e riesci a notare se il risultato non ha senso.",
+        "status": "Uso guidato con alfabetizzazione critica e accordi espliciti",
+        "summary": "A partire dai 13 anni, sempre con regole chiare sulla privacy e l'accompagnamento della scuola, l'IA può diventare oggetto di studio: confrontare le risposte, individuare i pregiudizi e verificare le fonti.",
+        "tone": "celeste"
+      },
+      {
+        "avoidList": [
+          "Adottare applicazioni solo per moda o per la pressione del marketing tecnologico.",
+          "Delegare a sistemi automatici il riscontro umano ed empatico verso gli studenti.",
+          "Dare per scontato che, siccome i ragazzi sanno usare gli schermi, possiedano già senso critico digitale."
+        ],
+        "doList": [
+          "Costruire regole scolastiche semplici e condivise con tutta la comunità educativa.",
+          "Formarsi insieme per comprendere limiti, distorsioni e opportunità reali.",
+          "Valutare il processo di ragionamento degli studenti, non soltanto il prodotto finale."
+        ],
+        "heading": "Chiedere garanzie prima di adottare qualsiasi strumento",
+        "label": "Insegnanti e famiglie",
+        "metaphor": "Come scegliere i libri per la biblioteca scolastica: prima di metterli sugli scaffali, un gruppo di docenti li legge e decide se sono davvero validi.",
+        "status": "Prima la responsabilità umana e la tutela istituzionale",
+        "summary": "I sistemi educativi e le famiglie devono esigere privacy, trasparenza e un valore pedagogico dimostrato prima di introdurre strumenti commerciali.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "UNESCO · Guidance for generative AI in education and research (DOI: 10.54675/EWZM9535)",
+    "subtitle": "Tocca ogni fase per scoprire criteri concreti di tutela per famiglie e insegnanti.",
+    "title": "Come accompagnare l'uso dell'IA in base alla fase di crescita",
+    "type": "interactive-matrix"
+  }
+}

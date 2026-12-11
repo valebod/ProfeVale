@@ -1,0 +1,87 @@
+{
+  "image_alt": "Photographie éditoriale en 35 mm d'un comptoir en bois éclairé par la lumière naturelle : une fiche technique structurée imprimée sur du papier épais sur laquelle repose une loupe en laiton, à côté de bocaux en verre munis d'étiquettes simples et d'un carnet fermé.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "La proposition des **Model Cards** vise à combler un vide concret dans l'apprentissage automatique : faire en sorte que tout système entraîné soit diffusé avec une **fiche brève et standardisée** que n'importe qui puisse comprendre, et pas seulement les ingénieurs qui l'ont programmé.\n\nQue devrait inclure cette « étiquette nutritionnelle » pour algorithmes ? **Neuf blocs clairs** :\n\n1. **Informations de base sur le modèle :** qui l'a créé, de quelle version il s'agit, à quelle date il a été publié et sous quelle licence il est partagé.\n2. **Usage prévu et usages contre-indiqués :** à quelles tâches il est destiné et — tout aussi important — dans quels contextes il **ne doit pas être utilisé** (à l'image d'un médicament qui précise ses contre-indications).\n3. **Facteurs pertinents :** caractéristiques démographiques, culturelles ou techniques susceptibles de modifier son fonctionnement, comme l'âge, le genre, la carnation ou la qualité de la caméra.\n4. **Indicateurs retenus :** comment ses performances ont été mesurées et pourquoi ces mesures ont été choisies.\n5. **Données d'évaluation** et **6. Données d'entraînement :** d'où proviennent les exemples utilisés pour entraîner le système et pour le mettre à l'épreuve.\n7. **Analyses quantitatives désagrégées :** c'est l'un des points les plus précieux. Une moyenne générale — par exemple « 90 % de réussite » — peut masquer de graves erreurs à l'encontre d'un groupe spécifique. C'est pourquoi il est essentiel d'afficher les performances séparément et de manière **intersectionnelle** (en croisant, par exemple, l'âge et le genre, ou la carnation et le genre).\n8. **Considérations éthiques :** préjudices potentiels, risques pour la vie privée et stratégies d'atténuation.\n9. **Avertissements et recommandations :** limites connues, angles morts et précautions pour un usage responsable.\n\nPour prouver qu'il ne s'agissait pas d'une utopie théorique, les premières vraies fiches ont été conçues pour des cas très quotidiens : un système de vision par ordinateur qui détecte les visages souriants et un modèle de langage qui repère les commentaires toxiques. Le grand mérite des **Model Cards** est de démocratiser l'information : elles permettent aux enseignants, journalistes, patients, familles et organismes publics de savoir à quoi ils ont affaire avant de confier une décision importante à un programme.",
+      "heading": "Quelles informations devrait contenir l'« étiquette nutritionnelle » d'une IA"
+    },
+    "hook": {
+      "content": "Lorsque vous allez au supermarché et que vous prenez un paquet de biscuits ou une brique de lait, vous faites un geste presque automatique : vous le retournez pour consulter le tableau nutritionnel, la date de péremption et les octogones noirs. Vous n'avez pas besoin d'être ingénieur en alimentation pour comprendre s'il contient trop de sucre, s'il renferme du gluten ou à qui il est déconseillé. Cette simple étiquette vous redonne le pouvoir de décider de ce qui entre chez vous.\n\nAvec l'intelligence artificielle, c'est exactement l'inverse qui s'est produit pendant des années : écoles, hôpitaux, banques et usagers recevaient des programmes opaques sans aucune notice claire expliquant comment ils avaient été testés ni dans quels cas ils échouaient. Pour mettre fin à ce manque d'information, un outil aussi pratique que transformateur a vu le jour : les **Model Cards**, ou fiches de modèle.",
+      "heading": "Si vous n'achetez pas de nourriture sans lire l'étiquette, pourquoi accepterions-nous des algorithmes sans fiche technique ?"
+    },
+    "humanistic": {
+      "content": "Dans la vie quotidienne, la vraie confiance ne naît jamais d'une perfection feinte, mais de l'honnêteté. Nous faisons confiance au médecin qui explique clairement les risques d'un traitement, au maçon qui signale quel mur a besoin d'être renforcé et à l'enseignante qui indique avec bienveillance ce qu'il reste encore à travailler. Cacher les failles d'un système derrière des mots compliqués ne nous protège pas : cela nous laisse sans défense.\n\nLes **Model Cards** incarnent une vision profondément humaniste de la technologie : les outils qui influencent notre santé, notre éducation ou notre vie civique doivent rendre des comptes dans un langage compréhensible par tous. Exiger des étiquettes claires pour les algorithmes n'est pas une méfiance capricieuse ; c'est exercer notre droit quotidien à choisir les yeux ouverts.",
+      "heading": "Nommer les limites, c'est la première façon de prendre soin"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l'assistance de l'Intelligence Artificielle.**\n- **Image d'illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** Mitchell, M., Wu, S., Zaldivar, A., Barnes, P., Vasserman, L., Hutchinson, B., Spitzer, E., Raji, I. D., & Gebru, T. (2019). *Model Cards for Model Reporting*. Dans *Proceedings of the Conference on Fairness, Accountability, and Transparency (FAT\\* '19)*, pp. 220–229. Disponible sur [ACM Digital Library — DOI 10.1145/3287560.3287596](https://dl.acm.org/doi/10.1145/3287560.3287596).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "etiqueta-nutricional-para-algoritmos-que-son-las-model-cards",
+  "source_hash": "e5325c1e0a2c65e2",
+  "summary": "Tout comme nous vérifions les étiquettes nutritionnelles avant d'emporter un aliment à la maison, les « Model Cards » jouent le rôle d'une fiche technique en langage clair pour savoir quelles sont les performances de chaque système d'intelligence artificielle, avec quelles données il a été entraîné et dans quels cas il échoue.",
+  "tags": [
+    "Model Cards",
+    "transparence",
+    "droits numériques",
+    "biais",
+    "ACM FAccT"
+  ],
+  "title": "Étiquette nutritionnelle pour algorithmes : ce que sont les « Model Cards » et pourquoi nous devrions les exiger",
+  "widget": {
+    "controlsLabel": "Sélectionnez un bloc de la fiche",
+    "items": [
+      {
+        "avoidList": [
+          "Réutiliser un système conçu pour le divertissement ou des tests dans des décisions scolaires, professionnelles ou de santé."
+        ],
+        "doList": [
+          "Vérifier si une application éducative ou médicale a réellement été pensée pour le contexte dans lequel elle va être utilisée.",
+          "Se méfier des solutions qui promettent de tout faire sans détailler leurs limites."
+        ],
+        "heading": "Savoir à quoi sert l'outil — et à quoi il NE sert PAS",
+        "label": "Usages et limites",
+        "metaphor": "Une notice sérieuse ne dit pas seulement ce qu'un médicament soulage : elle avertit en termes clairs qui ne doit pas le prendre.",
+        "status": "Section clé · Usage prévu et contre-indications",
+        "summary": "Une bonne fiche précise à la fois les scénarios recommandés et les usages hors cadre susceptibles de causer des préjudices.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Se contenter d'un pourcentage global de précision sans savoir pour qui il échoue le plus souvent."
+        ],
+        "doList": [
+          "Demander auprès de quelles populations, langues ou accents le système a été testé avant de l'adopter.",
+          "Exiger des résultats distincts lorsque le programme concerne des publics diversifiés."
+        ],
+        "heading": "Une bonne moyenne générale peut masquer des injustices locales",
+        "label": "Au-delà de la moyenne",
+        "metaphor": "Si une classe a une moyenne de sept points parce que la moitié a obtenu dix et l'autre moitié quatre, la moyenne cache ceux qui ont besoin d'aide.",
+        "status": "Apport central · Évaluation désagrégée et intersectionnelle",
+        "summary": "Mesurer les performances par groupes et par croisements de variables (comme l'âge et le genre) révèle des erreurs que le chiffre global dissimule.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Traiter la documentation éthique comme une formalité interne que le public ne peut jamais lire."
+        ],
+        "doList": [
+          "Demander une documentation claire aux fournisseurs qui proposent des outils d'IA aux écoles, aux municipalités ou aux commerces.",
+          "Utiliser ces fiches comme support pédagogique pour enseigner l'esprit critique numérique."
+        ],
+        "heading": "La transparence rend possible le débat citoyen",
+        "label": "Éthique et précautions",
+        "metaphor": "Placer l'étiquette nutritionnelle sur le devant du paquet pour que chacun puisse choisir librement.",
+        "status": "Responsabilité publique · Avertissements et atténuation",
+        "summary": "Documenter les risques pour la vie privée, les biais possibles et les angles morts permet aux personnes non techniciennes de donner leur avis et de décider avec discernement.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Cadre des Model Cards · Voir la référence complète à la fin",
+    "subtitle": "Parcourez trois piliers clés de cette fiche technique standardisée en neuf blocs.",
+    "title": "Ce que nous devrions rechercher dans une Model Card avant de faire confiance à un système d'IA",
+    "type": "interactive-matrix"
+  }
+}

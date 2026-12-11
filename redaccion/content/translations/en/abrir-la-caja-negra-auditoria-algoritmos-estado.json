@@ -1,0 +1,103 @@
+{
+  "image_alt": "35mm editorial photograph of a public engineering desk with unfolded architectural blueprints of a bridge, a metal ruler, a magnifying glass, an inspection hard hat, and audit folders in natural window light.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Governments, companies, and institutions often use terms like 'audit' or 'impact assessment' as if they meant the same thing. That confusion isn't just a dictionary quibble: when everything goes by the same name, it becomes all too easy to mistake a well-meaning internal check for a rigorous public inspection.\n\nTo restore clarity, algorithmic oversight can be organized into **two broad families** encompassing **four distinct tools**, each with its own timing and purpose:\n\nThe first family is **algorithmic audits**, which focus on examining the system and its concrete outputs. Within this group are **bias audits**, which are targeted tests to detect whether an algorithm discriminates unfairly based on gender, origin, age, or socioeconomic status; and **regulatory inspections**, which are far broader reviews carried out by public oversight bodies to verify whether a system complies with existing laws, privacy rules, and rights.\n\nThe second family is **algorithmic impact assessments**, which look beyond the code to ask how a system affects community life. Here we find **prior risk assessments** (*ex-ante*), conducted before launching the tool to anticipate potential harms and adjust its design—like checking the bridge blueprints before opening traffic—and **post-deployment impact evaluations** (*ex-post*), which examine what actually happened to people once the system was already operating in the real world.\n\nIn practice, there are three timely warnings worth keeping in mind: voluntary self-checks by companies themselves are not enough; regulators need real legal powers and technical capacity to inspect systems; and post-deployment evaluations of real-world social impact remain the least mature, meaning they require open collaboration and transparency about the flaws uncovered.",
+      "heading": "Four concrete tools for inspecting an algorithm, in plain language"
+    },
+    "hook": {
+      "content": "When a highway bridge is built or a building's elevator is cleared for use, no one settles for the construction company saying, 'Trust us, it turned out great.' Before the first family crosses, independent engineers inspect the blueprints, test how much weight the structure can carry, and, once it's in service, come back periodically to catch cracks early.\n\nWith the algorithms that decide scholarships, assign medical priorities, screen social benefits, or evaluate credit, the opposite often happens: they are rolled out first as a closed 'black box,' and only when a scandal erupts does anyone ask how they were making decisions. When people talk about 'auditing an algorithm,' everything often gets lumped together, and a light internal check ends up disguised as independent oversight. Understanding what real tools exist to open that black box is essential to protecting our rights.",
+      "heading": "Would you cross a new bridge if nobody ran a technical inspection before opening it?"
+    },
+    "humanistic": {
+      "content": "When a public or institutional decision affects a family's health, education, or livelihood, the right to understand *why* that decision was made is inseparable from human dignity. No citizen should ever be handed 'the system said no' as a final answer.\n\nOpening the black box doesn't mean we all have to learn how to code. It means building strong institutions that inspect digital bridges before and after opening them, using clear language and visible lines of responsibility. In a democracy, trust is never imposed by decree or technological prestige: it is earned through accountability to the people.",
+      "heading": "Demanding accountability means caring for democracy"
+    },
+    "transparency": {
+      "content": "- **Article drafted with Artificial Intelligence assistance.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Ada Lovelace Institute & DataKind UK. (2020). *Examining the Black Box: Tools for Assessing Algorithmic Systems*. London: Ada Lovelace Institute. Available at [Ada Lovelace Institute — Examining the Black Box](https://www.adalovelaceinstitute.org/report/examining-the-black-box-tools-for-assessing-algorithmic-systems/).",
+      "heading": "Verified reference and transparency"
+    }
+  },
+  "slug": "abrir-la-caja-negra-auditoria-algoritmos-estado",
+  "source_hash": "2752e7f28fdc330f",
+  "summary": "Not all algorithm reviews are created equal: here are the four key tools for inspecting automated systems before and after governments deploy them, and why voluntary ethics aren't enough.",
+  "tags": [
+    "algorithmic auditing",
+    "transparency",
+    "government",
+    "digital rights",
+    "Ada Lovelace Institute"
+  ],
+  "title": "Opening the Black Box: How an Algorithm Is Audited Before It Affects Rights in Government",
+  "widget": {
+    "controlsLabel": "Choose an evaluation type",
+    "items": [
+      {
+        "avoidList": [
+          "Assuming a system is neutral just because it uses math.",
+          "Mistaking a one-off bias check for comprehensive approval."
+        ],
+        "doList": [
+          "Require tests disaggregated by age, gender, and background before accepting automated results.",
+          "Publish error margins in plain language the public can understand."
+        ],
+        "heading": "Testing whether the system discriminates against certain groups",
+        "label": "Bias audit",
+        "metaphor": "Like checking whether a neighborhood grocery scale weighs fairly for everyone or reads differently depending on who is buying.",
+        "status": "Targeted technical audit · Checks for unfair treatment",
+        "summary": "Examines the algorithm's inputs and outputs with specific tests to check whether it produces more serious errors or unfavorable decisions against particular segments of the population.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Letting the same company that sells the algorithm grade its own homework."
+        ],
+        "doList": [
+          "Equip public agencies with budgets and independent technical teams.",
+          "Guarantee meaningful access to actual policies and operations, not just brochures."
+        ],
+        "heading": "Verifying with legal authority that rules are respected",
+        "label": "Regulatory inspection",
+        "metaphor": "Like a municipal health and safety inspection: it's carried out by a public authority, not the shop owner.",
+        "status": "Independent public oversight · Legal compliance",
+        "summary": "A comprehensive review conducted by a regulator or official auditor with legal authority to access the system's documentation, internal processes, and results.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Launching a public-sector system in 'trial mode' on vulnerable citizens without notice."
+        ],
+        "doList": [
+          "Consult affected communities and workers before rolling out the tool.",
+          "Keep the option of not using an algorithm if the risks outweigh the benefits."
+        ],
+        "heading": "Anticipating social harms before people are affected",
+        "label": "Prior risk (ex-ante)",
+        "metaphor": "Like load-testing a bridge before raising the barrier and letting cars and pedestrians cross.",
+        "status": "Impact assessment · Before launch",
+        "summary": "Analyzes during design and prior to deployment which rights could be infringed, who might be left out, and what human safeguards are needed.",
+        "tone": "celeste"
+      },
+      {
+        "avoidList": [
+          "Running an initial review and forgetting about the algorithm for years while reality changes."
+        ],
+        "doList": [
+          "Maintain ongoing monitoring and open channels for citizen complaints.",
+          "Share lessons learned and flaws uncovered to improve future oversight."
+        ],
+        "heading": "Measuring what happened in real life after deployment",
+        "label": "Post-deployment impact (ex-post)",
+        "metaphor": "Like periodic inspections of a bridge after heavy rain and traffic to repair any cracks.",
+        "status": "Impact assessment · Once the system is in use",
+        "summary": "Evaluates on the ground whether expectations held up, whether unexpected effects emerged for the public, and whether applied fixes actually worked.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Map of algorithmic assessment tools · See full reference at the end",
+    "subtitle": "Explore each tool to tell apart what it checks, who carries it out, and when it should be applied.",
+    "title": "Four ways to evaluate an algorithmic system in government",
+    "type": "interactive-matrix"
+  }
+}

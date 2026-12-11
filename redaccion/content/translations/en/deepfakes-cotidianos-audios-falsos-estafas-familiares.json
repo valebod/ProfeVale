@@ -1,0 +1,90 @@
+{
+  "image_alt": "35mm editorial photograph of a wooden table lit by morning light, showing a smartphone displaying a minimalist audio waveform next to a black landline handset, reading glasses, a pen, and a spiral notebook.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Between 2022 and 2026, a massive mismatch came to light between what the tech industry imagined and what was actually happening on the ground. Starting around 2017, most labs and companies trained detectors with one obsession in mind: spotting face-swapped videos of public figures to stop a sweeping wave of mass political disinformation. Yet that spectacular flood of fake videos supposedly poised to topple elections never arrived at the predicted scale, despite enormous investment and institutional preparation.\n\nInstead, real-world harm grew along three much quieter, more personal, and far less protected fronts: first, **non-consensual intimate images**, often created among peers, attacking the dignity of ordinary people—including teenagers and women; second, **voice-cloning phone calls** targeting families and company employees to rush through wire transfers; and third, **scams built on emotional manipulation**, which don't require a blockbuster video production—just a convincing text or voice message at the exact right moment of vulnerability.\n\nThe bottleneck is no longer purely technical—how powerful a detector is—but a matter of **focus**: defenses are still being evaluated with benchmarks designed for a made-for-TV threat, while we still lack tools, policies, and responses built for everyday interpersonal and financial harm. Just like the house with the unlocked back window, upgrading our magnifying glass won't help if we keep looking in the wrong direction.",
+      "heading": "From TV Scare to Everyday Deception, in Plain Language"
+    },
+    "hook": {
+      "content": "Imagine a home where the whole family spends months installing a heavy iron gate, bright floodlights, and three deadbolts on the front door because they were told that's where danger would come from. While everyone keeps watch on the main street, nobody checks the loose latch on the back window—where the real trouble slips in every single day.\n\nFor nearly a decade, the public conversation around *deepfakes*—fake videos or audio created with artificial intelligence—worked in exactly the same way. We pictured dramatic TV scandals featuring hyper-realistic videos of presidents saying outrageous things right before an election. Yet while the tech industry built expensive magnifying glasses for that movie-like scenario, everyday harm quietly walked in through the phones in our homes, schools, and workplaces.",
+      "heading": "We Put the Alarm on the Front Door, and They Came In Through the Kitchen Window"
+    },
+    "humanistic": {
+      "content": "This mismatch holds an ethical lesson that goes well beyond algorithms. Too often, the tech agenda chases dramatic scenarios because they bring prestige and headlines, while everyday wounds—a grandmother scammed over the phone, a student harassed with a fake image, an older adult deceived in their loneliness—are pushed into the background.\n\nPutting people at the center means turning the camera toward real life. We need research, laws, and public education that protect the privacy, good name, and peace of mind of ordinary families—not only the reputations of people on television.",
+      "heading": "Looking Where It Actually Hurts, Not Just Where the Spotlights Shine"
+    },
+    "transparency": {
+      "content": "- **Article prepared with Artificial Intelligence assistance.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Verified source:** Raza, S. (2026). *The Deepfakes We Missed: We Built Detectors for a Threat That Didn't Arrive*. Vector Institute for Artificial Intelligence. Available at [arXiv:2605.12075](https://arxiv.org/abs/2605.12075).",
+      "heading": "Verified Source & Transparency"
+    }
+  },
+  "slug": "deepfakes-cotidianos-audios-falsos-estafas-familiares",
+  "source_hash": "42a06fbf9878746d",
+  "summary": "For years, efforts focused on catching fake videos of politicians while real-world harm grew through cloned audio, emotional scams, and non-consensual intimate images.",
+  "tags": [
+    "deepfakes",
+    "fake audio",
+    "privacy",
+    "scams",
+    "digital safety"
+  ],
+  "title": "The Deepfakes Nobody Saw Coming: Fewer Celebrity Videos, More Everyday Audio Scams",
+  "widget": {
+    "controlsLabel": "Choose an everyday type of deception",
+    "items": [
+      {
+        "avoidList": [
+          "Assuming an audio message is real just because the voice sounds identical to someone close to you.",
+          "Believing deepfakes are only long videos circulating on social media."
+        ],
+        "doList": [
+          "Always verify any urgent request for money or sensitive information through a second channel.",
+          "Agree on a mandatory confirmation step at home and at work before sending any transfer."
+        ],
+        "heading": "You don't need a flawless video: a short voice clip is enough to rush someone",
+        "label": "Cloned audio and voices",
+        "metaphor": "Counterfeit bills are rarely handed out with fanfare on TV—they move quickly in rushed everyday change.",
+        "status": "Front 1 · Family and workplace scams",
+        "summary": "Calls or voice notes mimicking a relative or a boss have become one of the most effective scams because they exploit trust and urgency.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Forwarding or commenting on suspicious images, even when they're passed off as jokes in group chats.",
+          "Downplaying the harm by saying it's \"just a fake picture\" made with an app."
+        ],
+        "doList": [
+          "Talk openly in schools and at home about digital consent and respecting other people's images.",
+          "Support anyone experiencing digital abuse without blaming them, and preserve evidence to report it."
+        ],
+        "heading": "The most common harm hits ordinary people, not just celebrities",
+        "label": "Non-consensual images",
+        "metaphor": "Even if a smear is scribbled on cheap scrap paper, it damages a person's name and peace of mind all the same.",
+        "status": "Front 2 · Peer-to-peer digital abuse",
+        "summary": "Creating non-consensual intimate images among acquaintances is now one of the most serious and overlooked forms of AI-enabled abuse.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Keeping money requests secret when they come from someone you've only ever met through a screen.",
+          "Assuming this only happens to careless people: these tactics are crafted to tug at human emotions."
+        ],
+        "doList": [
+          "Always check in with a trusted friend or family member whenever an online contact asks for financial help.",
+          "Demand platforms and public policies focused on preventing everyday harm, not just media headlines."
+        ],
+        "heading": "When deception targets loneliness and connection, not politics",
+        "label": "Emotional manipulation",
+        "metaphor": "You don't need a president's disguise to get inside a house—sometimes a friendly voice at the doorbell is all it takes.",
+        "status": "Front 3 · Romance and trust scams",
+        "summary": "Trust and romance scams combine text, photos, and synthetic voices to build false intimacy over days or weeks before asking for money or sensitive data.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Vector Institute · arXiv:2605.12075 (2026)",
+    "subtitle": "Explore the three real fronts where synthetic deception hits today and how to better protect yourself in daily life.",
+    "title": "The Deepfake Mismatch: From TV Scare to Everyday Harm",
+    "type": "interactive-matrix"
+  }
+}

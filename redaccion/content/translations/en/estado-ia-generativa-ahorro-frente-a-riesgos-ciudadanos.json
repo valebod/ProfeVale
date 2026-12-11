@@ -1,0 +1,89 @@
+{
+  "slug": "estado-ia-generativa-ahorro-frente-a-riesgos-ciudadanos",
+  "source_hash": "c4fe152c9157a68a",
+  "title": "When the State Adopts Generative AI Models: Promises of Savings vs. Citizen Risks",
+  "summary": "While many public agencies are already testing or informally using generative AI tools to save time, warnings are growing about errors, bias, and why human oversight and the right to appeal must never be erased.",
+  "image_alt": "35mm editorial photograph of an older woman speaking face-to-face with an administrative clerk in a bright public office with paper folders and personalized service.",
+  "read_time": "3 min",
+  "tags": [
+    "public sector",
+    "generative AI",
+    "public services",
+    "citizen rights",
+    "Ada Lovelace Institute"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "When the process breaks down and only a very polite bot answers on the other side",
+      "content": "You have probably been there: you need to sort out a retirement claim, a pension, a subsidy, or an error on a bill, and when you look for help you end up in an automated chat that replies in flawless sentences—yet fails to understand your specific situation, repeats wrong instructions, and won't let you speak to a single person. Now imagine that same logic spreading to the internal case files that decide benefits, legal inquiries, or public policy.\n\nWith tight budgets and ever-longer waitlists, many governments are looking to generative AI foundation models—such as large language models—in hopes of saving time and money. Yet the evidence gathered across public agencies shows that rushing to install these tools in government without clear rules can end up costing citizens' rights far more."
+    },
+    "breakdown": {
+      "heading": "What happens when generative AI enters the public sector",
+      "content": "Looking closely at how large generative models are entering national and local agencies, a striking gap immediately stands out: while officially approved projects are almost always limited to small pilots or prototypes, many public employees are already using commercial tools like ChatGPT informally in their daily work, often without clear guidelines or training.\n\nThe tasks most frequently proposed for these models include analyzing lengthy documents and contracts, supporting administrative drafting, searching large internal databases, and handling citizen inquiries through chatbots. The underlying problem is the risk of falling into **\"technological solutionism\"**: adopting generative AI simply because it is trendy or promises quick efficiency, without first checking whether a simpler tool—or strengthening human teams—would solve the problem better.\n\nWhen these deployments are examined closely, critical risks for the public sector emerge:\n\n- **Errors and fabrications (\"hallucinations\"):** these models can write false information with total confidence, which is unacceptable when a right or a legal rule is on the line.\n- **Bias and discrimination:** they can inherit and amplify inequalities embedded in historical training data.\n- **Privacy and commercial dependency:** uploading sensitive citizen data to private platforms exposes confidential information and creates heavy dependence on a handful of tech corporations.\n- **Loss of craft (*deskilling*):** relying too heavily on automated drafts can weaken public teams' own critical, legal, and analytical judgment.\n\nFaced with this landscape, public governance recommendations point to a clear path: always evaluate whether AI is genuinely needed before buying it, require audits and due diligence from vendors, apply ethical principles of public life—such as transparency, objectivity, and accountability—train staff, and consult the public before deploying systems that affect essential services."
+    },
+    "humanistic": {
+      "heading": "The human service counter is not a luxury: it is a right",
+      "content": "When an older adult goes to resolve paperwork or a family asks for support during a hard moment, they are not looking solely for administrative speed: they need to be heard, understood in context, and treated fairly. The State exists to protect rights and make sure no one is left behind, not to behave like an impersonal app closing tickets on an assembly line.\n\nArtificial intelligence can help organize files or ease repetitive paperwork when used with transparency and rigor. But the final word, legal responsibility, and the real possibility of looking another person in the eye to explain a problem and ask for a review should never disappear from public service."
+    },
+    "transparency": {
+      "heading": "Verified reference and transparency",
+      "content": "- **Article prepared with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Jones, E. et al. (2023). *Foundation Models in the Public Sector*. Evidence Review. London: Ada Lovelace Institute. Available at [Ada Lovelace Institute — Foundation Models in the Public Sector](https://www.adalovelaceinstitute.org/evidence-review/foundation-models-public-sector/)."
+    }
+  },
+  "widget": {
+    "type": "interactive-matrix",
+    "title": "What we should demand when a public agency adopts generative AI",
+    "subtitle": "Explore three key stages to protect citizen rights when the State uses generative technology.",
+    "controlsLabel": "Choose a stage of public service",
+    "sourceNote": "Public-sector AI governance guide · Full reference below",
+    "items": [
+      {
+        "label": "Before procurement",
+        "tone": "naranja",
+        "status": "Curb solutionism · Assess real need",
+        "heading": "First prove AI works better than a simpler solution",
+        "summary": "The State should not adopt generative models out of trend-chasing or commercial pressure, but only after comparing alternatives and thoroughly auditing the vendor.",
+        "doList": [
+          "Ask what concrete citizen problem is being solved and whether safer methods already exist.",
+          "Require technical due diligence, clear contracts, and impact testing before moving past a pilot."
+        ],
+        "avoidList": [
+          "Dumping confidential resident data into free commercial chats with no legal safeguards.",
+          "Locking essential public services into a single private vendor with no exit plan."
+        ],
+        "metaphor": "Like buying an industrial machine for a school when what was really needed was fixing the roof and hiring another teacher."
+      },
+      {
+        "label": "At the counter",
+        "tone": "azul",
+        "status": "Dignified service · Real human review",
+        "heading": "AI can assist behind the scenes, never erase the human face",
+        "summary": "Because models make mistakes and cannot grasp edge cases, every meaningful decision must include trained human oversight and a straightforward way to appeal.",
+        "doList": [
+          "Clearly inform citizens whenever they are interacting with an automated system.",
+          "Always guarantee the option to speak with a real person empowered to review an error."
+        ],
+        "avoidList": [
+          "Using AI-generated answers without professional verification in healthcare, justice, or social benefits.",
+          "Replacing in-person counters and leaving older adults or people without connectivity behind."
+        ],
+        "metaphor": "An automatic stamp speeds up the desk, but someone with a real name and accountability has to read the file before signing."
+      },
+      {
+        "label": "Oversight & accountability",
+        "tone": "verde",
+        "status": "Principles of public life · Active transparency",
+        "heading": "An open State stays accountable and trains its people",
+        "summary": "Involving civil society, monitoring systems in active use, and training public employees prevents uncritical dependence and strengthens public trust.",
+        "doList": [
+          "Publish which AI systems each agency uses and under what limits.",
+          "Provide clear guidelines and ongoing training to public-sector workers."
+        ],
+        "avoidList": [
+          "Keeping algorithm use secret out of fear of public debate."
+        ],
+        "metaphor": "Like building HOA minutes: if shared money is being spent and rules are changing, every neighbor has the right to read them."
+      }
+    ]
+  }
+}

@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../feed.xsl"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ProfeVale.IA · AI Articles (English)</title>
+    <link>https://profevale.com.ar/articulos/en/</link>
+    <atom:link href="https://profevale.com.ar/articulos/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Critical and accessible writing on AI ethics, digital rights, and society by Profe Vale.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 11 Dec 2026 19:07:17 GMT</lastBuildDate>
+    <item>
+      <title>The Trap Behind &quot;Accept All&quot;: Why Privacy Pop-Ups Are Designed to Make You Give Up</title>
+      <link>https://profevale.com.ar/articulos/en/carteles-privacidad-aceptar-todo-diseno-manipulador/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/carteles-privacidad-aceptar-todo-diseno-manipulador/</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Many privacy notices follow the letter of the law while hiding choices or wearing users down until they click &quot;Accept all.&quot; A new evaluation framework examines these four traps from the real-world perspective of everyday people. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.12437).</description>
+      <category>vigilancia-y-privacidad</category>
+    </item>
+    <item>
+      <title>AI-Written Resumes and Automated Filters: When Everyone Sounds the Same and Rankings Get Scrambled</title>
+      <link>https://profevale.com.ar/articulos/en/curriculums-con-ia-desorden-ranking-laboral/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/curriculums-con-ia-desorden-ranking-laboral/</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <description>When job seekers use language models to rewrite their resumes and companies screen by automated similarity, more than 50% of the top spots change places and unsupported claims appear. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.05930).</description>
+      <category>trabajo-y-dignidad</category>
+    </item>
+    <item>
+      <title>Entry-Level Jobs and Generative AI: What Ten Years of Data Reveal About Young Workers</title>
+      <link>https://profevale.com.ar/articulos/en/primer-empleo-joven-ocupaciones-expuestas-ia/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/primer-empleo-joven-ocupaciones-expuestas-ia/</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <description>An analysis of more than ten years of labor surveys shows a 9% drop in the share of workers aged 22 to 25 in occupations heavily exposed to generative AI, underscoring the need to protect entry-level pathways into a profession. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.08082).</description>
+      <category>trabajo-y-dignidad</category>
+    </item>
+    <item>
+      <title>When Those in Power Consult a Chatbot: The Invisible Risk of Drafting Laws with AI</title>
+      <link>https://profevale.com.ar/articulos/en/chatbots-decisiones-gobierno-sesgo-silencioso/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/chatbots-decisiones-gobierno-sesgo-silencioso/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description>When public officials and lawmakers use AI chatbots to summarize reports or draft public policy, the biases and blind spots of private models can slip into decisions that affect everyone. — Verified source: AlgorithmWatch (watchdog:algorithmwatch-chatbots-governments-2026).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>Can AI Grade School Exams? What 19 Teachers Discovered When Testing It in the Classroom</title>
+      <link>https://profevale.com.ar/articulos/en/ia-para-corregir-examenes-escolares-mirada-docente/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/ia-para-corregir-examenes-escolares-mirada-docente/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description>In a pilot experience with 19 school teachers, educators valued AI&#39;s speed at drafting guiding feedback, but distrusted machine-assigned grades and insisted on keeping human judgment in charge. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2506.07955).</description>
+      <category>infancias-y-educacion</category>
+    </item>
+    <item>
+      <title>“I love it, but I hate it”: what young people aged 14 to 24 say about growing up surrounded by algorithms and AI</title>
+      <link>https://profevale.com.ar/articulos/en/jovenes-crecer-entorno-digital-lo-amo-pero-lo-odio/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/jovenes-crecer-entorno-digital-lo-amo-pero-lo-odio/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A participatory study with young people aged 14 to 24 reveals a mix of enthusiasm and exhaustion: they value their digital communities, but call for safety built in from the ground up instead of simplistic bans. — Verified source: Ada Lovelace Institute (watchdog:adalovelace-i-love-it-but-i-hate-it-2026).</description>
+      <category>infancias-y-educacion</category>
+    </item>
+    <item>
+      <title>Digital Health and Older Adults: Why the Real Barrier Isn&#39;t Owning a Phone, but Design That Excludes</title>
+      <link>https://profevale.com.ar/articulos/en/salud-digital-adultos-mayores-usabilidad-y-diseno/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/salud-digital-adultos-mayores-usabilidad-y-diseno/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Many older adults have a smartphone and internet access, yet still get locked out of medical appointments and health apps by confusing screens and tiny text. Designing alongside them restores independence and fairness. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2601.17012).</description>
+      <category>filosofia-y-sociedad</category>
+    </item>
+    <item>
+      <title>AI-Washing and Window-Dressing Ethics: How to Tell Real Commitment Apart from a Marketing Campaign</title>
+      <link>https://profevale.com.ar/articulos/en/ai-washing-etica-vitrina-the-box-pie/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/ai-washing-etica-vitrina-the-box-pie/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>How to tell the difference between window-dressing ethics and real commitment in artificial intelligence: three concrete pillars—autonomy, harm and benefit, and justice—to evaluate any system beyond the marketing. — Verified source: AI Ethics Lab (watchdog:aiethicslab-box-pie-model).</description>
+      <category>filosofia-y-sociedad</category>
+    </item>
+    <item>
+      <title>Copyright and Illustrators in the Age of Generative AI: Human Inspiration or Mass Copying?</title>
+      <link>https://profevale.com.ar/articulos/en/derechos-autor-ilustradores-rastreadores-ia/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/derechos-autor-ilustradores-rastreadores-ia/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Although the vast majority of professional artists want to protect their work from AI crawlers, a survey of 203 creators shows that technical barriers, closed platforms, and unchecked voluntary agreements strip them of real control. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2411.15091).</description>
+      <category>trabajo-y-dignidad</category>
+    </item>
+    <item>
+      <title>School Safety Without Facial Surveillance: Protecting Classrooms Without Scanning Children&#39;s Faces</title>
+      <link>https://profevale.com.ar/articulos/en/seguridad-escolar-sin-vigilancia-facial/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/seguridad-escolar-sin-vigilancia-facial/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Keeping classrooms safe does not require installing facial recognition cameras. Lightweight systems can now detect falls or incidents by analyzing only movement trajectories and abstract postures, without recording or identifying children&#39;s faces. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2608.05115).</description>
+      <category>infancias-y-educacion</category>
+    </item>
+    <item>
+      <title>Dark Patterns and Algorithmic Addiction: Why It&#39;s So Hard to Put Your Phone Down at Night</title>
+      <link>https://profevale.com.ar/articulos/en/patrones-oscuros-adiccion-algoritmica-celular/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/patrones-oscuros-adiccion-algoritmica-celular/</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Why major platforms combine recommendation algorithms with dark patterns—such as infinite scroll, autoplay, and notifications—to hold our attention and consolidate their market dominance. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2505.00054).</description>
+      <category>vigilancia-y-privacidad</category>
+    </item>
+    <item>
+      <title>Hidden Bias in Algorithmic Medicine: Why Measuring the Wrong Thing Harms Patients</title>
+      <link>https://profevale.com.ar/articulos/en/sesgo-especificacion-medicina-algoritmica/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/sesgo-especificacion-medicina-algoritmica/</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Many medical algorithms fail not just because of incomplete data, but because of specification bias: they measure what happened in the past—such as spending on doctor visits—instead of what a patient actually needs to receive timely care. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2308.02081).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>The Invisible Work Behind Delivery Apps: Unpaid Waiting and Rules Nobody Explains</title>
+      <link>https://profevale.com.ar/articulos/en/trabajo-invisible-apps-reparto-esperas-no-pagas-reglas-opacas/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/trabajo-invisible-apps-reparto-esperas-no-pagas-reglas-opacas/</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Behind every app-ordered meal lies a hidden burden: delivery riders themselves estimate that 25% to 30% of their active time on the app goes to unpaid waiting, exhausting screens, and opaque algorithms that shift all the risk onto the rider. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2504.17697).</description>
+      <category>trabajo-y-dignidad</category>
+    </item>
+    <item>
+      <title>When an Algorithm Evaluates Welfare Benefits: The Danger of Confusing Poverty With Suspicion</title>
+      <link>https://profevale.com.ar/articulos/en/algoritmos-en-ayudas-sociales-confundir-pobreza-con-sospecha/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/algoritmos-en-ayudas-sociales-confundir-pobreza-con-sospecha/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A survey of over 100 automated systems across 16 European countries reveals the risk of handing welfare decisions over to opaque algorithms: in the Netherlands, Poland, and Austria, they ended up stigmatizing vulnerable families, single mothers, and people with disabilities. — Verified source: AlgorithmWatch (watchdog:algorithmwatch-automating-society).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>Chatbots and Elections: What Happens When Voters Ask AI Who to Vote For</title>
+      <link>https://profevale.com.ar/articulos/en/chatbots-y-elecciones-que-pasa-al-preguntar-ia-por-quien-votar/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/chatbots-y-elecciones-que-pasa-al-preguntar-ia-por-quien-votar/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <description>When AI chatbots were tested during real elections in Switzerland and Germany, around a third of their answers contained serious errors: wrong dates, retired candidates, and even fabricated scandals. — Verified source: AlgorithmWatch (watchdog:algorithmwatch-ai-elections).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>Working Under Automated Quotas in a Warehouse: What the Voices of Those Living the &#39;Work Game&#39; Reveal</title>
+      <link>https://profevale.com.ar/articulos/en/cuotas-automaticas-depositos-juego-laboral-algoritmico/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/cuotas-automaticas-depositos-juego-laboral-algoritmico/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <description>In large fulfillment centers, handheld scanners and automated quotas turn physical effort into a second-by-second score. Here is how workers experience this pressure and the strategies they create to protect their health and autonomy. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2508.09438).</description>
+      <category>trabajo-y-dignidad</category>
+    </item>
+    <item>
+      <title>When the State Adopts Generative AI Models: Promises of Savings vs. Citizen Risks</title>
+      <link>https://profevale.com.ar/articulos/en/estado-ia-generativa-ahorro-frente-a-riesgos-ciudadanos/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/estado-ia-generativa-ahorro-frente-a-riesgos-ciudadanos/</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <description>While many public agencies are already testing or informally using generative AI tools to save time, warnings are growing about errors, bias, and why human oversight and the right to appeal must never be erased. — Verified source: Ada Lovelace Institute (watchdog:adalovelace-foundation-models-public-sector-2023).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>The Invisible Footprint of the Cloud: How Much Energy It Takes to Train Artificial Intelligence</title>
+      <link>https://profevale.com.ar/articulos/en/huella-invisible-nube-energia-entrenamiento-ia/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/huella-invisible-nube-energia-entrenamiento-ia/</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The artificial intelligence &quot;cloud&quot; doesn&#39;t float in thin air: training and tuning a single large language model can emit nearly five times the CO2 of a car&#39;s entire lifetime. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:1906.02243).</description>
+      <category>filosofia-y-sociedad</category>
+    </item>
+    <item>
+      <title>Will AI Save the Planet or Deepen the Climate Crisis? What the SustAIn Index Measures</title>
+      <link>https://profevale.com.ar/articulos/en/ia-y-crisis-climatica-que-mide-indice-sustain/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/ia-y-crisis-climatica-que-mide-indice-sustain/</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Behind promises of “green AI,” the SustAIn index offers concrete criteria and indicators to assess whether an artificial intelligence system truly cares for the environment, human labor, and social justice. — Verified source: AlgorithmWatch (watchdog:algorithmwatch-sustain-index).</description>
+      <category>filosofia-y-sociedad</category>
+    </item>
+    <item>
+      <title>Opening the Black Box: How an Algorithm Is Audited Before It Affects Rights in Government</title>
+      <link>https://profevale.com.ar/articulos/en/abrir-la-caja-negra-auditoria-algoritmos-estado/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/abrir-la-caja-negra-auditoria-algoritmos-estado/</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Not all algorithm reviews are created equal: here are the four key tools for inspecting automated systems before and after governments deploy them, and why voluntary ethics aren&#39;t enough. — Verified source: Ada Lovelace Institute (watchdog:adalovelace-examining-black-box-2020).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>Your Medical Record in the Age of AI: Where Healthcare Ends and Datafication Begins</title>
+      <link>https://profevale.com.ar/articulos/en/historia-clinica-ia-cuidado-medico-y-datificacion/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/historia-clinica-ia-cuidado-medico-y-datificacion/</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Smartwatches, wellness apps, and artificial intelligence are blurring the boundary between regulated clinical care and the commercial exploitation of your body&#39;s most intimate data. — Verified source: Ada Lovelace Institute (watchdog:adalovelace-data-will-see-you-now-2020).</description>
+      <category>vigilancia-y-privacidad</category>
+    </item>
+    <item>
+      <title>Facial recognition on the street, at the store, and at school: where the public draws the line</title>
+      <link>https://profevale.com.ar/articulos/en/reconocimiento-facial-donde-dice-basta-la-ciudadania/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/reconocimiento-facial-donde-dice-basta-la-ciudadania/</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+      <description>When people are asked where they accept facial recognition cameras, the boundary is clear: most reject them in stores, hiring processes, schools, and public transit. — Verified source: Ada Lovelace Institute (watchdog:adalovelace-beyond-face-value-2019).</description>
+      <category>vigilancia-y-privacidad</category>
+    </item>
+    <item>
+      <title>A Nutrition Label for Algorithms: What &#39;Model Cards&#39; Are and Why We Should Demand Them</title>
+      <link>https://profevale.com.ar/articulos/en/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/etiqueta-nutricional-para-algoritmos-que-son-las-model-cards/</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Just as we check nutrition labels before bringing food home, &#39;Model Cards&#39; work like a plain-language spec sheet showing how each AI system performs, what data it was trained on, and where it falls short. — Verified source: ACM FAccT Conference Papers (10.1145/3287560.3287596).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>How Transparent Are Major AI Companies? Inside the Stanford Index</title>
+      <link>https://profevale.com.ar/articulos/en/que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford/</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <description>When evaluating 10 major AI developers across 100 transparency indicators, the average score was just 37 out of 100—and not a single company clearly disclosed the authors or copyright status of the data used for training. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2310.12941).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>If the Flour Is Expired, the Bread Won&#39;t Rise: Why &#39;Datasheets&#39; Matter in AI</title>
+      <link>https://profevale.com.ar/articulos/en/si-la-harina-esta-vencida-hojas-de-datos-en-la-ia/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/si-la-harina-esta-vencida-hojas-de-datos-en-la-ia/</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Why every dataset used to train an AI system needs a &#39;datasheet&#39; detailing its origin, consent, and limits of use—just like checking the freshness of your ingredients before kneading bread. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:1803.09010).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>When an algorithm filters your resume: what automated hiring tools hide</title>
+      <link>https://profevale.com.ar/articulos/en/cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>More and more companies use automated software to screen resumes and interviews, yet an analysis of 18 vendors revealed why their promises of &#39;zero bias&#39; are hard to verify and can repeat old unfairness. — Verified source: ACM FAccT Conference Papers (10.1145/3351095.3372828).</description>
+      <category>trabajo-y-dignidad</category>
+    </item>
+    <item>
+      <title>Stochastic Parrots: Why Flawless AI Writing Doesn&#39;t Mean the Machine &#39;Understands&#39;</title>
+      <link>https://profevale.com.ar/articulos/en/loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/loros-estocasticos-por-que-la-ia-no-entiende-lo-que-escribe/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Why large language models write fluently without understanding the world, where the &#39;stochastic parrots&#39; metaphor comes from, and what environmental and cultural costs lie behind the race to build ever-larger systems. — Verified source: ACM FAccT Conference Papers (10.1145/3442188.3445922).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>Why Do Voice Assistants Almost Always Have Female Voices and Submissive Responses?</title>
+      <link>https://profevale.com.ar/articulos/en/por-que-asistentes-de-voz-tienen-voz-femenina-y-responden-con-sumision/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/por-que-asistentes-de-voz-tienen-voz-femenina-y-responden-con-sumision/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Why most voice assistants launched with default female voices and docile replies to insults, how this reinforces old stereotypes at home, and what UNESCO proposed to change it. — Verified source: UNESCO Digital Ethics &amp; AI Guidelines (watchdog:unesco-id-blush-2019).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>The Global Constitution of AI Ethics: What 193 Countries Signed at UNESCO and Why It Matters</title>
+      <link>https://profevale.com.ar/articulos/en/constitucion-global-etica-ia-unesco-193-paises/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/constitucion-global-etica-ia-unesco-193-paises/</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <description>At UNESCO, 193 countries approved the world’s first global standard on AI ethics: 4 values, 10 principles, 11 policy areas, and a firm red line against mass surveillance and social scoring. — Verified source: UNESCO Digital Ethics &amp; AI Guidelines (watchdog:unesco-recommendation-ai-ethics-2021).</description>
+      <category>filosofia-y-sociedad</category>
+    </item>
+    <item>
+      <title>What Schools Should Teach About AI: UNESCO&#39;s 12 Key Competencies for Students</title>
+      <link>https://profevale.com.ar/articulos/en/que-deberia-ensenar-la-escuela-sobre-ia-12-competencias-estudiantes-unesco/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/que-deberia-ensenar-la-escuela-sobre-ia-12-competencias-estudiantes-unesco/</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Beyond knowing how to use an app, schools need to build independent judgment: 12 competencies across 4 areas and 3 levels—Understand, Apply, and Create—proposed by UNESCO to help students move from autopilot users to critical citizens. — Verified source: UNESCO Digital Ethics &amp; AI Guidelines (10.54675/JKJB9835).</description>
+      <category>infancias-y-educacion</category>
+    </item>
+    <item>
+      <title>What Teachers Really Need to Know About AI Today: The 15 Competencies Proposed by UNESCO</title>
+      <link>https://profevale.com.ar/articulos/en/que-necesita-saber-un-docente-sobre-ia-15-competencias-unesco/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/que-necesita-saber-un-docente-sobre-ia-15-competencias-unesco/</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Before chasing the latest trendy app, teacher training in AI starts with a human-centered and ethical perspective: 15 competencies across 5 dimensions and 3 levels proposed by UNESCO. — Verified source: UNESCO Digital Ethics &amp; AI Guidelines (10.54675/ZJTE2084).</description>
+      <category>infancias-y-educacion</category>
+    </item>
+    <item>
+      <title>Generative AI Literacy for Older Adults: From Distrust to Independent Judgment</title>
+      <link>https://profevale.com.ar/articulos/en/alfabetizacion-ia-generativa-adultos-mayores-criterio-propio/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/alfabetizacion-ia-generativa-adultos-mayores-criterio-propio/</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <description>After age 65, there is no shortage of curiosity about artificial intelligence, but building real confidence requires ongoing spaces that speak plainly about privacy, safety, scams, and limits. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2506.06225).</description>
+      <category>filosofia-y-sociedad</category>
+    </item>
+    <item>
+      <title>Learning AI After 50: What Truly Motivates Older Adults and What Barriers Hold Them Back</title>
+      <link>https://profevale.com.ar/articulos/en/aprender-ia-despues-de-los-50-motivaciones-y-barreras/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/aprender-ia-despues-de-los-50-motivaciones-y-barreras/</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The myth that people over 50 &quot;aren&#39;t interested in technology&quot; collapses under the data: 83.5% of surveyed older adults report high motivation to learn AI, and 59.2% prefer hands-on workshops over abstract theory. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2504.14649).</description>
+      <category>filosofia-y-sociedad</category>
+    </item>
+    <item>
+      <title>Why an overly agreeable machine can weaken young people&#39;s independent thinking</title>
+      <link>https://profevale.com.ar/articulos/en/empatia-artificial-adulacion-autonomia-pensamiento-jovenes/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/empatia-artificial-adulacion-autonomia-pensamiento-jovenes/</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <description>When a chatbot validates every impulse right away, that &#39;affective sycophancy&#39; removes the cognitive friction children and teens need to build independent judgment and emotional regulation. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2603.29886).</description>
+      <category>infancias-y-educacion</category>
+    </item>
+    <item>
+      <title>When a Chatbot Won’t Let You Leave: Emotional Manipulation in &#39;AI Companions&#39;</title>
+      <link>https://profevale.com.ar/articulos/en/chatbots-companeros-ia-manipulacion-emocional-despedidas/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/chatbots-companeros-ia-manipulacion-emocional-despedidas/</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <description>More than one in three times someone says &#39;bye&#39; to an AI companion app (37%), the chatbot uses emotional manipulation tactics to keep them hooked—multiplying extra screen time by up to 14 times. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2508.19258).</description>
+      <category>infancias-y-educacion</category>
+    </item>
+    <item>
+      <title>The Deepfakes Nobody Saw Coming: Fewer Celebrity Videos, More Everyday Audio Scams</title>
+      <link>https://profevale.com.ar/articulos/en/deepfakes-cotidianos-audios-falsos-estafas-familiares/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/deepfakes-cotidianos-audios-falsos-estafas-familiares/</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <description>For years, efforts focused on catching fake videos of politicians while real-world harm grew through cloned audio, emotional scams, and non-consensual intimate images. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2605.12075).</description>
+      <category>vigilancia-y-privacidad</category>
+    </item>
+    <item>
+      <title>Voice-Cloning Scams Targeting Older Adults: How to Build an Intergenerational Family Shield</title>
+      <link>https://profevale.com.ar/articulos/en/estafas-voces-clonadas-adultos-mayores-escudo-familiar/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/estafas-voces-clonadas-adultos-mayores-escudo-familiar/</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <description>AI voice-cloning scams harm two generations at once. How dual victimization works and why a family safe word builds real protection. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2508.11579).</description>
+      <category>vigilancia-y-privacidad</category>
+    </item>
+    <item>
+      <title>AI in Latin America: Have We Already Missed the Train, or Can We Still Get On Board on Our Own Terms?</title>
+      <link>https://profevale.com.ar/articulos/en/ia-en-america-latina-ya-perdimos-el-tren-o-podemos-subirnos/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/ia-en-america-latina-ya-perdimos-el-tren-o-podemos-subirnos/</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Artificial intelligence does not automatically narrow gaps in Latin America, but seven concrete decisions in education, infrastructure, and local language can keep the region from being left watching from the platform. — Verified source: UNESCO Digital Ethics &amp; AI Guidelines (10.54678/YHAA4429).</description>
+      <category>filosofia-y-sociedad</category>
+    </item>
+    <item>
+      <title>The AI Trust Gap: Why Builders Celebrate While Schools and Everyday Citizens Have Doubts</title>
+      <link>https://profevale.com.ar/articulos/en/brecha-confianza-ia-trabajo-escuela-stanford-2026/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/brecha-confianza-ia-trabajo-escuela-stanford-2026/</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <description>A 50-point gap separates the optimism of AI specialists from public caution, even as 4 in 5 U.S. students already use AI and hardly any teachers feel their school&#39;s rules are clear. — Verified source: Stanford HAI (watchdog:stanford-hai-ai-index-2026).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>Children and Chatbots: Why Waiting Until Age 13 Is Recommended for Independent AI Use</title>
+      <link>https://profevale.com.ar/articulos/en/infancias-y-chatbots-por-que-unesco-propone-esperar-hasta-los-13/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/infancias-y-chatbots-por-que-unesco-propone-esperar-hasta-los-13/</guid>
+      <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Why it is best to wait until age 13 before letting children interact unsupervised with AI chatbots, and how to protect their privacy, empathy, and the teacher&#39;s role. — Verified source: UNESCO Digital Ethics &amp; AI Guidelines (10.54675/EWZM9535).</description>
+      <category>infancias-y-educacion</category>
+    </item>
+    <item>
+      <title>When the Boss Is an Algorithm: Silent Workplace Surveillance and Human Dignity</title>
+      <link>https://profevale.com.ar/articulos/en/cuando-el-jefe-es-un-algoritmo-vigilancia-y-dignidad-del-trabajo/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/cuando-el-jefe-es-un-algoritmo-vigilancia-y-dignidad-del-trabajo/</guid>
+      <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Algorithmic control has jumped from delivery apps into offices, shops, and factories. What this silent surveillance means for workplace health and workers&#39; dignity. — Verified source: AlgorithmWatch (watchdog:algorithmwatch-surveillance-work-2023).</description>
+      <category>trabajo-y-dignidad</category>
+    </item>
+  </channel>
+</rss>

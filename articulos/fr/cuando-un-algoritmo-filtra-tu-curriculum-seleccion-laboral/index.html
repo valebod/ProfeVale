@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quand un algorithme trie votre CV : ce que cachent les outils automatisés de recrutement | Articles IA · ProfeVale.IA</title>
+  <meta name="description" content="De plus en plus d&#39;entreprises utilisent des logiciels automatisés pour trier les CV et les entretiens, mais une analyse portant sur 18 fournisseurs montre pourquoi leurs promesses de « zéro biais » restent difficiles à vérifier et peuvent reproduire d&#39;anciennes injustices.">
+  <link rel="canonical" href="https://profevale.com.ar/articulos/fr/cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral/">
+  <link rel="alternate" hreflang="es" href="https://profevale.com.ar/articulos/cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral/">
+  <link rel="alternate" hreflang="en" href="https://profevale.com.ar/articulos/en/cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral/">
+  <link rel="alternate" hreflang="it" href="https://profevale.com.ar/articulos/it/cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral/">
+  <link rel="alternate" hreflang="fr" href="https://profevale.com.ar/articulos/fr/cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral/">
+  <link rel="alternate" hreflang="x-default" href="https://profevale.com.ar/articulos/cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral/">
+  <meta name="author" content="Valeria Alejandra Bodnar">
+  <meta name="theme-color" content="#005388">
+  <meta name="google-adsense-account" content="ca-pub-2853501498139214">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2853501498139214" crossorigin="anonymous"></script>
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+  <link rel="icon" type="image/png" href="../../../LogoProfeVale.png">
+  <link rel="alternate" type="application/rss+xml" title="ProfeVale.IA · Articles IA (Français)" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Articles IA · ProfeVale.IA">
+  <meta property="og:title" content="Quand un algorithme trie votre CV : ce que cachent les outils automatisés de recrutement">
+  <meta property="og:description" content="De plus en plus d&#39;entreprises utilisent des logiciels automatisés pour trier les CV et les entretiens, mais une analyse portant sur 18 fournisseurs montre pourquoi leurs promesses de « zéro biais » restent difficiles à vérifier et peuvent reproduire d&#39;anciennes injustices.">
+  <meta property="og:url" content="https://profevale.com.ar/articulos/fr/cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral/">
+  <meta property="og:image" content="https://profevale.com.ar/articulos/img/cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral.jpg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta property="og:image:alt" content="Photographie éditoriale en 35 mm d&#39;un bureau lumineux où deux femmes adultes — une candidate d&#39;une cinquantaine d&#39;années et une recruteuse — échangent face à face autour d&#39;une table en bois, avec un CV imprimé, un stylo et deux tasses de café, dans une atmosphère d&#39;écoute respectueuse.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Quand un algorithme trie votre CV : ce que cachent les outils automatisés de recrutement","description":"De plus en plus d'entreprises utilisent des logiciels automatisés pour trier les CV et les entretiens, mais une analyse portant sur 18 fournisseurs montre pourquoi leurs promesses de « zéro biais » restent difficiles à vérifier et peuvent reproduire d'anciennes injustices.","datePublished":"2026-12-03","dateModified":"2026-12-03","inLanguage":"fr","mainEntityOfPage":"https://profevale.com.ar/articulos/fr/cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral/","image":["https://profevale.com.ar/articulos/img/cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral.jpg"],"author":{"@type":"Person","name":"Valeria Alejandra Bodnar","alternateName":"Profe Vale","url":"https://profevale.com.ar/"},"publisher":{"@type":"Organization","name":"ProfeVale.IA","logo":{"@type":"ImageObject","url":"https://profevale.com.ar/LogoProfeVale.png"}},"citation":{"@type":"ScholarlyArticle","name":"Mitigating Bias in Algorithmic Hiring: Evaluating Claims and Practices","url":"https://dl.acm.org/doi/10.1145/3351095.3372828","identifier":"10.1145/3351095.3372828"}}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/redaccion.css">
+  
+  <script type="module" src="../../assets/redaccion.js"></script>
+</head>
+<body class="page-article">
+  <div id="reading-progress" class="reading-progress"></div>
+  <a href="#contenido-principal" class="skip-link visually-hidden">Aller au contenu principal</a>
+
+  <header class="site-header">
+  <div class="header-inner">
+    <a class="site-logo" href="../">
+      <svg class="site-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="10 30 226 180" aria-hidden="true">
+  <defs>
+    <mask id="pv-cel" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M101 123V135L88 148V152" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="88" cy="159" r="6.5" fill="none" stroke="#000" stroke-width="5"/>
+      <path d="M72 123V131" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="72" cy="136.5" r="3.6" fill="#000"/>
+    </mask>
+    <mask id="pv-up" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M176 65.5L187.3 72L187.3 85L176 91.5L164.7 85L164.7 72Z" fill="#000"/>
+      <line x1="176" y1="65.5" x2="124" y2="35.5" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="72" x2="187.3" y2="12" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="85" x2="239.2" y2="55" stroke="#000" stroke-width="5"/>
+      <line x1="176" y1="91.5" x2="228" y2="121.5" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="85" x2="164.7" y2="145" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="72" x2="112.8" y2="102" stroke="#000" stroke-width="5"/>
+    </mask>
+    <mask id="pv-low" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M112 192C148 160 182 140 214 128C186 146 156 166 120 196Z" fill="#000"/>
+    </mask>
+  </defs>
+  <path d="M20 40H62L88 101.2 114 40H156L123.3 117H52.7Z" fill="#005388"/>
+  <path d="M55.3 123H120.7L88 200Z" fill="#23AEDD" mask="url(#pv-cel)"/>
+  <path d="M162 40H182A38.5 38.5 0 0 1 182 117H129.3Z" fill="#EE6E0B" mask="url(#pv-up)"/>
+  <path d="M126.7 123H226C220 164 206 200 168 200H94Z" fill="#75A90F" mask="url(#pv-low)"/>
+</svg>
+      <span class="site-logo-text">
+        <span class="site-logo-brand">ProfeVale.IA</span>
+        <span class="site-logo-sub">Articles IA · Éthique et Société</span>
+      </span>
+    </a>
+
+    <div class="header-controls">
+      <nav class="lang-switch" aria-label="Changer de langue"><a href="../../cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral/" lang="es" hreflang="es" data-set-lang="es" title="Español">ES</a><a href="../../en/cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral/" lang="en" hreflang="en" data-set-lang="en" title="English">EN</a><a href="../../it/cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral/" lang="it" hreflang="it" data-set-lang="it" title="Italiano">IT</a><a href="./" lang="fr" hreflang="fr" data-set-lang="fr" title="Français" aria-current="page">FR</a></nav>
+
+      <nav class="site-nav" aria-label="Navigation principale">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="../../../fr/">ProfeVale.IA</a></li>
+          <li><a href="../">Articles IA</a></li>
+          <li><a href="../#fuentes-verificadas">Sources vérifiées</a></li>
+          <li><a href="../feed.xml">RSS</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+  <main class="article-main">
+    <article class="article-shell">
+      <header class="article-hero container">
+        <nav class="breadcrumb" aria-label="Fil d&#39;Ariane">
+          <ol>
+            <li><a href="../../../fr/">Accueil</a></li>
+            <li><a href="../">Articles IA</a></li>
+            <li aria-current="page">Travail et Dignité Humaine</li>
+          </ol>
+        </nav>
+
+        <div class="article-meta-top">
+          <span class="cat-badge cat-badge--naranja">Travail et Dignité Humaine</span>
+          <time datetime="2026-12-03">3 décembre 2026</time>
+          <span class="read-time">Lecture : 3 min</span>
+        </div>
+
+        <h1 id="contenido-principal" tabindex="-1">Quand un algorithme trie votre CV : ce que cachent les outils automatisés de recrutement</h1>
+        <p class="article-summary">De plus en plus d&#39;entreprises utilisent des logiciels automatisés pour trier les CV et les entretiens, mais une analyse portant sur 18 fournisseurs montre pourquoi leurs promesses de « zéro biais » restent difficiles à vérifier et peuvent reproduire d&#39;anciennes injustices.</p>
+
+        <div class="article-toolbar">
+          <div class="author-byline">
+            <span>Par <strong>Profe Vale (Vale Bodnar)</strong></span>
+          </div>
+
+          <div class="reader-tools" role="group" aria-label="Outils de lecture">
+            <button
+              type="button"
+              class="tool-btn"
+              data-font-scale="toggle"
+              data-msg-on="Taille de texte agrandie activée."
+              data-msg-off="Taille de texte standard rétablie."
+              aria-pressed="false"
+            >
+              <span aria-hidden="true">A+</span> Texte agrandi
+            </button>
+          </div>
+        </div>
+
+        <figure class="article-cover">
+          <img
+            src="../../img/cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral.jpg"
+            alt="Photographie éditoriale en 35 mm d&#39;un bureau lumineux où deux femmes adultes — une candidate d&#39;une cinquantaine d&#39;années et une recruteuse — échangent face à face autour d&#39;une table en bois, avec un CV imprimé, un stylo et deux tasses de café, dans une atmosphère d&#39;écoute respectueuse."
+            width="1376"
+            height="768"
+            fetchpriority="high"
+            decoding="async"
+          >
+          <figcaption>Image illustrative générée par Intelligence Artificielle.</figcaption>
+        </figure>
+      </header>
+
+      <div class="article-body container">
+        <section class="prose-block prose-block--hook" aria-labelledby="sec-hook">
+          <h2 id="sec-hook" class="section-kicker-heading">Avant même que quelqu&#39;un lise votre nom, un filtre silencieux a déjà décidé si vous passez</h2>
+          <p>Chercher un emploi après quarante ou cinquante ans est déjà suffisamment éprouvant pour qu&#39;on y ajoute une porte invisible. Vous envoyez votre CV avec soin, vous mettez à jour vos références, vous vous préparez à expliquer votre parcours… et, au bout de quelques minutes, un courriel automatique vous annonce que votre profil « ne correspond pas à la recherche ». Personne ne vous a écouté, personne ne vous a interrogé sur cette année passée à accompagner un proche ni sur le savoir-faire que vous avez acquis sur le terrain.</p>
+<p>De plus en plus d&#39;entreprises utilisent des logiciels automatisés pour présélectionner les candidats à partir de CV, de jeux numériques ou d&#39;enregistrements vidéo. Leurs concepteurs les présentent souvent comme plus rapides et « dépourvus de préjugés humains ». Mais un algorithme choisit-il vraiment avec plus de justice qu&#39;une personne ?</p>
+        </section>
+
+        <section class="prose-block" aria-labelledby="sec-breakdown">
+          <h2 id="sec-breakdown">Comment fonctionnent les filtres automatiques d&#39;emploi et pourquoi ils peuvent faillir</h2>
+          <p>En analysant les pratiques et les déclarations publiques de <strong>18 fournisseurs commerciaux</strong> d&#39;outils d&#39;évaluation préalable à l&#39;embauche — des plateformes qui passent au crible CV, questionnaires, jeux cognitifs et entretiens vidéo —, plusieurs failles apparaissent derrière la promesse technologique.</p>
+<p>Le premier constat est révélateur : bien que de nombreuses entreprises affirment dans leur communication que leurs systèmes sont « impartiaux » ou qu&#39;ils « éliminent les biais », leurs algorithmes et bases de données restent protégés comme des <strong>secrets commerciaux</strong>. Cela empêche les auditeurs indépendants, les travailleurs ou les candidats de vérifier si ces promesses sont tenues dans la réalité. De plus, il n&#39;existe pas de norme commune dans le secteur pour définir ce que signifient exactement « justice » ou « validité » dans un processus de recrutement.</p>
+<p>Le deuxième point clé tient à <strong>la manière dont le programme apprend</strong>. Pour prédire qui fera un « bon employé », le logiciel s&#39;appuie sur des données historiques : par exemple, les évaluations d&#39;anciens responsables ou l&#39;ancienneté à un poste. Voyez cela comme si l&#39;on choisissait les prochains enseignants d&#39;une école en regardant uniquement une vieille photo des personnes qui ont reçu des prix il y a vingt ans. Si, par le passé, une entreprise a recruté moins de femmes, écarté des personnes plus âgées ou évalué certains groupes avec des préjugés, l&#39;algorithme assimile ces mêmes schémas et les reproduit sous l&#39;apparence d&#39;un calcul mathématique neutre.</p>
+<p>Il existe en outre un nœud juridique et technique difficile à démêler. Certains fournisseurs tentent de corriger l&#39;<strong>impact disproportionné</strong> — c&#39;est-à-dire lorsqu&#39;un filtre pénalise excessivement un groupe protégé — en retirant des variables liées au genre ou à l&#39;âge, ou en ajustant le modèle. Toutefois, pour mesurer si un système discrimine, il faut recueillir des données démographiques sensibles, ce qui se heurte souvent aux lois sur la vie privée et aux réglementations antidiscriminatoires. C&#39;est pourquoi les biais dans le recrutement ne se règlent pas d&#39;un simple clic : ils exigent une <strong>transparence vérifiable, des audits externes et une responsabilité humaine</strong> à chaque étape.</p>
+        </section>
+
+        
+<section class="editorial-widget editorial-widget--matrix" aria-labelledby="widget-matrix-cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral-title">
+  <div class="widget-header">
+    <span class="widget-kicker">Guide pratique interactif</span>
+    <h3 id="widget-matrix-cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral-title">Trois clés pour comprendre les filtres automatisés de recrutement</h3>
+    <p class="widget-subtitle">Découvrez pourquoi les outils automatisés des ressources humaines ont besoin d&#39;un contrôle humain et de règles claires.</p>
+  </div>
+
+  <div class="matrix-controls" role="group" aria-label="Sélectionnez un aspect du processus">
+    <button
+        type="button"
+        class="matrix-pill is-active"
+        data-matrix-trigger="widget-matrix-cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral"
+        data-matrix-index="0"
+        aria-pressed="true"
+      >
+        <span class="matrix-dot matrix-dot--naranja" aria-hidden="true"></span>
+        <span>Promesas opacas</span>
+      </button>
+<button
+        type="button"
+        class="matrix-pill"
+        data-matrix-trigger="widget-matrix-cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral"
+        data-matrix-index="1"
+        aria-pressed="false"
+      >
+        <span class="matrix-dot matrix-dot--azul" aria-hidden="true"></span>
+        <span>Espejo del pasado</span>
+      </button>
+<button
+        type="button"
+        class="matrix-pill"
+        data-matrix-trigger="widget-matrix-cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral"
+        data-matrix-index="2"
+        aria-pressed="false"
+      >
+        <span class="matrix-dot matrix-dot--verde" aria-hidden="true"></span>
+        <span>Derecho a escucha</span>
+      </button>
+  </div>
+
+  <div class="matrix-stage" aria-live="polite">
+    <div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral"
+        data-matrix-index="0"
+        
+      >
+        <div class="matrix-badge matrix-badge--naranja">Hallazgo clave · 18 proveedores analizados</div>
+        <h4>Decir que un sistema es &#39;imparcial&#39; no equivale a probarlo</h4>
+        <p>Los fabricantes difunden afirmaciones contundentes contra el sesgo, pero mantienen cerrados sus modelos y datos bajo secreto comercial.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>Ce qu&#39;il convient de privilégier</h5>
+            <ul><li>Preguntar si un proceso de búsqueda usa filtros automáticos y bajo qué criterios evalúa.</li><li>Exigir auditorías independientes antes de adoptar software de selección en organismos o empresas.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>Ce qu&#39;il convient d&#39;éviter</h5>
+            <ul><li>Dar por hecho que un puntaje automático es más objetivo que una entrevista bien preparada.</li><li>Aceptar cajas negras en decisiones que definen el sustento de una familia.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>En mots simples :</strong> Confiar en una balanza de almacén que nadie tiene permiso de revisar ni calibrar.</p>
+      </div>
+<div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral"
+        data-matrix-index="1"
+        hidden
+      >
+        <div class="matrix-badge matrix-badge--azul">Riesgo técnico · Datos históricos sesgados</div>
+        <h4>Si el pasado fue desigual, el algoritmo lo convierte en regla</h4>
+        <p>Muchos sistemas toman como meta las evaluaciones previas de supervisores o perfiles antiguos, heredando prejuicios de edad, género o trayectoria.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>Ce qu&#39;il convient de privilégier</h5>
+            <ul><li>Revisar si los criterios de un puesto reflejan tareas reales y no moldes rígidos del pasado.</li><li>Valorar trayectorias diversas, aprendizaje continuo y pausas de cuidado familiar.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>Ce qu&#39;il convient d&#39;éviter</h5>
+            <ul><li>Reducir el potencial de una persona a palabras clave o gestos medidos en un video breve.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>En mots simples :</strong> Elegir al próximo cocinero midiendo solo si se parece físicamente al cocinero anterior.</p>
+      </div>
+<div
+        class="matrix-panel"
+        data-matrix-panel="widget-matrix-cuando-un-algoritmo-filtra-tu-curriculum-seleccion-laboral"
+        data-matrix-index="2"
+        hidden
+      >
+        <div class="matrix-badge matrix-badge--verde">Garantía humana · Decisión con rostro</div>
+        <h4>Evaluar a alguien para trabajar requiere encuentro real</h4>
+        <p>Las leyes antidiscriminatorias y la ética laboral piden alternativas menos dañinas y revisión humana frente a cualquier descarte automático.</p>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <h5>Ce qu&#39;il convient de privilégier</h5>
+            <ul><li>Informar con claridad a cada postulante cuando interviene un sistema automatizado.</li><li>Mantener instancias de entrevista humana y devolución respetuosa.</li></ul>
+          </div>
+          <div class="matrix-box matrix-box--caution">
+            <h5>Ce qu&#39;il convient d&#39;éviter</h5>
+            <ul><li>Delegar en un algoritmo la puerta de entrada al empleo sin supervisión ni derecho a revisión.</li></ul>
+          </div>
+        </div>
+        <p class="matrix-metaphor"><strong>En mots simples :</strong> Una historia laboral se conversa alrededor de una mesa, no se descarta en un segundo por un filtro mudo.</p>
+      </div>
+  </div>
+
+  <p class="widget-caption"><span class="widget-source">Basé sur : Analyse de 18 fournisseurs de logiciels de recrutement · Voir la référence complète en fin d&#39;article</span></p>
+</section>
+
+        <section class="prose-block prose-block--humanistic" aria-labelledby="sec-humanistic">
+          <span class="humanistic-label">Regard humaniste et éthique</span>
+          <h2 id="sec-humanistic">Une personne qui cherche un emploi n&#39;est pas un dossier à écarter</h2>
+          <p>Lorsqu&#39;un CV reste bloqué dans un filtre opaque, l&#39;enjeu dépasse largement une simple formalité administrative : c&#39;est la possibilité concrète de faire vivre un foyer, d&#39;exercer un métier et de se sentir utile à la communauté. Il y a plus d&#39;un siècle, en 1891, l&#39;encyclique sociale <em>Rerum Novarum</em> rappelait une vérité qui éclaire toujours notre époque : le travail humain ne peut jamais être traité comme une simple marchandise soumise uniquement à l&#39;intérêt ou au calcul mécanique.</p>
+<p>Dans l&#39;esprit humaniste de <em>Magnifica Humanitas</em>, chaque candidat porte en lui une histoire irremplaçable : des années d&#39;expérience, une vocation, des responsabilités familiales et la capacité d&#39;apprendre de nouvelles choses. Un programme peut aider à classer des dossiers ou à planifier des rendez-vous, mais il ne devrait jamais remplacer le regard attentif et juste d&#39;un autre être humain capable de reconnaître la dignité de celui ou celle qui vient proposer son travail.</p>
+        </section>
+
+        <aside class="transparency-box" aria-labelledby="sec-transparency">
+          <h2 id="sec-transparency">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            Note de bas de page, transparence et source vérifiée
+          </h2>
+          <div class="transparency-badges">
+            <span class="t-badge">Article élaboré avec l&#39;assistance de l&#39;Intelligence Artificielle.</span>
+            <span class="t-badge">Image illustrative générée avec Nano Banana Pro dans Antigravity.</span>
+          </div>
+          <div class="transparency-citation">
+            <ul>
+<li><strong>Référence complète :</strong> Raghavan, M., Barocas, S., Kleinberg, J., &amp; Levy, K. (2020). <em>Mitigating Bias in Algorithmic Hiring: Evaluating Claims and Practices</em>. Dans <em>Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency (FAT\</em> &#39;20)*, Barcelona, pp. 469–481. Disponible sur <a href="https://dl.acm.org/doi/10.1145/3351095.3372828" target="_blank" rel="noopener noreferrer">ACM Digital Library — DOI 10.1145/3351095.3372828</a>.</li>
+</ul>
+          </div>
+          <p class="source-direct-cta">
+            <a class="btn-outline" href="https://dl.acm.org/doi/10.1145/3351095.3372828" target="_blank" rel="noopener noreferrer">
+              Lire le document original sur ACM FAccT Conference Papers
+              <span class="visually-hidden"> (s&#39;ouvre dans un nouvel onglet)</span>
+            </a>
+          </p>
+        </aside>
+
+        <ul class="tag-list" role="list" aria-label="Mots-clés de l&#39;article">
+          <li class="tag-chip">#recrutement</li><li class="tag-chip">#CV</li><li class="tag-chip">#biais algorithmiques</li><li class="tag-chip">#dignité humaine</li><li class="tag-chip">#Rerum Novarum</li><li class="tag-chip">#ACM FAccT</li>
+        </ul>
+      </div>
+    </article>
+
+    <section class="related-section" aria-labelledby="related-heading">
+      <div class="container">
+        <h2 id="related-heading">Poursuivre la lecture</h2>
+        <div class="related-grid"><article class="related-card">
+        <a href="../carteles-privacidad-aceptar-todo-diseno-manipulador/">
+          <span class="cat-badge cat-badge--celeste">Surveillance et Vie Privée</span>
+          <h3>Le piège derrière « Tout accepter » : pourquoi les bandeaux de confidentialité sont pensés pour vous faire céder</h3>
+          <p>De nombreux bandeaux de confidentialité respectent la loi en apparence, mais dissimulent les choix ou épuisent les internautes jusqu&#39;à les pousser à tout accepter. Un nouveau cadre d&#39;évaluation analyse ces quatre pièges à partir de l&#39;expérience réelle des personnes.</p>
+          <span class="related-meta">3 min · arXiv (cs.CY &amp; cs.AI)</span>
+        </a>
+      </article>
+<article class="related-card">
+        <a href="../curriculums-con-ia-desorden-ranking-laboral/">
+          <span class="cat-badge cat-badge--naranja">Travail et Dignité Humaine</span>
+          <h3>CV rédigés avec l’IA et filtres automatiques : quand tous se ressemblent et que le classement se dérègle</h3>
+          <p>Lorsque les candidats utilisent des modèles de langage pour réécrire leur CV et que les entreprises trient par similitude automatique, plus de 50 % des premières places changent de titulaire et des phrases sans fondement apparaissent.</p>
+          <span class="related-meta">3 min · arXiv (cs.CY &amp; cs.AI)</span>
+        </a>
+      </article></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">ProfeVale.IA · Articles IA</p>
+      <p class="footer-desc">
+        Des articles appuyés sur des sources vérifiées pour comprendre l&#39;intelligence artificielle sans jargon et renforcer notre esprit critique. Chaque publication renvoie directement vers des recherches évaluées par des pairs ou des observatoires indépendants.
+      </p>
+    </div>
+    <nav class="footer-nav" aria-label="Liens du site">
+      <ul>
+        <li><a href="../../../fr/">Accueil ProfeVale.IA</a></li>
+        <li><a href="../">Index des Articles IA</a></li>
+        <li><a href="../#fuentes-verificadas">Charte des Sources Vérifiées</a></li>
+        <li><a href="../feed.xml">S&#39;abonner par RSS</a></li>
+        <li><a href="mailto:profevalebod@gmail.com">Contact éditorial</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 Valeria Alejandra Bodnar · Esquel / Montevideo · L&#39;intelligence artificielle avec un regard humain.</p>
+  </div>
+</footer>
+</body>
+</html>

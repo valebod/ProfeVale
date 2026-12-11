@@ -1,0 +1,90 @@
+{
+  "image_alt": "35mm editorial film photograph of a bright kitchen table with an open notebook and a pen, reading glasses, a terracotta ceramic mug, a blue weekly pill organizer, a green plant, and a smartphone with its screen turned off.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "The study examines how telehealth systems, health-tracking apps, and patient portals often fall short in caring for older adults for one simple reason: they were built around an imagined young user with perfect eyesight and endless patience for decoding complex screens.\n\nWhen an older adult gives up on a digital health tool, three specific design barriers are usually at play:\n\n- **Ignoring the natural changes of aging:** Interfaces rarely account for reduced vision, slower fine-motor precision on small touchscreens, or cognitive overload when facing endless forms with hidden steps.\n- **Technical checklists without empathy:** Many apps tick the boxes on formal \"minimum accessibility\" guidelines, yet remain confusing in everyday life—lacking clear contrast or plain, understandable instructions.\n- **Designing \"for\" instead of designing \"with\":** Real older adults and their caregivers are almost never invited to test and share feedback while an app is actually being built.\n\nThe good news is that when technology is thoughtfully designed, **older adults enthusiastically adopt telehealth and digital health tools**. The proven essentials are simple and human-centered: **high-contrast** screens, short workflows with just a few steps, clear feedback in multiple formats (visual, audio, or tactile), and an optional way to bring in a trusted family member or caregiver with permission whenever support is needed.",
+      "heading": "What leaves older adults out of digital health—and how to change it"
+    },
+    "hook": {
+      "content": "You've probably seen it at home: a parent or an older neighbor has a smartphone, an internet connection, and every intention of handling their own errands. Yet they open their health insurance or hospital app and are met with tiny gray buttons, hidden menus, verification codes that expire in thirty seconds, and error messages that never explain what went wrong. Eventually they close the screen in frustration and have to ask for help again.\n\nFor years, we've repeated the idea that the digital divide for older adults was about lacking devices or familiarity. A study on digital health published in January 2026 shows something different: **the real wall isn't lack of access—it's a usability gap**.",
+      "heading": "When an older adult can't book a doctor's appointment online, is the problem that they \"don't know how to use a phone,\" or that the app wasn't built with them in mind?"
+    },
+    "humanistic": {
+      "content": "Losing the ability to book your own medical appointment or read a prescription without relying on an adult child is no small detail: it cuts straight to self-esteem and independence at a stage of life when taking care of yourself means freedom. When digital design shuts our elders out, it turns a healthcare tool into a locked door.\n\nDemanding clear apps with strong contrast, plain language, and always a human voice on the other end of the phone isn't nostalgia for the past—it's everyday fairness. Aging with dignity also means expecting the digital world to adapt to people, not the other way around.",
+      "heading": "Technology truly cares when it doesn't force us to ask for permission"
+    },
+    "transparency": {
+      "content": "- **Article prepared with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Ine, C. (2026). *The Digital Divide in Geriatric Care: Why Usability, Not Access, is the Real Problem*. Available at [arXiv (arXiv:2601.17012)](https://arxiv.org/abs/2601.17012).",
+      "heading": "Verified reference and transparency"
+    }
+  },
+  "slug": "salud-digital-adultos-mayores-usabilidad-y-diseno",
+  "source_hash": "511fa5c5eef452d9",
+  "summary": "Many older adults have a smartphone and internet access, yet still get locked out of medical appointments and health apps by confusing screens and tiny text. Designing alongside them restores independence and fairness.",
+  "tags": [
+    "older adults",
+    "digital health",
+    "accessibility",
+    "human-centered design",
+    "autonomy"
+  ],
+  "title": "Digital Health and Older Adults: Why the Real Barrier Isn't Owning a Phone, but Design That Excludes",
+  "widget": {
+    "controlsLabel": "Choose a design aspect",
+    "items": [
+      {
+        "avoidList": [
+          "Blaming age when a digital system is poorly explained.",
+          "Using short countdown timers that create anxiety during medical tasks."
+        ],
+        "doList": [
+          "Require high contrast, legible typography, large buttons, and workflows with just a few clear steps.",
+          "Always offer a phone or in-person alternative when someone cannot use the app."
+        ],
+        "heading": "It isn't patient clumsiness—it's poor visual architecture",
+        "label": "Confusing screens",
+        "metaphor": "Like building a staircase with sky-high steps and no handrail, then saying the person who trips doesn't know how to walk.",
+        "status": "Main barrier · Misplaced blame on the user",
+        "summary": "Tiny text, low contrast, and hidden menus force people to rely on others even for simple tasks like confirming an appointment.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Cluttering the screen with intrusive pop-ups or unfamiliar computer jargon.",
+          "Treating older adults as if they couldn't learn well-crafted tools."
+        ],
+        "doList": [
+          "Let each person choose how they receive reminders (voice, large text, or simple alerts).",
+          "Design clear family-support modes without taking control away from the account holder."
+        ],
+        "heading": "Simple instructions and support that never talk down",
+        "label": "Multimodal support",
+        "metaphor": "Like a well-lit transit sign: anyone can tell where to go at a single glance, without needing to ask.",
+        "status": "Practical solution · Clarity and calm",
+        "summary": "Combining clear text, understandable icons, audio confirmations, and options to include a trusted caregiver improves real-world use.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Closing human service desks under the assumption that an app solves everything.",
+          "Measuring success solely by downloads rather than how much real independence it provides."
+        ],
+        "doList": [
+          "Include real-world testing with older adults of different ages before launching patient portals.",
+          "Value human support as an inseparable part of healthcare."
+        ],
+        "heading": "Testing every system with the people who will use it every day",
+        "label": "Real co-design",
+        "metaphor": "You don't design a comfortable chair just by looking at photos—you invite the person who will sit in it every day to try it out.",
+        "status": "Mindset shift · Designing WITH people",
+        "summary": "The study proposes moving from \"designing for older adults\" to \"designing with them\" from the very first sketch.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Analysis of the usability gap in geriatric healthcare (January 2026) · Full reference below",
+    "subtitle": "Tap each item to compare why many apps exclude users today and which simple choices restore independence.",
+    "title": "Age-friendly digital health: common barriers and design with dignity",
+    "type": "interactive-matrix"
+  }
+}

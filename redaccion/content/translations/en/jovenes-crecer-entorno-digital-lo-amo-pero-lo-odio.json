@@ -1,0 +1,91 @@
+{
+  "image_alt": "35mm editorial photograph of a schoolyard bench under green trees in afternoon light, holding wired headphones, a sketchbook, a blue backpack, and a turned-off phone lying face down.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Moving beyond cold multiple-choice surveys, the research worked through creative workshops and discussion groups co-led with young peers. Four concrete warnings for parents and educators emerged from those conversations:\n\n- **Premature digital adultification:** while society has delayed other milestones into adulthood, the online world pushes younger and younger kids into spaces with no clear rules or guidance. Many shared that, as young teenagers, they came across violent, discriminatory, or sexualized content before having the emotional tools to process it.\n- **Commercial surveillance and fatigue:** participants voiced discomfort with platforms engineered to hold their attention at any cost. They recognize how useful artificial intelligence can be for studying or creating, but distrust its rollout in classrooms, games, and social networks without safeguards or prior safety testing.\n- **The contradiction of the adult world:** they feel frustrated when institutions tell them to “put down their screens,” while schoolwork, everyday errands, and even entry-level job searches operate exclusively online.\n- **Skepticism toward magic-bullet bans:** while they agree younger children need firm protection, they doubt that banning social media or phones by decree solves the problem if platform design remains harmful and if free, safe in-person spaces to gather in the neighborhood are missing.\n\nThe core request from young people themselves is clear: **do not place the entire burden of care on families or on each teenager alone**—demand that tech companies build safety into their products by design.",
+      "heading": "What those growing up in a digital environment feel and ask for"
+    },
+    "hook": {
+      "content": "As adults, we often look at kids and young people with a phone in hand and assume they enjoy everything happening inside that screen without a second thought. Or, at the opposite extreme, we suggest switching everything off overnight as if today’s school, work, and social lives didn’t also run through the digital world.\n\nYet when we sit down to truly listen to **young people aged 14 to 24**, one phrase sums up an entire era: **“I love it, but I hate it.”** A participatory study published in May 2026 in the UK shows that younger generations are far from naive about platforms and artificial intelligence: they know exactly what these tools give them and what they take away.",
+      "heading": "Do teenagers really “live enchanted” by their screens, or do they also feel the weight of a world with no brakes?"
+    },
+    "humanistic": {
+      "content": "Behind “I love it, but I hate it” is a generation that isn’t asking to turn back the clock, but for something far more reasonable: to grow up without feeling like fodder for commercial algorithms or being left alone to face risks no adult had to navigate at thirteen.\n\nAs educators, parents, or grandparents, our job isn’t to compete with the phone or demonize every new tool. It is to offer steady human presence, listen without judgment, and demand—alongside young people themselves—public rules that put children’s health and dignity ahead of any platform’s profits.",
+      "heading": "Guiding without lecturing: giving them back a fair social contract"
+    },
+    "transparency": {
+      "content": "- **Article prepared with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Hollis, H., Jupp Kina, V., Samson, R., Parker, I., & Field Reid, O. (2026). *'I love it, but I hate it' – Young people's experiences and expectations of growing up digital*. London: Ada Lovelace Institute & Nuffield Foundation. Available at [Ada Lovelace Institute — 'I love it, but I hate it'](https://www.adalovelaceinstitute.org/report/i-love-it-but-i-hate-it/).",
+      "heading": "Verified reference and transparency"
+    }
+  },
+  "slug": "jovenes-crecer-entorno-digital-lo-amo-pero-lo-odio",
+  "source_hash": "2be47ee424de16bc",
+  "summary": "A participatory study with young people aged 14 to 24 reveals a mix of enthusiasm and exhaustion: they value their digital communities, but call for safety built in from the ground up instead of simplistic bans.",
+  "tags": [
+    "youth",
+    "childhood",
+    "social media",
+    "education",
+    "digital safety",
+    "artificial intelligence"
+  ],
+  "title": "“I love it, but I hate it”: what young people aged 14 to 24 say about growing up surrounded by algorithms and AI",
+  "widget": {
+    "controlsLabel": "Choose a care strategy",
+    "items": [
+      {
+        "avoidList": [
+          "Assuming a school ban replaces digital literacy education and open dialogue.",
+          "Demanding disconnection while homework and everyday admin require being online."
+        ],
+        "doList": [
+          "Agree on clear, age-appropriate rules at home and at school, explaining the reasoning behind them.",
+          "Distinguish supportive guidance from punitive surveillance."
+        ],
+        "heading": "Banning without changing the environment or offering alternatives",
+        "label": "Isolated bans",
+        "metaphor": "Like locking the door to a dark street without putting up streetlights or safe sidewalks outside.",
+        "status": "Insufficient on its own · Breeds distrust",
+        "summary": "Young people warn that blanket restrictions without oversight of platforms are easy to work around and fail to fix addictive design.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Blaming teenagers alone for getting hooked on designs built to capture attention.",
+          "Adopting AI apps in the classroom without reviewing terms or privacy practices."
+        ],
+        "doList": [
+          "Call for pre-release safety testing on chatbots and educational tools used by minors.",
+          "Support regulations that curb commercial data extraction and compulsive retention."
+        ],
+        "heading": "Demanding platforms and AI built to protect young people",
+        "label": "Safety by design",
+        "metaphor": "Like requiring factory-tested seatbelts and brakes instead of telling passengers to learn how to jump.",
+        "status": "Central demand · Corporate responsibility",
+        "summary": "The burden of safety cannot fall solely on kids and parents: companies must test their AI systems and algorithms before releasing them.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Dismissing online friendships without understanding the real bonds young people find there.",
+          "Leaving those already showing signs of digital fatigue or anxiety to cope alone."
+        ],
+        "doList": [
+          "Support and fund sports, arts, and youth programs in neighborhoods and schools.",
+          "Include students’ voices when shaping digital coexistence guidelines."
+        ],
+        "heading": "Reclaiming safe places beyond the screen",
+        "label": "Real-world spaces",
+        "metaphor": "If we want kids playing on the sidewalk again, we first need to make sure the sidewalk stays welcoming.",
+        "status": "Community foundation · In-person connection",
+        "summary": "Many young people turn to the digital world because there is a shortage of clubs, well-kept parks, and free in-person workshops where they can hang out without spending money.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Qualitative study with young people aged 14 to 24 in the UK (May 2026) · Reference below",
+    "subtitle": "Tap each response to compare what young people aged 14 to 24 expect versus the usual solutions.",
+    "title": "Three responses to young people’s digital lives: boundaries, design, and community",
+    "type": "interactive-matrix"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "image_alt": "Fotografia editoriale su pellicola 35 mm di una panchina nel cortile di una scuola sotto alberi verdi alla luce del pomeriggio, su cui poggiano delle cuffie con filo, un taccuino con schizzi, uno zaino blu e un telefono spento rivolto verso il basso.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Lontano dai freddi questionari a risposta multipla, la ricerca ha lavorato con laboratori creativi e gruppi di discussione guidati insieme a giovani coetanei. Da questi confronti sono emersi quattro campanelli d'allarme concreti per mamme, papà e insegnanti:\n\n- **Adultizzazione digitale prematura:** mentre la società ha rimandato altri passaggi verso l'età adulta, il mondo online spinge ragazzini sempre più piccoli in ambienti privi di regole chiare e di accompagnamento. Molti hanno raccontato di essersi imbattuti, già nella prima adolescenza, in contenuti violenti, discriminatori o sessualizzati prima ancora di avere gli strumenti emotivi per elaborarli.\n- **Sorveglianza commerciale e stanchezza:** i partecipanti hanno espresso disagio verso piattaforme progettate per trattenere la loro attenzione a qualsiasi costo. Riconoscono l'utilità dell'intelligenza artificiale per studiare o creare, ma diffidano del fatto che venga introdotta senza filtri né verifiche preventive di sicurezza nelle aule, nei giochi e nei social.\n- **La contraddizione del mondo adulto:** provano frustrazione quando le istituzioni chiedono loro di «lasciare gli schermi», mentre la scuola, le pratiche burocratiche e persino le prime ricerche di lavoro funzionano ormai in modalità esclusivamente digitale.\n- **Scetticismo verso i divieti miracolosi:** pur concordando sul fatto che i più piccoli abbiano bisogno di una tutela solida, dubitano che vietare i social o i telefoni per decreto risolva il problema se la progettazione delle piattaforme resta dannosa e se mancano spazi fisici gratuiti e sicuri dove potersi incontrare nel quartiere.\n\nLa richiesta centrale degli stessi giovani è chiara: **non scaricare tutta la responsabilità della tutela sulle famiglie o su ogni singolo adolescente**, ma pretendere dalle aziende tecnologiche una sicurezza integrata fin dalla progettazione.",
+      "heading": "Cosa provano e cosa chiedono coloro che stanno crescendo in un ambiente digitale"
+    },
+    "hook": {
+      "content": "Spesso noi adulti guardiamo ragazzi e giovani con il cellulare in mano e diamo per scontato che si godano senza riserve tutto ciò che succede lì dentro. Oppure, all'estremo opposto, proponiamo di spegnere tutto di colpo, come se la vita scolastica, lavorativa e sociale di oggi non passasse anche attraverso il digitale.\n\nTuttavia, quando ci si siede ad ascoltare davvero **giovani tra i 14 e i 24 anni**, emerge una frase che riassume un'intera epoca: **«Lo amo, ma lo odio»**. Uno studio partecipativo pubblicato nel maggio 2026 nel Regno Unito dimostra che le nuove generazioni sono tutt'altro che ingenue di fronte alle piattaforme e all'intelligenza artificiale: sanno esattamente cosa dà loro e cosa toglie.",
+      "heading": "È vero che gli adolescenti «vivono incantati» davanti agli schermi o sentono anche il peso di un mondo senza freni?"
+    },
+    "humanistic": {
+      "content": "Dietro quel «lo amo, ma lo odio» c'è una generazione che non chiede di tornare indietro nel tempo, ma qualcosa di molto più sensato: crescere senza sentirsi carne da macello per algoritmi commerciali né restare sola davanti a rischi che nessun adulto ha dovuto affrontare a tredici anni.\n\nCome insegnanti, madri, padri o nonni, il nostro compito non è competere con il telefono né demonizzare ogni nuovo strumento. È garantire una presenza umana, ascoltare senza giudicare e pretendere, insieme alle ragazze e ai ragazzi stessi, regole pubbliche che mettano la salute e la dignità dell'infanzia al di sopra del profitto di qualsiasi piattaforma.",
+      "heading": "Accompagnare senza prediche: restituire loro un patto sociale giusto"
+    },
+    "transparency": {
+      "content": "- **Articolo elaborato con il supporto dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro in Antigravity.**\n- **Citazione completa:** Hollis, H., Jupp Kina, V., Samson, R., Parker, I., & Field Reid, O. (2026). *'I love it, but I hate it' – Young people's experiences and expectations of growing up digital*. Londra: Ada Lovelace Institute & Nuffield Foundation. Disponibile su [Ada Lovelace Institute — 'I love it, but I hate it'](https://www.adalovelaceinstitute.org/report/i-love-it-but-i-hate-it/).",
+      "heading": "Riferimento verificato e trasparenza"
+    }
+  },
+  "slug": "jovenes-crecer-entorno-digital-lo-amo-pero-lo-odio",
+  "source_hash": "2be47ee424de16bc",
+  "summary": "Una ricerca partecipativa con giovani dai 14 ai 24 anni rivela un misto di entusiasmo e stanchezza: apprezzano le proprie comunità digitali, ma chiedono una progettazione sicura fin dall'origine invece di divieti semplicistici.",
+  "tags": [
+    "giovani",
+    "infanzia",
+    "social network",
+    "educazione",
+    "sicurezza digitale",
+    "intelligenza artificiale"
+  ],
+  "title": "«Lo amo, ma lo odio»: cosa raccontano i giovani dai 14 ai 24 anni sul crescere tra algoritmi e IA",
+  "widget": {
+    "controlsLabel": "Scegli una strategia di tutela",
+    "items": [
+      {
+        "avoidList": [
+          "Credere che un divieto scolastico sostituisca l'educazione digitale e il dialogo.",
+          "Pretendere la disconnessione mentre compiti e pratiche obbligano a restare connessi."
+        ],
+        "doList": [
+          "Concordare regole chiare in base all'età a casa e a scuola, spiegando il senso della tutela.",
+          "Distinguere l'accompagnamento dalla sorveglianza punitiva."
+        ],
+        "heading": "Vietare senza cambiare l'ambiente né offrire alternative",
+        "label": "Divieto isolato",
+        "metaphor": "Come chiudere la porta di una strada buia senza mettere luci né marciapiedi sicuri fuori.",
+        "status": "Insufficiente da solo · Genera sfiducia",
+        "summary": "I giovani avvertono che le restrizioni totali senza controllo sulle piattaforme sono facili da aggirare e non correggono la progettazione che crea dipendenza.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Incolpare unicamente gli adolescenti se restano intrappolati in meccanismi pensati per catturare l'attenzione.",
+          "Adottare applicazioni di IA in classe senza verificarne termini e privacy."
+        ],
+        "doList": [
+          "Chiedere test preventivi di sicurezza su chatbot e strumenti educativi usati dai minori.",
+          "Sostenere norme che limitino l'estrazione commerciale di dati e la fidelizzazione compulsiva."
+        ],
+        "heading": "Pretendere piattaforme e IA pensate per proteggere l'infanzia",
+        "label": "Sicurezza fin dalla progettazione",
+        "metaphor": "Come pretendere cinture e freni testati in fabbrica invece di chiedere al passeggero di imparare a saltare giù.",
+        "status": "Richiesta centrale · Responsabilità aziendale",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Giudicare le amicizie online senza conoscere quali legami reali trovino lì.",
+          "Lasciare soli coloro che mostrano già segnali di stanchezza o ansia digitale."
+        ],
+        "doList": [
+          "Curare e finanziare attività sportive, artistiche e giovanili nel quartiere e a scuola.",
+          "Includere la voce degli studenti nella definizione delle norme di convivenza digitale."
+        ],
+        "heading": "Recuperare luoghi sicuri fuori dallo schermo",
+        "label": "Spazi reali",
+        "metaphor": "Se vogliamo che tornino a giocare sul marciapiede, dobbiamo prima assicurarci che il marciapiede resti accogliente.",
+        "status": "Base comunitaria · Legami in presenza",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Studio qualitativo con giovani dai 14 ai 24 anni nel Regno Unito (maggio 2026) · Riferimento a piè di pagina",
+    "subtitle": "Tocca ciascuna risposta per confrontare ciò che si aspettano i giovani dai 14 ai 24 anni rispetto alle soluzioni abituali.",
+    "title": "Tre risposte alla vita digitale giovanile: limiti, progettazione e comunità",
+    "type": "interactive-matrix"
+  }
+}

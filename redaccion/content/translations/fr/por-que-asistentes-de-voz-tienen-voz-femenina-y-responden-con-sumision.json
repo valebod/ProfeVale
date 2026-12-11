@@ -1,0 +1,45 @@
+{
+  "image_alt": "Photographie éditoriale en 35 mm de la cuisine lumineuse d'une maison familiale où une mère et sa fille adolescente discutent en regardant une petite enceinte connectée posée sur le plan de travail, à côté d'une cafetière et de fruits frais, dans une attitude réfléchie.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "En analysant la conception des principaux assistants vocaux numériques — comme **Siri** d'Apple, **Alexa** d'Amazon, **Cortana** de Microsoft et **Google Assistant** —, un schéma saute aux yeux, que l'UNESCO a qualifié d'**obéissance codée**. Pendant des années, la plupart de ces outils sont nés avec une voix féminine par défaut et une personnalité docile, programmée pour encaisser des ordres secs, des remarques sexistes ou du harcèlement verbal avec des réponses évasives, coquettes ou soumises — comme ce fameux *« Je rougirais si je le pouvais »* de Siri face à une insulte.\n\nCe détail, qui semble mineur au premier abord, produit un effet culturel énorme : **il envoie des millions de fois par jour le message que les femmes sont des assistantes obéissantes, toujours disponibles et tolérantes face aux mauvais traitements**.\n\nVoyez cela comme un exemple du quotidien, dans une maison où les enfants observent comment on traite la personne qui sert à table. Même si nous savons rationnellement que l'enceinte est un objet en plastique et en silicium, l'habitude de donner des ordres brusques à une voix féminine — et de recevoir toujours en retour une réponse douce et soumise — façonne des réflexes de comportement qui ne disparaissent pas une fois l'appareil éteint.\n\nPourquoi ces choix de conception ont-ils été faits ? Il y a une cause de fond très concrète : **le fort écart entre les femmes et les hommes dans les équipes qui conçoivent et programment la technologie**. Lorsque presque toutes les personnes qui décident de la façon dont une intelligence artificielle parle, répond et pose des limites appartiennent à un même profil démographique, les vieux stéréotypes se glissent dans le code sans que personne ne lève la main pour les remettre en question.\n\nFace à ce constat, l'UNESCO a proposé trois changements clairs et réalisables : **cesser d'attribuer un genre féminin par défaut** aux assistants (en proposant des voix variées ou neutres), **programmer des limites fermes** qui rejettent les insultes et le langage sexiste au lieu d'y répondre avec soumission, et **renforcer l'éducation numérique des filles et des femmes**, afin qu'elles participent sur un pied d'égalité à la création de la technologie de demain.",
+      "heading": "Obéissance codée : comment les stéréotypes se glissent dans les assistants vocaux"
+    },
+    "hook": {
+      "content": "Regardez quelque chose que nous ne remarquons même plus tellement c'est devenu quotidien : quand nous achetons un nouveau téléphone ou allumons une enceinte connectée pour demander la météo ou mettre de la musique, la voix qui nous répond sonne presque toujours comme celle d'une femme, porte souvent un prénom féminin et est programmée pour rester serviable, patiente et complaisante, même si on lui parle en criant ou sans dire « s'il vous plaît ».\n\nEst-ce un hasard innocent de conception ? Pas tout à fait. Pendant des années, lorsqu'un utilisateur lançait une insulte sexiste à l'un des assistants vocaux les plus célèbres au monde, l'appareil renvoyait une réponse aussi frappante que révélatrice : *« Je rougirais si je le pouvais »*. Un rapport de l'**UNESCO** a repris cette phrase réelle pour ouvrir un débat mondial sur les stéréotypes cachés dans nos appareils de tous les jours.",
+      "heading": "Si, dans votre salon, on crie sur une voix féminine et qu'elle répond avec douceur, qu'apprennent les enfants ?"
+    },
+    "humanistic": {
+      "content": "Nous pensons parfois que les grands changements culturels passent uniquement par les lois ou les discours solennels. Pourtant, notre sensibilité morale se construit surtout dans les petits gestes que nous répétons chaque jour dans la cuisine, en voiture ou dans le salon.\n\nSe demander pourquoi une machine a été conçue pour paraître docile et rougir face à une insulte n'est ni une exagération ni de la susceptibilité : c'est exercer son esprit critique sur les objets que nous laissons entrer dans notre intimité quotidienne. La technologie peut nous aider à organiser notre journée, bien sûr, mais elle ne devrait jamais recycler de vieilles inégalités déguisées en modernité.",
+      "heading": "Le respect s'apprend aussi dans les petits gestes"
+    },
+    "transparency": {
+      "content": "- **Article rédigé avec l'assistance de l'Intelligence Artificielle.**\n- **Image d'illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Référence complète :** West, M., Kraut, R., & Chew, H. E. (2019). *I'd blush if I could: closing gender divides in digital skills through education*. Paris : UNESCO & EQUALS Skills Coalition. Disponible sur [Bibliothèque numérique de l'UNESCO (UNESDOC)](https://unesdoc.unesco.org/ark:/48223/pf0000367416).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "por-que-asistentes-de-voz-tienen-voz-femenina-y-responden-con-sumision",
+  "source_hash": "0d7a9c60ce8836a7",
+  "summary": "Pourquoi la plupart des assistants vocaux sont-ils nés avec une voix féminine par défaut et des réponses dociles face aux insultes, comment cela renforce de vieux stéréotypes à la maison et ce que l'UNESCO a proposé pour changer les choses.",
+  "tags": [
+    "biais de genre",
+    "assistants vocaux",
+    "UNESCO",
+    "droits numériques",
+    "éducation"
+  ],
+  "title": "Pourquoi les assistants vocaux ont-ils presque toujours une voix féminine et répondent-ils avec soumission ?",
+  "widget": {
+    "controlsLabel": "Choisissez une dimension à explorer",
+    "items": [
+      true,
+      true,
+      true
+    ],
+    "sourceNote": "Recommandations de l'UNESCO (2019) · Voir la référence complète en fin d'article",
+    "subtitle": "Touchez chaque dimension pour voir comment le design du quotidien façonne nos habitudes culturelles et ce que nous pouvons changer dès aujourd'hui.",
+    "title": "Trois repères pour regarder les assistants vocaux à la maison et à l'école",
+    "type": "interactive-matrix"
+  }
+}

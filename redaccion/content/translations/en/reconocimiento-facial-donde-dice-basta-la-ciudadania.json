@@ -1,0 +1,156 @@
+{
+  "image_alt": "Natural-light editorial photograph of a neighborhood street corner at midday in front of a traditional grocery store with a blue awning and tree-lined sidewalk, where local women walk carrying cloth tote bags while an urban security camera high on a pole watches over the block.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "A large, representative survey of **4,109 adults** in the United Kingdom put concrete numbers behind what many people sense on the street: how much the public actually knows about facial recognition, and in which everyday settings it feels acceptable or unacceptable.\n\nThe first finding is a call to pause and explain things better: a highly intrusive technology is being rolled out in shared spaces while much of the population has received almost no clear information about what happens to their face.\n\nEven without widespread technical awareness, people drew very sharp lines. When biometric cameras move out of exceptional situations and into daily life or private business, the pushback is overwhelming: **77%** said they felt uncomfortable with facial recognition being used in **shops and stores** to track customers, and **76%** expressed discomfort with human resources departments using it in **hiring processes**.\n\nRejection was also the majority view in places we enter by right or where minors are present: **67%** opposed installing facial recognition in **schools**, and **61%** rejected its use on **public transit**. By contrast, attitudes toward police use were conditional—never a blank check: **49%** supported day-to-day police use *only* if strict legal safeguards and regulation are in place. In addition, **55%** want the government to set limits on police use, and **70%** supported companies voluntarily pausing sales of this technology to schools (**50%** also favored pausing sales to police) until there is broader public consultation.",
+      "heading": "What the public actually thinks about facial recognition"
+    },
+    "hook": {
+      "content": "Imagine walking into your neighborhood grocery store to pick up yerba mate and bread, and at the entrance someone snaps a close-up photo of you, writes down your name, logs the time you arrived and which aisle you looked at, and files that record in a folder you are never allowed to see. You would probably ask right away: *why do you want my data, and who authorized this?*\n\nSomething very similar happens with facial recognition—except silently, and without anyone holding out a hand at the door. This technology is often pitched as an inevitable step forward for safety. Yet when people are actually asked what they think and how far they are willing to accept these cameras, the answer turns out to be far more nuanced—and far firmer—than marketing brochures usually suggest.",
+      "heading": "If someone asked for your ID at the corner store door, would you hand it over without asking why?"
+    },
+    "humanistic": {
+      "content": "Your face is not a password you can reset if it leaks from a database one day. It is part of your most personal identity—and your freedom to walk through a park, drop your kids off at school, or step into a store without feeling under constant suspicion.\n\nThese findings dismantle a common myth: people are not indifferent to privacy, nor will they accept any camera in exchange for a promise of convenience. When asked honestly, the public asks for something basic in a democracy: clear legal limits, moratoriums where risks are high, and respect for anonymity in everyday spaces. Protecting privacy on the street and in the classroom ultimately means protecting the trust that allows us to live together.",
+      "heading": "Walking down the street without being tracked is freedom, too"
+    },
+    "transparency": {
+      "content": "- **Article prepared with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Ada Lovelace Institute. (2019). *Beyond Face Value: Public Attitudes to Facial Recognition Technology*. London: Ada Lovelace Institute (in collaboration with YouGov, n = 4,109). Available at [Ada Lovelace Institute — Beyond Face Value](https://www.adalovelaceinstitute.org/report/beyond-face-value-public-attitudes-to-facial-recognition-technology/).",
+      "heading": "Verified reference and transparency"
+    }
+  },
+  "slug": "reconocimiento-facial-donde-dice-basta-la-ciudadania",
+  "source_hash": "6a5048e5d92afc0e",
+  "summary": "When people are asked where they accept facial recognition cameras, the boundary is clear: most reject them in stores, hiring processes, schools, and public transit.",
+  "tags": [
+    "facial recognition",
+    "privacy",
+    "public spaces",
+    "schools",
+    "Ada Lovelace Institute"
+  ],
+  "title": "Facial recognition on the street, at the store, and at school: where the public draws the line",
+  "widget": {
+    "ariaLabel": "Horizontal bar chart showing public opinion results on facial recognition: 77% uncomfortable in stores, 76% uncomfortable in hiring, 67% opposed in schools, 61% opposed on public transit, 49% support daily police use only with strict regulation, and 70% support pausing sales to schools.",
+    "caption": "The more commercial or everyday the space, the stronger the public rejection of biometric facial scanning.",
+    "chart": {
+      "data": {
+        "datasets": [
+          {
+            "backgroundColor": [
+              "#B91C1C",
+              "#EE6E0B",
+              "#005388",
+              "#23AEDD",
+              "#75A90F",
+              "#4F5F6E"
+            ],
+            "borderRadius": 8,
+            "data": [
+              77,
+              76,
+              67,
+              61,
+              49,
+              70
+            ],
+            "label": "Percentage (%)",
+            "maxBarThickness": 42
+          }
+        ],
+        "labels": [
+          "Uncomfortable in stores",
+          "Uncomfortable in HR",
+          "Opposed in schools",
+          "Opposed on transit",
+          "Police use with law",
+          "Pause sales to schools"
+        ]
+      },
+      "options": {
+        "indexAxis": "y",
+        "maintainAspectRatio": false,
+        "plugins": {
+          "legend": {
+            "display": false
+          }
+        },
+        "responsive": true,
+        "scales": {
+          "x": {
+            "beginAtZero": true,
+            "grid": {
+              "color": "#E5DFD5"
+            },
+            "max": 100,
+            "ticks": {
+              "color": "#13263A"
+            }
+          },
+          "y": {
+            "grid": {
+              "display": false
+            },
+            "ticks": {
+              "color": "#13263A"
+            }
+          }
+        }
+      },
+      "type": "bar"
+    },
+    "sourceNote": "Representative survey in the United Kingdom (n = 4,109) · Full reference at the end",
+    "subtitle": "Percentages recorded in a representative survey of 4,109 adults in the United Kingdom.",
+    "tableHeaders": [
+      "Scenario surveyed",
+      "Percentage",
+      "Public takeaway"
+    ],
+    "tableRows": [
+      {
+        "label": "Discomfort with facial recognition in stores",
+        "values": [
+          "77%",
+          "Widespread rejection of commercial tracking"
+        ]
+      },
+      {
+        "label": "Discomfort with its use in hiring (HR)",
+        "values": [
+          "76%",
+          "Strong distrust in the workplace"
+        ]
+      },
+      {
+        "label": "Opposition to its use in schools",
+        "values": [
+          "67%",
+          "Clear protection for children"
+        ]
+      },
+      {
+        "label": "Opposition to its use on public transit",
+        "values": [
+          "61%",
+          "Defense of everyday anonymity"
+        ]
+      },
+      {
+        "label": "Support for daily police use only with strict regulation",
+        "values": [
+          "49%",
+          "Acceptance conditioned on the law"
+        ]
+      },
+      {
+        "label": "Support for companies pausing sales to schools",
+        "values": [
+          "70%",
+          "Call for public consultation"
+        ]
+      }
+    ],
+    "title": "Facial recognition by setting: where the public draws the line",
+    "type": "chartjs"
+  }
+}

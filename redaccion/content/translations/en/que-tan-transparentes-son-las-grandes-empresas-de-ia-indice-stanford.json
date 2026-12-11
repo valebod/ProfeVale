@@ -1,0 +1,166 @@
+{
+  "image_alt": "35mm editorial photograph of a wooden desk next to a bright window: stacked printed reports with paper bookmarks, reading glasses and a fountain pen on top, a closed laptop, and a ceramic cup of tea.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Stanford's transparency index evaluated **10 major artificial intelligence developers** by examining their flagship models—such as Meta's Llama 2, OpenAI's GPT-4, Google's PaLM 2, Anthropic's Claude 2, and Amazon's Titan Text—across **100 concrete indicators** divided into three main stages of a model's lifecycle:\n\n- **Upstream (32 indicators):** the ingredients used to build the AI—data sources, copyright status, **working conditions and wages of data labelers**, and the compute and energy consumed.\n- **The model itself:** its architecture, size, actual capabilities, and risk evaluations.\n- **Downstream:** how it is distributed, what usage policies apply, which countries it impacts, and how people interacting with it are protected.\n\nThe findings from that first snapshot spoke volumes: the **overall average across the 10 companies was just 37 points out of 100**. Even the highest-scoring model, **Meta's Llama 2**, reached **54 out of 100** (barely above half), followed by **OpenAI's GPT-4** at **48**, **Google's PaLM 2** at **40**, **Anthropic's Claude 2** at **36**, and **Amazon Titan Text** at **12 points**.\n\nThe biggest blind spot lay precisely in the origin of the ingredients: the **32 upstream indicators** received the lowest scores across the entire index. Three companies (Amazon, AI21 Labs, and Inflection) scored **zero points** on that entire block, and **all ten evaluated companies scored zero** on the indicators covering data creators, copyright status, and measures addressing the use of protected works.\n\nYet this assessment closes with hopeful, practical news: **82 out of the 100 indicators were met by at least one of the companies**. That proves opacity is not an unavoidable technical limit, but a business choice that can—and must—change when society demands clear rules.",
+      "heading": "One hundred indicators under the microscope: what major AI companies hide and reveal"
+    },
+    "hook": {
+      "content": "Imagine walking into a bustling restaurant where the whole city eats lunch every day. Before ordering, you ask a sensible question: *where do the ingredients come from, who prepared them in the kitchen, and what happens if someone has an allergy?* The waiter smiles, hands you an elegant folder, and when you open it, you discover that six out of ten pages are blank. They tell you the recipe is amazing, yet expect you to eat blind.\n\nSomething very similar happens today with so-called **foundation models**—the large artificial intelligence systems behind the most widely used chatbots, search engines, and assistants on the planet. An independent evaluation led by Stanford University decided to put them under a magnifying glass and measure, with concrete numbers, how much major tech companies actually tell us.",
+      "heading": "Dining at a famous restaurant and getting a menu with over half the pages blank"
+    },
+    "humanistic": {
+      "content": "Transparency is not an academic whim or a roadblock to innovation: it is the foundation of any healthy community. When a technology enters our schools, newsrooms, clinics, and public institutions, citizens have the right to know where the texts and images it was trained on came from, whether the work of authors and data labelers was respected, and what risks were assessed.\n\nStanford's index leaves us with a deeply encouraging civic lesson: we aren't asking for the impossible. If 82 out of every 100 transparency practices already exist somewhere in the industry today, then demanding clarity doesn't hold back the future; on the contrary, it ensures that future is built with fair rules and respect for people.",
+      "heading": "Without light in the kitchen, democratic trust isn't possible"
+    },
+    "transparency": {
+      "content": "- **Article prepared with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Bommasani, R., Klyman, K., Longpre, S., Kapoor, S., Maslej, N., Xiong, B., Zhang, D., & Liang, P. (2023). *The Foundation Model Transparency Index*. Stanford Center for Research on Foundation Models (CRFM) / Stanford HAI, MIT & Princeton. Available at [arXiv — arXiv:2310.12941](https://arxiv.org/abs/2310.12941).",
+      "heading": "Verified reference and transparency"
+    }
+  },
+  "slug": "que-tan-transparentes-son-las-grandes-empresas-de-ia-indice-stanford",
+  "source_hash": "774487d2c426e4c8",
+  "summary": "When evaluating 10 major AI developers across 100 transparency indicators, the average score was just 37 out of 100—and not a single company clearly disclosed the authors or copyright status of the data used for training.",
+  "tags": [
+    "transparency",
+    "foundation models",
+    "copyright",
+    "data labor",
+    "Stanford HAI"
+  ],
+  "title": "How Transparent Are Major AI Companies? Inside the Stanford Index",
+  "widget": {
+    "ariaLabel": "Horizontal bar chart showing scores out of 100 on the Stanford transparency index: Meta Llama 2 at 54, OpenAI GPT-4 at 48, Google PaLM 2 at 40, average of the 10 developers at 37, Anthropic Claude 2 at 36, and Amazon Titan Text at 12, compared with 82 indicators met by at least one company.",
+    "caption": "The average across the 10 evaluated developers was 37/100, even though 82 of the 100 indicators were already met by at least one company.",
+    "chart": {
+      "data": {
+        "datasets": [
+          {
+            "backgroundColor": [
+              "#75A90F",
+              "#005388",
+              "#23AEDD",
+              "#23AEDD",
+              "#4F5F6E",
+              "#EE6E0B",
+              "#B91C1C"
+            ],
+            "borderRadius": 8,
+            "data": [
+              82,
+              54,
+              48,
+              40,
+              37,
+              36,
+              12
+            ],
+            "label": "Indicators met (out of 100)",
+            "maxBarThickness": 40
+          }
+        ],
+        "labels": [
+          "Achievable ceiling (at least 1 company)",
+          "Meta · Llama 2",
+          "OpenAI · GPT-4",
+          "Google · PaLM 2",
+          "Average (10 developers)",
+          "Anthropic · Claude 2",
+          "Amazon · Titan Text"
+        ]
+      },
+      "options": {
+        "indexAxis": "y",
+        "maintainAspectRatio": false,
+        "plugins": {
+          "legend": {
+            "display": false
+          }
+        },
+        "responsive": true,
+        "scales": {
+          "x": {
+            "beginAtZero": true,
+            "grid": {
+              "color": "#E5DFD5"
+            },
+            "max": 100,
+            "ticks": {
+              "color": "#13263A"
+            }
+          },
+          "y": {
+            "grid": {
+              "display": false
+            },
+            "ticks": {
+              "color": "#13263A"
+            }
+          }
+        }
+      },
+      "type": "bar"
+    },
+    "sourceNote": "Foundation Model Transparency Index · Stanford (2023) · See full reference below",
+    "subtitle": "Initial scores across 100 transparency indicators evaluated by Stanford.",
+    "tableHeaders": [
+      "Model / Benchmark evaluated",
+      "Score (out of 100)",
+      "Key takeaway"
+    ],
+    "tableRows": [
+      {
+        "label": "Indicators met by at least 1 company",
+        "values": [
+          "82 / 100",
+          "Shows that greater transparency is achievable"
+        ]
+      },
+      {
+        "label": "Meta · Llama 2",
+        "values": [
+          "54 / 100",
+          "Highest score in the initial index"
+        ]
+      },
+      {
+        "label": "OpenAI · GPT-4",
+        "values": [
+          "48 / 100",
+          "Below half of the indicators"
+        ]
+      },
+      {
+        "label": "Google · PaLM 2",
+        "values": [
+          "40 / 100",
+          "Partial transparency"
+        ]
+      },
+      {
+        "label": "Average of the 10 developers",
+        "values": [
+          "37 / 100",
+          "Widespread opacity across the industry"
+        ]
+      },
+      {
+        "label": "Anthropic · Claude 2",
+        "values": [
+          "36 / 100",
+          "Close to the sector average"
+        ]
+      },
+      {
+        "label": "Amazon · Amazon Titan Text",
+        "values": [
+          "12 / 100",
+          "Zero points across all 32 upstream indicators"
+        ]
+      }
+    ],
+    "title": "How transparent are major AI models (out of 100 indicators)",
+    "type": "chartjs"
+  }
+}
