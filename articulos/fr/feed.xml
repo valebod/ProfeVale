@@ -7,7 +7,7 @@
     <atom:link href="https://profevale.com.ar/articulos/fr/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Vulgarisation critique et pédagogique sur l&#39;éthique de l&#39;Intelligence Artificielle, les droits numériques et la société par Profe Vale.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Fri, 11 Dec 2026 19:07:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:03:59 GMT</lastBuildDate>
     <item>
       <title>Le piège derrière « Tout accepter » : pourquoi les bandeaux de confidentialité sont pensés pour vous faire céder</title>
       <link>https://profevale.com.ar/articulos/fr/carteles-privacidad-aceptar-todo-diseno-manipulador/</link>
@@ -23,6 +23,14 @@
       <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
       <description>Lorsque les candidats utilisent des modèles de langage pour réécrire leur CV et que les entreprises trient par similitude automatique, plus de 50 % des premières places changent de titulaire et des phrases sans fondement apparaissent. — Source vérifiée : arXiv (cs.CY &amp; cs.AI) (arXiv:2612.05930).</description>
       <category>trabajo-y-dignidad</category>
+    </item>
+    <item>
+      <title>Des guides sur l’IA pour les écoles rédigés sans parents ni élèves : ce que révèlent 36 documents officiels</title>
+      <link>https://profevale.com.ar/articulos/fr/guias-ia-escuelas-sin-familias-ni-estudiantes/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/fr/guias-ia-escuelas-sin-familias-ni-estudiantes/</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Une analyse comparative de guides scolaires officiels de 35 États et de Porto Rico révèle que 97 % mettent l’accent sur la confidentialité et l’intégrité académique, mais avec une participation quasi nulle des élèves et aucune inclusion des parents comme coauteurs. — Source vérifiée : arXiv (cs.CY &amp; cs.AI) (arXiv:2611.06762).</description>
+      <category>infancias-y-educacion</category>
     </item>
     <item>
       <title>Le premier emploi face à l&#39;IA générative : ce que révèlent dix ans de données sur les jeunes travailleurs</title>

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T19:07:17.591Z",
+  "generated_at": "2026-12-12T15:03:59.075Z",
   "language": "it",
   "site": "https://profevale.com.ar/articulos/it/",
-  "count": 41,
+  "count": 42,
   "articles": [
     {
       "title": "L'inganno dietro «Accetta tutto»: perché i banner sulla privacy sono pensati per farti arrendere",
@@ -47,6 +47,30 @@
       "source_url": "https://arxiv.org/abs/2612.05930",
       "source_doi": "arXiv:2612.05930",
       "image": "https://profevale.com.ar/articulos/img/curriculums-con-ia-desorden-ranking-laboral.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Linee guida sull'IA per le scuole scritte senza genitori né studenti: cosa rivelano 36 documenti ufficiali",
+      "slug": "guias-ia-escuelas-sin-familias-ni-estudiantes",
+      "url": "https://profevale.com.ar/articulos/it/guias-ia-escuelas-sin-familias-ni-estudiantes/",
+      "date": "2026-12-11",
+      "category": "infancias-y-educacion",
+      "tags": [
+        "scuola",
+        "famiglie",
+        "docenti",
+        "politiche educative",
+        "infanzia"
+      ],
+      "read_time": "3 min",
+      "summary": "Un'analisi comparativa delle linee guida scolastiche ufficiali di 35 Stati e Porto Rico ha rilevato un'attenzione del 97 % su privacy e integrità accademica, ma una partecipazione quasi nulla degli studenti e nessuna inclusione di madri e padri come coautori.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2611.06762",
+      "source_doi": "arXiv:2611.06762",
+      "image": "https://profevale.com.ar/articulos/img/guias-ia-escuelas-sin-familias-ni-estudiantes.jpg",
       "has_widget": true,
       "widget_type": "interactive-matrix",
       "has_interactive_chart": false,

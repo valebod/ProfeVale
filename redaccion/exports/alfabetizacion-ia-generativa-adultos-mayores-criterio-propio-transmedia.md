@@ -19,7 +19,7 @@ Warm editorial 35mm film photograph bathed in natural afternoon window light ins
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
 
-[tono cálido, cercano y respetuoso, ritmo pausado ideal para escuchar con mate o café]
+[tono cálido, cercano y respetuoso, ritmo pausado ideal para escuchar con un café]
 
 Hola, soy Profe Vale. [pausa 0.6s] ¿Alguna vez escuchaste en una reunión familiar esa frase de “dejá, esto de la inteligencia artificial es cosa de los chicos”? [pausa 0.7s] Hoy quiero contarte por qué esa idea se queda muy corta, y qué pasa de verdad cuando las personas mayores se acercan a estas herramientas.
 

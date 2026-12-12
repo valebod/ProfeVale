@@ -41,7 +41,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Seguro alguna vez pediste comida por una apli
   - **33-45 s:** Placa limpia en crema `#FAF7F2` y naranja `#EE6E0B` con el cierre «Dignidad detrás de cada pedido» y `profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
   - `0-3 s`: **El trabajo invisible de las apps**
-  - `8-18 s`: **~25%–30% del turno en esperas no pagas**
+  - `8-18 s`: **~25%–30% del tiempo en la app: esperas no pagas**
   - `20-33 s`: **Pantallas con fricción · Reglas opacas · Todo el riesgo al trabajador**
   - `35-45 s`: **Dignidad detrás de cada pedido · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**

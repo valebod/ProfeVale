@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T19:07:17.616Z",
+  "generated_at": "2026-12-12T15:03:59.095Z",
   "language": "fr",
   "site": "https://profevale.com.ar/articulos/fr/",
-  "count": 41,
+  "count": 42,
   "articles": [
     {
       "title": "Le piège derrière « Tout accepter » : pourquoi les bandeaux de confidentialité sont pensés pour vous faire céder",
@@ -47,6 +47,30 @@
       "source_url": "https://arxiv.org/abs/2612.05930",
       "source_doi": "arXiv:2612.05930",
       "image": "https://profevale.com.ar/articulos/img/curriculums-con-ia-desorden-ranking-laboral.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Des guides sur l’IA pour les écoles rédigés sans parents ni élèves : ce que révèlent 36 documents officiels",
+      "slug": "guias-ia-escuelas-sin-familias-ni-estudiantes",
+      "url": "https://profevale.com.ar/articulos/fr/guias-ia-escuelas-sin-familias-ni-estudiantes/",
+      "date": "2026-12-11",
+      "category": "infancias-y-educacion",
+      "tags": [
+        "école",
+        "familles",
+        "enseignants",
+        "politiques éducatives",
+        "enfance"
+      ],
+      "read_time": "3 min",
+      "summary": "Une analyse comparative de guides scolaires officiels de 35 États et de Porto Rico révèle que 97 % mettent l’accent sur la confidentialité et l’intégrité académique, mais avec une participation quasi nulle des élèves et aucune inclusion des parents comme coauteurs.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2611.06762",
+      "source_doi": "arXiv:2611.06762",
+      "image": "https://profevale.com.ar/articulos/img/guias-ia-escuelas-sin-familias-ni-estudiantes.jpg",
       "has_widget": true,
       "widget_type": "interactive-matrix",
       "has_interactive_chart": false,

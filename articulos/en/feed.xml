@@ -7,7 +7,7 @@
     <atom:link href="https://profevale.com.ar/articulos/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Critical and accessible writing on AI ethics, digital rights, and society by Profe Vale.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 19:07:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:03:59 GMT</lastBuildDate>
     <item>
       <title>The Trap Behind &quot;Accept All&quot;: Why Privacy Pop-Ups Are Designed to Make You Give Up</title>
       <link>https://profevale.com.ar/articulos/en/carteles-privacidad-aceptar-todo-diseno-manipulador/</link>
@@ -23,6 +23,14 @@
       <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
       <description>When job seekers use language models to rewrite their resumes and companies screen by automated similarity, more than 50% of the top spots change places and unsupported claims appear. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.05930).</description>
       <category>trabajo-y-dignidad</category>
+    </item>
+    <item>
+      <title>AI Guidelines for Schools Written Without Parents or Students: What 36 Official Documents Reveal</title>
+      <link>https://profevale.com.ar/articulos/en/guias-ia-escuelas-sin-familias-ni-estudiantes/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/guias-ia-escuelas-sin-familias-ni-estudiantes/</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A comparative analysis of official school guidelines from 35 U.S. states and Puerto Rico found a 97% focus on privacy and academic integrity, but almost no student participation and zero inclusion of parents as coauthors. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2611.06762).</description>
+      <category>infancias-y-educacion</category>
     </item>
     <item>
       <title>Entry-Level Jobs and Generative AI: What Ten Years of Data Reveal About Young Workers</title>

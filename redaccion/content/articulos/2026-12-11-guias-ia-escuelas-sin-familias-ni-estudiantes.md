@@ -1,6 +1,6 @@
 ---
 article_id: "ART-042"
-status: "draft"
+status: "published"
 title: "Guías de IA para escuelas escritas sin madres, padres ni estudiantes: qué revelan 36 documentos oficiales"
 slug: "guias-ia-escuelas-sin-familias-ni-estudiantes"
 date: "2026-12-11"

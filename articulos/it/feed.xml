@@ -7,7 +7,7 @@
     <atom:link href="https://profevale.com.ar/articulos/it/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgazione critica e pedagogica su etica dell&#39;Intelligenza Artificiale, diritti digitali e società a cura di Profe Vale.</description>
     <language>it-it</language>
-    <lastBuildDate>Fri, 11 Dec 2026 19:07:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:03:59 GMT</lastBuildDate>
     <item>
       <title>L&#39;inganno dietro «Accetta tutto»: perché i banner sulla privacy sono pensati per farti arrendere</title>
       <link>https://profevale.com.ar/articulos/it/carteles-privacidad-aceptar-todo-diseno-manipulador/</link>
@@ -23,6 +23,14 @@
       <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
       <description>Quando chi cerca lavoro usa modelli linguistici per riscrivere il proprio curriculum e le aziende filtrano per somiglianza automatica, oltre il 50% dei primi posti cambia posizione e compaiono frasi prive di riscontro. — Fonte verificata: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.05930).</description>
       <category>trabajo-y-dignidad</category>
+    </item>
+    <item>
+      <title>Linee guida sull&#39;IA per le scuole scritte senza genitori né studenti: cosa rivelano 36 documenti ufficiali</title>
+      <link>https://profevale.com.ar/articulos/it/guias-ia-escuelas-sin-familias-ni-estudiantes/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/it/guias-ia-escuelas-sin-familias-ni-estudiantes/</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Un&#39;analisi comparativa delle linee guida scolastiche ufficiali di 35 Stati e Porto Rico ha rilevato un&#39;attenzione del 97 % su privacy e integrità accademica, ma una partecipazione quasi nulla degli studenti e nessuna inclusione di madri e padri come coautori. — Fonte verificata: arXiv (cs.CY &amp; cs.AI) (arXiv:2611.06762).</description>
+      <category>infancias-y-educacion</category>
     </item>
     <item>
       <title>Il primo impiego di fronte all&#39;IA generativa: cosa mostrano dieci anni di dati sui lavoratori giovani</title>

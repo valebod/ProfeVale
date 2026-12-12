@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T19:07:17.569Z",
+  "generated_at": "2026-12-12T15:03:59.052Z",
   "language": "en",
   "site": "https://profevale.com.ar/articulos/en/",
-  "count": 41,
+  "count": 42,
   "articles": [
     {
       "title": "The Trap Behind \"Accept All\": Why Privacy Pop-Ups Are Designed to Make You Give Up",
@@ -47,6 +47,30 @@
       "source_url": "https://arxiv.org/abs/2612.05930",
       "source_doi": "arXiv:2612.05930",
       "image": "https://profevale.com.ar/articulos/img/curriculums-con-ia-desorden-ranking-laboral.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "AI Guidelines for Schools Written Without Parents or Students: What 36 Official Documents Reveal",
+      "slug": "guias-ia-escuelas-sin-familias-ni-estudiantes",
+      "url": "https://profevale.com.ar/articulos/en/guias-ia-escuelas-sin-familias-ni-estudiantes/",
+      "date": "2026-12-11",
+      "category": "infancias-y-educacion",
+      "tags": [
+        "schools",
+        "families",
+        "teachers",
+        "education policy",
+        "childhood"
+      ],
+      "read_time": "3 min",
+      "summary": "A comparative analysis of official school guidelines from 35 U.S. states and Puerto Rico found a 97% focus on privacy and academic integrity, but almost no student participation and zero inclusion of parents as coauthors.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2611.06762",
+      "source_doi": "arXiv:2611.06762",
+      "image": "https://profevale.com.ar/articulos/img/guias-ia-escuelas-sin-familias-ni-estudiantes.jpg",
       "has_widget": true,
       "widget_type": "interactive-matrix",
       "has_interactive_chart": false,

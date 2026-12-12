@@ -41,7 +41,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Cuando comprás una heladera o un lavarropas,
   - **33-45 s:** Placa de cierre limpia en crema `#FAF7F2` y verde `#75A90F` con `Índice SustAIn · profevale.com.ar/articulos`.
 - **Textos en pantalla (overlays):**
   - `0-3 s`: **¿IA ecológica o marketing verde?**
-  - `8-18 s`: **Índice SustAIn: 19 criterios y 67 indicadores**
+  - `8-18 s`: **Índice SustAIn: criterios para medir la IA**
   - `20-33 s`: **1. Ambiente y energía · 2. Derechos y trabajo · 3. Economía sin monopolios**
   - `35-45 s`: **Cuidar la casa común · profevale.com.ar/articulos**
 - **Guion hablado (45 segundos):**

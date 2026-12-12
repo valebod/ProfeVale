@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T19:07:17.545Z",
+  "generated_at": "2026-12-12T15:03:59.031Z",
   "language": "es-AR",
   "site": "https://profevale.com.ar/articulos/",
-  "count": 41,
+  "count": 42,
   "articles": [
     {
       "title": "El engaño detrás de «Aceptar todo»: por qué los carteles de privacidad están pensados para que te rindas",
@@ -47,6 +47,30 @@
       "source_url": "https://arxiv.org/abs/2612.05930",
       "source_doi": "arXiv:2612.05930",
       "image": "https://profevale.com.ar/articulos/img/curriculums-con-ia-desorden-ranking-laboral.jpg",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Guías de IA para escuelas escritas sin madres, padres ni estudiantes: qué revelan 36 documentos oficiales",
+      "slug": "guias-ia-escuelas-sin-familias-ni-estudiantes",
+      "url": "https://profevale.com.ar/articulos/guias-ia-escuelas-sin-familias-ni-estudiantes/",
+      "date": "2026-12-11",
+      "category": "infancias-y-educacion",
+      "tags": [
+        "escuela",
+        "familias",
+        "docentes",
+        "políticas educativas",
+        "infancias"
+      ],
+      "read_time": "3 min",
+      "summary": "Un análisis comparativo de guías escolares oficiales de 35 estados y Puerto Rico halló un 97 % de foco en privacidad e integridad académica, pero casi nula participación de estudiantes y cero inclusión de madres y padres como coautores.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2611.06762",
+      "source_doi": "arXiv:2611.06762",
+      "image": "https://profevale.com.ar/articulos/img/guias-ia-escuelas-sin-familias-ni-estudiantes.jpg",
       "has_widget": true,
       "widget_type": "interactive-matrix",
       "has_interactive_chart": false,
