@@ -86,6 +86,8 @@ ProfeVale/
 
 ## Sitio multiidioma estático (ES · EN · IT · FR)
 
+> **Regla fija (Vale, 11/12/2026): todo cambio en la web se hace en los 4 idiomas (ES, EN, IT, FR).** Textos, artículos, FAQ, JSON-LD, legales y sitemap. Nunca se publica un cambio solo en español. La portada no se edita en `/index.html` a mano: se edita `redaccion/home/template.html` y los 4 `redaccion/home/i18n/*.json`, y se recompila con `node redaccion/scripts/build-home.mjs`.
+
 `build.mjs` compila automáticamente todo el sitio en **español (predeterminado), inglés, italiano y francés**, compartiendo las mismas imágenes, videos y estilos:
 
 - **Portada principal:** fuente única en `redaccion/home/template.html` + textos en `redaccion/home/i18n/{es,en,it,fr}.json` → compila `/index.html`, `/en/index.html`, `/it/index.html` y `/fr/index.html` (medios compartidos en `assets/home/`).
