@@ -57,15 +57,17 @@ const LOGO_SVG = `<svg class="site-logo-svg" xmlns="http://www.w3.org/2000/svg" 
   <path d="M126.7 123H226C220 164 206 200 168 200H94Z" fill="#75A90F" mask="url(#pv-low)"/>
 </svg>`;
 
-async function computeImageVersion(imageRel) {
-  if (!imageRel) return "";
+async function computeAssetVersion(relPath) {
+  if (!relPath) return "";
   try {
-    const buf = await fs.readFile(path.join(OUT_DIR, imageRel));
+    const buf = await fs.readFile(path.join(OUT_DIR, relPath));
     return crypto.createHash("sha256").update(buf).digest("hex").slice(0, 8);
   } catch {
     return "";
   }
 }
+
+const computeImageVersion = computeAssetVersion;
 
 function withImageVersion(imageRel, version) {
   if (!imageRel || !version) return imageRel;
@@ -116,7 +118,7 @@ function renderLangSwitcher(currentLang, langSwitchUrls, ariaLabel) {
   const links = SUPPORTED_LANGS.map((l) => {
     const isCurrent = l === currentLang;
     return `<a href="${escapeHtml(langSwitchUrls[l])}" lang="${l}" hreflang="${l}" data-set-lang="${l}" title="${escapeHtml(LANG_META[l].name)}"${isCurrent ? ' aria-current="page"' : ""}>${LANG_META[l].label}</a>`;
-  }).join("");
+  }).join(" ");
   return `<nav class="lang-switch" aria-label="${escapeHtml(ariaLabel)}">${links}</nav>`;
 }
 
@@ -265,7 +267,7 @@ function stripDuplicateTransparencyBadges(md) {
     .trim();
 }
 
-function renderArticlePage(item, allItems, config, lang) {
+function renderArticlePage(item, allItems, config, lang, assetVersions = {}) {
   const ui = UI_STRINGS[lang];
   const meta = LANG_META[lang];
   const fm = item.frontmatter;
@@ -392,9 +394,9 @@ function renderArticlePage(item, allItems, config, lang) {
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="${articulosAssetPrefix}assets/redaccion.css">
+  <link rel="stylesheet" href="${articulosAssetPrefix}${withImageVersion("assets/redaccion.css", assetVersions.css)}">
   ${hasChartJs ? '<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js" defer></script>' : ""}
-  <script type="module" src="${articulosAssetPrefix}assets/redaccion.js"></script>
+  <script type="module" src="${articulosAssetPrefix}${withImageVersion("assets/redaccion.js", assetVersions.js)}"></script>
 </head>
 <body class="page-article">
   <div id="reading-progress" class="reading-progress"></div>
@@ -526,7 +528,7 @@ function renderArticlePage(item, allItems, config, lang) {
 </html>`;
 }
 
-function renderIndexPage(sortedItems, config, lang) {
+function renderIndexPage(sortedItems, config, lang, assetVersions = {}) {
   const ui = UI_STRINGS[lang];
   const meta = LANG_META[lang];
   const canonicalUrl = getCanonicalIndexUrl(config.site.baseUrl, config.site.sectionPath, lang);
@@ -643,8 +645,8 @@ function renderIndexPage(sortedItems, config, lang) {
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="${articulosAssetPrefix}assets/redaccion.css">
-  <script type="module" src="${articulosAssetPrefix}assets/redaccion.js"></script>
+  <link rel="stylesheet" href="${articulosAssetPrefix}${withImageVersion("assets/redaccion.css", assetVersions.css)}">
+  <script type="module" src="${articulosAssetPrefix}${withImageVersion("assets/redaccion.js", assetVersions.js)}"></script>
 </head>
 <body class="page-index">
   <a href="#contenido-principal" class="skip-link visually-hidden">${escapeHtml(ui.skipToContent)}</a>
@@ -873,8 +875,13 @@ async function main() {
     process.exit(1);
   }
 
+  const assetVersions = {
+    css: await computeAssetVersion("assets/redaccion.css"),
+    js: await computeAssetVersion("assets/redaccion.js")
+  };
+
   // 0. Compilar páginas institucionales y legales en 4 idiomas (ES, EN, IT, FR)
-  await buildLegalPages();
+  await buildLegalPages(assetVersions);
 
   const active = results.filter((item) => {
     const st = String(item.frontmatter.status || "published").toLowerCase();
@@ -919,12 +926,12 @@ async function main() {
     for (const item of localizedSorted) {
       const slugDir = path.join(langOutDir, item.frontmatter.slug);
       await fs.mkdir(slugDir, { recursive: true });
-      const html = renderArticlePage(item, localizedSorted, config, lang);
+      const html = renderArticlePage(item, localizedSorted, config, lang, assetVersions);
       await fs.writeFile(path.join(slugDir, "index.html"), html, "utf8");
     }
 
     // 2. Portada de Artículos IA del idioma
-    await fs.writeFile(path.join(langOutDir, "index.html"), renderIndexPage(localizedSorted, config, lang), "utf8");
+    await fs.writeFile(path.join(langOutDir, "index.html"), renderIndexPage(localizedSorted, config, lang, assetVersions), "utf8");
 
     // 3. RSS feed del idioma
     await fs.writeFile(path.join(langOutDir, "feed.xml"), renderRssFeed(localizedSorted, config, lang), "utf8");

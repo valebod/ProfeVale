@@ -841,11 +841,11 @@ function renderLangSwitcher(currentLang, slug, ariaLabel) {
     const href = getLegalHref(l, slug, depth);
     const isCurrent = l === currentLang;
     return `<a href="${escapeHtml(href)}" lang="${l}" hreflang="${l}" data-set-lang="${l}" title="${escapeHtml(LANG_META[l].name)}"${isCurrent ? ' aria-current="page"' : ""}>${LANG_META[l].label}</a>`;
-  }).join("");
+  }).join(" ");
   return `<nav class="lang-switch" aria-label="${escapeHtml(ariaLabel)}">${links}</nav>`;
 }
 
-function renderLegalPage(lang, slug) {
+function renderLegalPage(lang, slug, assetVersions = {}) {
   const ui = UI_STRINGS[lang];
   const meta = LANG_META[lang];
   const page = LEGAL_CONTENT[lang][slug];
@@ -904,7 +904,7 @@ function renderLegalPage(lang, slug) {
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="${rootPrefix}articulos/assets/redaccion.css">
+  <link rel="stylesheet" href="${rootPrefix}articulos/assets/redaccion.css${assetVersions.css ? `?v=${assetVersions.css}` : ""}">
   <style>
     .legal-meta-bar {
       display: flex;
@@ -949,7 +949,7 @@ function renderLegalPage(lang, slug) {
       color: #fff;
     }
   </style>
-  <script type="module" src="${rootPrefix}articulos/assets/redaccion.js"></script>
+  <script type="module" src="${rootPrefix}articulos/assets/redaccion.js${assetVersions.js ? `?v=${assetVersions.js}` : ""}"></script>
 </head>
 <body class="page-article">
   <a href="#contenido-principal" class="skip-link visually-hidden">${escapeHtml(ui.skipToContent)}</a>
@@ -1062,14 +1062,14 @@ function renderLegalPage(lang, slug) {
 </html>`;
 }
 
-export async function buildLegalPages() {
+export async function buildLegalPages(assetVersions = {}) {
   const built = [];
   for (const lang of SUPPORTED_LANGS) {
     for (const slug of LEGAL_SLUGS) {
       const outDir = lang === "es" ? path.join(SITE_ROOT, slug) : path.join(SITE_ROOT, lang, slug);
       await fs.mkdir(outDir, { recursive: true });
       const outPath = path.join(outDir, "index.html");
-      await fs.writeFile(outPath, renderLegalPage(lang, slug), "utf8");
+      await fs.writeFile(outPath, renderLegalPage(lang, slug, assetVersions), "utf8");
       built.push({ lang, slug, outPath });
     }
   }

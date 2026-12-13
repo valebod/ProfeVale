@@ -241,36 +241,38 @@
   .lang-switch {
     display: inline-flex;
     align-items: center;
-    gap: 2px;
-    padding: 3px;
-    border-radius: var(--radius-pill);
-    background: var(--pv-blanco);
-    border: 1.5px solid var(--pv-borde);
+    gap: 6px;
   }
 
   .lang-switch a {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-inline-size: 32px;
-    min-block-size: 32px;
-    padding-inline: 0.45rem;
+    min-inline-size: 36px;
+    min-block-size: 34px;
+    padding-inline: 0.55rem;
     border-radius: var(--radius-pill);
+    background: var(--pv-blanco);
+    border: 1.5px solid var(--pv-borde-fuerte);
     text-decoration: none;
-    font-size: 0.76rem;
+    font-size: 0.78rem;
     font-weight: 800;
-    letter-spacing: 0.04em;
+    letter-spacing: 0.05em;
     color: var(--pv-azul);
-    transition: background-color 0.2s ease, color 0.2s ease;
+    box-shadow: 0 1px 2px rgb(19 38 58 / 0.06);
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
   }
 
   .lang-switch a:hover {
     background: var(--pv-azul-claro);
+    border-color: var(--pv-azul);
     color: var(--pv-azul-oscuro);
+    transform: translateY(-1px);
   }
 
   .lang-switch a[aria-current="page"] {
     background: var(--pv-azul);
+    border-color: var(--pv-azul);
     color: var(--pv-blanco);
   }
 
@@ -287,11 +289,15 @@
       gap: 0.45rem;
     }
 
+    .lang-switch {
+      gap: 4px;
+    }
+
     .lang-switch a {
-      min-inline-size: 27px;
-      min-block-size: 28px;
-      padding-inline: 0.35rem;
-      font-size: 0.7rem;
+      min-inline-size: 30px;
+      min-block-size: 30px;
+      padding-inline: 0.4rem;
+      font-size: 0.72rem;
     }
 
     .menu-button {

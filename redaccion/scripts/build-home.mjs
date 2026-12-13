@@ -42,7 +42,7 @@ function buildLangSwitcher(currentLang) {
   const links = HOME_LANGS.map((l) => {
     const isCurrent = l === currentLang;
     return `<a href="${hrefFor(l)}" lang="${l}" hreflang="${l}" data-set-lang="${l}" title="${LANG_META[l].name}"${isCurrent ? ' aria-current="page"' : ""}>${LANG_META[l].label}</a>`;
-  }).join("");
+  }).join(" ");
   return `<nav class="lang-switch" aria-label="{{nav.langAria}}">${links}</nav>`;
 }
 
