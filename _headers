@@ -12,7 +12,7 @@
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
 
 /articulos/img/*
-  Cache-Control: public, max-age=2592000, immutable
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
 /articulos/feed.xml
   Content-Type: application/rss+xml; charset=utf-8

@@ -3,6 +3,7 @@
 // Generador de sitio estático modular multiidioma (ES, EN, IT, FR · cero dependencias npm) listo para Cloudflare Pages.
 // Compila portada principal + artículos validados en Markdown + traducciones -> HTML5 accesible + RSS 2.0 + JSON API + sitemap.xml.
 
+import crypto from "node:crypto";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -55,6 +56,21 @@ const LOGO_SVG = `<svg class="site-logo-svg" xmlns="http://www.w3.org/2000/svg" 
   <path d="M162 40H182A38.5 38.5 0 0 1 182 117H129.3Z" fill="#EE6E0B" mask="url(#pv-up)"/>
   <path d="M126.7 123H226C220 164 206 200 168 200H94Z" fill="#75A90F" mask="url(#pv-low)"/>
 </svg>`;
+
+async function computeImageVersion(imageRel) {
+  if (!imageRel) return "";
+  try {
+    const buf = await fs.readFile(path.join(OUT_DIR, imageRel));
+    return crypto.createHash("sha256").update(buf).digest("hex").slice(0, 8);
+  } catch {
+    return "";
+  }
+}
+
+function withImageVersion(imageRel, version) {
+  if (!imageRel || !version) return imageRel;
+  return `${imageRel}?v=${version}`;
+}
 
 function getCategoryMeta(categoryId, lang, config) {
   const found = config.editorialRules.categories.find((c) => c.id === categoryId) || {
@@ -255,7 +271,8 @@ function renderArticlePage(item, allItems, config, lang) {
   const fm = item.frontmatter;
   const cat = getCategoryMeta(fm.category, lang, config);
   const canonicalUrl = getCanonicalArticleUrl(config.site.baseUrl, config.site.sectionPath, lang, fm.slug);
-  const imageUrl = `${config.site.baseUrl}${config.site.sectionPath}/${fm.image}`;
+  const versionedImageRel = withImageVersion(fm.image, item.imageVersion);
+  const imageUrl = `${config.site.baseUrl}${config.site.sectionPath}/${versionedImageRel}`;
   const hasChartJs = item.widgetData?.type === "chartjs";
 
   const siteRootPrefix = lang === "es" ? "../../" : "../../../";
@@ -434,7 +451,7 @@ function renderArticlePage(item, allItems, config, lang) {
 
         <figure class="article-cover">
           <img
-            src="${articulosAssetPrefix}${escapeHtml(fm.image)}"
+            src="${articulosAssetPrefix}${escapeHtml(versionedImageRel)}"
             alt="${escapeHtml(fm.image_alt)}"
             width="1376"
             height="768"
@@ -561,7 +578,7 @@ function renderIndexPage(sortedItems, config, lang) {
     >
       <a class="news-card-media" href="./${escapeHtml(fm.slug)}/">
         <img
-          src="${articulosAssetPrefix}${escapeHtml(fm.image)}"
+          src="${articulosAssetPrefix}${escapeHtml(withImageVersion(fm.image, item.imageVersion))}"
           alt="${escapeHtml(fm.image_alt)}"
           width="1376"
           height="768"
@@ -868,6 +885,10 @@ async function main() {
     String(b.frontmatter.date).localeCompare(String(a.frontmatter.date))
   );
 
+  for (const item of sortedEs) {
+    item.imageVersion = await computeImageVersion(item.frontmatter.image);
+  }
+
   await fs.mkdir(OUT_DIR, { recursive: true });
 
   const translationStats = { en: 0, it: 0, fr: 0 };
@@ -890,7 +911,7 @@ async function main() {
       date: item.frontmatter.date,
       category: item.frontmatter.category,
       summary: item.frontmatter.summary,
-      image: item.frontmatter.image,
+      image: withImageVersion(item.frontmatter.image, item.imageVersion),
       image_alt: item.frontmatter.image_alt
     }));
 
@@ -926,7 +947,7 @@ async function main() {
         source_org: item.matchedSource.name,
         source_url: item.frontmatter.source_url,
         source_doi: item.frontmatter.source_doi,
-        image: `${config.site.baseUrl}${config.site.sectionPath}/${item.frontmatter.image}`,
+        image: `${config.site.baseUrl}${config.site.sectionPath}/${withImageVersion(item.frontmatter.image, item.imageVersion)}`,
         has_widget: Boolean(item.widgetData),
         widget_type: item.widgetData?.type || null,
         has_interactive_chart: item.widgetData?.type === "chartjs",

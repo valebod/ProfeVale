@@ -198,6 +198,19 @@ def main():
         and (r.get("Tema o noticia", "").strip() or r.get("URL opcional", "").strip())
     ]
 
+    visual_scenes = [
+        {
+            "id": r.get("ID", ""),
+            "fecha": normalize_excel_date(r.get("Fecha", "")),
+            "estado": r.get("Estado", ""),
+            "titulo": r.get("Título editorial propuesto", ""),
+            "escena_y_prompt": r.get("Escena visual / Prompt de portada", ""),
+        }
+        for r in cal_rows
+        if r.get("Escena visual / Prompt de portada", "").strip()
+    ]
+    visual_scenes.sort(key=lambda x: (x["fecha"], x["id"]), reverse=True)
+
     result = {
         "checked_at_ar_uy": now_ar.strftime("%Y-%m-%d %H:%M"),
         "published_today": published_today,
@@ -207,6 +220,7 @@ def main():
         "needs_archive": needs_archive,
         "paused_or_review": paused_or_review,
         "pending_suggestions": pending_suggestions,
+        "recent_visual_scenes": visual_scenes[:15],
     }
     print(json.dumps(result, ensure_ascii=False, indent=2))
 
