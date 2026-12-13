@@ -14,7 +14,7 @@
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a sunny kitchen wooden table, no people. Sitting neatly are a large-print paper address notebook with a ballpoint pen, tortoiseshell reading glasses, a warm terracotta ceramic teacup (#EE6E0B), a blue weekly pill organizer (#005388), and a modern smartphone resting calmly beside a small green houseplant (#75A90F) in soft morning cream light (#FAF7F2). Authentic documentary film grain, shallow depth of field, no readable text, no logos.
+Editorial 35mm Kodak Portra documentary photograph in a sunlit room beside sheer curtains: an older man in his early 70s with authentic natural skin texture, wrinkles, reading glasses, and a navy wool sweater sitting in an armchair, holding a smartphone with both hands and focusing calmly on the small screen.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)

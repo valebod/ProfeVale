@@ -13,10 +13,10 @@ source_doi: "arXiv:2612.08082"
 source_title: "Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015–2026"
 source_citation: "Bhardwaj, M. (2026). Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015–2026. arXiv:2612.08082."
 image: "img/primer-empleo-joven-ocupaciones-expuestas-ia.jpg"
-image_alt: "Fotografía editorial en película de 35 mm de un escritorio de estudio luminoso con un cuaderno abierto de apuntes, lápices de grafito, una carpeta azul de proyectos, un teclado y una taza de cerámica terracota junto a una ventana."
+image_alt: "Fotografía editorial en película de 35 mm con luz dorada de la mañana en la entrada de un edificio de oficinas: un joven visto de tres cuartos de espaldas, con camisa azul marino y morral de lona gastado, sube los escalones de piedra frente a las puertas giratorias de vidrio mientras otros transeúntes caminan al fondo."
 has_widget: true
 nano_banana_style: "editorial-35mm"
-nano_banana_prompt: "Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a warm wooden worktable inside a sunlit home office, no people. An open spiral notebook with handwritten pencil notes, a deep ocean blue project folder (#005388), a mechanical pencil, a terracotta ceramic mug (#EE6E0B), a compact keyboard, and a small potted green fern (#75A90F) bathed in warm cream daylight (#FAF7F2). Authentic film grain, shallow depth of field, no readable text, no logos."
+nano_banana_prompt: "Editorial 35mm Kodak Portra 400 street documentary photograph in golden morning light: an unidentifiable young adult seen from a three-quarter rear angle in a navy overshirt and worn canvas messenger bag stepping up stone plaza stairs toward revolving glass doors of a downtown office building."
 ---
 
 ## [hook] Si las tareas iniciales de oficina las hace una máquina, ¿dónde van a aprender el oficio los que recién empiezan?

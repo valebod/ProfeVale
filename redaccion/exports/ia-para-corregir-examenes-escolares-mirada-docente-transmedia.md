@@ -14,7 +14,7 @@
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a warm wooden teacher desk beside a sunlit classroom window, no people. Neatly stacked handwritten paper student essays with subtle pencil margins, a deep ocean blue fountain pen (#005388) and a terracotta orange pen (#EE6E0B), tortoiseshell reading glasses, an open clothbound grade notebook, and a small potted green plant (#75A90F) on warm cream daylight (#FAF7F2). Authentic film grain, shallow depth of field, no readable text, no logos.
+Editorial candid 35mm documentary photograph inside a lived-in high school classroom in warm afternoon light: a teacher in her late 40s with natural skin texture and an olive-green cardigan talks face-to-face with a high-school student over a handwritten essay, chalkboard and maps softly blurred behind.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)

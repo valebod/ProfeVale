@@ -14,7 +14,7 @@
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a warm wooden worktable inside a sunlit home office, no people. An open spiral notebook with handwritten pencil notes, a deep ocean blue project folder (#005388), a mechanical pencil, a terracotta ceramic mug (#EE6E0B), a compact keyboard, and a small potted green fern (#75A90F) bathed in warm cream daylight (#FAF7F2). Authentic film grain, shallow depth of field, no readable text, no logos.
+Editorial 35mm Kodak Portra 400 street documentary photograph in golden morning light: an unidentifiable young adult seen from a three-quarter rear angle in a navy overshirt and worn canvas messenger bag stepping up stone plaza stairs toward revolving glass doors of a downtown office building.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)

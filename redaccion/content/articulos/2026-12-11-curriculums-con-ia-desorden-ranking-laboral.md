@@ -13,10 +13,10 @@ source_doi: "arXiv:2612.05930"
 source_title: "Resume optimization with large language models disrupts candidate rankings in recruitment"
 source_citation: "Di Vece, M., Giannotti, F., Pedreschi, D., & Pappalardo, L. (2026). Resume optimization with large language models disrupts candidate rankings in recruitment. arXiv:2612.05930."
 image: "img/curriculums-con-ia-desorden-ranking-laboral.jpg"
-image_alt: "Fotografía editorial en película de 35 mm de un escritorio de madera luminoso con currículums impresos en papel, una lapicera azul, anteojos de lectura, una taza de cerámica terracota y una pequeña planta verde junto a una ventana."
+image_alt: "Fotografía editorial en película de 35 mm de un pasillo luminoso de sala de espera corporativa con una fila simétrica de siete sillas idénticas gris claro frente a una pared de vidrio esmerilado y hormigón; sobre la primera silla descansan un maletín de cuero marrón cálido y una bufanda de lana doblada."
 has_widget: true
 nano_banana_style: "editorial-35mm"
-nano_banana_prompt: "Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a warm wooden study desk beside a sunlit window, no people. Printed paper resumes neatly arranged with a deep ocean blue fountain pen (#005388), tortoiseshell reading glasses, a warm terracotta ceramic coffee mug (#EE6E0B), a small green desk plant (#75A90F), and soft morning cream light (#FAF7F2). Authentic documentary film grain, shallow depth of field, no readable text, no logos."
+nano_banana_prompt: "Editorial 35mm architectural photograph of a bright minimalist corporate waiting corridor with seven identical pale grey chairs aligned along frosted glass and concrete, repeating geometric daylight shadows, and a single warm cognac leather satchel and folded wool scarf on the foreground chair."
 ---
 
 ## [hook] Si todo el mundo pule su currículum con el mismo asistente automático, ¿qué termina evaluando el filtro de una empresa?

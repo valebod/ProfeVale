@@ -212,6 +212,25 @@ section{position:relative}
 .art-card{display:grid;grid-template-columns:1fr 1fr;border-radius:26px;overflow:hidden;background:#fff;box-shadow:0 30px 70px -40px rgba(19,38,58,.45);text-decoration:none}
 .art-card .txt{padding:clamp(28px,5vw,64px);display:flex;flex-direction:column;gap:18px;justify-content:center}
 .art-card .photo{border-radius:0;aspect-ratio:auto;min-height:340px}
+.home-articles{margin-top:clamp(40px,6vh,68px)}
+.home-articles-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.home-articles-head h3{font-weight:800;font-size:clamp(22px,2.4vw,32px);color:var(--azul);letter-spacing:-.015em}
+.home-articles-head a{font-weight:700;font-size:15px;color:var(--naranja);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.home-articles-head a:hover{text-decoration:underline}
+.home-articles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.home-art{display:flex;flex-direction:column;background:#fff;border-radius:20px;overflow:hidden;text-decoration:none;box-shadow:0 1px 0 rgba(19,38,58,.06),0 20px 44px -28px rgba(19,38,58,.32);transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.home-art:hover{transform:translateY(-4px);box-shadow:0 26px 56px -26px rgba(19,38,58,.42)}
+.home-art-media{aspect-ratio:16/9;background:var(--azul-claro);overflow:hidden}
+.home-art-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.home-art:hover .home-art-media img{transform:scale(1.04)}
+.home-art-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.home-art-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;font-weight:700;color:var(--suave);text-transform:uppercase;letter-spacing:.06em}
+.home-art-cat{color:var(--naranja)}
+.home-art-body h4{font-weight:800;font-size:17px;line-height:1.25;color:var(--azul)}
+.home-art-body p{font-size:14px;line-height:1.5;color:var(--suave);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.home-art-cta{margin-top:auto;padding-top:6px;font-size:13px;font-weight:700;color:var(--azul)}
+@media (max-width:1080px){.home-articles-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){.home-articles-grid{grid-template-columns:1fr}}
 
 /* sobre mí */
 .bio p+p{margin-top:16px}
@@ -237,6 +256,8 @@ footer{position:relative;margin-top:clamp(70px,10vh,120px);padding-top:22px;bord
 footer a{color:#fff;text-decoration:none}
 footer .legal{flex-basis:100%;color:#CFE3F1}
 footer .legal a{text-decoration:underline}
+footer .legal-nav{flex-basis:100%;display:flex;flex-wrap:wrap;gap:8px 20px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,.14)}
+footer .legal-nav a{color:#fff;text-decoration:underline;text-underline-offset:3px;font-weight:600}
 
 /* modal */
 .modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:var(--gut);background:rgba(19,38,58,.82)}
@@ -373,7 +394,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <li><a href="#trabajos">Video production</a></li>
     <li><a href="#videos-ia">AI Videos</a></li>
     <li><a href="#microbit">Micro:bit</a></li>
-    <li><a href="#noticias">AI Articles</a></li>
+    <li><a href="../articulos/en/">AI Articles</a></li>
     <li><a href="#sobre-mi">About me</a></li>
     <li><a href="#faq">FAQ</a></li>
   </ul>
@@ -527,6 +548,98 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </div>
     </a>
+    <div class="home-articles">
+      <div class="home-articles-head">
+        <h3>Latest published articles</h3>
+        <a href="../articulos/en/">Browse all articles →</a>
+      </div>
+      <div class="home-articles-grid">
+      <a class="home-art" href="../articulos/en/carteles-privacidad-aceptar-todo-diseno-manipulador/">
+        <div class="home-art-media">
+          <img src="../articulos/img/carteles-privacidad-aceptar-todo-diseno-manipulador.jpg" alt="35mm editorial documentary photograph over the shoulder inside an evening commuter train: an adult holds a smartphone displaying a minimalist pop-up with an oversized bright orange button and a tiny muted grey option underneath, with blurred city lights outside the window." width="1376" height="768" loading="lazy" decoding="async">
+        </div>
+        <div class="home-art-body">
+          <div class="home-art-meta">
+            <span class="home-art-cat">Surveillance &amp; Privacy</span>
+            <time datetime="2026-12-11">December 11, 2026</time>
+          </div>
+          <h4>The Trap Behind &quot;Accept All&quot;: Why Privacy Pop-Ups Are Designed to Make You Give Up</h4>
+          <p>Many privacy notices follow the letter of the law while hiding choices or wearing users down until they click &quot;Accept all.&quot; A new evaluation framework examines these four traps from the real-world perspective of everyday people.</p>
+          <span class="home-art-cta">Read article →</span>
+        </div>
+      </a>
+      <a class="home-art" href="../articulos/en/curriculums-con-ia-desorden-ranking-laboral/">
+        <div class="home-art-media">
+          <img src="../articulos/img/curriculums-con-ia-desorden-ranking-laboral.jpg" alt="35mm editorial architectural photograph of a bright minimalist corporate waiting corridor with a symmetrical row of seven identical pale grey chairs along a frosted-glass and concrete wall, with a single warm cognac leather satchel and folded wool scarf resting on the foreground chair." width="1376" height="768" loading="lazy" decoding="async">
+        </div>
+        <div class="home-art-body">
+          <div class="home-art-meta">
+            <span class="home-art-cat">Work &amp; Human Dignity</span>
+            <time datetime="2026-12-11">December 11, 2026</time>
+          </div>
+          <h4>AI-Written Resumes and Automated Filters: When Everyone Sounds the Same and Rankings Get Scrambled</h4>
+          <p>When job seekers use language models to rewrite their resumes and companies screen by automated similarity, more than 50% of the top spots change places and unsupported claims appear.</p>
+          <span class="home-art-cta">Read article →</span>
+        </div>
+      </a>
+      <a class="home-art" href="../articulos/en/guias-ia-escuelas-sin-familias-ni-estudiantes/">
+        <div class="home-art-media">
+          <img src="../articulos/img/guias-ia-escuelas-sin-familias-ni-estudiantes.jpg" alt="35mm editorial documentary photograph taken from outside looking through the glass wall of a quiet institutional boardroom with empty chairs and closed folders on the table, while two student backpacks rest outside on a wooden courtyard bench beneath green trees." width="1376" height="768" loading="lazy" decoding="async">
+        </div>
+        <div class="home-art-body">
+          <div class="home-art-meta">
+            <span class="home-art-cat">Childhood &amp; Education</span>
+            <time datetime="2026-12-11">December 11, 2026</time>
+          </div>
+          <h4>AI Guidelines for Schools Written Without Parents or Students: What 36 Official Documents Reveal</h4>
+          <p>A comparative analysis of official school guidelines from 35 U.S. states and Puerto Rico found a 97% focus on privacy and academic integrity, but almost no student participation and zero inclusion of parents as coauthors.</p>
+          <span class="home-art-cta">Read article →</span>
+        </div>
+      </a>
+      <a class="home-art" href="../articulos/en/primer-empleo-joven-ocupaciones-expuestas-ia/">
+        <div class="home-art-media">
+          <img src="../articulos/img/primer-empleo-joven-ocupaciones-expuestas-ia.jpg" alt="35mm editorial street photograph in golden morning light outside a downtown office building: a young adult seen from a three-quarter rear angle in a navy overshirt with a worn canvas messenger bag steps up the stone plaza stairs toward sunlit revolving glass doors while morning commuters pass by." width="1376" height="768" loading="lazy" decoding="async">
+        </div>
+        <div class="home-art-body">
+          <div class="home-art-meta">
+            <span class="home-art-cat">Work &amp; Human Dignity</span>
+            <time datetime="2026-12-11">December 11, 2026</time>
+          </div>
+          <h4>Entry-Level Jobs and Generative AI: What Ten Years of Data Reveal About Young Workers</h4>
+          <p>An analysis of more than ten years of labor surveys shows a 9% drop in the share of workers aged 22 to 25 in occupations heavily exposed to generative AI, underscoring the need to protect entry-level pathways into a profession.</p>
+          <span class="home-art-cta">Read article →</span>
+        </div>
+      </a>
+      <a class="home-art" href="../articulos/en/chatbots-decisiones-gobierno-sesgo-silencioso/">
+        <div class="home-art-media">
+          <img src="../articulos/img/chatbots-decisiones-gobierno-sesgo-silencioso.jpg" alt="35mm editorial architectural photograph inside a historic legislative chamber in warm late-afternoon light, showing curved rows of carved oak benches and brass reading lamps with a lone open modern laptop glowing softly with a blurred chat interface on a foreground desk." width="1376" height="768" loading="lazy" decoding="async">
+        </div>
+        <div class="home-art-body">
+          <div class="home-art-meta">
+            <span class="home-art-cat">Bias &amp; Digital Rights</span>
+            <time datetime="2026-12-10">December 10, 2026</time>
+          </div>
+          <h4>When Those in Power Consult a Chatbot: The Invisible Risk of Drafting Laws with AI</h4>
+          <p>When public officials and lawmakers use AI chatbots to summarize reports or draft public policy, the biases and blind spots of private models can slip into decisions that affect everyone.</p>
+          <span class="home-art-cta">Read article →</span>
+        </div>
+      </a>
+      <a class="home-art" href="../articulos/en/ia-para-corregir-examenes-escolares-mirada-docente/">
+        <div class="home-art-media">
+          <img src="../articulos/img/ia-para-corregir-examenes-escolares-mirada-docente.jpg" alt="35mm candid editorial documentary photograph inside a sunlit high school classroom in the afternoon: a teacher in an olive-green knit cardigan talks face-to-face with a teenager while pointing with a pencil at a handwritten paper on the desk, with a green chalkboard and wall maps softly blurred behind them." width="1376" height="768" loading="lazy" decoding="async">
+        </div>
+        <div class="home-art-body">
+          <div class="home-art-meta">
+            <span class="home-art-cat">Childhood &amp; Education</span>
+            <time datetime="2026-12-10">December 10, 2026</time>
+          </div>
+          <h4>Can AI Grade School Exams? What 19 Teachers Discovered When Testing It in the Classroom</h4>
+          <p>In a pilot experience with 19 school teachers, educators valued AI&#39;s speed at drafting guiding feedback, but distrusted machine-assigned grades and insisted on keeping human judgment in charge.</p>
+          <span class="home-art-cta">Read article →</span>
+        </div>
+      </a>
+      </div>
+    </div>
     <div class="sec-foot"><span></span><a class="top" href="#inicio">Back to top</a></div>
   </div>
 </section>
@@ -618,6 +731,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="logo-circle reveal-photo"><video id="logoVid2" muted playsinline loop preload="metadata" poster="../assets/home/logo-anim-poster.jpg" aria-label="The ProfeVale logo assembles itself"><source src="../assets/home/logo-anim.mp4" type="video/mp4"></video></div>
     </div>
     <footer>
+      <nav class="legal-nav" aria-label="Enlaces legales e institucionales">
+        <a href="../articulos/en/">AI Articles</a>
+        <a href="./editorial/">About &amp; Editorial Policy</a>
+        <a href="./privacidad/">Privacy Policy</a>
+        <a href="./terminos/">Terms &amp; Legal Notice</a>
+        <a href="./contacto/">Contact</a>
+      </nav>
       <span>ProfeVale.IA · PotencIAte · <a href="https://www.youtube.com/channel/UC18zBuJiGGoRhRqn-49vBqg" target="_blank" rel="noopener">CantaLuz</a></span>
       <span><a href="https://ko-fi.com/profevale" target="_blank" rel="noopener">Buy me a coffee</a> · <a href="#inicio">Back to top</a></span>
       <span class="legal">© 2026 ProfeVale.IA · Developed and coordinated by Valeria Alejandra Bodnar (Vale Bodnar) · Esquel, Chubut, Argentina · <a href="https://www.instagram.com/profevale.ia/" target="_blank" rel="noopener">@profevale.ia</a> · <a href="https://www.instagram.com/vale.bodnar/" target="_blank" rel="noopener">@vale.bodnar</a></span>

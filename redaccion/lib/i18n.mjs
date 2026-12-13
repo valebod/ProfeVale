@@ -77,6 +77,10 @@ export const UI_STRINGS = {
     footerCharter: "Carta de Fuentes Verificadas",
     footerRss: "Suscribirse por RSS",
     footerContact: "Contacto editorial",
+    footerEditorial: "Sobre ProfeVale.IA y Política Editorial",
+    footerPrivacy: "Política de Privacidad",
+    footerTerms: "Términos y Aviso Legal",
+    footerContactPage: "Contacto",
     footerTagline: "Esquel / Montevideo · Inteligencia artificial con mirada humana.",
     metaIndexTitle: "Artículos IA | ProfeVale.IA",
     metaIndexDesc:
@@ -172,6 +176,10 @@ export const UI_STRINGS = {
     footerCharter: "Verified Sources Charter",
     footerRss: "Subscribe via RSS",
     footerContact: "Editorial contact",
+    footerEditorial: "About ProfeVale.IA & Editorial Policy",
+    footerPrivacy: "Privacy Policy",
+    footerTerms: "Terms & Legal Notice",
+    footerContactPage: "Contact",
     footerTagline: "Esquel / Montevideo · Artificial intelligence with a human perspective.",
     metaIndexTitle: "AI Articles | ProfeVale.IA",
     metaIndexDesc:
@@ -267,6 +275,10 @@ export const UI_STRINGS = {
     footerCharter: "Carta delle Fonti Verificate",
     footerRss: "Iscriviti via RSS",
     footerContact: "Contatto editoriale",
+    footerEditorial: "Chi è ProfeVale.IA e Politica Editoriale",
+    footerPrivacy: "Informativa sulla Privacy",
+    footerTerms: "Termini e Note Legali",
+    footerContactPage: "Contatti",
     footerTagline: "Esquel / Montevideo · Intelligenza artificiale con sguardo umano.",
     metaIndexTitle: "Articoli IA | ProfeVale.IA",
     metaIndexDesc:
@@ -362,6 +374,10 @@ export const UI_STRINGS = {
     footerCharter: "Charte des Sources Vérifiées",
     footerRss: "S'abonner par RSS",
     footerContact: "Contact éditorial",
+    footerEditorial: "À propos et Politique Éditoriale",
+    footerPrivacy: "Politique de Confidentialité",
+    footerTerms: "Conditions et Mentions Légales",
+    footerContactPage: "Contact",
     footerTagline: "Esquel / Montevideo · L'intelligence artificielle avec un regard humain.",
     metaIndexTitle: "Articles IA | ProfeVale.IA",
     metaIndexDesc:

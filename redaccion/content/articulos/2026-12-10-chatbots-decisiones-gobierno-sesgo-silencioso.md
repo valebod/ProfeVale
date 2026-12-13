@@ -13,10 +13,10 @@ source_doi: "watchdog:algorithmwatch-chatbots-governments-2026"
 source_title: "Could AI Chatbots influence a Government's Decisions?"
 source_citation: "Loi, M., & Marsh, O. (2026). Could AI Chatbots influence a Government's Decisions? (y Chatbots & Democratic Decisionmakers – Guidelines, con C. Helming). Berlín y Zúrich: AlgorithmWatch."
 image: "img/chatbots-decisiones-gobierno-sesgo-silencioso.jpg"
-image_alt: "Fotografía editorial en película de 35 mm de un escritorio público de madera antigua con expedientes en papel atados con cinta azul, una lapicera fuente, anteojos de lectura y una pantalla de computadora portátil ligeramente desenfocada junto a una ventana luminosa."
+image_alt: "Fotografía editorial en película de 35 mm del interior de un recinto legislativo histórico iluminado por luz cálida de tarde, con filas curvas de bancas de roble y lámparas de bronce, y una computadora portátil moderna abierta sobre una banca en primer plano mostrando una interfaz de chat desenfocada."
 has_widget: true
 nano_banana_style: "editorial-35mm"
-nano_banana_prompt: "Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 inside a bright civic study or public office, no people. On a warm oak desk sit stacked paper policy folders tied with deep ocean blue ribbon (#005388), a fountain pen resting on a lined notepad, tortoiseshell reading glasses, a ceramic mug in terracotta orange (#EE6E0B), and a laptop screen softly out of focus in warm cream daylight (#FAF7F2) filtering through tall wooden windows with olive-green trees outside (#75A90F). Authentic documentary grain, no readable text, no logos, no watermarks."
+nano_banana_prompt: "Editorial 35mm architectural photograph inside a sunlit historic parliamentary chamber with curved oak benches, brass lamps, and tall arched windows, with a lone sleek open laptop on a foreground legislator bench glowing softly with an abstract blurred chat interface."
 ---
 
 ## [hook] Si un funcionario resume una ley con un chatbot privado, ¿quién está eligiendo qué argumentos quedan afuera?

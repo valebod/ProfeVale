@@ -212,6 +212,25 @@ section{position:relative}
 .art-card{display:grid;grid-template-columns:1fr 1fr;border-radius:26px;overflow:hidden;background:#fff;box-shadow:0 30px 70px -40px rgba(19,38,58,.45);text-decoration:none}
 .art-card .txt{padding:clamp(28px,5vw,64px);display:flex;flex-direction:column;gap:18px;justify-content:center}
 .art-card .photo{border-radius:0;aspect-ratio:auto;min-height:340px}
+.home-articles{margin-top:clamp(40px,6vh,68px)}
+.home-articles-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.home-articles-head h3{font-weight:800;font-size:clamp(22px,2.4vw,32px);color:var(--azul);letter-spacing:-.015em}
+.home-articles-head a{font-weight:700;font-size:15px;color:var(--naranja);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.home-articles-head a:hover{text-decoration:underline}
+.home-articles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.home-art{display:flex;flex-direction:column;background:#fff;border-radius:20px;overflow:hidden;text-decoration:none;box-shadow:0 1px 0 rgba(19,38,58,.06),0 20px 44px -28px rgba(19,38,58,.32);transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.home-art:hover{transform:translateY(-4px);box-shadow:0 26px 56px -26px rgba(19,38,58,.42)}
+.home-art-media{aspect-ratio:16/9;background:var(--azul-claro);overflow:hidden}
+.home-art-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.home-art:hover .home-art-media img{transform:scale(1.04)}
+.home-art-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.home-art-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;font-weight:700;color:var(--suave);text-transform:uppercase;letter-spacing:.06em}
+.home-art-cat{color:var(--naranja)}
+.home-art-body h4{font-weight:800;font-size:17px;line-height:1.25;color:var(--azul)}
+.home-art-body p{font-size:14px;line-height:1.5;color:var(--suave);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.home-art-cta{margin-top:auto;padding-top:6px;font-size:13px;font-weight:700;color:var(--azul)}
+@media (max-width:1080px){.home-articles-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){.home-articles-grid{grid-template-columns:1fr}}
 
 /* sobre mí */
 .bio p+p{margin-top:16px}
@@ -237,6 +256,8 @@ footer{position:relative;margin-top:clamp(70px,10vh,120px);padding-top:22px;bord
 footer a{color:#fff;text-decoration:none}
 footer .legal{flex-basis:100%;color:#CFE3F1}
 footer .legal a{text-decoration:underline}
+footer .legal-nav{flex-basis:100%;display:flex;flex-wrap:wrap;gap:8px 20px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,.14)}
+footer .legal-nav a{color:#fff;text-decoration:underline;text-underline-offset:3px;font-weight:600}
 
 /* modal */
 .modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:var(--gut);background:rgba(19,38,58,.82)}
@@ -373,7 +394,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <li><a href="#trabajos">Production vidéo</a></li>
     <li><a href="#videos-ia">Vidéos IA</a></li>
     <li><a href="#microbit">Micro:bit</a></li>
-    <li><a href="#noticias">Articles IA</a></li>
+    <li><a href="../articulos/fr/">Articles IA</a></li>
     <li><a href="#sobre-mi">À propos</a></li>
     <li><a href="#faq">Questions</a></li>
   </ul>
@@ -527,6 +548,98 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </div>
     </a>
+    <div class="home-articles">
+      <div class="home-articles-head">
+        <h3>Derniers articles publiés</h3>
+        <a href="../articulos/fr/">Voir tous les articles →</a>
+      </div>
+      <div class="home-articles-grid">
+      <a class="home-art" href="../articulos/fr/carteles-privacidad-aceptar-todo-diseno-manipulador/">
+        <div class="home-art-media">
+          <img src="../articulos/img/carteles-privacidad-aceptar-todo-diseno-manipulador.jpg" alt="Photographie éditoriale argentique 35 mm par-dessus l&#39;épaule dans un train de banlieue au crépuscule : les mains d&#39;un adulte tiennent un smartphone affichant une fenêtre dominée par un grand bouton orange vif et une minuscule option grise presque invisible en dessous, avec les lumières floues de la ville derrière la vitre." width="1376" height="768" loading="lazy" decoding="async">
+        </div>
+        <div class="home-art-body">
+          <div class="home-art-meta">
+            <span class="home-art-cat">Surveillance et Vie Privée</span>
+            <time datetime="2026-12-11">11 décembre 2026</time>
+          </div>
+          <h4>Le piège derrière « Tout accepter » : pourquoi les bandeaux de confidentialité sont pensés pour vous faire céder</h4>
+          <p>De nombreux bandeaux de confidentialité respectent la loi en apparence, mais dissimulent les choix ou épuisent les internautes jusqu&#39;à les pousser à tout accepter. Un nouveau cadre d&#39;évaluation analyse ces quatre pièges à partir de l&#39;expérience réelle des personnes.</p>
+          <span class="home-art-cta">Lire l&#39;article →</span>
+        </div>
+      </a>
+      <a class="home-art" href="../articulos/fr/curriculums-con-ia-desorden-ranking-laboral/">
+        <div class="home-art-media">
+          <img src="../articulos/img/curriculums-con-ia-desorden-ranking-laboral.jpg" alt="Photographie éditoriale d&#39;architecture en 35 mm d&#39;un couloir d&#39;attente lumineux d&#39;entreprise présentant une rangée symétrique de sept chaises gris clair identiques le long d&#39;une paroi en verre dépoli et béton, avec un seul cartable en cuir cognac et une écharpe en laine pliée posés sur la première chaise." width="1376" height="768" loading="lazy" decoding="async">
+        </div>
+        <div class="home-art-body">
+          <div class="home-art-meta">
+            <span class="home-art-cat">Travail et Dignité Humaine</span>
+            <time datetime="2026-12-11">11 décembre 2026</time>
+          </div>
+          <h4>CV rédigés avec l’IA et filtres automatiques : quand tous se ressemblent et que le classement se dérègle</h4>
+          <p>Lorsque les candidats utilisent des modèles de langage pour réécrire leur CV et que les entreprises trient par similitude automatique, plus de 50 % des premières places changent de titulaire et des phrases sans fondement apparaissent.</p>
+          <span class="home-art-cta">Lire l&#39;article →</span>
+        </div>
+      </a>
+      <a class="home-art" href="../articulos/fr/guias-ia-escuelas-sin-familias-ni-estudiantes/">
+        <div class="home-art-media">
+          <img src="../articulos/img/guias-ia-escuelas-sin-familias-ni-estudiantes.jpg" alt="Photographie éditoriale documentaire en 35 mm prise de l&#39;extérieur à travers la paroi vitrée d&#39;une salle de réunion institutionnelle aux chaises vides et dossiers fermés sur la table, tandis qu&#39;à l&#39;extérieur deux sacs d&#39;école reposent sur un banc en bois dans la cour arborée." width="1376" height="768" loading="lazy" decoding="async">
+        </div>
+        <div class="home-art-body">
+          <div class="home-art-meta">
+            <span class="home-art-cat">Enfance et Éducation</span>
+            <time datetime="2026-12-11">11 décembre 2026</time>
+          </div>
+          <h4>Des guides sur l’IA pour les écoles rédigés sans parents ni élèves : ce que révèlent 36 documents officiels</h4>
+          <p>Une analyse comparative de guides scolaires officiels de 35 États et de Porto Rico révèle que 97 % mettent l’accent sur la confidentialité et l’intégrité académique, mais avec une participation quasi nulle des élèves et aucune inclusion des parents comme coauteurs.</p>
+          <span class="home-art-cta">Lire l&#39;article →</span>
+        </div>
+      </a>
+      <a class="home-art" href="../articulos/fr/primer-empleo-joven-ocupaciones-expuestas-ia/">
+        <div class="home-art-media">
+          <img src="../articulos/img/primer-empleo-joven-ocupaciones-expuestas-ia.jpg" alt="Photographie éditoriale de rue en 35 mm dans la lumière dorée du matin devant un immeuble de bureaux : un jeune adulte vu de trois quarts dos, en surchemise bleu marine avec une besace en toile usée, gravit les marches de pierre vers les portes tournantes vitrées tandis que des passants circulent en arrière-plan." width="1376" height="768" loading="lazy" decoding="async">
+        </div>
+        <div class="home-art-body">
+          <div class="home-art-meta">
+            <span class="home-art-cat">Travail et Dignité Humaine</span>
+            <time datetime="2026-12-11">11 décembre 2026</time>
+          </div>
+          <h4>Le premier emploi face à l&#39;IA générative : ce que révèlent dix ans de données sur les jeunes travailleurs</h4>
+          <p>Une analyse portant sur plus de dix ans d&#39;enquêtes sur l&#39;emploi montre une baisse de 9 % de la part des jeunes de 22 à 25 ans dans les métiers fortement exposés à l&#39;IA générative, nous invitant à préserver les portes d&#39;entrée dans la vie active.</p>
+          <span class="home-art-cta">Lire l&#39;article →</span>
+        </div>
+      </a>
+      <a class="home-art" href="../articulos/fr/chatbots-decisiones-gobierno-sesgo-silencioso/">
+        <div class="home-art-media">
+          <img src="../articulos/img/chatbots-decisiones-gobierno-sesgo-silencioso.jpg" alt="Photographie éditoriale d&#39;architecture en 35 mm à l&#39;intérieur d&#39;un hémicycle législatif historique baigné de lumière dorée de fin d&#39;après-midi, avec des rangées courbes de bancs en chêne et lampes en laiton, et un ordinateur portable moderne ouvert au premier plan affichant une interface de chat floutée." width="1376" height="768" loading="lazy" decoding="async">
+        </div>
+        <div class="home-art-body">
+          <div class="home-art-meta">
+            <span class="home-art-cat">Biais et Droits Numériques</span>
+            <time datetime="2026-12-10">10 décembre 2026</time>
+          </div>
+          <h4>Quand le pouvoir consulte un chatbot : le risque invisible de rédiger des lois avec l&#39;intelligence artificielle</h4>
+          <p>Lorsque des fonctionnaires et des élus utilisent des chatbots d&#39;intelligence artificielle pour synthétiser des rapports ou rédiger des projets de politiques publiques, les biais et omissions de modèles privés peuvent s&#39;infiltrer dans des décisions qui concernent l&#39;ensemble des citoyens.</p>
+          <span class="home-art-cta">Lire l&#39;article →</span>
+        </div>
+      </a>
+      <a class="home-art" href="../articulos/fr/ia-para-corregir-examenes-escolares-mirada-docente/">
+        <div class="home-art-media">
+          <img src="../articulos/img/ia-para-corregir-examenes-escolares-mirada-docente.jpg" alt="Photographie éditoriale documentaire sur le vif en 35 mm dans une salle de classe lumineuse l&#39;après-midi : une enseignante en cardigan vert olive échange face à face avec un lycéen en pointant au crayon une copie manuscrite sur le bureau, avec le tableau vert et des cartes floutés à l&#39;arrière-plan." width="1376" height="768" loading="lazy" decoding="async">
+        </div>
+        <div class="home-art-body">
+          <div class="home-art-meta">
+            <span class="home-art-cat">Enfance et Éducation</span>
+            <time datetime="2026-12-10">10 décembre 2026</time>
+          </div>
+          <h4>Une IA peut-elle corriger des copies scolaires ? Ce que 19 enseignants ont découvert en la testant en classe</h4>
+          <p>Lors d&#39;une expérience pilote menée auprès de 19 enseignants, ces derniers ont apprécié la rapidité de l&#39;IA pour rédiger des commentaires constructifs, mais se sont méfiés des notes attribuées par des machines et ont exigé de préserver le jugement humain.</p>
+          <span class="home-art-cta">Lire l&#39;article →</span>
+        </div>
+      </a>
+      </div>
+    </div>
     <div class="sec-foot"><span></span><a class="top" href="#inicio">Haut de page</a></div>
   </div>
 </section>
@@ -618,6 +731,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="logo-circle reveal-photo"><video id="logoVid2" muted playsinline loop preload="metadata" poster="../assets/home/logo-anim-poster.jpg" aria-label="Le logo de ProfeVale s&#39;assemble tout seul"><source src="../assets/home/logo-anim.mp4" type="video/mp4"></video></div>
     </div>
     <footer>
+      <nav class="legal-nav" aria-label="Enlaces legales e institucionales">
+        <a href="../articulos/fr/">Articles IA</a>
+        <a href="./editorial/">À propos et Politique Éditoriale</a>
+        <a href="./privacidad/">Politique de Confidentialité</a>
+        <a href="./terminos/">Conditions et Mentions Légales</a>
+        <a href="./contacto/">Contact</a>
+      </nav>
       <span>ProfeVale.IA · PotencIAte · <a href="https://www.youtube.com/channel/UC18zBuJiGGoRhRqn-49vBqg" target="_blank" rel="noopener">CantaLuz</a></span>
       <span><a href="https://ko-fi.com/profevale" target="_blank" rel="noopener">Offrez-moi un café</a> · <a href="#inicio">Haut de page</a></span>
       <span class="legal">© 2026 ProfeVale.IA · Développé et coordonné par Valeria Alejandra Bodnar (Vale Bodnar) · Esquel, Chubut, Argentine · <a href="https://www.instagram.com/profevale.ia/" target="_blank" rel="noopener">@profevale.ia</a> · <a href="https://www.instagram.com/vale.bodnar/" target="_blank" rel="noopener">@vale.bodnar</a></span>

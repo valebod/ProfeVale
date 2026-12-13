@@ -2,7 +2,7 @@
 
 **Autora y dirección editorial:** Valeria Alejandra Bodnar (Profe Vale)  
 **Sitio web:** [https://profevale.com.ar/articulos/](https://profevale.com.ar/articulos/)  
-**Edición generada:** 2026-12-12  
+**Edición generada:** 2026-12-13  
 **Artículos incluidos:** 42 (100% verificados contra la lista blanca académica y de observatorios)
 
 Este documento reúne los guiones listos para locución en ElevenLabs (2 minutos con pausas y pronunciación), los guiones de Social Reel de 45 segundos (gancho visual de 3 segundos, b-roll y textos en pantalla) y los prompts de Nano Banana Pro para cada nota publicada.
@@ -22,7 +22,7 @@ Este documento reúne los guiones listos para locución en ElevenLabs (2 minutos
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a sunlit oak cafe table, no people. Sitting neatly are an open clothbound notebook, a classic brass magnifying glass, tortoiseshell reading glasses, an antique key tied with deep ocean blue ribbon (#005388), a warm terracotta ceramic teacup (#EE6E0B), and soft green foliage outside the window (#75A90F) in warm cream daylight (#FAF7F2). Authentic film grain, shallow depth of field, no readable text, no logos.
+Editorial 35mm Kodak Portra documentary photograph inside a dim evening commuter train: over-the-shoulder view of a middle-aged adult's hands holding a smartphone displaying a text-free minimalist modal overlay with an oversized glowing orange button and a tiny barely-visible grey option underneath, cool twilight blue and warm city bokeh outside the window, natural film grain.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -69,7 +69,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Contame si no te pasó alguna vez: entrás r�
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a warm wooden study desk beside a sunlit window, no people. Printed paper resumes neatly arranged with a deep ocean blue fountain pen (#005388), tortoiseshell reading glasses, a warm terracotta ceramic coffee mug (#EE6E0B), a small green desk plant (#75A90F), and soft morning cream light (#FAF7F2). Authentic documentary film grain, shallow depth of field, no readable text, no logos.
+Editorial 35mm architectural photograph of a bright minimalist corporate waiting corridor with seven identical pale grey chairs aligned along frosted glass and concrete, repeating geometric daylight shadows, and a single warm cognac leather satchel and folded wool scarf on the foreground chair.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -118,7 +118,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero charlar sobre algo que está pasan
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a warm wooden classroom table beside a bright school window, no people. Neatly stacked school notebooks, colored pencils, a wooden ruler, a deep ocean blue ring-bound policy binder (#005388), a terracotta ceramic cup (#EE6E0B), and green tree leaves visible outside (#75A90F) in warm cream daylight (#FAF7F2). Authentic documentary film grain, shallow depth of field, no readable text, no logos.
+Editorial 35mm documentary photograph looking from outside through the floor-to-ceiling glass wall of a quiet school boardroom with empty office chairs and closed policy folders on the table, while colorful student backpacks rest outside on a sunlit wooden courtyard bench near green trees.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -165,7 +165,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero invitarte a mirar cómo se están 
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a warm wooden worktable inside a sunlit home office, no people. An open spiral notebook with handwritten pencil notes, a deep ocean blue project folder (#005388), a mechanical pencil, a terracotta ceramic mug (#EE6E0B), a compact keyboard, and a small potted green fern (#75A90F) bathed in warm cream daylight (#FAF7F2). Authentic film grain, shallow depth of field, no readable text, no logos.
+Editorial 35mm Kodak Portra 400 street documentary photograph in golden morning light: an unidentifiable young adult seen from a three-quarter rear angle in a navy overshirt and worn canvas messenger bag stepping up stone plaza stairs toward revolving glass doors of a downtown office building.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -214,7 +214,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Cuando charlo con madres, padres o docentes, 
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 inside a bright civic study or public office, no people. On a warm oak desk sit stacked paper policy folders tied with deep ocean blue ribbon (#005388), a fountain pen resting on a lined notepad, tortoiseshell reading glasses, a ceramic mug in terracotta orange (#EE6E0B), and a laptop screen softly out of focus in warm cream daylight (#FAF7F2) filtering through tall wooden windows with olive-green trees outside (#75A90F). Authentic documentary grain, no readable text, no logos, no watermarks.
+Editorial 35mm architectural photograph inside a sunlit historic parliamentary chamber with curved oak benches, brass lamps, and tall arched windows, with a lone sleek open laptop on a foreground legislator bench glowing softly with an abstract blurred chat interface.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -263,7 +263,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Muchas veces hablamos de cómo la inteligenci
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a warm wooden teacher desk beside a sunlit classroom window, no people. Neatly stacked handwritten paper student essays with subtle pencil margins, a deep ocean blue fountain pen (#005388) and a terracotta orange pen (#EE6E0B), tortoiseshell reading glasses, an open clothbound grade notebook, and a small potted green plant (#75A90F) on warm cream daylight (#FAF7F2). Authentic film grain, shallow depth of field, no readable text, no logos.
+Editorial candid 35mm documentary photograph inside a lived-in high school classroom in warm afternoon light: a teacher in her late 40s with natural skin texture and an olive-green cardigan talks face-to-face with a high-school student over a handwritten essay, chalkboard and maps softly blurred behind.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
@@ -361,7 +361,7 @@ Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero compartirte una frase que resume m
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a sunny kitchen wooden table, no people. Sitting neatly are a large-print paper address notebook with a ballpoint pen, tortoiseshell reading glasses, a warm terracotta ceramic teacup (#EE6E0B), a blue weekly pill organizer (#005388), and a modern smartphone resting calmly beside a small green houseplant (#75A90F) in soft morning cream light (#FAF7F2). Authentic documentary film grain, shallow depth of field, no readable text, no logos.
+Editorial 35mm Kodak Portra documentary photograph in a sunlit room beside sheer curtains: an older man in his early 70s with authentic natural skin texture, wrinkles, reading glasses, and a navy wool sweater sitting in an armchair, holding a smartphone with both hands and focusing calmly on the small screen.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)

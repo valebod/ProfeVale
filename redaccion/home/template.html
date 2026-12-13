@@ -208,6 +208,25 @@ section{position:relative}
 .art-card{display:grid;grid-template-columns:1fr 1fr;border-radius:26px;overflow:hidden;background:#fff;box-shadow:0 30px 70px -40px rgba(19,38,58,.45);text-decoration:none}
 .art-card .txt{padding:clamp(28px,5vw,64px);display:flex;flex-direction:column;gap:18px;justify-content:center}
 .art-card .photo{border-radius:0;aspect-ratio:auto;min-height:340px}
+.home-articles{margin-top:clamp(40px,6vh,68px)}
+.home-articles-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.home-articles-head h3{font-weight:800;font-size:clamp(22px,2.4vw,32px);color:var(--azul);letter-spacing:-.015em}
+.home-articles-head a{font-weight:700;font-size:15px;color:var(--naranja);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.home-articles-head a:hover{text-decoration:underline}
+.home-articles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.home-art{display:flex;flex-direction:column;background:#fff;border-radius:20px;overflow:hidden;text-decoration:none;box-shadow:0 1px 0 rgba(19,38,58,.06),0 20px 44px -28px rgba(19,38,58,.32);transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.home-art:hover{transform:translateY(-4px);box-shadow:0 26px 56px -26px rgba(19,38,58,.42)}
+.home-art-media{aspect-ratio:16/9;background:var(--azul-claro);overflow:hidden}
+.home-art-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.home-art:hover .home-art-media img{transform:scale(1.04)}
+.home-art-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.home-art-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;font-weight:700;color:var(--suave);text-transform:uppercase;letter-spacing:.06em}
+.home-art-cat{color:var(--naranja)}
+.home-art-body h4{font-weight:800;font-size:17px;line-height:1.25;color:var(--azul)}
+.home-art-body p{font-size:14px;line-height:1.5;color:var(--suave);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.home-art-cta{margin-top:auto;padding-top:6px;font-size:13px;font-weight:700;color:var(--azul)}
+@media (max-width:1080px){.home-articles-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){.home-articles-grid{grid-template-columns:1fr}}
 
 /* sobre mí */
 .bio p+p{margin-top:16px}
@@ -233,6 +252,8 @@ footer{position:relative;margin-top:clamp(70px,10vh,120px);padding-top:22px;bord
 footer a{color:#fff;text-decoration:none}
 footer .legal{flex-basis:100%;color:#CFE3F1}
 footer .legal a{text-decoration:underline}
+footer .legal-nav{flex-basis:100%;display:flex;flex-wrap:wrap;gap:8px 20px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,.14)}
+footer .legal-nav a{color:#fff;text-decoration:underline;text-underline-offset:3px;font-weight:600}
 
 /* modal */
 .modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:var(--gut);background:rgba(19,38,58,.82)}
@@ -369,7 +390,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <li><a href="#trabajos">{{nav.trabajos}}</a></li>
     <li><a href="#videos-ia">{{nav.videosIa}}</a></li>
     <li><a href="#microbit">{{nav.microbit}}</a></li>
-    <li><a href="#noticias">{{nav.articulos}}</a></li>
+    <li><a href="{{articlesPath}}">{{nav.articulos}}</a></li>
     <li><a href="#sobre-mi">{{nav.sobreMi}}</a></li>
     <li><a href="#faq">{{nav.faq}}</a></li>
   </ul>
@@ -521,6 +542,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </div>
     </a>
+    {{latestArticlesHtml}}
     <div class="sec-foot"><span></span><a class="top" href="#inicio">{{footer.backToTop}}</a></div>
   </div>
 </section>
@@ -594,6 +616,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="logo-circle reveal-photo"><video id="logoVid2" muted playsinline loop preload="metadata" poster="{{rootPrefix}}assets/home/logo-anim-poster.jpg" aria-label="{{contacto.logoAria}}"><source src="{{rootPrefix}}assets/home/logo-anim.mp4" type="video/mp4"></video></div>
     </div>
     <footer>
+      <nav class="legal-nav" aria-label="Enlaces legales e institucionales">
+        <a href="{{articlesPath}}">{{nav.articulos}}</a>
+        <a href="{{legalEditorialHref}}">{{footer.editorial}}</a>
+        <a href="{{legalPrivacyHref}}">{{footer.privacy}}</a>
+        <a href="{{legalTermsHref}}">{{footer.terms}}</a>
+        <a href="{{legalContactHref}}">{{footer.contact}}</a>
+      </nav>
       <span>ProfeVale.IA · PotencIAte · <a href="https://www.youtube.com/channel/UC18zBuJiGGoRhRqn-49vBqg" target="_blank" rel="noopener">CantaLuz</a></span>
       <span><a href="https://ko-fi.com/profevale" target="_blank" rel="noopener">{{footer.kofi}}</a> · <a href="#inicio">{{footer.backToTop}}</a></span>
       <span class="legal">{{footer.legalPrefix}} · <a href="https://www.instagram.com/profevale.ia/" target="_blank" rel="noopener">@profevale.ia</a> · <a href="https://www.instagram.com/vale.bodnar/" target="_blank" rel="noopener">@vale.bodnar</a></span>

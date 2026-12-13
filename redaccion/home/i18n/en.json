@@ -230,6 +230,9 @@
     "titleHtml": "<span class=\"word\">My</span> <span class=\"word\">articles</span> <span class=\"word\">on</span> <span class=\"f2 word\" style=\"font-size:1.1em\">AI</span>",
     "lead": "Articles backed by verified sources to understand artificial intelligence without jargon and strengthen critical thinking.",
     "cta": "Read AI Articles",
+    "latestHeading": "Latest published articles",
+    "readMore": "Read article →",
+    "viewAll": "Browse all articles",
     "laptopBar": "articles",
     "laptopKicker": "AI Articles · today",
     "laptopHeadline": "AI at work: what changes and what stays human"
@@ -306,6 +309,10 @@
   "footer": {
     "kofi": "Buy me a coffee",
     "backToTop": "Back to top",
+    "editorial": "About & Editorial Policy",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Legal Notice",
+    "contact": "Contact",
     "legalPrefix": "© 2026 ProfeVale.IA · Developed and coordinated by Valeria Alejandra Bodnar (Vale Bodnar) · Esquel, Chubut, Argentina"
   },
   "ui": {

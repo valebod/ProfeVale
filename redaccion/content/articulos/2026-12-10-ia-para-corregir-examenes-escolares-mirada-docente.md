@@ -13,10 +13,10 @@ source_doi: "arXiv:2506.07955"
 source_title: "Implementation Considerations for Automated AI Grading of Student Work"
 source_citation: "Tian, Z., Liu, A., Esbenshade, L., Sarkar, S., Zhang, Z., He, K., & Sun, M. (2025). Implementation Considerations for Automated AI Grading of Student Work. University of Washington & Hensun Innovation. arXiv:2506.07955."
 image: "img/ia-para-corregir-examenes-escolares-mirada-docente.jpg"
-image_alt: "Fotografía editorial en película de 35 mm del escritorio de un docente en un aula soleada, con pruebas escritas a mano en papel, una lapicera roja junto a una azul, anteojos de lectura, una taza de cerámica y una libreta de notas abierta."
+image_alt: "Fotografía editorial en película de 35 mm dentro de un aula escolar luminosa por la tarde: una docente con cárdigan verde oliva conversa cara a cara con un estudiante secundario mientras señala con un lápiz una hoja escrita a mano sobre el pupitre, con el pizarrón verde y mapas desenfocados al fondo."
 has_widget: true
 nano_banana_style: "editorial-35mm"
-nano_banana_prompt: "Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a warm wooden teacher desk beside a sunlit classroom window, no people. Neatly stacked handwritten paper student essays with subtle pencil margins, a deep ocean blue fountain pen (#005388) and a terracotta orange pen (#EE6E0B), tortoiseshell reading glasses, an open clothbound grade notebook, and a small potted green plant (#75A90F) on warm cream daylight (#FAF7F2). Authentic film grain, shallow depth of field, no readable text, no logos."
+nano_banana_prompt: "Editorial candid 35mm documentary photograph inside a lived-in high school classroom in warm afternoon light: a teacher in her late 40s with natural skin texture and an olive-green cardigan talks face-to-face with a high-school student over a handwritten essay, chalkboard and maps softly blurred behind."
 ---
 
 ## [hook] Cuando el domingo a la noche quedan cuarenta exámenes por corregir, ¿le confiarías la nota final a una máquina?

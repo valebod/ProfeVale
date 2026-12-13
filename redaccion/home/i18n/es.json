@@ -230,6 +230,9 @@
     "titleHtml": "<span class=\"word\">Mis</span> <span class=\"word\">artículos</span> <span class=\"word\">sobre</span> <span class=\"f2 word\" style=\"font-size:1.1em\">IA</span>",
     "lead": "Artículos respaldados por fuentes verificadas, para comprender la inteligencia artificial sin jerga y fortalecer nuestro pensamiento crítico.",
     "cta": "Leer Artículos IA",
+    "latestHeading": "Últimos artículos publicados",
+    "readMore": "Leer nota →",
+    "viewAll": "Ver todos los artículos",
     "laptopBar": "artículos",
     "laptopKicker": "Artículos IA · hoy",
     "laptopHeadline": "La IA en el trabajo: qué cambia y qué no"
@@ -306,6 +309,10 @@
   "footer": {
     "kofi": "Invitame un cafecito",
     "backToTop": "Volver al principio",
+    "editorial": "Sobre ProfeVale.IA y Política Editorial",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos y Aviso Legal",
+    "contact": "Contacto",
     "legalPrefix": "© 2026 ProfeVale.IA · Desarrollado y coordinado por Valeria Alejandra Bodnar (Vale Bodnar) · Esquel, Chubut, Argentina"
   },
   "ui": {

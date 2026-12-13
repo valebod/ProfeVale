@@ -13,10 +13,10 @@ source_doi: "arXiv:2611.06762"
 source_title: "U.S. State Guidance on AI in K-12 Education: A Comparative Content and Citation Analysis"
 source_citation: "Memon, S. A., Gueorguieva, A.-M., Kumar, A., Wang, L. L., West, J. D., & Weber, N. (2026). U.S. State Guidance on AI in K-12 Education: A Comparative Content and Citation Analysis. arXiv:2611.06762."
 image: "img/guias-ia-escuelas-sin-familias-ni-estudiantes.jpg"
-image_alt: "Fotografía editorial en película de 35 mm de una mesa escolar de madera luminosa con cuadernos abiertos, lápices de colores, una regla de madera, una carpeta azul anillada y una taza de cerámica junto a una ventana con árboles verdes."
+image_alt: "Fotografía editorial en película de 35 mm tomada desde el patio exterior mirando a través de la pared de vidrio de una sala de reuniones institucional con sillas vacías y carpetas cerradas sobre la mesa, mientras del lado de afuera descansan dos mochilas escolares sobre un banco de madera bajo los árboles."
 has_widget: true
 nano_banana_style: "editorial-35mm"
-nano_banana_prompt: "Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a warm wooden classroom table beside a bright school window, no people. Neatly stacked school notebooks, colored pencils, a wooden ruler, a deep ocean blue ring-bound policy binder (#005388), a terracotta ceramic cup (#EE6E0B), and green tree leaves visible outside (#75A90F) in warm cream daylight (#FAF7F2). Authentic documentary film grain, shallow depth of field, no readable text, no logos."
+nano_banana_prompt: "Editorial 35mm documentary photograph looking from outside through the floor-to-ceiling glass wall of a quiet school boardroom with empty office chairs and closed policy folders on the table, while colorful student backpacks rest outside on a sunlit wooden courtyard bench near green trees."
 ---
 
 ## [hook] ¿Tiene sentido escribir las reglas sobre inteligencia artificial en la escuela sin preguntarles nada a las familias ni a los chicos?

@@ -13,10 +13,10 @@ source_doi: "arXiv:2612.12437"
 source_title: "UsersFirst: A User-Centric Threat Modeling Framework for Privacy Notice and Choice"
 source_citation: "Sadeh, N., Cranor, L., Habib, H., Wang, T., Li, A., Chandrahasan, P., Gong, B., Gopi, G., Jain, A., Ko, S. Y., Liu, R., Maurya, Y., Pon, J., Qiu, Y., Rivera-Lanas, M., & Song, Z. (2026). UsersFirst: A User-Centric Threat Modeling Framework for Privacy Notice and Choice. arXiv:2612.12437."
 image: "img/carteles-privacidad-aceptar-todo-diseno-manipulador.jpg"
-image_alt: "Fotografía editorial en película de 35 mm de una mesa de madera clara junto a una ventana soleada, con una libreta abierta, una lupa de lectura, anteojos de carey, una llave metálica con cinta azul y una taza de cerámica terracota."
+image_alt: "Fotografía editorial en película de 35 mm desde atrás del hombro en un tren suburbano al anochecer: las manos de una persona adulta sostienen un teléfono celular cuya pantalla muestra un cartel emergente con un gran botón naranja llamativo y una opción gris casi invisible debajo, con luces desenfocadas de la ciudad tras la ventanilla."
 has_widget: true
 nano_banana_style: "editorial-35mm"
-nano_banana_prompt: "Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a sunlit oak cafe table, no people. Sitting neatly are an open clothbound notebook, a classic brass magnifying glass, tortoiseshell reading glasses, an antique key tied with deep ocean blue ribbon (#005388), a warm terracotta ceramic teacup (#EE6E0B), and soft green foliage outside the window (#75A90F) in warm cream daylight (#FAF7F2). Authentic film grain, shallow depth of field, no readable text, no logos."
+nano_banana_prompt: "Editorial 35mm Kodak Portra documentary photograph inside a dim evening commuter train: over-the-shoulder view of a middle-aged adult's hands holding a smartphone displaying a text-free minimalist modal overlay with an oversized glowing orange button and a tiny barely-visible grey option underneath, cool twilight blue and warm city bokeh outside the window, natural film grain."
 ---
 
 ## [hook] Cuando entrás a leer una noticia y te tapa la pantalla un cartel gigante con un botón brillante que dice «Aceptar todo», ¿estás eligiendo libremente?

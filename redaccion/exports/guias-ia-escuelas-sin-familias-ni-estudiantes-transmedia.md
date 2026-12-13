@@ -14,7 +14,7 @@
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a warm wooden classroom table beside a bright school window, no people. Neatly stacked school notebooks, colored pencils, a wooden ruler, a deep ocean blue ring-bound policy binder (#005388), a terracotta ceramic cup (#EE6E0B), and green tree leaves visible outside (#75A90F) in warm cream daylight (#FAF7F2). Authentic documentary film grain, shallow depth of field, no readable text, no logos.
+Editorial 35mm documentary photograph looking from outside through the floor-to-ceiling glass wall of a quiet school boardroom with empty office chairs and closed policy folders on the table, while colorful student backpacks rest outside on a sunlit wooden courtyard bench near green trees.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)

@@ -14,7 +14,7 @@
 ### Prompt sugerido para Nano Banana Pro (Antigravity)
 
 ```text
-Editorial 35mm documentary still-life photograph shot on Kodak Portra 400 on a warm wooden study desk beside a sunlit window, no people. Printed paper resumes neatly arranged with a deep ocean blue fountain pen (#005388), tortoiseshell reading glasses, a warm terracotta ceramic coffee mug (#EE6E0B), a small green desk plant (#75A90F), and soft morning cream light (#FAF7F2). Authentic documentary film grain, shallow depth of field, no readable text, no logos.
+Editorial 35mm architectural photograph of a bright minimalist corporate waiting corridor with seven identical pale grey chairs aligned along frosted glass and concrete, repeating geometric daylight shadows, and a single warm cognac leather satchel and folded wool scarf on the foreground chair.
 ```
 
 ### Guion de Podcast / Voz para ElevenLabs (~2 minutos)

@@ -8,6 +8,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { escapeHtml } from "../lib/markdown.mjs";
+import { formatDateForLang, UI_STRINGS } from "../lib/i18n.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REDACCION_ROOT = path.resolve(__dirname, "..");
@@ -47,7 +48,64 @@ function buildLangSwitcher(currentLang) {
 
 function buildAutoDetectScript(currentLang) {
   if (currentLang !== "es") return "";
-  return `<script>(function(){try{if(/bot|crawl|spider|slurp|bingpreview|googlebot|duckduckbot|yandex|baiduspider|facebookexternalhit|twitterbot|whatsapp|linkedinbot/i.test(navigator.userAgent))return;var s={es:1,en:1,it:1,fr:1};var p=localStorage.getItem('pv_lang');var t=p&&s[p]?p:null;if(!t){var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'es'];for(var i=0;i<ls.length;i++){var c=String(ls[i]||'').toLowerCase().slice(0,2);if(s[c]){t=c;break;}}}if(!t||t==='es')return;var m={en:'./en/',it:'./it/',fr:'./fr/'};if(m[t])location.replace(m[t]+location.hash);}catch(e){}})();</script>`;
+  // Solo aplica redirección si la persona eligió explícitamente otro idioma en el selector manual (pv_lang).
+  // Nunca redirige automáticamente por idioma del navegador ni a rastreadores (Googlebot, Mediapartners-Google, AdsBot, etc.).
+  return `<script>(function(){try{if(/mediapartners-google|adsbot|googleother|google-inspectiontool|apis-google|storebot-google|bot|crawl|spider|slurp|bingpreview|googlebot|duckduckbot|yandex|baiduspider|facebookexternalhit|twitterbot|whatsapp|linkedinbot/i.test(navigator.userAgent))return;var s={es:1,en:1,it:1,fr:1};var p=localStorage.getItem('pv_lang');if(!p||!s[p]||p==='es')return;var m={en:'./en/',it:'./it/',fr:'./fr/'};if(m[p])location.replace(m[p]+location.hash);}catch(e){}})();</script>`;
+}
+
+async function loadLatestArticlesFallback(lang) {
+  const jsonPath =
+    lang === "es"
+      ? path.join(SITE_ROOT, "articulos", "articles.json")
+      : path.join(SITE_ROOT, "articulos", lang, "articles.json");
+  try {
+    const manifest = JSON.parse(await fs.readFile(jsonPath, "utf8"));
+    return Array.isArray(manifest.articles) ? manifest.articles.slice(0, 6) : [];
+  } catch {
+    return [];
+  }
+}
+
+function renderLatestArticlesSection(lang, data, articles) {
+  if (!articles || articles.length === 0) return "";
+  const categories = UI_STRINGS[lang]?.categories || {};
+  const artBaseHref = lang === "es" ? "./articulos/" : `../articulos/${lang}/`;
+  const imgPrefix = lang === "es" ? "./articulos/" : "../articulos/";
+
+  const cardsHtml = articles
+    .slice(0, 6)
+    .map((a) => {
+      const href = `${artBaseHref}${encodeURIComponent(a.slug)}/`;
+      const imgRel = String(a.image || "").replace(/^https?:\/\/[^/]+\/articulos\//, "");
+      const imgSrc = `${imgPrefix}${imgRel}`;
+      const catLabel = categories[a.category] || a.category || "";
+      const dateStr = formatDateForLang(a.date, lang);
+      return `<a class="home-art" href="${escapeHtml(href)}">
+        <div class="home-art-media">
+          <img src="${escapeHtml(imgSrc)}" alt="${escapeHtml(a.image_alt || a.title)}" width="1376" height="768" loading="lazy" decoding="async">
+        </div>
+        <div class="home-art-body">
+          <div class="home-art-meta">
+            <span class="home-art-cat">${escapeHtml(catLabel)}</span>
+            <time datetime="${escapeHtml(a.date)}">${escapeHtml(dateStr)}</time>
+          </div>
+          <h4>${escapeHtml(a.title)}</h4>
+          <p>${escapeHtml(a.summary)}</p>
+          <span class="home-art-cta">${escapeHtml(data.noticias.readMore)}</span>
+        </div>
+      </a>`;
+    })
+    .join("\n      ");
+
+  return `<div class="home-articles">
+      <div class="home-articles-head">
+        <h3>${escapeHtml(data.noticias.latestHeading)}</h3>
+        <a href="${escapeHtml(data.articlesPath)}">${escapeHtml(data.noticias.viewAll)} →</a>
+      </div>
+      <div class="home-articles-grid">
+      ${cardsHtml}
+      </div>
+    </div>`;
 }
 
 function buildMainJsonLd(data, canonicalUrl) {
@@ -140,7 +198,7 @@ function buildFaqJsonLd(data, canonicalUrl) {
   return JSON.stringify(doc).replace(/</g, "\\u003c");
 }
 
-export async function buildHomePages() {
+export async function buildHomePages(latestArticlesByLang = null) {
   const template = await fs.readFile(path.join(HOME_DIR, "template.html"), "utf8");
   const built = [];
 
@@ -148,6 +206,12 @@ export async function buildHomePages() {
     const raw = await fs.readFile(path.join(HOME_DIR, "i18n", `${lang}.json`), "utf8");
     const data = JSON.parse(raw);
     const canonicalUrl = `${BASE_URL}${data.canonicalPath}`;
+    const latestArticles =
+      latestArticlesByLang && Array.isArray(latestArticlesByLang[lang])
+        ? latestArticlesByLang[lang]
+        : await loadLatestArticlesFallback(lang);
+    const latestArticlesHtml = renderLatestArticlesSection(lang, data, latestArticles);
+    const legalPrefix = "./";
 
     const talleresChipsHtml = data.talleres.chips
       .map(
@@ -189,6 +253,11 @@ export async function buildHomePages() {
       sobreMiFactsHtml,
       preinscripcionAreasHtml,
       faqItemsHtml,
+      latestArticlesHtml,
+      legalEditorialHref: `${legalPrefix}editorial/`,
+      legalPrivacyHref: `${legalPrefix}privacidad/`,
+      legalTermsHref: `${legalPrefix}terminos/`,
+      legalContactHref: `${legalPrefix}contacto/`,
       microbitTrainSubjectEncoded: encodeURIComponent(data.microbit.trainSubject),
       contactoCta1SubjectEncoded: encodeURIComponent(data.contacto.cta1Subject),
       contactoCta2SubjectEncoded: encodeURIComponent(data.contacto.cta2Subject),
@@ -210,6 +279,7 @@ export async function buildHomePages() {
       "sobreMiFactsHtml",
       "preinscripcionAreasHtml",
       "faqItemsHtml",
+      "latestArticlesHtml",
       "rootPrefixJson",
       "uiJson",
       "worksJson",

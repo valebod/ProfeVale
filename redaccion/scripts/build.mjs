@@ -18,6 +18,7 @@ import {
 } from "../lib/i18n.mjs";
 import { validateAllArticles } from "./validate.mjs";
 import { buildHomePages } from "./build-home.mjs";
+import { buildLegalPages, LEGAL_SLUGS, getLegalUrl, getLegalHref } from "./build-legal.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REDACCION_ROOT = path.resolve(__dirname, "..");
@@ -90,7 +91,9 @@ function renderHreflangLinks(urlByLang) {
 function renderAutoDetectScript(lang, redirectMap) {
   if (lang !== "es") return "";
   const mapJson = JSON.stringify(redirectMap).replace(/</g, "\\u003c");
-  return `<script>(function(){try{if(/bot|crawl|spider|slurp|bingpreview|googlebot|duckduckbot|yandex|baiduspider|facebookexternalhit|twitterbot|whatsapp|linkedinbot/i.test(navigator.userAgent))return;var s={es:1,en:1,it:1,fr:1};var p=localStorage.getItem('pv_lang');var t=p&&s[p]?p:null;if(!t){var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'es'];for(var i=0;i<ls.length;i++){var c=String(ls[i]||'').toLowerCase().slice(0,2);if(s[c]){t=c;break;}}}if(!t||t==='es')return;var m=${mapJson};if(m[t])location.replace(m[t]+location.hash);}catch(e){}})();</script>`;
+  // Solo aplica redirección si la persona eligió explícitamente otro idioma en el selector manual (pv_lang).
+  // Nunca redirige automáticamente por idioma del navegador ni a rastreadores (Googlebot, Mediapartners-Google, AdsBot, etc.).
+  return `<script>(function(){try{if(/mediapartners-google|adsbot|googleother|google-inspectiontool|apis-google|storebot-google|bot|crawl|spider|slurp|bingpreview|googlebot|duckduckbot|yandex|baiduspider|facebookexternalhit|twitterbot|whatsapp|linkedinbot/i.test(navigator.userAgent))return;var s={es:1,en:1,it:1,fr:1};var p=localStorage.getItem('pv_lang');if(!p||!s[p]||p==='es')return;var m=${mapJson};if(m[p])location.replace(m[p]+location.hash);}catch(e){}})();</script>`;
 }
 
 function renderLangSwitcher(currentLang, langSwitchUrls, ariaLabel) {
@@ -101,7 +104,7 @@ function renderLangSwitcher(currentLang, langSwitchUrls, ariaLabel) {
   return `<nav class="lang-switch" aria-label="${escapeHtml(ariaLabel)}">${links}</nav>`;
 }
 
-function renderHeader({ lang, siteHomeHref, articlesIndexHref, feedHref, currentPage, langSwitchUrls }) {
+function renderHeader({ lang, siteHomeHref, articlesIndexHref, feedHref, currentPage, langSwitchUrls, depthFromRoot }) {
   const ui = UI_STRINGS[lang];
   return `<header class="site-header">
   <div class="header-inner">
@@ -134,6 +137,8 @@ function renderHeader({ lang, siteHomeHref, articlesIndexHref, feedHref, current
           <li><a href="${escapeHtml(siteHomeHref)}">${escapeHtml(ui.navHome)}</a></li>
           <li><a href="${escapeHtml(articlesIndexHref)}"${currentPage === "index" ? ' aria-current="page"' : ""}>${escapeHtml(ui.navArticles)}</a></li>
           <li><a href="${escapeHtml(articlesIndexHref)}#fuentes-verificadas">${escapeHtml(ui.navSources)}</a></li>
+          <li><a href="${escapeHtml(getLegalHref(lang, "editorial", depthFromRoot))}">${escapeHtml(ui.footerEditorial)}</a></li>
+          <li><a href="${escapeHtml(getLegalHref(lang, "contacto", depthFromRoot))}">${escapeHtml(ui.footerContactPage)}</a></li>
           <li><a href="${escapeHtml(feedHref)}">${escapeHtml(ui.navRss)}</a></li>
         </ul>
       </nav>
@@ -142,7 +147,7 @@ function renderHeader({ lang, siteHomeHref, articlesIndexHref, feedHref, current
 </header>`;
 }
 
-function renderFooter(config, lang, siteHomeHref, articlesIndexHref, feedHref) {
+function renderFooter(config, lang, siteHomeHref, articlesIndexHref, feedHref, depthFromRoot) {
   const ui = UI_STRINGS[lang];
   return `<footer class="site-footer">
   <div class="container footer-grid">
@@ -157,8 +162,11 @@ function renderFooter(config, lang, siteHomeHref, articlesIndexHref, feedHref) {
         <li><a href="${escapeHtml(siteHomeHref)}">${escapeHtml(ui.footerHome)}</a></li>
         <li><a href="${escapeHtml(articlesIndexHref)}">${escapeHtml(ui.footerIndex)}</a></li>
         <li><a href="${escapeHtml(articlesIndexHref)}#fuentes-verificadas">${escapeHtml(ui.footerCharter)}</a></li>
+        <li><a href="${escapeHtml(getLegalHref(lang, "editorial", depthFromRoot))}">${escapeHtml(ui.footerEditorial)}</a></li>
+        <li><a href="${escapeHtml(getLegalHref(lang, "privacidad", depthFromRoot))}">${escapeHtml(ui.footerPrivacy)}</a></li>
+        <li><a href="${escapeHtml(getLegalHref(lang, "terminos", depthFromRoot))}">${escapeHtml(ui.footerTerms)}</a></li>
+        <li><a href="${escapeHtml(getLegalHref(lang, "contacto", depthFromRoot))}">${escapeHtml(ui.footerContactPage)}</a></li>
         <li><a href="${escapeHtml(feedHref)}">${escapeHtml(ui.footerRss)}</a></li>
-        <li><a href="mailto:${escapeHtml(config.site.author.email)}">${escapeHtml(ui.footerContact)}</a></li>
       </ul>
     </nav>
   </div>
@@ -251,6 +259,7 @@ function renderArticlePage(item, allItems, config, lang) {
   const hasChartJs = item.widgetData?.type === "chartjs";
 
   const siteRootPrefix = lang === "es" ? "../../" : "../../../";
+  const depthFromRoot = lang === "es" ? 2 : 3;
   const articulosAssetPrefix = lang === "es" ? "../" : "../../";
   const siteHomeHref = lang === "es" ? "../../" : `../../../${lang}/`;
   const articlesIndexHref = "../";
@@ -380,7 +389,8 @@ function renderArticlePage(item, allItems, config, lang) {
     articlesIndexHref,
     feedHref,
     currentPage: "article",
-    langSwitchUrls
+    langSwitchUrls,
+    depthFromRoot
   })}
 
   <main class="article-main">
@@ -494,7 +504,7 @@ function renderArticlePage(item, allItems, config, lang) {
 
   <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
 
-  ${renderFooter(config, lang, siteHomeHref, articlesIndexHref, feedHref)}
+  ${renderFooter(config, lang, siteHomeHref, articlesIndexHref, feedHref, depthFromRoot)}
 </body>
 </html>`;
 }
@@ -507,6 +517,7 @@ function renderIndexPage(sortedItems, config, lang) {
   const rest = sortedItems.slice(1);
 
   const siteRootPrefix = lang === "es" ? "../" : "../../";
+  const depthFromRoot = lang === "es" ? 1 : 2;
   const articulosAssetPrefix = lang === "es" ? "./" : "../";
   const siteHomeHref = lang === "es" ? "../" : `../../${lang}/`;
   const articlesIndexHref = "./";
@@ -627,7 +638,8 @@ function renderIndexPage(sortedItems, config, lang) {
     articlesIndexHref,
     feedHref,
     currentPage: "index",
-    langSwitchUrls
+    langSwitchUrls,
+    depthFromRoot
   })}
 
   <main>
@@ -709,7 +721,7 @@ function renderIndexPage(sortedItems, config, lang) {
 
   <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
 
-  ${renderFooter(config, lang, siteHomeHref, articlesIndexHref, feedHref)}
+  ${renderFooter(config, lang, siteHomeHref, articlesIndexHref, feedHref, depthFromRoot)}
 </body>
 </html>`;
 }
@@ -805,6 +817,17 @@ async function updateSitemap(sortedItems, config) {
         alts
       }));
     }),
+    // Páginas institucionales y legales en 4 idiomas
+    ...LEGAL_SLUGS.flatMap((slug) => {
+      const alts = Object.fromEntries(SUPPORTED_LANGS.map((l) => [l, getLegalUrl(l, slug)]));
+      return SUPPORTED_LANGS.map((l) => ({
+        loc: alts[l],
+        lastmod: today,
+        changefreq: "monthly",
+        priority: l === "es" ? "0.7" : "0.65",
+        alts
+      }));
+    }),
     // Apps de micro:bit
     ...["AppMicrobitRF", "AppMicrobitFlechas", "AppMicrobitImageTrainer", "AppMicrobitTeachable"].map((app) => ({
       loc: `${base}/${app}/`,
@@ -833,8 +856,8 @@ async function main() {
     process.exit(1);
   }
 
-  // 0. Compilar portada principal en 4 idiomas (ES, EN, IT, FR)
-  await buildHomePages();
+  // 0. Compilar páginas institucionales y legales en 4 idiomas (ES, EN, IT, FR)
+  await buildLegalPages();
 
   const active = results.filter((item) => {
     const st = String(item.frontmatter.status || "published").toLowerCase();
@@ -848,6 +871,7 @@ async function main() {
   await fs.mkdir(OUT_DIR, { recursive: true });
 
   const translationStats = { en: 0, it: 0, fr: 0 };
+  const latestArticlesByLang = {};
 
   for (const lang of SUPPORTED_LANGS) {
     const langOutDir = lang === "es" ? OUT_DIR : path.join(OUT_DIR, lang);
@@ -859,6 +883,16 @@ async function main() {
       if (lang !== "es" && tr) translationStats[lang]++;
       localizedSorted.push(localizeItem(item, lang, tr));
     }
+
+    latestArticlesByLang[lang] = localizedSorted.slice(0, 6).map((item) => ({
+      title: item.frontmatter.title,
+      slug: item.frontmatter.slug,
+      date: item.frontmatter.date,
+      category: item.frontmatter.category,
+      summary: item.frontmatter.summary,
+      image: item.frontmatter.image,
+      image_alt: item.frontmatter.image_alt
+    }));
 
     // 1. Páginas individuales
     for (const item of localizedSorted) {
@@ -902,7 +936,10 @@ async function main() {
     await fs.writeFile(path.join(langOutDir, "articles.json"), JSON.stringify(manifest, null, 2), "utf8");
   }
 
-  // 5. Actualizar sitemap.xml multiidioma
+  // 5. Compilar portada principal en 4 idiomas con los últimos 6 artículos publicados
+  await buildHomePages(latestArticlesByLang);
+
+  // 6. Actualizar sitemap.xml multiidioma
   await updateSitemap(sortedEs, config);
 
   console.log(
