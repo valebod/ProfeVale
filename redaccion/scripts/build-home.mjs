@@ -16,7 +16,7 @@ const SITE_ROOT = path.resolve(REDACCION_ROOT, "..");
 const HOME_DIR = path.join(REDACCION_ROOT, "home");
 const BASE_URL = "https://profevale.com.ar";
 // WhatsApp Business de Vale (solo dígitos, con código de país, sin +)
-const WHATSAPP_NUMBER = "WHATSAPP_PENDIENTE";
+const WHATSAPP_NUMBER = "5492945680553";
 
 export const HOME_LANGS = ["es", "en", "it", "fr"];
 
