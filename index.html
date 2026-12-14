@@ -137,6 +137,22 @@ section{position:relative}
 .chip b{display:block;font-weight:800;color:var(--azul);font-size:17px;margin-bottom:6px}
 .chip p{font-size:15px;color:var(--suave)}
 .chip i{display:block;width:34px;height:6px;border-radius:3px;margin-bottom:16px}
+/* próximo taller */
+.hero-next{display:inline-flex;align-items:center;gap:10px;margin-top:26px;padding:10px 18px 10px 10px;border-radius:999px;background:#fff;color:var(--azul);font-weight:700;font-size:clamp(13px,1.1vw,16px);text-decoration:none;box-shadow:0 14px 30px -18px rgba(19,38,58,.45);transition:transform .3s var(--ease)}
+.hero-next:hover{transform:translateY(-2px)}
+.hero-next b{white-space:nowrap;background:var(--naranja);color:#fff;border-radius:999px;padding:5px 12px;font-size:.8em;letter-spacing:.08em;text-transform:uppercase}
+.next{margin-top:44px;background:#fff;border-radius:24px;padding:clamp(24px,3.4vw,44px);border-top:8px solid var(--naranja);box-shadow:0 1px 0 rgba(19,38,58,.06),0 24px 50px -28px rgba(19,38,58,.35);display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(20px,3vw,44px)}
+.next .tag{display:inline-block;background:var(--naranja);color:#fff;border-radius:999px;padding:6px 14px;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.next h3{font-weight:800;color:var(--azul);font-size:clamp(26px,2.8vw,40px);line-height:1.1;margin-top:16px}
+.next .when{margin-top:14px;font-weight:700;color:var(--tinta);font-size:18px}
+.next .lead2{margin-top:14px;color:var(--suave);font-size:16px;line-height:1.6}
+.next ul{list-style:none;display:grid;gap:10px;margin-top:6px}
+.next li{padding-left:26px;position:relative;color:var(--tinta);font-size:15.5px;line-height:1.5}
+.next li::before{content:"";position:absolute;left:0;top:.45em;width:12px;height:12px;border-radius:50%;background:var(--celeste)}
+.next .inc{margin-top:16px;font-size:15px;color:var(--suave)}
+.next .price{margin-top:10px;font-weight:800;color:var(--azul);font-size:20px}
+.next .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+@media (max-width:820px){.next{grid-template-columns:1fr}}
 .quote-mark{font-size:clamp(28px,3vw,40px)}
 
 /* trabajos: stacked cards */
@@ -414,7 +430,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="hr"><p class="kicker hero-in">Inteligencia artificial · con mirada humana</p></div>
     <h1 class="f1" id="heroTitle" aria-label="PotencIAte"><span class="word" data-split data-blue-indices="6,7">PotencIAte</span></h1>
     <div class="hr"><p class="f2 sub hero-in">te acompaño a entrar en el mundo de la IA</p>
-    <p class="f3 lead hero-in">Talleres online de introducción a la IA para grupos y ONG. Producciones audiovisuales con (y sin) IA.</p></div>
+    <p class="f3 lead hero-in">Talleres online de introducción a la IA para grupos y ONG. Producciones audiovisuales con (y sin) IA.</p>
+    <a class="hero-next hero-in" href="#proximo-taller"><b>Próximo taller</b>Imágenes con IA · sábado 19/12, 15 h →</a></div>
   </div>
   <div class="scroll-cue hr"><div class="hero-in" style="display:flex;align-items:center;gap:14px"><span class="mouse" aria-hidden="true"></span>Bajá despacio</div></div>
 </section>
@@ -427,6 +444,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h2 class="f1" style="margin-top:18px"><span class="word">Talleres</span> <span class="word">de</span> <span class="word">introducción</span> <span class="word">a</span> <span class="word">la</span> <span class="f2 word" style="font-size:1.1em;transform:rotate(-3deg)">IA</span></h2>
       <p class="f3 lead" style="margin-top:26px;max-width:760px">Contactame si vos personalmente, tu organización o tu empresa necesitan una introducción a las herramientas de IA. Son talleres prácticos en vivo, online y a medida, para aprender desde cero.</p>
       <p style="margin-top:18px;font-size:17px;color:var(--suave);max-width:640px">IA para la vida cotidiana y el trabajo, sin tecnicismos. Tengo experiencia en cooperación internacional y en docencia. Sé acompañar procesos: con calma, con ejemplos de la vida real y sin palabras raras.</p>
+    </div>
+    <div class="next reveal" id="proximo-taller">
+      <div>
+        <span class="tag">Próximo taller</span>
+        <h3>Imágenes con IA que no se parecen a todas</h3>
+        <p class="when">Sábado 19 de diciembre · 15 a 17 h (hora de Argentina) · online y en vivo</p>
+        <p class="lead2">¿Querés hacer un cartel con IA y te sale igual que todos? Aprendé a pedirle imágenes con tu propio sello. Desde cero, sin tecnicismos.</p>
+      </div>
+      <div>
+        <ul><li>Mejorar tus fotos sin que dejen de ser vos.</li><li>Hacer invitaciones para tus eventos con tu propio sello.</li><li>Presentar tus productos en escenas reales, sin perder su identidad.</li></ul>
+        <p class="inc">Usamos Nano Banana 3, lo nuevo de Google en Gemini (se puede usar gratis). Incluye el taller en vivo, la grabación y un banco de prompts listos para usar. Cupos limitados.</p>
+        <p class="price">ARS 10.000</p>
+        <div class="ctas"><a class="btn btn-naranja" href="https://wa.me/WHATSAPP_PENDIENTE?text=Hola%20Vale%2C%20IM%C3%81GENES%3A%20quiero%20anotarme%20al%20taller%20del%20s%C3%A1bado%2019%2F12" target="_blank" rel="noopener">Escribime IMÁGENES por WhatsApp</a><a class="btn btn-borde" style="color:var(--azul)" href="mailto:info@profevale.com.ar?subject=Taller%20Im%C3%A1genes%20con%20IA%20-%20s%C3%A1bado%2019%2F12">Consultar por mail</a></div>
+      </div>
     </div>
     <div class="chips">
       <div class="chip reveal-st"><i style="background:var(--celeste)"></i><b>Para vos</b><p>Encuentros online en vivo para perderle el miedo y usar la IA desde cero en tu día a día.</p></div>
@@ -518,7 +549,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="train reveal">
       <div><b>Formación en robótica educativa</b><p>Contactame para talleres con niños, adolescentes y docentes.</p></div>
-      <a class="btn btn-naranja" href="mailto:profevalebod@gmail.com?subject=Formaci%C3%B3n%20en%20rob%C3%B3tica%20educativa">Quiero una formación</a>
+      <a class="btn btn-naranja" href="mailto:info@profevale.com.ar?subject=Formaci%C3%B3n%20en%20rob%C3%B3tica%20educativa">Quiero una formación</a>
     </div>
     <div class="sec-foot"><p class="more">Hay más: <a href="https://profevale.com.ar/AppMicrobitTeachable/index.html" target="_blank" rel="noopener">Teachable Machine + micro:bit</a> y <a href="https://profevale.com.ar/AppMicrobitImageTrainer/index.html" target="_blank" rel="noopener">entrenador de imágenes</a>.</p><a class="top" href="#inicio" style="color:#fff">Volver al principio</a></div>
   </div>
@@ -557,7 +588,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="home-articles-grid">
       <a class="home-art" href="./articulos/carteles-privacidad-aceptar-todo-diseno-manipulador/">
         <div class="home-art-media">
-          <img src="./articulos/img/carteles-privacidad-aceptar-todo-diseno-manipulador.jpg?v=93646115" alt="Fotografía editorial en película de 35 mm desde atrás del hombro en un tren suburbano al anochecer: las manos de una persona adulta sostienen un teléfono celular cuya pantalla muestra un cartel emergente con un gran botón naranja llamativo y una opción gris casi invisible debajo, con luces desenfocadas de la ciudad tras la ventanilla." width="1376" height="768" loading="lazy" decoding="async">
+          <img src="./articulos/img/carteles-privacidad-aceptar-todo-diseno-manipulador.jpg?v=93646115" alt="El engaño detrás de «Aceptar todo»: por qué los carteles de privacidad están pensados para que te rindas" width="1376" height="768" loading="lazy" decoding="async">
         </div>
         <div class="home-art-body">
           <div class="home-art-meta">
@@ -571,7 +602,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </a>
       <a class="home-art" href="./articulos/curriculums-con-ia-desorden-ranking-laboral/">
         <div class="home-art-media">
-          <img src="./articulos/img/curriculums-con-ia-desorden-ranking-laboral.jpg?v=bde07b2a" alt="Fotografía editorial en película de 35 mm de un pasillo luminoso de sala de espera corporativa con una fila simétrica de siete sillas idénticas gris claro frente a una pared de vidrio esmerilado y hormigón; sobre la primera silla descansan un maletín de cuero marrón cálido y una bufanda de lana doblada." width="1376" height="768" loading="lazy" decoding="async">
+          <img src="./articulos/img/curriculums-con-ia-desorden-ranking-laboral.jpg?v=bde07b2a" alt="Currículums escritos con IA y filtros automáticos: cuando todos suenan igual y el ranking se desordena" width="1376" height="768" loading="lazy" decoding="async">
         </div>
         <div class="home-art-body">
           <div class="home-art-meta">
@@ -585,7 +616,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </a>
       <a class="home-art" href="./articulos/guias-ia-escuelas-sin-familias-ni-estudiantes/">
         <div class="home-art-media">
-          <img src="./articulos/img/guias-ia-escuelas-sin-familias-ni-estudiantes.jpg?v=d3278e57" alt="Fotografía editorial en película de 35 mm tomada desde el patio exterior mirando a través de la pared de vidrio de una sala de reuniones institucional con sillas vacías y carpetas cerradas sobre la mesa, mientras del lado de afuera descansan dos mochilas escolares sobre un banco de madera bajo los árboles." width="1376" height="768" loading="lazy" decoding="async">
+          <img src="./articulos/img/guias-ia-escuelas-sin-familias-ni-estudiantes.jpg?v=d3278e57" alt="Guías de IA para escuelas escritas sin madres, padres ni estudiantes: qué revelan 36 documentos oficiales" width="1376" height="768" loading="lazy" decoding="async">
         </div>
         <div class="home-art-body">
           <div class="home-art-meta">
@@ -599,7 +630,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </a>
       <a class="home-art" href="./articulos/primer-empleo-joven-ocupaciones-expuestas-ia/">
         <div class="home-art-media">
-          <img src="./articulos/img/primer-empleo-joven-ocupaciones-expuestas-ia.jpg?v=9a16fed4" alt="Fotografía editorial en película de 35 mm con luz dorada de la mañana en la entrada de un edificio de oficinas: un joven visto de tres cuartos de espaldas, con camisa azul marino y morral de lona gastado, sube los escalones de piedra frente a las puertas giratorias de vidrio mientras otros transeúntes caminan al fondo." width="1376" height="768" loading="lazy" decoding="async">
+          <img src="./articulos/img/primer-empleo-joven-ocupaciones-expuestas-ia.jpg?v=9a16fed4" alt="El primer empleo frente a la IA generativa: qué muestran diez años de datos sobre los trabajadores jóvenes" width="1376" height="768" loading="lazy" decoding="async">
         </div>
         <div class="home-art-body">
           <div class="home-art-meta">
@@ -613,7 +644,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </a>
       <a class="home-art" href="./articulos/chatbots-decisiones-gobierno-sesgo-silencioso/">
         <div class="home-art-media">
-          <img src="./articulos/img/chatbots-decisiones-gobierno-sesgo-silencioso.jpg?v=4a85fa60" alt="Fotografía editorial en película de 35 mm del interior de un recinto legislativo histórico iluminado por luz cálida de tarde, con filas curvas de bancas de roble y lámparas de bronce, y una computadora portátil moderna abierta sobre una banca en primer plano mostrando una interfaz de chat desenfocada." width="1376" height="768" loading="lazy" decoding="async">
+          <img src="./articulos/img/chatbots-decisiones-gobierno-sesgo-silencioso.jpg?v=4a85fa60" alt="Cuando el poder consulta a un chatbot: el riesgo invisible de redactar leyes con inteligencia artificial" width="1376" height="768" loading="lazy" decoding="async">
         </div>
         <div class="home-art-body">
           <div class="home-art-meta">
@@ -627,7 +658,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </a>
       <a class="home-art" href="./articulos/ia-para-corregir-examenes-escolares-mirada-docente/">
         <div class="home-art-media">
-          <img src="./articulos/img/ia-para-corregir-examenes-escolares-mirada-docente.jpg?v=be216969" alt="Fotografía editorial en película de 35 mm dentro de un aula escolar luminosa por la tarde: una docente con cárdigan verde oliva conversa cara a cara con un estudiante secundario mientras señala con un lápiz una hoja escrita a mano sobre el pupitre, con el pizarrón verde y mapas desenfocados al fondo." width="1376" height="768" loading="lazy" decoding="async">
+          <img src="./articulos/img/ia-para-corregir-examenes-escolares-mirada-docente.jpg?v=be216969" alt="¿Puede una IA corregir exámenes escolares? Qué descubrieron 19 docentes al probarla en el aula" width="1376" height="768" loading="lazy" decoding="async">
         </div>
         <div class="home-art-body">
           <div class="home-art-meta">
@@ -724,10 +755,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <h2 style="margin-top:20px"><span class="word">¿Vos,</span> <span class="word">tu</span> <span class="word">organización</span> <span class="word">o</span> <span class="word">tu</span> <span class="word">empresa</span> <span class="word">necesitan</span> <span class="word">una</span> <span class="f2 word" style="font-size:1.1em;color:var(--naranja);transform:rotate(-3deg)">introducción</span> <span class="word">a</span> <span class="word">la</span> <span class="word">IA?</span></h2>
         <p class="f3 lead" style="margin-top:26px;max-width:680px">También podés contactarme si necesitás videos (con o sin IA) para tu organización. Contame qué necesitás y lo pensamos juntas.</p>
         <div class="ctas">
-          <a class="btn btn-naranja" href="mailto:profevalebod@gmail.com?subject=Quiero%20una%20introducci%C3%B3n%20a%20la%20IA">Escribime</a>
-          <a class="btn btn-borde" href="mailto:profevalebod@gmail.com?subject=Quiero%20un%20video%20para%20mi%20organizaci%C3%B3n">Pedime un video</a>
+          <a class="btn btn-naranja" href="mailto:info@profevale.com.ar?subject=Quiero%20una%20introducci%C3%B3n%20a%20la%20IA">Escribime</a>
+          <a class="btn btn-borde" href="mailto:info@profevale.com.ar?subject=Quiero%20un%20video%20para%20mi%20organizaci%C3%B3n">Pedime un video</a>
         </div>
-        <p class="mini">profevalebod@gmail.com · <a href="https://www.instagram.com/profevale.ia/" target="_blank" rel="noopener">Instagram @profevale.ia</a></p>
+        <p class="mini">info@profevale.com.ar · <a href="https://www.instagram.com/profevale.ia/" target="_blank" rel="noopener">Instagram @profevale.ia</a></p>
       </div>
       <div class="logo-circle reveal-photo"><video id="logoVid2" muted playsinline loop preload="metadata" poster="./assets/home/logo-anim-poster.jpg" aria-label="El logo de ProfeVale se arma solo"><source src="./assets/home/logo-anim.mp4" type="video/mp4"></video></div>
     </div>
@@ -793,7 +824,7 @@ works.forEach((w,i)=>{
 const st=document.getElementById('styles');
 styles.forEach((s,i)=>{
   const a=document.createElement('a');a.className='st '+s[0]+' reveal-st';
-  a.href='mailto:profevalebod@gmail.com?subject='+encodeURIComponent(UI.styleEmailPrefix+s[1]);
+  a.href='mailto:info@profevale.com.ar?subject='+encodeURIComponent(UI.styleEmailPrefix+s[1]);
   a.innerHTML='<video class="sv" muted loop playsinline preload="none" src="'+ROOT_PREFIX+'muestras/estilo-'+String(i+1).padStart(2,'0')+'.mp4" aria-hidden="true"></video><span class="shape" aria-hidden="true" style="width:70px;height:70px;right:-18px;top:-18px;background:'+shapeCol[i%3]+'"></span><span class="n">'+String(i+1).padStart(2,'0')+'</span><span><b>'+s[1]+'</b><small>'+s[2]+'</small></span>';
   st.appendChild(a);
 });

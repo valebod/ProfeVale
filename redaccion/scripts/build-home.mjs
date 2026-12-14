@@ -15,6 +15,8 @@ const REDACCION_ROOT = path.resolve(__dirname, "..");
 const SITE_ROOT = path.resolve(REDACCION_ROOT, "..");
 const HOME_DIR = path.join(REDACCION_ROOT, "home");
 const BASE_URL = "https://profevale.com.ar";
+// WhatsApp Business de Vale (solo dígitos, con código de país, sin +)
+const WHATSAPP_NUMBER = "WHATSAPP_PENDIENTE";
 
 export const HOME_LANGS = ["es", "en", "it", "fr"];
 
@@ -220,6 +222,8 @@ export async function buildHomePages(latestArticlesByLang = null) {
       )
       .join("\n      ");
 
+    const proximoLearnHtml = data.proximo.learn.map((x) => `<li>${escapeHtml(x)}</li>`).join("");
+
     const sobreMiFactsHtml = data.sobreMi.facts.map((f) => `<span>${escapeHtml(f)}</span>`).join("");
 
     const preinscripcionAreasHtml = data.preinscripcion.areas
@@ -250,6 +254,9 @@ export async function buildHomePages(latestArticlesByLang = null) {
       mainJsonLd: buildMainJsonLd(data, canonicalUrl),
       faqJsonLd: buildFaqJsonLd(data, canonicalUrl),
       talleresChipsHtml,
+      proximoLearnHtml,
+      proximoWhatsappUrl: `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(data.proximo.waText)}`,
+      proximoMailSubjectEncoded: encodeURIComponent(data.proximo.mailSubject),
       sobreMiFactsHtml,
       preinscripcionAreasHtml,
       faqItemsHtml,
@@ -276,6 +283,7 @@ export async function buildHomePages(latestArticlesByLang = null) {
       "mainJsonLd",
       "faqJsonLd",
       "talleresChipsHtml",
+      "proximoLearnHtml",
       "sobreMiFactsHtml",
       "preinscripcionAreasHtml",
       "faqItemsHtml",
