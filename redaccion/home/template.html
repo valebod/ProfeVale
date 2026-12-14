@@ -133,6 +133,22 @@ section{position:relative}
 .chip b{display:block;font-weight:800;color:var(--azul);font-size:17px;margin-bottom:6px}
 .chip p{font-size:15px;color:var(--suave)}
 .chip i{display:block;width:34px;height:6px;border-radius:3px;margin-bottom:16px}
+/* próximo taller */
+.hero-next{display:inline-flex;align-items:center;gap:10px;margin-top:26px;padding:10px 18px 10px 10px;border-radius:999px;background:#fff;color:var(--azul);font-weight:700;font-size:clamp(13px,1.1vw,16px);text-decoration:none;box-shadow:0 14px 30px -18px rgba(19,38,58,.45);transition:transform .3s var(--ease)}
+.hero-next:hover{transform:translateY(-2px)}
+.hero-next b{white-space:nowrap;background:var(--naranja);color:#fff;border-radius:999px;padding:5px 12px;font-size:.8em;letter-spacing:.08em;text-transform:uppercase}
+.next{margin-top:44px;background:#fff;border-radius:24px;padding:clamp(24px,3.4vw,44px);border-top:8px solid var(--naranja);box-shadow:0 1px 0 rgba(19,38,58,.06),0 24px 50px -28px rgba(19,38,58,.35);display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(20px,3vw,44px)}
+.next .tag{display:inline-block;background:var(--naranja);color:#fff;border-radius:999px;padding:6px 14px;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.next h3{font-weight:800;color:var(--azul);font-size:clamp(26px,2.8vw,40px);line-height:1.1;margin-top:16px}
+.next .when{margin-top:14px;font-weight:700;color:var(--tinta);font-size:18px}
+.next .lead2{margin-top:14px;color:var(--suave);font-size:16px;line-height:1.6}
+.next ul{list-style:none;display:grid;gap:10px;margin-top:6px}
+.next li{padding-left:26px;position:relative;color:var(--tinta);font-size:15.5px;line-height:1.5}
+.next li::before{content:"";position:absolute;left:0;top:.45em;width:12px;height:12px;border-radius:50%;background:var(--celeste)}
+.next .inc{margin-top:16px;font-size:15px;color:var(--suave)}
+.next .price{margin-top:10px;font-weight:800;color:var(--azul);font-size:20px}
+.next .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+@media (max-width:820px){.next{grid-template-columns:1fr}}
 .quote-mark{font-size:clamp(28px,3vw,40px)}
 
 /* trabajos: stacked cards */
@@ -410,7 +426,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="hr"><p class="kicker hero-in">{{hero.kicker}}</p></div>
     <h1 class="f1" id="heroTitle" aria-label="{{hero.title}}"><span class="word" data-split data-blue-indices="{{hero.blueIndices}}">{{hero.title}}</span></h1>
     <div class="hr"><p class="f2 sub hero-in">{{hero.sub}}</p>
-    <p class="f3 lead hero-in">{{hero.lead}}</p></div>
+    <p class="f3 lead hero-in">{{hero.lead}}</p>
+    <a class="hero-next hero-in" href="#proximo-taller"><b>{{proximo.badge}}</b>{{proximo.heroText}} →</a></div>
   </div>
   <div class="scroll-cue hr"><div class="hero-in" style="display:flex;align-items:center;gap:14px"><span class="mouse" aria-hidden="true"></span>{{hero.scrollCue}}</div></div>
 </section>
@@ -423,6 +440,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h2 class="f1" style="margin-top:18px">{{talleres.titleHtml}}</h2>
       <p class="f3 lead" style="margin-top:26px;max-width:760px">{{talleres.lead}}</p>
       <p style="margin-top:18px;font-size:17px;color:var(--suave);max-width:640px">{{talleres.body}}</p>
+    </div>
+    <div class="next reveal" id="proximo-taller">
+      <div>
+        <span class="tag">{{proximo.badge}}</span>
+        <h3>{{proximo.title}}</h3>
+        <p class="when">{{proximo.when}}</p>
+        <p class="lead2">{{proximo.lead}}</p>
+      </div>
+      <div>
+        <ul>{{proximoLearnHtml}}</ul>
+        <p class="inc">{{proximo.includes}}</p>
+        <p class="price">{{proximo.price}}</p>
+        <div class="ctas"><a class="btn btn-naranja" href="{{proximoWhatsappUrl}}" target="_blank" rel="noopener">{{proximo.ctaWa}}</a><a class="btn btn-borde" style="color:var(--azul)" href="mailto:info@profevale.com.ar?subject={{proximoMailSubjectEncoded}}">{{proximo.ctaMail}}</a></div>
+      </div>
     </div>
     <div class="chips">
       {{talleresChipsHtml}}
@@ -512,7 +543,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="train reveal">
       <div><b>{{microbit.trainTitle}}</b><p>{{microbit.trainDesc}}</p></div>
-      <a class="btn btn-naranja" href="mailto:profevalebod@gmail.com?subject={{microbitTrainSubjectEncoded}}">{{microbit.trainCta}}</a>
+      <a class="btn btn-naranja" href="mailto:info@profevale.com.ar?subject={{microbitTrainSubjectEncoded}}">{{microbit.trainCta}}</a>
     </div>
     <div class="sec-foot"><p class="more">{{microbit.moreHtml}}</p><a class="top" href="#inicio" style="color:#fff">{{footer.backToTop}}</a></div>
   </div>
@@ -609,10 +640,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <h2 style="margin-top:20px">{{contacto.titleHtml}}</h2>
         <p class="f3 lead" style="margin-top:26px;max-width:680px">{{contacto.lead}}</p>
         <div class="ctas">
-          <a class="btn btn-naranja" href="mailto:profevalebod@gmail.com?subject={{contactoCta1SubjectEncoded}}">{{contacto.cta1}}</a>
-          <a class="btn btn-borde" href="mailto:profevalebod@gmail.com?subject={{contactoCta2SubjectEncoded}}">{{contacto.cta2}}</a>
+          <a class="btn btn-naranja" href="mailto:info@profevale.com.ar?subject={{contactoCta1SubjectEncoded}}">{{contacto.cta1}}</a>
+          <a class="btn btn-borde" href="mailto:info@profevale.com.ar?subject={{contactoCta2SubjectEncoded}}">{{contacto.cta2}}</a>
         </div>
-        <p class="mini">profevalebod@gmail.com · <a href="https://www.instagram.com/profevale.ia/" target="_blank" rel="noopener">Instagram @profevale.ia</a></p>
+        <p class="mini">info@profevale.com.ar · <a href="https://www.instagram.com/profevale.ia/" target="_blank" rel="noopener">Instagram @profevale.ia</a></p>
       </div>
       <div class="logo-circle reveal-photo"><video id="logoVid2" muted playsinline loop preload="metadata" poster="{{rootPrefix}}assets/home/logo-anim-poster.jpg" aria-label="{{contacto.logoAria}}"><source src="{{rootPrefix}}assets/home/logo-anim.mp4" type="video/mp4"></video></div>
     </div>
@@ -678,7 +709,7 @@ works.forEach((w,i)=>{
 const st=document.getElementById('styles');
 styles.forEach((s,i)=>{
   const a=document.createElement('a');a.className='st '+s[0]+' reveal-st';
-  a.href='mailto:profevalebod@gmail.com?subject='+encodeURIComponent(UI.styleEmailPrefix+s[1]);
+  a.href='mailto:info@profevale.com.ar?subject='+encodeURIComponent(UI.styleEmailPrefix+s[1]);
   a.innerHTML='<video class="sv" muted loop playsinline preload="none" src="'+ROOT_PREFIX+'muestras/estilo-'+String(i+1).padStart(2,'0')+'.mp4" aria-hidden="true"></video><span class="shape" aria-hidden="true" style="width:70px;height:70px;right:-18px;top:-18px;background:'+shapeCol[i%3]+'"></span><span class="n">'+String(i+1).padStart(2,'0')+'</span><span><b>'+s[1]+'</b><small>'+s[2]+'</small></span>';
   st.appendChild(a);
 });

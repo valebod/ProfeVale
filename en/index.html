@@ -137,6 +137,22 @@ section{position:relative}
 .chip b{display:block;font-weight:800;color:var(--azul);font-size:17px;margin-bottom:6px}
 .chip p{font-size:15px;color:var(--suave)}
 .chip i{display:block;width:34px;height:6px;border-radius:3px;margin-bottom:16px}
+/* próximo taller */
+.hero-next{display:inline-flex;align-items:center;gap:10px;margin-top:26px;padding:10px 18px 10px 10px;border-radius:999px;background:#fff;color:var(--azul);font-weight:700;font-size:clamp(13px,1.1vw,16px);text-decoration:none;box-shadow:0 14px 30px -18px rgba(19,38,58,.45);transition:transform .3s var(--ease)}
+.hero-next:hover{transform:translateY(-2px)}
+.hero-next b{white-space:nowrap;background:var(--naranja);color:#fff;border-radius:999px;padding:5px 12px;font-size:.8em;letter-spacing:.08em;text-transform:uppercase}
+.next{margin-top:44px;background:#fff;border-radius:24px;padding:clamp(24px,3.4vw,44px);border-top:8px solid var(--naranja);box-shadow:0 1px 0 rgba(19,38,58,.06),0 24px 50px -28px rgba(19,38,58,.35);display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(20px,3vw,44px)}
+.next .tag{display:inline-block;background:var(--naranja);color:#fff;border-radius:999px;padding:6px 14px;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.next h3{font-weight:800;color:var(--azul);font-size:clamp(26px,2.8vw,40px);line-height:1.1;margin-top:16px}
+.next .when{margin-top:14px;font-weight:700;color:var(--tinta);font-size:18px}
+.next .lead2{margin-top:14px;color:var(--suave);font-size:16px;line-height:1.6}
+.next ul{list-style:none;display:grid;gap:10px;margin-top:6px}
+.next li{padding-left:26px;position:relative;color:var(--tinta);font-size:15.5px;line-height:1.5}
+.next li::before{content:"";position:absolute;left:0;top:.45em;width:12px;height:12px;border-radius:50%;background:var(--celeste)}
+.next .inc{margin-top:16px;font-size:15px;color:var(--suave)}
+.next .price{margin-top:10px;font-weight:800;color:var(--azul);font-size:20px}
+.next .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+@media (max-width:820px){.next{grid-template-columns:1fr}}
 .quote-mark{font-size:clamp(28px,3vw,40px)}
 
 /* trabajos: stacked cards */
@@ -414,7 +430,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="hr"><p class="kicker hero-in">Artificial intelligence · with a human perspective</p></div>
     <h1 class="f1" id="heroTitle" aria-label="Empower AI"><span class="word" data-split data-blue-indices="8,9">Empower AI</span></h1>
     <div class="hr"><p class="f2 sub hero-in">I guide you into the world of AI</p>
-    <p class="f3 lead hero-in">Live online introductory AI workshops for groups and NGOs. Audiovisual productions with (and without) AI.</p></div>
+    <p class="f3 lead hero-in">Live online introductory AI workshops for groups and NGOs. Audiovisual productions with (and without) AI.</p>
+    <a class="hero-next hero-in" href="#proximo-taller"><b>Next workshop</b>AI images · Saturday Dec 19, 3 pm (ART) →</a></div>
   </div>
   <div class="scroll-cue hr"><div class="hero-in" style="display:flex;align-items:center;gap:14px"><span class="mouse" aria-hidden="true"></span>Scroll gently</div></div>
 </section>
@@ -427,6 +444,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h2 class="f1" style="margin-top:18px"><span class="word">Introductory</span> <span class="word">workshops</span> <span class="word">on</span> <span class="f2 word" style="font-size:1.1em;transform:rotate(-3deg)">AI</span></h2>
       <p class="f3 lead" style="margin-top:26px;max-width:760px">Get in touch if you, your organization, or your company need a clear introduction to AI tools. These are practical, live, tailored online workshops designed to learn from scratch.</p>
       <p style="margin-top:18px;font-size:17px;color:var(--suave);max-width:640px">AI for everyday life and work, without technical jargon. I have experience in international cooperation and teaching. I know how to guide learning processes calmly, with real-life examples and plain language.</p>
+    </div>
+    <div class="next reveal" id="proximo-taller">
+      <div>
+        <span class="tag">Next workshop</span>
+        <h3>AI images that don&#39;t look like everyone else&#39;s</h3>
+        <p class="when">Saturday, December 19 · 3 to 5 pm Argentina time (UTC−3) · live online, in Spanish</p>
+        <p class="lead2">Want to make a poster with AI but it comes out like all the others? Learn how to ask for images with your own touch. From scratch, no jargon.</p>
+      </div>
+      <div>
+        <ul><li>Improve your photos while still looking like you.</li><li>Create event invitations with your own style.</li><li>Show your products in real-life scenes without losing their identity.</li></ul>
+        <p class="inc">We&#39;ll use Nano Banana 3, Google&#39;s newest tool in Gemini (free to use). Includes the live workshop, the recording and a bank of ready-to-use prompts. Limited spots.</p>
+        <p class="price">ARS 10,000</p>
+        <div class="ctas"><a class="btn btn-naranja" href="https://wa.me/5492945680553?text=Hi%20Profe%20Vale%2C%20I%20am%20interested%20in%20the%20AI%20images%20workshop." target="_blank" rel="noopener">Message me on WhatsApp</a><a class="btn btn-borde" style="color:var(--azul)" href="mailto:info@profevale.com.ar?subject=AI%20Images%20workshop%20-%20Saturday%20Dec%2019">Ask by email</a></div>
+      </div>
     </div>
     <div class="chips">
       <div class="chip reveal-st"><i style="background:var(--celeste)"></i><b>For you</b><p>Live online sessions to lose the fear and start using AI from scratch in your daily routine.</p></div>
@@ -518,7 +549,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="train reveal">
       <div><b>Educational robotics training</b><p>Reach out for workshops with children, teens, and educators.</p></div>
-      <a class="btn btn-naranja" href="mailto:profevalebod@gmail.com?subject=Educational%20robotics%20training">Request training</a>
+      <a class="btn btn-naranja" href="mailto:info@profevale.com.ar?subject=Educational%20robotics%20training">Request training</a>
     </div>
     <div class="sec-foot"><p class="more">Explore more: <a href="https://profevale.com.ar/AppMicrobitTeachable/index.html" target="_blank" rel="noopener">Teachable Machine + micro:bit</a> and <a href="https://profevale.com.ar/AppMicrobitImageTrainer/index.html" target="_blank" rel="noopener">image trainer</a>.</p><a class="top" href="#inicio" style="color:#fff">Back to top</a></div>
   </div>
@@ -557,7 +588,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="home-articles-grid">
       <a class="home-art" href="../articulos/en/carteles-privacidad-aceptar-todo-diseno-manipulador/">
         <div class="home-art-media">
-          <img src="../articulos/img/carteles-privacidad-aceptar-todo-diseno-manipulador.jpg?v=93646115" alt="35mm editorial documentary photograph over the shoulder inside an evening commuter train: an adult holds a smartphone displaying a minimalist pop-up with an oversized bright orange button and a tiny muted grey option underneath, with blurred city lights outside the window." width="1376" height="768" loading="lazy" decoding="async">
+          <img src="../articulos/img/carteles-privacidad-aceptar-todo-diseno-manipulador.jpg?v=93646115" alt="The Trap Behind &quot;Accept All&quot;: Why Privacy Pop-Ups Are Designed to Make You Give Up" width="1376" height="768" loading="lazy" decoding="async">
         </div>
         <div class="home-art-body">
           <div class="home-art-meta">
@@ -571,7 +602,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </a>
       <a class="home-art" href="../articulos/en/curriculums-con-ia-desorden-ranking-laboral/">
         <div class="home-art-media">
-          <img src="../articulos/img/curriculums-con-ia-desorden-ranking-laboral.jpg?v=bde07b2a" alt="35mm editorial architectural photograph of a bright minimalist corporate waiting corridor with a symmetrical row of seven identical pale grey chairs along a frosted-glass and concrete wall, with a single warm cognac leather satchel and folded wool scarf resting on the foreground chair." width="1376" height="768" loading="lazy" decoding="async">
+          <img src="../articulos/img/curriculums-con-ia-desorden-ranking-laboral.jpg?v=bde07b2a" alt="AI-Written Resumes and Automated Filters: When Everyone Sounds the Same and Rankings Get Scrambled" width="1376" height="768" loading="lazy" decoding="async">
         </div>
         <div class="home-art-body">
           <div class="home-art-meta">
@@ -585,7 +616,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </a>
       <a class="home-art" href="../articulos/en/guias-ia-escuelas-sin-familias-ni-estudiantes/">
         <div class="home-art-media">
-          <img src="../articulos/img/guias-ia-escuelas-sin-familias-ni-estudiantes.jpg?v=d3278e57" alt="35mm editorial documentary photograph taken from outside looking through the glass wall of a quiet institutional boardroom with empty chairs and closed folders on the table, while two student backpacks rest outside on a wooden courtyard bench beneath green trees." width="1376" height="768" loading="lazy" decoding="async">
+          <img src="../articulos/img/guias-ia-escuelas-sin-familias-ni-estudiantes.jpg?v=d3278e57" alt="AI Guidelines for Schools Written Without Parents or Students: What 36 Official Documents Reveal" width="1376" height="768" loading="lazy" decoding="async">
         </div>
         <div class="home-art-body">
           <div class="home-art-meta">
@@ -599,7 +630,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </a>
       <a class="home-art" href="../articulos/en/primer-empleo-joven-ocupaciones-expuestas-ia/">
         <div class="home-art-media">
-          <img src="../articulos/img/primer-empleo-joven-ocupaciones-expuestas-ia.jpg?v=9a16fed4" alt="35mm editorial street photograph in golden morning light outside a downtown office building: a young adult seen from a three-quarter rear angle in a navy overshirt with a worn canvas messenger bag steps up the stone plaza stairs toward sunlit revolving glass doors while morning commuters pass by." width="1376" height="768" loading="lazy" decoding="async">
+          <img src="../articulos/img/primer-empleo-joven-ocupaciones-expuestas-ia.jpg?v=9a16fed4" alt="Entry-Level Jobs and Generative AI: What Ten Years of Data Reveal About Young Workers" width="1376" height="768" loading="lazy" decoding="async">
         </div>
         <div class="home-art-body">
           <div class="home-art-meta">
@@ -613,7 +644,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </a>
       <a class="home-art" href="../articulos/en/chatbots-decisiones-gobierno-sesgo-silencioso/">
         <div class="home-art-media">
-          <img src="../articulos/img/chatbots-decisiones-gobierno-sesgo-silencioso.jpg?v=4a85fa60" alt="35mm editorial architectural photograph inside a historic legislative chamber in warm late-afternoon light, showing curved rows of carved oak benches and brass reading lamps with a lone open modern laptop glowing softly with a blurred chat interface on a foreground desk." width="1376" height="768" loading="lazy" decoding="async">
+          <img src="../articulos/img/chatbots-decisiones-gobierno-sesgo-silencioso.jpg?v=4a85fa60" alt="When Those in Power Consult a Chatbot: The Invisible Risk of Drafting Laws with AI" width="1376" height="768" loading="lazy" decoding="async">
         </div>
         <div class="home-art-body">
           <div class="home-art-meta">
@@ -627,7 +658,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </a>
       <a class="home-art" href="../articulos/en/ia-para-corregir-examenes-escolares-mirada-docente/">
         <div class="home-art-media">
-          <img src="../articulos/img/ia-para-corregir-examenes-escolares-mirada-docente.jpg?v=be216969" alt="35mm candid editorial documentary photograph inside a sunlit high school classroom in the afternoon: a teacher in an olive-green knit cardigan talks face-to-face with a teenager while pointing with a pencil at a handwritten paper on the desk, with a green chalkboard and wall maps softly blurred behind them." width="1376" height="768" loading="lazy" decoding="async">
+          <img src="../articulos/img/ia-para-corregir-examenes-escolares-mirada-docente.jpg?v=be216969" alt="Can AI Grade School Exams? What 19 Teachers Discovered When Testing It in the Classroom" width="1376" height="768" loading="lazy" decoding="async">
         </div>
         <div class="home-art-body">
           <div class="home-art-meta">
@@ -724,10 +755,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <h2 style="margin-top:20px"><span class="word">Do</span> <span class="word">you,</span> <span class="word">your</span> <span class="word">organization,</span> <span class="word">or</span> <span class="word">company</span> <span class="word">need</span> <span class="word">an</span> <span class="f2 word" style="font-size:1.1em;color:var(--naranja);transform:rotate(-3deg)">introduction</span> <span class="word">to</span> <span class="word">AI?</span></h2>
         <p class="f3 lead" style="margin-top:26px;max-width:680px">You can also reach out if you need videos (with or without AI) for your organization. Tell me what you have in mind and we&#39;ll shape it together.</p>
         <div class="ctas">
-          <a class="btn btn-naranja" href="mailto:profevalebod@gmail.com?subject=I%20would%20like%20an%20introduction%20to%20AI">Write to me</a>
-          <a class="btn btn-borde" href="mailto:profevalebod@gmail.com?subject=I%20would%20like%20a%20video%20for%20my%20organization">Request a video</a>
+          <a class="btn btn-naranja" href="mailto:info@profevale.com.ar?subject=I%20would%20like%20an%20introduction%20to%20AI">Write to me</a>
+          <a class="btn btn-borde" href="mailto:info@profevale.com.ar?subject=I%20would%20like%20a%20video%20for%20my%20organization">Request a video</a>
         </div>
-        <p class="mini">profevalebod@gmail.com · <a href="https://www.instagram.com/profevale.ia/" target="_blank" rel="noopener">Instagram @profevale.ia</a></p>
+        <p class="mini">info@profevale.com.ar · <a href="https://www.instagram.com/profevale.ia/" target="_blank" rel="noopener">Instagram @profevale.ia</a></p>
       </div>
       <div class="logo-circle reveal-photo"><video id="logoVid2" muted playsinline loop preload="metadata" poster="../assets/home/logo-anim-poster.jpg" aria-label="The ProfeVale logo assembles itself"><source src="../assets/home/logo-anim.mp4" type="video/mp4"></video></div>
     </div>
@@ -793,7 +824,7 @@ works.forEach((w,i)=>{
 const st=document.getElementById('styles');
 styles.forEach((s,i)=>{
   const a=document.createElement('a');a.className='st '+s[0]+' reveal-st';
-  a.href='mailto:profevalebod@gmail.com?subject='+encodeURIComponent(UI.styleEmailPrefix+s[1]);
+  a.href='mailto:info@profevale.com.ar?subject='+encodeURIComponent(UI.styleEmailPrefix+s[1]);
   a.innerHTML='<video class="sv" muted loop playsinline preload="none" src="'+ROOT_PREFIX+'muestras/estilo-'+String(i+1).padStart(2,'0')+'.mp4" aria-hidden="true"></video><span class="shape" aria-hidden="true" style="width:70px;height:70px;right:-18px;top:-18px;background:'+shapeCol[i%3]+'"></span><span class="n">'+String(i+1).padStart(2,'0')+'</span><span><b>'+s[1]+'</b><small>'+s[2]+'</small></span>';
   st.appendChild(a);
 });
