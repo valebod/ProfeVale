@@ -134,10 +134,13 @@
     "title": "Imágenes con IA que no se parecen a todas",
     "when": "Sábado 19 de diciembre · 15 a 17 h (hora de Argentina) · online y en vivo",
     "lead": "¿Querés hacer un cartel con IA y te sale igual que todos? Aprendé a pedirle imágenes con tu propio sello. Desde cero, sin tecnicismos.",
+    "learnTitle": "Al finalizar vas a poder:",
     "learn": [
-      "Mejorar tus fotos sin que dejen de ser vos.",
-      "Hacer invitaciones para tus eventos con tu propio sello.",
-      "Presentar tus productos en escenas reales, sin perder su identidad."
+      "Hacer carteles e invitaciones con IA que no sean genéricos.",
+      "Mejorar tus fotos con distintos estilos.",
+      "Lucir tus productos.",
+      "Crear estilos personalizados.",
+      "Organizar en proyectos tus producciones sobre un mismo tema."
     ],
     "includes": "Usamos Nano Banana 3, lo nuevo de Google en Gemini (se puede usar gratis). Incluye el taller en vivo, la grabación y un banco de prompts listos para usar. Cupos limitados.",
     "price": "ARS 10.000",
