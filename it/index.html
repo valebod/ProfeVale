@@ -97,6 +97,27 @@ section{position:relative}
 .btn-azul{background:var(--azul);color:#fff}
 .btn-naranja{background:var(--naranja);color:#fff}
 .btn-borde{border:2px solid currentColor}
+/* Botones nuevos (prueba IT) */
+.btn{position:relative;isolation:isolate;z-index:0;background:transparent!important;border:0!important;border-radius:14px;transition:none}
+.btn:hover{transform:none}
+.btn::before,.btn::after{content:"";position:absolute;right:0;bottom:0;border-radius:14px;pointer-events:none;transition:all .4s var(--ease)}
+.btn::before{width:100%;height:100%;z-index:-1;background:var(--b-bg);border:var(--b-borde,0)}
+.btn::after{width:30px;height:30px;border-radius:50px;z-index:-2;background:var(--b-acento);transform:translate(9px,9px)}
+.btn:hover::before{transform:translate(-3px,-3px)}
+.btn:hover::after{width:100%;height:100%;border-radius:14px;transform:translate(4px,4px)}
+.btn:active::before{transition:0s;transform:translate(1px,1px)}
+.btn:active::after{transition:0s;transform:translate(1px,1px)}
+.btn-azul{--b-bg:var(--azul);--b-acento:var(--naranja);color:#fff}
+.btn-naranja{--b-bg:var(--naranja);--b-acento:var(--azul);color:var(--tinta)}
+.btn-borde{--b-bg:transparent;--b-borde:2px solid currentColor;--b-acento:var(--naranja)}
+.btn-borde::before{box-sizing:border-box}
+.btn-borde::after{width:12px;height:12px;transform:translate(4px,4px)}
+.btn-borde:hover::before{background:var(--papel)}
+.contact .btn-borde:hover::before{background:var(--azul)}
+.btn:focus-visible{outline:3px solid var(--naranja);outline-offset:6px}
+.btn-naranja:focus-visible{outline-color:var(--azul)}
+@media (prefers-reduced-motion:reduce){.btn::before,.btn::after{transition:none}}
+.contact .btn-naranja{--b-acento:var(--celeste)}
 .nav .btn{min-height:42px;padding:0 18px;font-size:14px;white-space:nowrap}
 .menu-btn{display:none;width:44px;height:44px;align-items:center;justify-content:center}
 .menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:26px;height:2.5px;background:var(--azul);border-radius:2px;position:relative;transition:transform .3s}
