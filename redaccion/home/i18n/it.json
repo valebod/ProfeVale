@@ -134,10 +134,13 @@
     "title": "Immagini con l'IA che non sembrano tutte uguali",
     "when": "Sabato 19 dicembre · dalle 15 alle 17, ora argentina (UTC−3) · online e dal vivo, in spagnolo",
     "lead": "Vuoi creare una locandina con l'IA ma viene uguale a tutte le altre? Impara a chiedere immagini con il tuo stile. Da zero, senza tecnicismi.",
+    "learnTitle": "Alla fine potrai:",
     "learn": [
-      "Migliorare le tue foto senza smettere di essere te.",
-      "Creare inviti per i tuoi eventi con il tuo stile.",
-      "Presentare i tuoi prodotti in scene reali, senza perderne l'identità."
+      "Creare locandine e inviti con l'IA che non siano generici.",
+      "Migliorare le tue foto con stili diversi.",
+      "Valorizzare i tuoi prodotti.",
+      "Creare stili personalizzati.",
+      "Organizzare in progetti i tuoi lavori sullo stesso tema."
     ],
     "includes": "Useremo Nano Banana 3, la novità di Google in Gemini (utilizzabile gratis). Include il laboratorio dal vivo, la registrazione e una raccolta di prompt pronti all'uso. Posti limitati.",
     "price": "ARS 10.000",

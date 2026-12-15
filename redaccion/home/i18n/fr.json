@@ -134,10 +134,13 @@
     "title": "Des images avec l'IA qui ne ressemblent pas à toutes les autres",
     "when": "Samedi 19 décembre · de 15 h à 17 h, heure d'Argentine (UTC−3) · en ligne et en direct, en espagnol",
     "lead": "Vous voulez créer une affiche avec l'IA, mais elle ressemble à toutes les autres ? Apprenez à demander des images avec votre propre style. Depuis zéro, sans jargon.",
+    "learnTitle": "À la fin, vous saurez :",
     "learn": [
-      "Améliorer vos photos sans cesser d'être vous.",
-      "Créer des invitations pour vos événements avec votre propre style.",
-      "Présenter vos produits dans des scènes réelles, sans perdre leur identité."
+      "Créer des affiches et des invitations avec l'IA qui ne soient pas génériques.",
+      "Améliorer vos photos avec différents styles.",
+      "Mettre en valeur vos produits.",
+      "Créer des styles personnalisés.",
+      "Organiser en projets vos créations sur un même thème."
     ],
     "includes": "Nous utiliserons Nano Banana 3, la nouveauté de Google dans Gemini (utilisable gratuitement). Comprend l'atelier en direct, l'enregistrement et une banque de prompts prêts à l'emploi. Places limitées.",
     "price": "ARS 10 000",
