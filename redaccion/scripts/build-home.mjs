@@ -232,7 +232,7 @@ export async function buildHomePages(latestArticlesByLang = null) {
 
     const faqItemsHtml = data.faq.items
       .map(
-        (item) => `<div style="background:var(--papel);padding:24px;border-radius:16px">
+        (item) => `<div style="background:var(--papel);padding:24px;border-radius:0">
           <h3 style="color:var(--azul);font-size:18px;font-weight:800;margin-bottom:8px">${escapeHtml(item.q)}</h3>
           <p style="color:var(--suave);font-size:15px;line-height:1.6">${escapeHtml(item.a)}</p>
         </div>`

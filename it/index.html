@@ -47,7 +47,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://profevale.com.ar/it/#faq","inLanguage":"it","mainEntity":[{"@type":"Question","name":"Devo sapere programmare o avere basi tecniche?","acceptedAnswer":{"@type":"Answer","text":"No. I laboratori partono da zero e sono pensati per adulti (soprattutto over 40), docenti e organizzazioni senza conoscenze pregresse. Ci concentriamo su attività concrete: riassumere testi lunghi, organizzare informazioni, studiare e risparmiare tempo."}},{"@type":"Question","name":"È sicuro inserire la mia email o dati personali quando uso l'IA?","acceptedAnswer":{"@type":"Answer","text":"Creare un account con un indirizzo email è una prassi normale, come per qualsiasi servizio digitale. A lezione vediamo regole chiare sulla privacy: quali dati non vanno mai inseriti, come proteggere le informazioni sensibili e come usare l'IA con serenità e senso etico."}},{"@type":"Question","name":"Fai corsi per scuole, ONG e progetti con micro:bit?","acceptedAnswer":{"@type":"Answer","text":"Sì. Progetto percorsi formativi su misura per scuole, ONG e progetti di cooperazione internazionale, integrando alfabetizzazione sull'intelligenza artificiale e robotica educativa con micro:bit, con uno sguardo etico e pedagogico centrato sulla persona."}},{"@type":"Question","name":"Come si svolgono i laboratori?","acceptedAnswer":{"@type":"Answer","text":"Sono laboratori pratici dal vivo, online e in piccoli gruppi, con spiegazioni chiare ed esercitazioni passo dopo passo. Per organizzazioni e aziende li costruisco anche su misura."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;800&family=Caveat:wght@700&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;800&family=Gochi+Hand&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
 <style>
 :root{
   --azul:#005388;--naranja:#EE6E0B;--celeste:#23AEDD;--verde:#75A90F;
@@ -68,7 +68,7 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 /* type system */
 .kicker{font-weight:600;font-size:clamp(11px,1vw,13px);letter-spacing:.18em;text-transform:uppercase;color:var(--suave)}
 .f1{font-weight:800;color:var(--azul);letter-spacing:-.02em;line-height:.95}
-.f2{font-family:Caveat,cursive;font-weight:700;color:var(--naranja);letter-spacing:0}
+.f2{font-family:"Gochi Hand",cursive;font-weight:400;color:var(--naranja);letter-spacing:0}
 .f3{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:500}
 .word{display:inline-block;white-space:nowrap}
 h1,h2,h3{overflow-wrap:normal;word-break:keep-all;hyphens:none}
@@ -97,6 +97,27 @@ section{position:relative}
 .btn-azul{background:var(--azul);color:#fff}
 .btn-naranja{background:var(--naranja);color:#fff}
 .btn-borde{border:2px solid currentColor}
+/* Botones nuevos (prueba IT) */
+.btn{position:relative;isolation:isolate;z-index:0;background:transparent!important;border:0!important;border-radius:14px;transition:none}
+.btn:hover{transform:none}
+.btn::before,.btn::after{content:"";position:absolute;right:0;bottom:0;border-radius:14px;pointer-events:none;transition:all .4s var(--ease)}
+.btn::before{width:100%;height:100%;z-index:-1;background:var(--b-bg);border:var(--b-borde,0)}
+.btn::after{width:30px;height:30px;border-radius:50px;z-index:-2;background:var(--b-acento);transform:translate(9px,9px)}
+.btn:hover::before{transform:translate(-3px,-3px)}
+.btn:hover::after{width:100%;height:100%;border-radius:14px;transform:translate(4px,4px)}
+.btn:active::before{transition:0s;transform:translate(1px,1px)}
+.btn:active::after{transition:0s;transform:translate(1px,1px)}
+.btn-azul{--b-bg:var(--azul);--b-acento:var(--naranja);color:#fff}
+.btn-naranja{--b-bg:var(--naranja);--b-acento:var(--azul);color:var(--tinta)}
+.btn-borde{--b-bg:transparent;--b-borde:2px solid currentColor;--b-acento:var(--naranja)}
+.btn-borde::before{box-sizing:border-box}
+.btn-borde::after{width:12px;height:12px;transform:translate(4px,4px)}
+.btn-borde:hover::before{background:var(--papel)}
+.contact .btn-borde:hover::before{background:var(--azul)}
+.btn:focus-visible{outline:3px solid var(--naranja);outline-offset:6px}
+.btn-naranja:focus-visible{outline-color:var(--azul)}
+@media (prefers-reduced-motion:reduce){.btn::before,.btn::after{transition:none}}
+.contact .btn-naranja{--b-acento:var(--celeste)}
 .nav .btn{min-height:42px;padding:0 18px;font-size:14px;white-space:nowrap}
 .menu-btn{display:none;width:44px;height:44px;align-items:center;justify-content:center}
 .menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:26px;height:2.5px;background:var(--azul);border-radius:2px;position:relative;transition:transform .3s}
@@ -165,7 +186,7 @@ section{position:relative}
 .card .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(19,38,58,0) 40%,rgba(19,38,58,.88))}
 .card .meta{position:absolute;left:16px;right:16px;bottom:16px;color:#fff}
 .card .meta b{display:block;font-weight:800;font-size:clamp(14px,1.25vw,18px);line-height:1.15;text-transform:uppercase;letter-spacing:.01em}
-.card .meta span{font-family:Caveat,cursive;font-size:clamp(18px,1.6vw,23px);line-height:1}
+.card .meta span{font-family:"Gochi Hand",cursive;font-size:clamp(18px,1.6vw,23px);line-height:1}
 .card .meta .rol{display:block;margin-top:6px;font-family:Montserrat,sans-serif;font-weight:600;font-size:clamp(11px,.9vw,13px);line-height:1.3;opacity:.92}
 .play{position:absolute;top:14px;right:14px;width:46px;height:46px;border-radius:50%;background:var(--naranja);display:grid;place-items:center;transition:transform .3s var(--ease)}
 .card:hover .play{transform:scale(1.12)}
@@ -396,6 +417,10 @@ footer .legal-nav a{color:#fff;text-decoration:underline;text-underline-offset:3
 @media (max-width:420px){.styles{gap:10px}.st{min-height:170px;padding:14px 12px}.st b{font-size:15px}}
 .works.static{height:auto;padding:110px 0 60px}.works.static .works-head,.works.static .deck,.works.static .works-count,.works.static .works-list{position:static}.works.static .works-head{padding:0 var(--gut)}.works.static .deck{width:auto;height:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px;padding:40px var(--gut)}.works.static .card{position:relative;margin:0;width:auto}.works.static .works-count{display:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* Formas nuevas (prueba IT): etiquetas con esquina suave, cajas de texto rectas */
+.hero-next{border-radius:12px}
+.hero-next b,.next .tag,.ba figcaption,.facts span,.lang-switch a{border-radius:7px}
+.chip,.next,.st,.reel,.app,.art-card,.home-art,.train,.pre-form,.works-list ol,.works-list li button,.fld input{border-radius:0}
 </style>
 </head>
 <body>
@@ -725,19 +750,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p class="kicker">Domande frequenti</p>
       <h2 class="f1" style="font-size:clamp(32px,4vw,52px);margin:18px 0 32px">Domande e risposte sui laboratori</h2>
       <div style="display:flex;flex-direction:column;gap:20px">
-        <div style="background:var(--papel);padding:24px;border-radius:16px">
+        <div style="background:var(--papel);padding:24px;border-radius:0">
           <h3 style="color:var(--azul);font-size:18px;font-weight:800;margin-bottom:8px">Devo sapere programmare o avere basi tecniche?</h3>
           <p style="color:var(--suave);font-size:15px;line-height:1.6">No. I laboratori partono da zero e sono pensati per adulti (soprattutto over 40), docenti e organizzazioni senza conoscenze pregresse. Ci concentriamo su attività concrete: riassumere testi lunghi, organizzare informazioni, studiare e risparmiare tempo.</p>
         </div>
-        <div style="background:var(--papel);padding:24px;border-radius:16px">
+        <div style="background:var(--papel);padding:24px;border-radius:0">
           <h3 style="color:var(--azul);font-size:18px;font-weight:800;margin-bottom:8px">È sicuro inserire la mia email o dati personali quando uso l&#39;IA?</h3>
           <p style="color:var(--suave);font-size:15px;line-height:1.6">Creare un account con un indirizzo email è una prassi normale, come per qualsiasi servizio digitale. A lezione vediamo regole chiare sulla privacy: quali dati non vanno mai inseriti, come proteggere le informazioni sensibili e come usare l&#39;IA con serenità e senso etico.</p>
         </div>
-        <div style="background:var(--papel);padding:24px;border-radius:16px">
+        <div style="background:var(--papel);padding:24px;border-radius:0">
           <h3 style="color:var(--azul);font-size:18px;font-weight:800;margin-bottom:8px">Fai corsi per scuole, ONG e progetti con micro:bit?</h3>
           <p style="color:var(--suave);font-size:15px;line-height:1.6">Sì. Progetto percorsi formativi su misura per scuole, ONG e progetti di cooperazione internazionale, integrando alfabetizzazione sull&#39;intelligenza artificiale e robotica educativa con micro:bit, con uno sguardo etico e pedagogico centrato sulla persona.</p>
         </div>
-        <div style="background:var(--papel);padding:24px;border-radius:16px">
+        <div style="background:var(--papel);padding:24px;border-radius:0">
           <h3 style="color:var(--azul);font-size:18px;font-weight:800;margin-bottom:8px">Come si svolgono i laboratori?</h3>
           <p style="color:var(--suave);font-size:15px;line-height:1.6">Sono laboratori pratici dal vivo, online e in piccoli gruppi, con spiegazioni chiare ed esercitazioni passo dopo passo. Per organizzazioni e aziende li costruisco anche su misura.</p>
         </div>
