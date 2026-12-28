@@ -128,26 +128,11 @@
     "lead": "Live online introductory AI workshops for groups and NGOs. Audiovisual productions with (and without) AI.",
     "scrollCue": "Scroll gently"
   },
-  "proximo": {
-    "badge": "Next workshop",
-    "heroText": "AI images · Saturday Dec 19, 3 pm (ART)",
-    "title": "AI images that don't look like everyone else's",
-    "when": "Saturday, December 19 · 3 to 5 pm Argentina time (UTC−3) · live online, in Spanish",
-    "lead": "Want to make a poster with AI but it comes out like all the others? Learn how to ask for images with your own touch. From scratch, no jargon.",
-    "learnTitle": "By the end, you'll be able to:",
-    "learn": [
-      "Make AI posters and invitations that don't look generic.",
-      "Improve your photos with different styles.",
-      "Show off your products.",
-      "Create your own custom styles.",
-      "Organize your work on the same topic into projects."
-    ],
-    "includes": "Includes the live workshop, the recording and a bank of ready-to-use prompts. Limited spots.",
-    "price": "ARS 10,000",
-    "ctaWa": "Message me on WhatsApp",
-    "ctaMail": "Ask by email",
-    "waText": "Hi Profe Vale, I am interested in the AI images workshop.",
-    "mailSubject": "AI Images workshop - Saturday Dec 19"
+  "heroArticles": {
+    "badge": "AI Articles",
+    "question": "Have you read my articles yet?",
+    "sub": "Every piece is backed by verified sources and explained without jargon.",
+    "cta": "Read articles"
   },
   "talleres": {
     "kicker": "Online workshops",

@@ -128,26 +128,11 @@
     "lead": "Talleres online de introducción a la IA para grupos y ONG. Producciones audiovisuales con (y sin) IA.",
     "scrollCue": "Bajá despacio"
   },
-  "proximo": {
-    "badge": "Próximo taller",
-    "heroText": "Imágenes con IA · sábado 19/12, 15 h",
-    "title": "Imágenes con IA que no se parecen a todas",
-    "when": "Sábado 19 de diciembre · 15 a 17 h (hora de Argentina) · online y en vivo",
-    "lead": "¿Querés hacer un cartel con IA y te sale igual que todos? Aprendé a pedirle imágenes con tu propio sello. Desde cero, sin tecnicismos.",
-    "learnTitle": "Al finalizar vas a poder:",
-    "learn": [
-      "Hacer carteles e invitaciones con IA que no sean genéricos.",
-      "Mejorar tus fotos con distintos estilos.",
-      "Lucir tus productos.",
-      "Crear estilos personalizados.",
-      "Organizar en proyectos tus producciones sobre un mismo tema."
-    ],
-    "includes": "Incluye el taller en vivo, la grabación y un banco de prompts listos para usar. Cupos limitados.",
-    "price": "ARS 10.000",
-    "ctaWa": "Escribime por WhatsApp",
-    "ctaMail": "Consultar por mail",
-    "waText": "Hola Profe Vale, me interesa el taller de imágenes con IA.",
-    "mailSubject": "Taller Imágenes con IA - sábado 19/12"
+  "heroArticles": {
+    "badge": "Artículos IA",
+    "question": "¿Ya visitaste mis artículos?",
+    "sub": "Todos tienen fuentes verificadas y están explicados sin jerga.",
+    "cta": "Ver artículos"
   },
   "talleres": {
     "kicker": "Talleres online",

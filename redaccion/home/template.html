@@ -154,22 +154,18 @@ section{position:relative}
 .chip b{display:block;font-weight:800;color:var(--azul);font-size:17px;margin-bottom:6px}
 .chip p{font-size:15px;color:var(--suave)}
 .chip i{display:block;width:34px;height:6px;border-radius:3px;margin-bottom:16px}
-/* próximo taller */
-.hero-next{display:inline-flex;align-items:center;gap:10px;margin-top:26px;padding:10px 18px 10px 10px;border-radius:999px;background:#fff;color:var(--azul);font-weight:700;font-size:clamp(13px,1.1vw,16px);text-decoration:none;box-shadow:0 14px 30px -18px rgba(19,38,58,.45);transition:transform .3s var(--ease)}
-.hero-next:hover{transform:translateY(-2px)}
-.hero-next b{white-space:nowrap;background:var(--naranja);color:#fff;border-radius:999px;padding:5px 12px;font-size:.8em;letter-spacing:.08em;text-transform:uppercase}
-.next{margin-top:44px;background:#fff;border-radius:24px;padding:clamp(24px,3.4vw,44px);border-top:8px solid var(--naranja);box-shadow:0 1px 0 rgba(19,38,58,.06),0 24px 50px -28px rgba(19,38,58,.35);display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(20px,3vw,44px)}
-.next .tag{display:inline-block;background:var(--naranja);color:#fff;border-radius:999px;padding:6px 14px;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
-.next h3{font-weight:800;color:var(--azul);font-size:clamp(26px,2.8vw,40px);line-height:1.1;margin-top:16px}
-.next .when{margin-top:14px;font-weight:700;color:var(--tinta);font-size:18px}
-.next .lead2{margin-top:14px;color:var(--suave);font-size:16px;line-height:1.6}
-.next ul{list-style:none;display:grid;gap:10px;margin-top:6px}
-.next li{padding-left:26px;position:relative;color:var(--tinta);font-size:15.5px;line-height:1.5}
-.next li::before{content:"";position:absolute;left:0;top:.45em;width:12px;height:12px;border-radius:50%;background:var(--celeste)}
-.next .inc{margin-top:16px;font-size:15px;color:var(--suave)}
-.next .price{margin-top:10px;font-weight:800;color:var(--azul);font-size:20px}
-.next .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-@media (max-width:820px){.next{grid-template-columns:1fr}}
+/* cartel artículos en portada */
+.hero-articles{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px;margin-top:24px;max-width:660px;padding:14px 18px;background:#fff;border:2px solid var(--azul);border-left:6px solid var(--naranja);border-radius:0;color:var(--tinta);text-decoration:none;box-shadow:6px 6px 0 var(--azul-claro);transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.hero-articles:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--naranja)}
+.hero-articles:focus-visible{outline:3px solid var(--naranja);outline-offset:5px}
+.ha-badge{align-self:flex-start;white-space:nowrap;background:var(--naranja);color:var(--tinta);border-radius:7px;padding:4px 10px;font-weight:800;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.ha-copy{display:flex;flex-direction:column;gap:2px;flex:1 1 240px;min-width:0}
+.ha-title{font-weight:800;color:var(--azul);font-size:clamp(15px,1.25vw,18px);line-height:1.2}
+.ha-sub{font-weight:500;color:var(--suave);font-size:clamp(13px,1vw,14.5px);line-height:1.35}
+.ha-cta{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;background:var(--azul);color:#fff;border-radius:7px;padding:9px 14px;font-weight:700;font-size:13.5px;transition:background .25s var(--ease),color .25s var(--ease)}
+.ha-cta .ha-arr{display:inline-block;transition:transform .25s var(--ease)}
+.hero-articles:hover .ha-cta{background:var(--naranja);color:var(--tinta)}
+.hero-articles:hover .ha-cta .ha-arr{transform:translateX(3px)}
 .quote-mark{font-size:clamp(28px,3vw,40px)}
 
 /* trabajos: stacked cards */
@@ -374,7 +370,7 @@ footer .legal-nav a{color:#fff;text-decoration:underline;text-underline-offset:3
   .menu-open .nav ul a{display:block;padding:14px 0;font-size:18px}
 }
 @media (max-width:900px){
-  .hero-logo{top:auto;bottom:5%;left:0;right:0;width:auto;justify-content:center}.hero-logo video{width:min(80vw,400px)}
+  .hero-logo{top:auto;bottom:3%;left:0;right:0;width:auto;justify-content:center}.hero-logo video{width:min(62vw,280px)}
   .row2{grid-template-columns:1fr}
   .me{max-width:420px;margin-inline:auto;width:100%}
   .works-list{gap:12px}
@@ -382,9 +378,11 @@ footer .legal-nav a{color:#fff;text-decoration:underline;text-underline-offset:3
   .hero-photo::before{content:"";position:absolute;inset:0;background:linear-gradient(var(--papel),rgba(250,247,242,0) 30%);z-index:1}
   .dot.c{right:auto;left:72%;top:auto;bottom:36%}
   .dot.v{right:auto;left:12%;bottom:6%}
-  .hero-text{top:96px;transform:none;width:auto;right:var(--gut)}
+  .hero-text{top:84px;transform:none;width:auto;right:var(--gut)}
   .hero h1{font-size:clamp(40px,12.4vw,90px);margin-top:14px}
   .hero .lead{font-size:17px;margin-top:14px}
+  .hero-articles{margin-top:16px;padding:12px 14px;gap:8px 12px;box-shadow:4px 4px 0 var(--azul-claro)}
+  .ha-cta{padding:7px 12px;font-size:13px}
   .scroll-cue{display:none}
   .split{grid-template-columns:1fr}
   .photo{aspect-ratio:4/3}
@@ -414,9 +412,8 @@ footer .legal-nav a{color:#fff;text-decoration:underline;text-underline-offset:3
 .works.static{height:auto;padding:110px 0 60px}.works.static .works-head,.works.static .deck,.works.static .works-count,.works.static .works-list{position:static}.works.static .works-head{padding:0 var(--gut)}.works.static .deck{width:auto;height:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px;padding:40px var(--gut)}.works.static .card{position:relative;margin:0;width:auto}.works.static .works-count{display:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 /* Formas nuevas (prueba IT): etiquetas con esquina suave, cajas de texto rectas */
-.hero-next{border-radius:12px}
-.hero-next b,.next .tag,.ba figcaption,.facts span,.lang-switch a{border-radius:7px}
-.chip,.next,.st,.reel,.app,.art-card,.home-art,.train,.pre-form,.works-list ol,.works-list li button,.fld input{border-radius:0}
+.ba figcaption,.facts span,.lang-switch a{border-radius:7px}
+.chip,.st,.reel,.app,.art-card,.home-art,.train,.pre-form,.works-list ol,.works-list li button,.fld input{border-radius:0}
 </style>
 </head>
 <body>
@@ -452,7 +449,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <h1 class="f1" id="heroTitle" aria-label="{{hero.title}}"><span class="word" data-split data-blue-indices="{{hero.blueIndices}}">{{hero.title}}</span></h1>
     <div class="hr"><p class="f2 sub hero-in">{{hero.sub}}</p>
     <p class="f3 lead hero-in">{{hero.lead}}</p>
-    <a class="hero-next hero-in" href="#proximo-taller"><b>{{proximo.badge}}</b>{{proximo.heroText}} →</a></div>
+    <a class="hero-articles hero-in" href="{{articlesPath}}"><span class="ha-badge">{{heroArticles.badge}}</span><span class="ha-copy"><strong class="ha-title">{{heroArticles.question}}</strong><span class="ha-sub">{{heroArticles.sub}}</span></span><span class="ha-cta">{{heroArticles.cta}} <span class="ha-arr" aria-hidden="true">→</span></span></a></div>
   </div>
   <div class="scroll-cue hr"><div class="hero-in" style="display:flex;align-items:center;gap:14px"><span class="mouse" aria-hidden="true"></span>{{hero.scrollCue}}</div></div>
 </section>
@@ -465,21 +462,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h2 class="f1" style="margin-top:18px">{{talleres.titleHtml}}</h2>
       <p class="f3 lead" style="margin-top:26px;max-width:760px">{{talleres.lead}}</p>
       <p style="margin-top:18px;font-size:17px;color:var(--suave);max-width:640px">{{talleres.body}}</p>
-    </div>
-    <div class="next reveal" id="proximo-taller">
-      <div>
-        <span class="tag">{{proximo.badge}}</span>
-        <h3>{{proximo.title}}</h3>
-        <p class="when">{{proximo.when}}</p>
-        <p class="lead2">{{proximo.lead}}</p>
-      </div>
-      <div>
-        <p><strong>{{proximo.learnTitle}}</strong></p>
-        <ul>{{proximoLearnHtml}}</ul>
-        <p class="inc">{{proximo.includes}}</p>
-        <p class="price">{{proximo.price}}</p>
-        <div class="ctas"><a class="btn btn-naranja" href="{{proximoWhatsappUrl}}" target="_blank" rel="noopener">{{proximo.ctaWa}}</a><a class="btn btn-borde" style="color:var(--azul)" href="mailto:info@profevale.com.ar?subject={{proximoMailSubjectEncoded}}">{{proximo.ctaMail}}</a></div>
-      </div>
     </div>
     <div class="chips">
       {{talleresChipsHtml}}
