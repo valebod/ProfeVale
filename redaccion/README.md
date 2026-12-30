@@ -17,14 +17,14 @@ ProfeVale/
 │   ├── img/                                # Ilustraciones realistas (Nano Banana Pro · editorial-35mm)
 │   └── <slug>/index.html                   # Páginas individuales con JSON-LD y Kit Transmedia
 └── redaccion/
-    ├── config/newsroom.config.json         # Lista blanca de 7 fuentes, categorías y guardrails
+    ├── config/newsroom.config.json         # Lista blanca de fuentes verificadas (37), categorías y guardrails
     ├── content/articulos/*.md              # Artículos fuente en Markdown + YAML + bloques transmedia
     ├── lib/
     │   ├── markdown.mjs                    # Parser YAML, extractor de secciones y Markdown->HTML seguro
     │   ├── sources.mjs                     # Verificador estricto de dominios y DOI / arXiv / Watchdog
     │   └── widgets.mjs                     # Widgets interactivos (Chart.js + tabla accesible / matrices)
     ├── scripts/
-    │   ├── curate.mjs                      # Ingesta RSS/Atom/Crossref SOLO desde las 7 fuentes validadas
+    │   ├── curate.mjs                      # Ingesta RSS/Atom/Crossref SOLO desde las fuentes validadas en lista blanca
     │   ├── validate.mjs                    # Gatekeeper editorial (bloquea publicación ante fallas)
     │   ├── build.mjs                       # Generador estático cero dependencias npm
     │   └── export-transmedia.mjs           # Exporta guiones ElevenLabs + Reels a Markdown para Google Docs
@@ -45,7 +45,7 @@ ProfeVale/
    node redaccion/scripts/validate.mjs
    ```
    Rechaza automáticamente cualquier artículo que:
-   - Enlace a un dominio fuera de las 7 fuentes validadas (AlgorithmWatch, Ada Lovelace Institute, UNESCO, arXiv, ACM FAccT, Stanford HAI, AI Ethics Lab).
+   - Enlace a un dominio fuera de las fuentes verificadas en lista blanca definidas en `redaccion/config/newsroom.config.json` (organismos internacionales, universidades, revistas científicas, Santa Sede / Vaticano, Argentina y América Latina).
    - Carezca de DOI válido, arXiv ID o identificador verificado de observatorio.
    - Supere 450 palabras en el desglose sin dividirse en `### Parte 1` y `### Parte 2`.
    - Omita las dos leyendas de transparencia obligatorias o el paquete transmedia.

@@ -272,12 +272,20 @@ async function main() {
   }
 
   const nowAr = getNowAr();
-  const win = config.googleWorkspace?.publishWindow || { startHour: 8, endHour: 20, maxPerDay: 5 };
+  const win = {
+    startHour: 8,
+    endHour: 20,
+    normalPerDay: 2,
+    maxPerDay: 4,
+    backlogThreshold: 50,
+    urgentOverflowTrigger: 2,
+    ...(config.googleWorkspace?.publishWindow || {})
+  };
   const saJson = (process.env.GOOGLE_SERVICE_ACCOUNT_JSON || "").trim();
   const mode = saJson ? "google-sheets" : "local-scheduled";
 
   console.log(
-    `[publish-scheduled] Hora AR/UY: ${nowAr.isoKey} | Modo: ${mode} | Ventana: ${win.startHour}:00-${win.endHour}:00 | Tope diario: ${win.maxPerDay} | Max por corrida: ${opts.maxPerRun}${opts.dryRun ? " (DRY RUN)" : ""}`
+    `[publish-scheduled] Hora AR/UY: ${nowAr.isoKey} | Modo: ${mode} | Ventana: ${win.startHour}:00-${win.endHour}:00 | Ritmo normal: ${win.normalPerDay}/día (hasta ${win.maxPerDay}/día) | Max por corrida: ${opts.maxPerRun}${opts.dryRun ? " (DRY RUN)" : ""}`
   );
 
   const report = {
@@ -305,15 +313,25 @@ async function main() {
 
   let candidates = [];
   let publishedToday = 0;
+  let pendingAuthorizedTotal = 0;
+  let urgentPublishedToday = 0;
+  let urgentDueCount = 0;
 
   if (mode === "google-sheets") {
     const token = await getGoogleAccessToken(saJson);
     const { rows } = await readControlSheetFromApi(config.googleWorkspace.controlSheetId, token);
 
-    publishedToday = rows.filter(
+    const publishedTodayRows = rows.filter(
       ({ data }) =>
         data.Estado?.toLowerCase() === "publicado" &&
         normalizeDateTimeKey(data.Fecha)?.startsWith(nowAr.dateStr)
+    );
+    publishedToday = publishedTodayRows.length;
+    urgentPublishedToday = publishedTodayRows.filter(
+      ({ data }) => data.Tipo?.toLowerCase() === "inmediata"
+    ).length;
+    pendingAuthorizedTotal = rows.filter(
+      ({ data }) => data.Estado?.toLowerCase() === "autorizado"
     ).length;
 
     // 1. Procesar filas marcadas como Archivar
@@ -348,6 +366,10 @@ async function main() {
         return dta.localeCompare(dtb);
       });
 
+    urgentDueCount = dueRows.filter(
+      ({ data }) => data.Tipo?.toLowerCase() === "inmediata"
+    ).length;
+
     for (const { rowNumber, data } of dueRows) {
       const art = byId.get(data.ID) || bySlug.get(data.Slug);
       if (!art) {
@@ -370,9 +392,14 @@ async function main() {
     }
   } else {
     // Modo local-scheduled: solo artículos explícitamente en status: "scheduled" con imagen realista lista
-    publishedToday = localArticles.filter(
+    const publishedTodayArticles = localArticles.filter(
       (a) => (a.status === "published" || a.status === "publicado") && a.frontmatter.date === nowAr.dateStr
+    );
+    publishedToday = publishedTodayArticles.length;
+    urgentPublishedToday = publishedTodayArticles.filter(
+      (a) => String(a.frontmatter.publish_priority || "").toLowerCase() === "inmediata"
     ).length;
+    pendingAuthorizedTotal = localArticles.filter((a) => a.status === "scheduled").length;
 
     const scheduled = localArticles
       .filter((a) => a.status === "scheduled")
@@ -384,6 +411,10 @@ async function main() {
         if (pa !== pb) return pa - pb;
         return a.dtKey.localeCompare(b.dtKey);
       });
+
+    urgentDueCount = scheduled.filter(
+      ({ article }) => String(article.frontmatter.publish_priority || "").toLowerCase() === "inmediata"
+    ).length;
 
     for (const { article } of scheduled) {
       if (!article.hasImage) {
@@ -398,10 +429,21 @@ async function main() {
     }
   }
 
-  const remainingCap = Math.max(0, win.maxPerDay - publishedToday);
+  const urgentTotalToday = urgentPublishedToday + urgentDueCount;
+  let effectiveDailyCap = win.normalPerDay;
+  let dailyCapReason = `ritmo normal (${win.normalPerDay}/día)`;
+  if (pendingAuthorizedTotal > win.backlogThreshold) {
+    effectiveDailyCap = win.maxPerDay;
+    dailyCapReason = `acumulados (${pendingAuthorizedTotal}) > ${win.backlogThreshold}`;
+  } else if (urgentTotalToday >= win.urgentOverflowTrigger) {
+    effectiveDailyCap = win.maxPerDay;
+    dailyCapReason = `múltiples urgentes Inmediata (${urgentTotalToday})`;
+  }
+
+  const remainingCap = Math.max(0, effectiveDailyCap - publishedToday);
   const allowedNow = Math.min(remainingCap, opts.maxPerRun);
   console.log(
-    `Publicados hoy: ${publishedToday}/${win.maxPerDay} | Cupo disponible en esta corrida: ${allowedNow} | Candidatos listos: ${candidates.length}`
+    `Publicados hoy: ${publishedToday}/${effectiveDailyCap} (${dailyCapReason}) | Acumulados Autorizados: ${pendingAuthorizedTotal} | Urgentes hoy: ${urgentTotalToday} | Cupo disponible en esta corrida: ${allowedNow} | Candidatos listos: ${candidates.length}`
   );
 
   for (const s of report.skipped) {

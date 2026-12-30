@@ -101,7 +101,7 @@ export async function validateAllArticles() {
     const matchedSource = matchWhitelistedSource(frontmatter.source_url, config);
     if (!matchedSource) {
       errors.push(
-        `FUENTE RECHAZADA: "${frontmatter.source_url}" no pertenece a ninguna de las 7 fuentes en lista blanca (AlgorithmWatch, Ada Lovelace Institute, UNESCO, arXiv, ACM FAccT, Stanford HAI, AI Ethics Lab).`
+        `FUENTE RECHAZADA: "${frontmatter.source_url}" no pertenece a ninguna de las ${config.whitelistedSources.length} fuentes verificadas en lista blanca (redaccion/config/newsroom.config.json).`
       );
     }
 

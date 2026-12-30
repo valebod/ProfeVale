@@ -15,10 +15,14 @@ Devuelve JSON estructurado con:
 """
 
 import json
+import os
 import sys
 import zipfile
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
+
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+CONFIG_PATH = os.path.join(os.path.dirname(SCRIPT_DIR), "config", "newsroom.config.json")
 
 NS = {"main": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
 
@@ -160,10 +164,36 @@ def main():
     now_ar = datetime.now(timezone(timedelta(hours=-3))).replace(tzinfo=None)
     today_str = now_ar.strftime("%Y-%m-%d")
 
-    published_today = sum(
-        1
+    win_cfg = {
+        "normalPerDay": 2,
+        "maxPerDay": 4,
+        "backlogThreshold": 50,
+        "urgentOverflowTrigger": 2,
+    }
+    try:
+        with open(CONFIG_PATH, "r", encoding="utf-8") as f:
+            cfg = json.load(f)
+            win_cfg.update(cfg.get("googleWorkspace", {}).get("publishWindow", {}))
+    except OSError:
+        pass
+
+    normal_cap = int(win_cfg.get("normalPerDay", 2))
+    max_cap = int(win_cfg.get("maxPerDay", 4))
+    backlog_threshold = int(win_cfg.get("backlogThreshold", 50))
+    urgent_trigger = int(win_cfg.get("urgentOverflowTrigger", 2))
+
+    published_today_rows = [
+        r
         for r in cal_rows
-        if r.get("Estado", "").lower() == "publicado" and r.get("Fecha", "") == today_str
+        if r.get("Estado", "").strip().lower() == "publicado"
+        and normalize_excel_date(r.get("Fecha", "")) == today_str
+    ]
+    published_today = len(published_today_rows)
+    urgent_published_today = sum(
+        1 for r in published_today_rows if r.get("Tipo", "").strip().lower() == "inmediata"
+    )
+    pending_authorized_total = sum(
+        1 for r in cal_rows if r.get("Estado", "").strip().lower() == "autorizado"
     )
 
     due = []
@@ -188,10 +218,25 @@ def main():
     due.sort(
         key=lambda r: (
             0 if r.get("Tipo", "").strip().lower() == "inmediata" else 1,
-            r.get("Fecha", "9999-12-31"),
-            r.get("Hora (AR/UY)", "23:59"),
+            normalize_excel_date(r.get("Fecha", "")) or "9999-12-31",
+            normalize_excel_time(r.get("Hora (AR/UY)", "")) or "23:59",
         )
     )
+
+    urgent_due_count = sum(
+        1 for r in due if r.get("Tipo", "").strip().lower() == "inmediata"
+    )
+    urgent_total_today = urgent_published_today + urgent_due_count
+
+    if pending_authorized_total > backlog_threshold:
+        effective_daily_cap = max_cap
+        daily_cap_reason = f"acumulados ({pending_authorized_total}) > {backlog_threshold}"
+    elif urgent_total_today >= urgent_trigger:
+        effective_daily_cap = max_cap
+        daily_cap_reason = f"múltiples urgentes Inmediata ({urgent_total_today})"
+    else:
+        effective_daily_cap = normal_cap
+        daily_cap_reason = f"ritmo normal ({normal_cap}/día)"
 
     pending_suggestions = [
         r for r in sug_rows if r.get("Estado", "").strip().lower() in ("pendiente", "")
@@ -214,7 +259,13 @@ def main():
     result = {
         "checked_at_ar_uy": now_ar.strftime("%Y-%m-%d %H:%M"),
         "published_today": published_today,
-        "daily_cap_remaining": max(0, 5 - published_today),
+        "normal_daily_cap": normal_cap,
+        "max_daily_cap": max_cap,
+        "effective_daily_cap": effective_daily_cap,
+        "daily_cap_reason": daily_cap_reason,
+        "daily_cap_remaining": max(0, effective_daily_cap - published_today),
+        "pending_authorized_total": pending_authorized_total,
+        "urgent_due_count": urgent_due_count,
         "due_to_publish": due,
         "needs_update": needs_update,
         "needs_archive": needs_archive,

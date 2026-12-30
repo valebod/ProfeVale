@@ -14,7 +14,7 @@ export function normalizeHostname(urlString) {
 }
 
 /**
- * Verifica que una URL pertenezca estrictamente a uno de los 7 dominios en lista blanca.
+ * Verifica que una URL pertenezca estrictamente a uno de los dominios en lista blanca.
  */
 export function matchWhitelistedSource(urlString, config) {
   const host = normalizeHostname(urlString);
@@ -54,7 +54,13 @@ export function validateSourceIdentifier(identifier, matchedSource) {
   if (
     isWatchdogId &&
     matchedSource &&
-    (matchedSource.type === "research-watchdog" || matchedSource.type === "intergovernmental-guideline" || matchedSource.type === "academic-institute")
+    (
+      matchedSource.type === "research-watchdog" ||
+      matchedSource.type === "intergovernmental-guideline" ||
+      matchedSource.type === "academic-institute" ||
+      matchedSource.type === "public-standards-institute" ||
+      matchedSource.type === "ecclesiastical-magisterium"
+    )
   ) {
     return {
       valid: true,

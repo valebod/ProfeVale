@@ -23,10 +23,14 @@
     "publishWindow": {
       "startHour": 8,
       "endHour": 20,
-      "maxPerDay": 5
+      "normalPerDay": 2,
+      "maxPerDay": 4,
+      "backlogThreshold": 50,
+      "urgentOverflowTrigger": 2
     }
   },
   "editorialRules": {
+    "defaultNewArticleStatus": "Autorizado",
     "targetAudience": "Adultos mayores de 40 años, docentes y ciudadanos sin formación técnica",
     "maxBreakdownWordsSinglePart": 450,
     "recommendedReadTimeMin": 2,
@@ -127,7 +131,7 @@
       "id": "unesco",
       "name": "UNESCO Digital Ethics & AI Guidelines",
       "type": "intergovernmental-guideline",
-      "domains": ["unesco.org", "www.unesco.org", "unesdoc.unesco.org"],
+      "domains": ["unesco.org", "www.unesco.org", "unesdoc.unesco.org", "iesalc.unesco.org"],
       "feeds": [
         {
           "url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics",
@@ -191,6 +195,246 @@
         }
       ],
       "themes": ["filosofia-y-sociedad", "sesgos-y-derechos"]
+    },
+    {
+      "id": "oecd-ai",
+      "name": "OECD.AI Policy Observatory",
+      "type": "intergovernmental-guideline",
+      "domains": ["oecd.ai", "www.oecd.ai", "oecd.org", "www.oecd.org"],
+      "feeds": [],
+      "themes": ["sesgos-y-derechos", "trabajo-y-dignidad", "infancias-y-educacion", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "who",
+      "name": "OMS / World Health Organization",
+      "type": "intergovernmental-guideline",
+      "domains": ["who.int", "www.who.int"],
+      "feeds": [],
+      "themes": ["sesgos-y-derechos", "vigilancia-y-privacidad", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "unicef",
+      "name": "UNICEF Innocenti / AI for Children",
+      "type": "intergovernmental-guideline",
+      "domains": ["unicef.org", "www.unicef.org", "unicef-irc.org", "www.unicef-irc.org"],
+      "feeds": [],
+      "themes": ["infancias-y-educacion", "sesgos-y-derechos", "vigilancia-y-privacidad"]
+    },
+    {
+      "id": "ilo",
+      "name": "OIT / International Labour Organization",
+      "type": "intergovernmental-guideline",
+      "domains": ["ilo.org", "www.ilo.org"],
+      "feeds": [],
+      "themes": ["trabajo-y-dignidad", "sesgos-y-derechos", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "cepal-un",
+      "name": "CEPAL / Naciones Unidas",
+      "type": "intergovernmental-guideline",
+      "domains": ["cepal.org", "www.cepal.org", "un.org", "www.un.org"],
+      "feeds": [],
+      "themes": ["sesgos-y-derechos", "trabajo-y-dignidad", "infancias-y-educacion", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "nist-ai",
+      "name": "NIST AI",
+      "type": "public-standards-institute",
+      "domains": ["nist.gov", "www.nist.gov", "airc.nist.gov"],
+      "feeds": [],
+      "themes": ["sesgos-y-derechos", "vigilancia-y-privacidad", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "eu-ai-office",
+      "name": "EU AI Office / Comisión Europea",
+      "type": "intergovernmental-guideline",
+      "domains": ["digital-strategy.ec.europa.eu", "ec.europa.eu", "commission.europa.eu"],
+      "feeds": [],
+      "themes": ["sesgos-y-derechos", "vigilancia-y-privacidad", "trabajo-y-dignidad", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "mit",
+      "name": "MIT (News / CSAIL / Media Lab)",
+      "type": "academic-institute",
+      "domains": ["news.mit.edu", "csail.mit.edu", "www.csail.mit.edu", "media.mit.edu", "www.media.mit.edu"],
+      "feeds": [],
+      "themes": ["sesgos-y-derechos", "trabajo-y-dignidad", "infancias-y-educacion", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "oxford-oii",
+      "name": "Oxford Internet Institute (Oxford)",
+      "type": "academic-institute",
+      "domains": ["oii.ox.ac.uk", "www.oii.ox.ac.uk"],
+      "feeds": [],
+      "themes": ["sesgos-y-derechos", "vigilancia-y-privacidad", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "alan-turing-institute",
+      "name": "The Alan Turing Institute",
+      "type": "academic-institute",
+      "domains": ["turing.ac.uk", "www.turing.ac.uk"],
+      "feeds": [],
+      "themes": ["sesgos-y-derechos", "infancias-y-educacion", "vigilancia-y-privacidad", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "harvard-bkc",
+      "name": "Berkman Klein Center (Harvard)",
+      "type": "academic-institute",
+      "domains": ["cyber.harvard.edu"],
+      "feeds": [],
+      "themes": ["infancias-y-educacion", "sesgos-y-derechos", "vigilancia-y-privacidad", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "cambridge-lcfi",
+      "name": "Leverhulme Centre for the Future of Intelligence (Cambridge)",
+      "type": "academic-institute",
+      "domains": ["lcfi.ac.uk", "www.lcfi.ac.uk"],
+      "feeds": [],
+      "themes": ["filosofia-y-sociedad", "sesgos-y-derechos", "infancias-y-educacion"]
+    },
+    {
+      "id": "ai-now-institute",
+      "name": "AI Now Institute (NYU)",
+      "type": "research-watchdog",
+      "domains": ["ainowinstitute.org", "www.ainowinstitute.org"],
+      "feeds": [],
+      "themes": ["trabajo-y-dignidad", "vigilancia-y-privacidad", "sesgos-y-derechos"]
+    },
+    {
+      "id": "cmu",
+      "name": "Carnegie Mellon University (SCS / CyLab)",
+      "type": "academic-institute",
+      "domains": ["cs.cmu.edu", "www.cs.cmu.edu", "cylab.cmu.edu", "www.cylab.cmu.edu", "cmu.edu", "www.cmu.edu"],
+      "feeds": [],
+      "themes": ["vigilancia-y-privacidad", "sesgos-y-derechos", "infancias-y-educacion"]
+    },
+    {
+      "id": "nature",
+      "name": "Nature / Nature Machine Intelligence",
+      "type": "peer-reviewed-journal",
+      "domains": ["nature.com", "www.nature.com"],
+      "feeds": [],
+      "themes": ["sesgos-y-derechos", "trabajo-y-dignidad", "infancias-y-educacion", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "science-aaas",
+      "name": "Science / Science Advances (AAAS)",
+      "type": "peer-reviewed-journal",
+      "domains": ["science.org", "www.science.org"],
+      "feeds": [],
+      "themes": ["sesgos-y-derechos", "trabajo-y-dignidad", "infancias-y-educacion", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "pnas",
+      "name": "PNAS (National Academy of Sciences)",
+      "type": "peer-reviewed-journal",
+      "domains": ["pnas.org", "www.pnas.org"],
+      "feeds": [],
+      "themes": ["sesgos-y-derechos", "trabajo-y-dignidad", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "lancet-digital-health",
+      "name": "The Lancet Digital Health",
+      "type": "peer-reviewed-journal",
+      "domains": ["thelancet.com", "www.thelancet.com"],
+      "feeds": [],
+      "themes": ["sesgos-y-derechos", "vigilancia-y-privacidad", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "vatican",
+      "name": "Santa Sede / Vaticano (Antiqua et Nova · Pontificia Academia para la Vida · Rome Call)",
+      "type": "ecclesiastical-magisterium",
+      "domains": ["vatican.va", "www.vatican.va", "academyforlife.va", "www.academyforlife.va", "pass.va", "www.pass.va", "romecall.org", "www.romecall.org"],
+      "feeds": [],
+      "themes": ["filosofia-y-sociedad", "trabajo-y-dignidad", "infancias-y-educacion", "sesgos-y-derechos"]
+    },
+    {
+      "id": "conicet",
+      "name": "CONICET (Argentina)",
+      "type": "academic-institute",
+      "domains": ["conicet.gov.ar", "www.conicet.gov.ar", "ri.conicet.gov.ar"],
+      "feeds": [],
+      "themes": ["sesgos-y-derechos", "trabajo-y-dignidad", "infancias-y-educacion", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "uba",
+      "name": "Universidad de Buenos Aires (UBA / Exactas / ICC)",
+      "type": "academic-institute",
+      "domains": ["uba.ar", "www.uba.ar", "exactas.uba.ar", "icc.fcen.uba.ar", "dc.uba.ar", "nexciencia.exactas.uba.ar"],
+      "feeds": [],
+      "themes": ["sesgos-y-derechos", "infancias-y-educacion", "trabajo-y-dignidad", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "unlp",
+      "name": "Universidad Nacional de La Plata (UNLP / SEDICI)",
+      "type": "academic-institute",
+      "domains": ["unlp.edu.ar", "www.unlp.edu.ar", "sedici.unlp.edu.ar", "info.unlp.edu.ar"],
+      "feeds": [],
+      "themes": ["infancias-y-educacion", "sesgos-y-derechos", "vigilancia-y-privacidad", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "unc",
+      "name": "Universidad Nacional de Córdoba (UNC / FAMAF)",
+      "type": "academic-institute",
+      "domains": ["unc.edu.ar", "www.unc.edu.ar", "famaf.unc.edu.ar", "rdu.unc.edu.ar"],
+      "feeds": [],
+      "themes": ["sesgos-y-derechos", "infancias-y-educacion", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "cippec",
+      "name": "CIPPEC (Argentina)",
+      "type": "research-watchdog",
+      "domains": ["cippec.org", "www.cippec.org"],
+      "feeds": [],
+      "themes": ["trabajo-y-dignidad", "infancias-y-educacion", "sesgos-y-derechos", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "fundacion-via-libre",
+      "name": "Fundación Vía Libre (Argentina)",
+      "type": "research-watchdog",
+      "domains": ["vialibre.org.ar", "www.vialibre.org.ar"],
+      "feeds": [],
+      "themes": ["vigilancia-y-privacidad", "sesgos-y-derechos", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "cenia-ilia",
+      "name": "CENIA / Índice Latinoamericano de IA (ILIA)",
+      "type": "academic-institute",
+      "domains": ["cenia.cl", "www.cenia.cl", "indicelatam.cl", "indicelatinoamericano.cl"],
+      "feeds": [],
+      "themes": ["sesgos-y-derechos", "trabajo-y-dignidad", "infancias-y-educacion", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "bid-iadb",
+      "name": "BID / Banco Interamericano de Desarrollo",
+      "type": "intergovernmental-guideline",
+      "domains": ["iadb.org", "www.iadb.org", "publications.iadb.org", "blogs.iadb.org", "bidlab.org"],
+      "feeds": [],
+      "themes": ["trabajo-y-dignidad", "infancias-y-educacion", "sesgos-y-derechos", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "scielo",
+      "name": "SciELO (Red Científica Iberoamericana)",
+      "type": "peer-reviewed-journal",
+      "domains": ["scielo.org", "www.scielo.org", "scielo.org.ar", "www.scielo.org.ar", "scielo.br", "scielo.cl", "scielo.org.mx", "scielo.org.co"],
+      "feeds": [],
+      "themes": ["sesgos-y-derechos", "trabajo-y-dignidad", "infancias-y-educacion", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "unam",
+      "name": "UNAM (Universidad Nacional Autónoma de México)",
+      "type": "academic-institute",
+      "domains": ["unam.mx", "www.unam.mx", "gaceta.unam.mx", "dgcs.unam.mx"],
+      "feeds": [],
+      "themes": ["infancias-y-educacion", "sesgos-y-derechos", "trabajo-y-dignidad", "filosofia-y-sociedad"]
+    },
+    {
+      "id": "derechos-digitales-latam",
+      "name": "Derechos Digitales (América Latina)",
+      "type": "research-watchdog",
+      "domains": ["derechosdigitales.org", "www.derechosdigitales.org"],
+      "feeds": [],
+      "themes": ["vigilancia-y-privacidad", "sesgos-y-derechos", "trabajo-y-dignidad", "infancias-y-educacion"]
     }
   ]
 }
