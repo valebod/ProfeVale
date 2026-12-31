@@ -1,0 +1,90 @@
+{
+  "slug": "clausulas-mordaza-prohiben-evaluar-ia",
+  "source_hash": "680e9e513fd6c2cd",
+  "title": "AI Gag Clauses: When Fine Print Forbids Testing Whether a Tool Actually Works",
+  "summary": "An analysis released in December 2026 warns about the spread of \"benchmark gag clauses\" in software licenses and terms of service that prohibit evaluating, comparing, or publishing flaws in AI systems and datasets.",
+  "image_alt": "Editorial 35mm film photograph inside a metrology testing workshop: a brass mechanical balance scale with calibrated metal weights and a closed grey archival folder sealed with red wax on a brushed stainless-steel workbench beside an industrial morning window.",
+  "read_time": "3 min",
+  "tags": [
+    "transparency",
+    "auditing",
+    "digital rights",
+    "consumers",
+    "evaluation"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "Would you buy a car if the contract forbade an independent mechanic from testing whether the brakes work?",
+      "content": "When we choose a refrigerator, a medicine, or a car, we rely on public agencies, consumer advocates, and specialized journalists who can test the product outside the factory and report whether it lives up to its promises. Nobody would accept a warranty saying: *\"Measuring energy consumption or reporting defects is prohibited.\"*\n\nYet in the world of artificial intelligence, that practice is quietly expanding. A report published in December 2026 documents how a growing number of tech companies and data vendors are embedding **\"benchmark gag clauses\"** inside their contracts and terms of service—fine-print rules that legally bar users from evaluating, comparing, or verifying the accuracy of their systems."
+    },
+    "breakdown": {
+      "heading": "What these clauses block—and why they leave us in the dark",
+      "content": "In artificial intelligence, independent evaluation and comparison—known in technical circles as *benchmarking*—is the only reliable way to learn whether a system makes serious errors, discriminates against certain groups, or fabricates information. When those tests are banned by contract, everyday people are left facing a sealed box: the only voice left in the room is the vendor's marketing.\n\nThe December 2026 review highlights three real-world situations showing how far these restrictions reach:\n\n- **Halted studies on public records:** a commercial data broker demanded the withdrawal of an academic paper auditing the quality of public property records, citing a clause that explicitly prohibited \"evaluating, comparing, benchmarking, or verifying the accuracy\" of the data.\n- **Hidden differences on everyday screens:** terms of service for popular conversational assistants included restrictions against automatically capturing responses from the consumer web interface (even though paid technical channels were permitted), potentially blocking research into whether everyday users receive lower accuracy or stronger biases.\n- **Tied institutional contracts:** while negotiating an AI software license for legal education, a multi-billion-dollar vendor attempted to insert an explicit ban on \"testing or reviewing\" its product.\n\nIn response to repeated roadblocks like these, research teams began assembling a collection of nearly **100,000 terms of service and license documents** to measure how widespread these restrictions have become across the industry. The risk is clear: without independent audits, schools, hospitals, and citizens cannot know what works well and what fails before adopting a service."
+    },
+    "humanistic": {
+      "heading": "Testing freely protects everyone who trusts technology",
+      "content": "Transparency is not a roadblock to innovation—it is its safety net. When teachers, universities, doctors, or consumer groups cannot test a tool or speak openly about where it fails, the cost of errors always falls on the most vulnerable link: the person who receives a wrong answer or an unfair decision.\n\nDefending the right to evaluate and investigate openly means ensuring technology serves the common good rather than hiding behind contracts written to prevent uncomfortable questions."
+    },
+    "transparency": {
+      "heading": "Verified reference and transparency",
+      "content": "- **Article prepared with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Lynch, S. (2026, December 8). *Benchmarking Is Central to AI. But You Might Be Sued for It*. Stanford Institute for Human-Centered Artificial Intelligence (HAI). Available at [Stanford HAI](https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it)."
+    }
+  },
+  "widget": {
+    "type": "interactive-matrix",
+    "title": "Three silent locks in AI fine print",
+    "subtitle": "Tap each category to see what some contracts prohibit today—and why independent evaluation protects all of society.",
+    "controlsLabel": "Choose an angle to explore",
+    "sourceNote": "Report on benchmark gag clauses in AI contracts (Stanford HAI, December 2026) · Reference below",
+    "items": [
+      {
+        "label": "Banning data checks",
+        "tone": "azul",
+        "status": "Lock 1 · Hidden quality",
+        "heading": "When you aren't allowed to check whether a dataset has errors",
+        "summary": "Some data-vendor licenses explicitly prohibit evaluating, comparing, or verifying the accuracy of the records they sell.",
+        "doList": [
+          "Require clear carve-outs for scientific research and public-interest audits.",
+          "Disclose error rates before using data in decisions affecting real people."
+        ],
+        "avoidList": [
+          "Accepting contracts that prevent checking whether public or commercial records are outdated.",
+          "Hiding quality failures behind contractual ownership claims."
+        ],
+        "metaphor": "Like buying a grocery scale with a seal forbidding you from weighing a bag of sugar to see if it reads accurately."
+      },
+      {
+        "label": "Blocking screen tests",
+        "tone": "naranja",
+        "status": "Lock 2 · Everyday use",
+        "heading": "What everyday citizens see must also be auditable",
+        "summary": "Restricting evidence collection on the consumer web interface makes it hard to spot quality gaps compared to paid technical channels.",
+        "doList": [
+          "Allow journalists, educators, and watchdogs to evaluate tools exactly as citizens use them.",
+          "Document behavioral shifts after each system update."
+        ],
+        "avoidList": [
+          "Limiting audits solely to paid technical APIs that don't reflect everyday user experience.",
+          "Threatening account bans against researchers documenting visible biases."
+        ],
+        "metaphor": "Like letting inspectors test only the showroom display model while banning checks on the version sold at the counter."
+      },
+      {
+        "label": "Barred reviews",
+        "tone": "verde",
+        "status": "Lock 3 · Commercial silence",
+        "heading": "Without honest comparisons, there is no free choice",
+        "summary": "Forbidding schools or professionals from \"testing or reviewing\" tools undermines healthy competition and continuous improvement.",
+        "doList": [
+          "Include evaluation-freedom clauses in every public or school software procurement.",
+          "Prioritize tools that publish verifiable external evaluations."
+        ],
+        "avoidList": [
+          "Signing institutional licenses that censor well-founded technical criticism.",
+          "Relying solely on polished sales demos prepared by the vendor."
+        ],
+        "metaphor": "Like hiring a school cafeteria vendor under a contract that forbids tasting the food before giving feedback."
+      }
+    ]
+  }
+}

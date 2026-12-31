@@ -1,0 +1,90 @@
+{
+  "slug": "78-casos-ia-educacion-lo-que-callan-proveedores",
+  "source_hash": "fa1dc9877165c20e",
+  "title": "What 78 School AI Case Studies Tell Us—and What Big Tech Leaves Out",
+  "summary": "A December 2026 study examined 78 educational AI deployment cases published by four major tech vendors: while promises around design and personalization abound, data on equity, accountability, and responsible use remain scarce.",
+  "image_alt": "Editorial 35mm film photograph inside an empty public school assembly hall with worn parquet floors: a folding wooden stepladder near the stage, a vintage projector on a rolling metal cart, and natural daylight streaming from high windows.",
+  "read_time": "3 min",
+  "tags": [
+    "education",
+    "schools",
+    "teachers",
+    "equity",
+    "governance"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "When a tech company showcases a school AI success story, does it tell the whole story—or only show the best photo?",
+      "content": "Every week, glossy brochures arrive at schools, ministries, and universities promising to transform the classroom with artificial intelligence. They usually come with inspiring stories where everything runs smoothly, students progress on their own, and teachers save hours of work.\n\nYet anyone who knows a school from the inside understands that there is a world of difference between a brochure and the schoolyard. A study published in December 2026 examined **78 real educational deployment cases** published by four major tech companies (OpenAI, Anthropic, Microsoft, and Google Cloud) to answer a crucial question: **which factors show up again and again in their narratives, and which decisive issues are usually left out?**"
+    },
+    "breakdown": {
+      "heading": "Showroom highlights versus the unanswered questions of the classroom",
+      "content": "By cross-referencing those **78 cases** with prior educational research, the study organized **21 critical success factors** across three broad layers: genuine educational value, operational rollout, and long-term governance and sustainability.\n\nIt also identified **three conditions specific to education** that cannot simply be copied from a commercial business:\n\n1. **Pedagogical alignment:** ensuring the tool serves how children and young people actually learn, rather than chasing a tech trend.\n2. **Change management and institutional readiness:** supporting teachers, school leaders, and families before adding a new platform.\n3. **Accessible and equitable deployment:** making sure no student is left behind due to gaps in connectivity, devices, or specialized support.\n\nThe sharpest contrast emerged when counting what appears—and what is missing—across the 78 vendor-published stories. The most consistently reported conditions were **impact evaluation** (measuring quick results), **user-centric design**, and **customization**. By contrast, factors tied to **responsible and equitable use**—such as tracking inequality, accountability mechanisms, and transparent governance—were the **least consistently documented**.\n\nPut simply, official case studies often celebrate how sleek the screen looks and how fast it responds, yet rarely explain who is accountable when the system gets things wrong, how vulnerable students are protected, or whether gains last once the pilot ends."
+    },
+    "humanistic": {
+      "heading": "Schools decide with their community, not from a sales catalog",
+      "content": "Technology can support teachers and students when integrated with human purpose, realistic timelines, and transparent rules. Yet no educational institution should make decisions based solely on success stories written by the very companies selling the service.\n\nDemanding evidence on equity, access, and accountability is not holding back the school of the future—it is making sure every student fits inside that classroom, not just those who already started with an advantage."
+    },
+    "transparency": {
+      "heading": "Verified reference and transparency",
+      "content": "- **Article prepared with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Gamachchi, A., Nagahawatta, R., Wickramatunga, C., Kaluarachchi, C., & Nallaperuma, K. (2026). *Critical Success Factors in Generative AI Implementation in Education: A Multi-Vendor Case Study Analysis*. arXiv. Available at [arXiv:2612.14118](https://arxiv.org/abs/2612.14118)."
+    }
+  },
+  "widget": {
+    "type": "interactive-matrix",
+    "title": "Beyond the brochure: three school tests for any educational technology",
+    "subtitle": "Tap each dimension to compare what vendors highlight against what school leaders, teachers, and families need to verify.",
+    "controlsLabel": "Choose a school dimension",
+    "sourceNote": "Analysis of 78 multi-vendor generative AI education cases (arXiv:2612.14118, December 2026) · Reference below",
+    "items": [
+      {
+        "label": "Pedagogical alignment",
+        "tone": "azul",
+        "status": "Layer 1 · Educational purpose",
+        "heading": "The pedagogical question comes first, the app second",
+        "summary": "A flashy or personalized platform is not enough if it fails to strengthen genuine understanding and independent thinking in class.",
+        "doList": [
+          "Define the school's learning goal before choosing any tool.",
+          "Pilot on a modest scale with active participation from teachers across subjects."
+        ],
+        "avoidList": [
+          "Adopting platforms simply under commercial pressure or to look \"innovative.\"",
+          "Measuring success solely by how fast assignments are turned in."
+        ],
+        "metaphor": "Like buying an expensive smartboard without checking whether it fits through the classroom door or teaches what students actually need."
+      },
+      {
+        "label": "Institutional readiness",
+        "tone": "naranja",
+        "status": "Layer 2 · Supporting teachers",
+        "heading": "Without training and teacher time, change stays on paper",
+        "summary": "Adding digital tools requires genuine support, clear rules, and listening to the educators who sustain the classroom every day.",
+        "doList": [
+          "Schedule hands-on training and peer-exchange spaces for teachers.",
+          "Check what extra workload a tool creates before scaling it up."
+        ],
+        "avoidList": [
+          "Rolling out mandatory platforms overnight without prior consultation.",
+          "Assuming teachers and families already know all privacy and bias risks."
+        ],
+        "metaphor": "Like handing out bicycles to an entire school without teaching road safety or checking whether there is a bike rack."
+      },
+      {
+        "label": "Equity and governance",
+        "tone": "verde",
+        "status": "Layer 3 · What goes unsaid",
+        "heading": "If it leaves part of the class out or lacks accountability, it is not a success",
+        "summary": "Across the 78 studied cases, equity, real access, and governance transparency were the points least documented by vendors.",
+        "doList": [
+          "Audit whether the tool works fairly for students with limited connectivity or extra support needs.",
+          "Assign clear accountability for errors, bias, or misuse of student data."
+        ],
+        "avoidList": [
+          "Relying solely on success stories authored by the vendor company.",
+          "Delegating decisions over minors' data to private providers without public oversight."
+        ],
+        "metaphor": "Like celebrating a school tournament where only students living right across from the stadium were able to sign up."
+      }
+    ]
+  }
+}

@@ -1,30 +1,79 @@
 [
   {
-    "id": "ART-039",
-    "slug": "curriculums-con-ia-desorden-ranking-laboral",
-    "title": "ART-039 · Currículums escritos con IA y filtros automáticos: cuando todos suenan igual y el ranking se desordena",
-    "mdPath": "/Users/valeriabodnar/Documents/antigravity/ProfeVale/redaccion/exports/borradores-gdocs/ART-039-curriculums-con-ia-desorden-ranking-laboral.md",
-    "sourceFile": "2026-12-11-curriculums-con-ia-desorden-ranking-laboral.md"
+    "id": "ART-043",
+    "slug": "memoria-ia-pedir-que-olvide-no-alcanza",
+    "title": "ART-043 · Cuando le pedís a la IA que olvide un dato: por qué el modo incógnito y el borrado todavía fallan",
+    "mdPath": "/Users/valeriabodnar/Documents/antigravity/ProfeVale/redaccion/exports/borradores-gdocs/ART-043-memoria-ia-pedir-que-olvide-no-alcanza.md",
+    "sourceFile": "2026-12-16-memoria-ia-pedir-que-olvide-no-alcanza.md"
   },
   {
-    "id": "ART-040",
-    "slug": "primer-empleo-joven-ocupaciones-expuestas-ia",
-    "title": "ART-040 · El primer empleo frente a la IA generativa: qué muestran diez años de datos sobre los trabajadores jóvenes",
-    "mdPath": "/Users/valeriabodnar/Documents/antigravity/ProfeVale/redaccion/exports/borradores-gdocs/ART-040-primer-empleo-joven-ocupaciones-expuestas-ia.md",
-    "sourceFile": "2026-12-11-primer-empleo-joven-ocupaciones-expuestas-ia.md"
+    "id": "ART-044",
+    "slug": "clausulas-mordaza-prohiben-evaluar-ia",
+    "title": "ART-044 · Cláusulas mordaza en la IA: cuando la letra chica prohíbe probar si una herramienta funciona bien",
+    "mdPath": "/Users/valeriabodnar/Documents/antigravity/ProfeVale/redaccion/exports/borradores-gdocs/ART-044-clausulas-mordaza-prohiben-evaluar-ia.md",
+    "sourceFile": "2026-12-16-clausulas-mordaza-prohiben-evaluar-ia.md"
   },
   {
-    "id": "ART-041",
-    "slug": "carteles-privacidad-aceptar-todo-diseno-manipulador",
-    "title": "ART-041 · El engaño detrás de «Aceptar todo»: por qué los carteles de privacidad están pensados para que te rindas",
-    "mdPath": "/Users/valeriabodnar/Documents/antigravity/ProfeVale/redaccion/exports/borradores-gdocs/ART-041-carteles-privacidad-aceptar-todo-diseno-manipulador.md",
-    "sourceFile": "2026-12-11-carteles-privacidad-aceptar-todo-diseno-manipulador.md"
+    "id": "ART-045",
+    "slug": "78-casos-ia-educacion-lo-que-callan-proveedores",
+    "title": "ART-045 · Qué muestran y qué callan 78 casos escolares de IA contados por las grandes tecnológicas",
+    "mdPath": "/Users/valeriabodnar/Documents/antigravity/ProfeVale/redaccion/exports/borradores-gdocs/ART-045-78-casos-ia-educacion-lo-que-callan-proveedores.md",
+    "sourceFile": "2026-12-16-78-casos-ia-educacion-lo-que-callan-proveedores.md"
   },
   {
-    "id": "ART-042",
-    "slug": "guias-ia-escuelas-sin-familias-ni-estudiantes",
-    "title": "ART-042 · Guías de IA para escuelas escritas sin madres, padres ni estudiantes: qué revelan 36 documentos oficiales",
-    "mdPath": "/Users/valeriabodnar/Documents/antigravity/ProfeVale/redaccion/exports/borradores-gdocs/ART-042-guias-ia-escuelas-sin-familias-ni-estudiantes.md",
-    "sourceFile": "2026-12-11-guias-ia-escuelas-sin-familias-ni-estudiantes.md"
+    "id": "ART-046",
+    "slug": "chatbots-salud-mental-estigma-y-limites-eticos",
+    "title": "ART-046 · ¿Puede un chatbot reemplazar a un psicólogo? Qué reveló una evaluación clínica sobre estigmas y respuestas riesgosas",
+    "mdPath": "/Users/valeriabodnar/Documents/antigravity/ProfeVale/redaccion/exports/borradores-gdocs/ART-046-chatbots-salud-mental-estigma-y-limites-eticos.md",
+    "sourceFile": "2026-12-16-chatbots-salud-mental-estigma-y-limites-eticos.md"
+  },
+  {
+    "id": "ART-047",
+    "slug": "que-cambiara-en-la-ia-en-2027-de-demos-a-pruebas",
+    "title": "ART-047 · Qué cambiará en la IA en 2027: del entusiasmo de las demos a probar qué funciona y quién responde",
+    "mdPath": "/Users/valeriabodnar/Documents/antigravity/ProfeVale/redaccion/exports/borradores-gdocs/ART-047-que-cambiara-en-la-ia-en-2027-de-demos-a-pruebas.md",
+    "sourceFile": "2026-12-21-que-cambiara-en-la-ia-en-2027-de-demos-a-pruebas.md"
+  },
+  {
+    "id": "ART-048",
+    "slug": "autoria-ilusoria-sobrevalorar-ideas-hechas-con-ia",
+    "title": "ART-048 · «¿Lo pensé yo o lo escribió la máquina?» El doble engaño que hace sobrevalorar ideas generadas con IA",
+    "mdPath": "/Users/valeriabodnar/Documents/antigravity/ProfeVale/redaccion/exports/borradores-gdocs/ART-048-autoria-ilusoria-sobrevalorar-ideas-hechas-con-ia.md",
+    "sourceFile": "2026-12-21-autoria-ilusoria-sobrevalorar-ideas-hechas-con-ia.md"
+  },
+  {
+    "id": "ART-049",
+    "slug": "chatbots-afectivos-intimidad-sin-resguardo",
+    "title": "ART-049 · Chatbots afectivos e intimidad sin resguardo: qué reveló un análisis de 42 aplicaciones",
+    "mdPath": "/Users/valeriabodnar/Documents/antigravity/ProfeVale/redaccion/exports/borradores-gdocs/ART-049-chatbots-afectivos-intimidad-sin-resguardo.md",
+    "sourceFile": "2026-12-29-chatbots-afectivos-intimidad-sin-resguardo.md"
+  },
+  {
+    "id": "ART-050",
+    "slug": "entregar-textos-ia-sin-editar-encuesta-estudiantes",
+    "title": "ART-050 · Entregar textos de IA sin editar: qué revela una encuesta a 535 estudiantes universitarios",
+    "mdPath": "/Users/valeriabodnar/Documents/antigravity/ProfeVale/redaccion/exports/borradores-gdocs/ART-050-entregar-textos-ia-sin-editar-encuesta-estudiantes.md",
+    "sourceFile": "2026-12-29-entregar-textos-ia-sin-editar-encuesta-estudiantes.md"
+  },
+  {
+    "id": "ART-051",
+    "slug": "controles-parentales-ia-chicos-padres-plataformas",
+    "title": "ART-051 · Controles parentales en la IA: por qué los bloqueos rígidos no alcanzan para cuidar a los chicos",
+    "mdPath": "/Users/valeriabodnar/Documents/antigravity/ProfeVale/redaccion/exports/borradores-gdocs/ART-051-controles-parentales-ia-chicos-padres-plataformas.md",
+    "sourceFile": "2026-12-30-controles-parentales-ia-chicos-padres-plataformas.md"
+  },
+  {
+    "id": "ART-052",
+    "slug": "hablar-de-otros-chatbot-privacidad-terceros",
+    "title": "ART-052 · Hablar de otros con un chatbot: por qué el 65 % de las consultas expone datos de terceros",
+    "mdPath": "/Users/valeriabodnar/Documents/antigravity/ProfeVale/redaccion/exports/borradores-gdocs/ART-052-hablar-de-otros-chatbot-privacidad-terceros.md",
+    "sourceFile": "2026-12-30-hablar-de-otros-chatbot-privacidad-terceros.md"
+  },
+  {
+    "id": "ART-053",
+    "slug": "politicas-plataformas-educativas-ia-derechos-infancias",
+    "title": "ART-053 · Qué prometen las plataformas educativas con IA frente a los derechos de los chicos: análisis de 57 políticas reales",
+    "mdPath": "/Users/valeriabodnar/Documents/antigravity/ProfeVale/redaccion/exports/borradores-gdocs/ART-053-politicas-plataformas-educativas-ia-derechos-infancias.md",
+    "sourceFile": "2026-12-30-politicas-plataformas-educativas-ia-derechos-infancias.md"
   }
 ]

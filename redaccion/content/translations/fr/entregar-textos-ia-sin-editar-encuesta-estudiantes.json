@@ -1,0 +1,85 @@
+{
+  "slug": "entregar-textos-ia-sin-editar-encuesta-estudiantes",
+  "source_hash": "9c27acb508c7c469",
+  "title": "Rendre des textes d'IA sans les modifier : ce que révèle une enquête auprès de 535 étudiants",
+  "summary": "Une enquête menée auprès de 535 étudiants utilisant l'IA pour apprendre des langues montre que 36,3 % ont remis des réponses générées par la machine sans changer un seul mot. Manque de temps, consignes floues et excès de confiance expliquent ce phénomène.",
+  "image_alt": "Photographie éditoriale sur pellicule 35 mm sur un comptoir en marbre gris pâle d'un bureau de poste de quartier baigné d'une douce lumière matinale : une pile ordonnée d'enveloppes crème vierges près d'un tampon en bois, d'un encrier bleu nuit ouvert et d'une petite balance postale en laiton.",
+  "read_time": "3 min",
+  "tags": [
+    "éducation",
+    "enseignants",
+    "étudiants",
+    "évaluation",
+    "esprit critique"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "Lorsqu'un élève copie-colle la réponse de l'IA sans changer une virgule, est-ce seulement de la « paresse » ou un signal sur nos pratiques pédagogiques ?",
+      "content": "Chaque enseignant reconnaît aussitôt cette impression : lire un devoir propre en apparence, sans faute d'orthographe, mais rédigé sur un ton froid et uniforme qui ne ressemble en rien à la voix de l'élève en classe. C'est comme recevoir des lettres frappées d'un même tampon plutôt qu'écrites à la main.\n\nEn décembre 2026 a été publiée une enquête anonyme menée en août 2025 auprès de **535 étudiants universitaires au Japon** utilisant l'IA générative pour apprendre des langues étrangères. Le chiffre principal invite à observer la classe sans préjugés ni naïveté : **36,3 % ont reconnu avoir rendu un devoir en copiant mot pour mot la réponse de la machine, sans l'éditer**."
+    },
+    "breakdown": {
+      "heading": "Pourquoi le « copier-coller » se produit et ce qui ressort de l'analyse",
+      "content": "Ce taux de **36,3 %** dépasse ceux observés dans de précédentes enquêtes sur des cours généraux au Royaume-Uni, aux États-Unis, en Italie et au Japon —qui s'étalaient de **0,3 % à 25,8 %**—, même si des différences d'échantillons et de formulation empêchent une comparaison directe. Au-delà du chiffre, l'enseignement le plus précieux pour les enseignants et les familles réside dans **ce qui explique ce comportement**.\n\nL'analyse de 296 dossiers complets a mis au jour trois facteurs associés de façon indépendante à une probabilité accrue de remise brute :\n\n- **Une plus grande confiance dans les réponses de l'IA :** ceux qui pensent que l'assistant a presque toujours raison ressentent moins le besoin de relire ou de réécrire.\n- **Comparer les réponses entre plusieurs outils :** fait marquant, ceux qui consultent plusieurs chatbots ont aussi tendance à faire davantage confiance à l'IA et à l'utiliser plus d'heures par semaine ; comparer plusieurs sorties ne signifie donc pas toujours évaluer avec esprit critique.\n- **Une anxiété quand l'IA est indisponible :** plus le manque d'outil génère d'inquiétude, plus le texte est remis tel quel.\n\nInterrogés directement sur leurs raisons, les étudiants ont cité des motifs concrets : **le manque de temps**, **l'absence d'interdiction explicite** dans le cours et la difficulté à **réaliser le devoir seuls**."
+    },
+    "humanistic": {
+      "heading": "Passer de la traque du copier-coller à l'accompagnement du processus",
+      "content": "Si un jeune remet un texte produit par une machine parce qu'il n'a pas compris la consigne, a manqué de temps ou ignorait ce qui était permis, ni les sermons ni les détecteurs automatiques peu fiables ne règlent le fond du problème.\n\nLa voie pédagogique la plus humaine et efficace est simple : **préciser dès le premier jour quels usages sont autorisés ou non**, découper les travaux complexes en étapes suivies en classe et valoriser les brouillons, les questions et la présentation orale. Apprendre à penser demande du temps et des essais, et aucune machine ne peut faire ce travail à notre place."
+    },
+    "transparency": {
+      "heading": "Référence vérifiée et transparence",
+      "content": "- **Article élaboré avec l'assistance de l'Intelligence Artificielle.**\n- **Image illustrative générée avec Nano Banana Pro dans Antigravity.**\n- **Citation complète :** Kimura, S., & Ishikawa, S. (2026). *Attitudinal and Behavioral Correlates of Verbatim AI-Output Submission: A Survey of 535 Japanese University Students*. arXiv. Disponible sur [arXiv:2612.27893](https://arxiv.org/abs/2612.27893)."
+    }
+  },
+  "widget": {
+    "type": "chartjs",
+    "title": "Remises littérales de textes générés par l'IA chez les étudiants",
+    "subtitle": "Part observée en apprentissage des langues (n = 535) face à la fourchette d'enquêtes antérieures en cours généraux (échantillons et questions distincts).",
+    "ariaLabel": "Graphique en barres comparant les 36,3 % de remise littérale de textes d'IA dans l'enquête sur les langues (535 étudiants) à la fourchette de 0,3 % à 25,8 % relevée dans de précédentes études sur des cours généraux.",
+    "caption": "Plus d'un tiers des étudiants interrogés en langues ont remis des réponses d'IA sans retouche ; les études antérieures en cours généraux allaient de 0,3 % à 25,8 %.",
+    "sourceNote": "Enquête auprès de 535 étudiants universitaires au Japon (août 2025, publiée en décembre 2026) · Référence ci-dessous",
+    "tableHeaders": [
+      "Référence",
+      "Part observée",
+      "Contexte"
+    ],
+    "tableRows": [
+      {
+        "label": "Enquête en apprentissage des langues (n = 535)",
+        "values": [
+          "36,3 %",
+          "Ont remis le texte d'IA sans modification"
+        ]
+      },
+      {
+        "label": "Plafond des études antérieures (cours généraux)",
+        "values": [
+          "25,8 %",
+          "Maximum relevé au Royaume-Uni, aux États-Unis, en Italie et au Japon"
+        ]
+      },
+      {
+        "label": "Plancher des études antérieures (cours généraux)",
+        "values": [
+          "0,3 %",
+          "Minimum de la fourchette précédente (méthodes distinctes)"
+        ]
+      }
+    ],
+    "chart": {
+      "type": "bar",
+      "data": {
+        "labels": [
+          "Langues (enquête déc. 2026)",
+          "Plafond précédent (général)",
+          "Plancher précédent (général)"
+        ],
+        "datasets": [
+          {
+            "label": "Part (%)",
+            "data": [36.3, 25.8, 0.3]
+          }
+        ]
+      }
+    }
+  }
+}

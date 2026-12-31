@@ -1,0 +1,83 @@
+{
+  "slug": "hablar-de-otros-chatbot-privacidad-terceros",
+  "source_hash": "fbeacb39a460abee",
+  "title": "Parler des autres avec un chatbot : pourquoi 65 % des requêtes exposent des données de tiers",
+  "summary": "En demandant de l'aide à un chatbot, beaucoup copient des messages, diagnostics ou conflits où figurent des proches, élèves ou collègues qui n'ont jamais donné leur accord. Une analyse de 308 962 conversations réelles a relevé des mentions de tiers dans 65 % des messages.",
+  "image_alt": "Photographie éditoriale sur pellicule 35 mm dans le hall calme d'un immeuble ancien baigné d'une douce lumière d'après-midi : une boîte aux lettres collective en laiton brossé patiné aux fentes numérotées sans noms lisibles et une petite clé posée sur un rebord en pierre, avec de légers reflets de feuillage sur la vitre latérale.",
+  "read_time": "3 min",
+  "tags": [
+    "vie privée",
+    "données personnelles",
+    "chatbots",
+    "tiers",
+    "prudence numérique"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "Lorsque vous confiez au chat le souci d'un élève, d'un proche ou d'un collègue, qui a autorisé cet échange ?",
+      "content": "Imaginez que vous receviez un courriel délicat d'un collègue, un compte rendu médical de votre père ou un mot de la famille d'un élève et que, pour mieux répondre, vous copiez-colliez tout le texte dans un chatbot en lui demandant de vous aider à rédiger la réponse.\n\nNous le faisons presque sans y penser, par bonne volonté et dans l'urgence. Pourtant, à cet instant précis, nous envoyons vers une plateforme externe l'histoire, le nom ou le conflit d'une personne qui **n'est pas là, l'ignore et n'a jamais donné son consentement**. Une recherche publiée en décembre 2026 a mis en lumière cet angle mort et mesuré sa fréquence au quotidien."
+    },
+    "breakdown": {
+      "heading": "Deux conversations sur trois impliquent des personnes absentes",
+      "content": "Pour prendre la mesure du phénomène, l'étude a examiné un ensemble nettoyé de **308 962 messages réels** issus d'une base publique de conversations avec des assistants d'IA. Elle y a recherché des références à ce qu'elle nomme des **« tiers conversationnels »** : des personnes mentionnées dans la requête de l'utilisateur mais absentes de l'échange.\n\nLes chiffres frappent par leur ampleur :\n\n- **65 % des messages analysés** —**200 829 sur 308 962**— mentionnaient des tiers.\n- **Plus de 370 000 références identifiables :** dans l'ensemble examiné, plus de trois cent soixante-dix mille annotations permettaient d'identifier directement ces personnes.\n- **Toutes les mentions ne présentent pas le même risque :** pour distinguer une discussion anodine sur un personnage fictif d'une exposition sensible, l'équipe a classé les demandes selon quatre dimensions : le **domaine** (personnel, professionnel ou scolaire, médical, juridique ou public), **qui est nommé** (une personne précise avec son nom, un individu anonyme, un groupe ou un personnage de fiction), son degré d'**identifiabilité** et **ce qui est demandé à la machine** (aider à agir, se renseigner sur la personne, modifier un texte tiers ou simuler sa réponse).\n\nLe risque réel ne se répartit pas au hasard : il se concentre précisément là où se croisent **des personnes concrètes et identifiables** et **des domaines sensibles** comme la santé, l'école, le travail ou les affaires juridiques."
+    },
+    "humanistic": {
+      "heading": "Protéger la vie privée, c'est aussi préserver le nom d'autrui",
+      "content": "Nous avons tendance à voir la vie privée comme une affaire strictement individuelle : « je choisis ce que je raconte de moi ». Or, dans la vie réelle, nos données sont mêlées à celles de notre famille, de nos élèves, de nos patients et de nos collègues.\n\nAvant de coller un courriel, un examen médical ou un différend scolaire dans un chat d'IA, un geste simple de respect mutuel suffit : **supprimer les noms propres, numéros de dossier, établissements et indices qui identifient la personne**. Demander de l'aide à la technologie ne devrait jamais obliger à confier la vie d'autrui à un serveur inconnu."
+    },
+    "transparency": {
+      "heading": "Référence vérifiée et transparence",
+      "content": "- **Article élaboré avec l'assistance de l'Intelligence Artificielle.**\n- **Image illustrative générée avec Nano Banana Pro dans Antigravity.**\n- **Citation complète :** Staufer, D., Gilbert, M., Lisker, M., Asghari, H., Berendt, B., & Morehouse, K. (2026). *About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents*. arXiv. Disponible sur [arXiv:2612.37647](https://arxiv.org/abs/2612.37647)."
+    }
+  },
+  "widget": {
+    "type": "chartjs",
+    "title": "Présence de tiers dans les conversations réelles avec l'IA",
+    "subtitle": "Part observée sur 308 962 messages à tour unique examinés dans la base publique WildChat-4.8M (déc. 2026).",
+    "ariaLabel": "Graphique en barres comparant les 65 % de messages impliquant des tiers (200 829 messages) aux 35 % restants (108 133 messages) sur un total de 308 962 messages analysés.",
+    "caption": "65 % des messages examinés (200 829 sur 308 962) mentionnaient des tiers absents, totalisant plus de 370 000 références directement identifiables.",
+    "sourceNote": "Analyse sur 308 962 messages examinés de WildChat-4.8M (décembre 2026) · Référence ci-dessous",
+    "tableHeaders": [
+      "Catégorie dans les messages analysés",
+      "Nombre",
+      "Pourcentage"
+    ],
+    "tableRows": [
+      {
+        "label": "Messages impliquant des tiers",
+        "values": [
+          "200 829 messages",
+          "65,0 %"
+        ]
+      },
+      {
+        "label": "Messages sans tiers détecté",
+        "values": [
+          "108 133 messages",
+          "35,0 %"
+        ]
+      },
+      {
+        "label": "Total des messages examinés",
+        "values": [
+          "308 962 messages",
+          "100 %"
+        ]
+      }
+    ],
+    "chart": {
+      "type": "bar",
+      "data": {
+        "labels": [
+          "Avec tiers (200 829)",
+          "Sans tiers (108 133)"
+        ],
+        "datasets": [
+          {
+            "label": "Part (%)"
+          }
+        ]
+      }
+    }
+  }
+}

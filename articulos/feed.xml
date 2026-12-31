@@ -7,7 +7,47 @@
     <atom:link href="https://profevale.com.ar/articulos/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgación crítica y pedagógica sobre ética en Inteligencia Artificial, derechos digitales y sociedad por Profe Vale.</description>
     <language>es-ar</language>
-    <lastBuildDate>Wed, 30 Dec 2026 17:37:16 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:59:49 GMT</lastBuildDate>
+    <item>
+      <title>Controles parentales en la IA: por qué los bloqueos rígidos no alcanzan para cuidar a los chicos</title>
+      <link>https://profevale.com.ar/articulos/controles-parentales-ia-chicos-padres-plataformas/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/controles-parentales-ia-chicos-padres-plataformas/</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Una investigación que evaluó 24 aplicaciones de IA, encuestó a 281 madres y padres y trabajó con 21 chicos de 6 a 11 años muestra que los controles parentales actuales son fragmentados y que los bloqueos bruscos sin explicación frustran a los menores en lugar de guiarlos. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.36039).</description>
+      <category>infancias-y-educacion</category>
+    </item>
+    <item>
+      <title>Hablar de otros con un chatbot: por qué el 65 % de las consultas expone datos de terceros</title>
+      <link>https://profevale.com.ar/articulos/hablar-de-otros-chatbot-privacidad-terceros/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/hablar-de-otros-chatbot-privacidad-terceros/</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Al pedirle ayuda a un chatbot, muchas personas copian mensajes, diagnósticos o conflictos donde aparecen familiares, alumnos o colegas que jamás dieron su consentimiento. Un análisis de 308.962 conversaciones reales halló menciones a terceras personas en el 65 % de los mensajes. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.37647).</description>
+      <category>vigilancia-y-privacidad</category>
+    </item>
+    <item>
+      <title>Chatbots afectivos e intimidad sin resguardo: qué reveló un análisis de 42 aplicaciones</title>
+      <link>https://profevale.com.ar/articulos/chatbots-afectivos-intimidad-sin-resguardo/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/chatbots-afectivos-intimidad-sin-resguardo/</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Millones de personas conversan a diario con asistentes diseñados para ofrecer compañía afectiva o romántica. Una revisión de 42 aplicaciones publicada en diciembre de 2026 halló una brecha profunda: mucha libertad para personalizar el vínculo, pero controles débiles y políticas genéricas sobre la intimidad. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.36989).</description>
+      <category>vigilancia-y-privacidad</category>
+    </item>
+    <item>
+      <title>Entregar textos de IA sin editar: qué revela una encuesta a 535 estudiantes universitarios</title>
+      <link>https://profevale.com.ar/articulos/entregar-textos-ia-sin-editar-encuesta-estudiantes/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/entregar-textos-ia-sin-editar-encuesta-estudiantes/</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Una encuesta realizada a 535 estudiantes universitarios que usaron IA para aprender idiomas comprobó que el 36,3 % entregó respuestas generadas por la máquina sin editar ni una palabra. Falta de tiempo, consignas poco claras y excesiva confianza explican el fenómeno. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.27893).</description>
+      <category>infancias-y-educacion</category>
+    </item>
+    <item>
+      <title>Qué cambiará en la IA en 2027: del entusiasmo de las demos a probar qué funciona y quién responde</title>
+      <link>https://profevale.com.ar/articulos/que-cambiara-en-la-ia-en-2027-de-demos-a-pruebas/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/que-cambiara-en-la-ia-en-2027-de-demos-a-pruebas/</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Tras un 2026 marcado por promesas espectaculares, especialistas de Stanford HAI anticipan que en 2027 el foco pasará de las demostraciones llamativas a exigir agentes verificables, reglas claras en escuelas y tribunales, y resguardo del criterio humano. — Fuente verificada: Stanford HAI (watchdog:stanford-hai-2027-predictions-2026).</description>
+      <category>filosofia-y-sociedad</category>
+    </item>
     <item>
       <title>El engaño detrás de «Aceptar todo»: por qué los carteles de privacidad están pensados para que te rindas</title>
       <link>https://profevale.com.ar/articulos/carteles-privacidad-aceptar-todo-diseno-manipulador/</link>

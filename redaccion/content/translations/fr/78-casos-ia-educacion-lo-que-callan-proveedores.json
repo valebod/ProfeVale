@@ -1,0 +1,90 @@
+{
+  "slug": "78-casos-ia-educacion-lo-que-callan-proveedores",
+  "source_hash": "fa1dc9877165c20e",
+  "title": "Ce que montrent et ce que taisent 78 cas scolaires d'IA racontés par les géants de la tech",
+  "summary": "Une étude de décembre 2026 a analysé 78 expériences éducatives d'IA publiées par quatre grands fournisseurs technologiques : si les promesses de design et de personnalisation abondent, les données sur l'équité, la responsabilité et l'usage éthique restent rares.",
+  "image_alt": "Photographie éditoriale sur pellicule 35 mm dans le hall d'assemblée vide d'une école publique au parquet usé : un escabeau en bois pliant près de l'estrade, un ancien projecteur posé sur un chariot métallique à roulettes et un rayon de lumière naturelle entrant par les fenêtres hautes.",
+  "read_time": "3 min",
+  "tags": [
+    "éducation",
+    "écoles",
+    "enseignants",
+    "équité",
+    "gouvernance"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "Lorsqu'une entreprise présente un succès scolaire grâce à l'IA, raconte-t-elle toute l'histoire ou seulement la plus belle photo ?",
+      "content": "Chaque semaine, des brochures flatteuses arrivent dans les écoles, les ministères et les universités avec la promesse de transformer la classe grâce à l'intelligence artificielle. Elles s'accompagnent généralement de récits inspirants où tout fonctionne vite, où les élèves avancent seuls et où les enseignants gagnent des heures de travail.\n\nMais quiconque connaît une école de l'intérieur sait qu'entre la brochure et la cour de récréation, il y a un monde. Une recherche publiée en décembre 2026 a pris le temps d'examiner **78 cas éducatifs réels** publiés par quatre grands acteurs technologiques (OpenAI, Anthropic, Microsoft et Google Cloud) pour répondre à une question essentielle : **quels facteurs reviennent sans cesse dans leurs récits et quels aspects décisifs restent dans l'ombre ?**"
+    },
+    "breakdown": {
+      "heading": "Les projecteurs de la vitrine face aux questions en suspens de la classe",
+      "content": "En croisant ces **78 cas** avec la recherche éducative antérieure, l'étude a structuré **21 facteurs critiques de succès** autour de trois strates : la valeur pédagogique réelle, le déploiement opérationnel et la gouvernance durable dans le temps.\n\nElle a également mis au jour **trois conditions propres à l'éducation** qu'on ne peut pas transposer telles quelles depuis le monde commercial :\n\n1. **Alignement pédagogique :** veiller à ce que l'outil serve la façon dont les enfants et les jeunes apprennent réellement, plutôt que de suivre une mode.\n2. **Conduite du changement et préparation institutionnelle :** accompagner enseignants, directions et familles avant d'introduire une nouvelle plateforme.\n3. **Déploiement accessible et équitable :** garantir qu'aucun élève ne soit laissé de côté faute de connexion, d'équipement ou d'aide adaptée.\n\nLe contraste le plus frappant est apparu en comptant ce qui figure et ce qui manque dans les 78 récits des fournisseurs. Les éléments les plus régulièrement documentés ont été **l'évaluation d'impact** (mesurer des résultats rapides), la **conception centrée sur l'utilisateur** et la **personnalisation**. À l'inverse, les dimensions liées à un **usage responsable et équitable** — suivi des inégalités, mécanismes de redevabilité et gouvernance transparente — ont été les **moins systématiquement renseignées**.\n\nEn clair, les études de cas officielles vantent volontiers le confort de l'écran et la rapidité de réponse, mais expliquent rarement qui rend des comptes en cas d'erreur, comment les élèves les plus fragiles sont protégés ou si les progrès durent une fois le projet pilote terminé."
+    },
+    "humanistic": {
+      "heading": "L'école décide avec sa communauté, pas sur catalogue",
+      "content": "La technologie peut épauler enseignants et élèves lorsqu'elle s'intègre avec un sens humain, des délais réalistes et des règles transparentes. Mais aucun établissement scolaire ne devrait prendre de décisions en s'appuyant uniquement sur les récits de réussite rédigés par les entreprises qui vendent le service.\n\nExiger des preuves d'équité, d'accès et de responsabilité ne freine pas l'école de demain : cela garantit que tous les élèves y trouvent leur place, et pas seulement ceux qui partaient déjà avec une longueur d'avance."
+    },
+    "transparency": {
+      "heading": "Référence vérifiée et transparence",
+      "content": "- **Article élaboré avec l'assistance de l'Intelligence Artificielle.**\n- **Image d'illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Citation complète :** Gamachchi, A., Nagahawatta, R., Wickramatunga, C., Kaluarachchi, C., & Nallaperuma, K. (2026). *Critical Success Factors in Generative AI Implementation in Education: A Multi-Vendor Case Study Analysis*. arXiv. Disponible sur [arXiv:2612.14118](https://arxiv.org/abs/2612.14118)."
+    }
+  },
+  "widget": {
+    "type": "interactive-matrix",
+    "title": "Au-delà de la brochure : 3 tests scolaires pour toute technologie éducative",
+    "subtitle": "Touchez chaque dimension pour comparer ce que mettent en avant les vendeurs à ce que directions, enseignants et familles doivent vérifier.",
+    "controlsLabel": "Choisissez une dimension scolaire",
+    "sourceNote": "Analyse de 78 cas éducatifs d'IA générative multi-fournisseurs (arXiv:2612.14118, décembre 2026) · Référence ci-dessous",
+    "items": [
+      {
+        "label": "Alignement pédagogique",
+        "tone": "azul",
+        "status": "Strate 1 · Sens éducatif",
+        "heading": "D'abord la question pédagogique, ensuite l'application",
+        "summary": "Il ne suffit pas qu'une plateforme soit séduisante ou personnalise les exercices si elle ne renforce pas la compréhension et l'esprit critique en classe.",
+        "doList": [
+          "Définir l'objectif d'apprentissage recherché par l'école avant de choisir un outil.",
+          "Tester à petite échelle avec la participation active des enseignants de chaque discipline."
+        ],
+        "avoidList": [
+          "Adopter des plateformes sous la seule pression commerciale ou pour afficher de « l'innovation ».",
+          "Mesurer la réussite uniquement à la vitesse de rendu des devoirs."
+        ],
+        "metaphor": "Comme acheter un tableau numérique hors de prix sans vérifier s'il passe la porte de la classe ou s'il aide à enseigner ce dont le groupe a besoin."
+      },
+      {
+        "label": "Préparation de l'école",
+        "tone": "naranja",
+        "status": "Strate 2 · Soutien aux enseignants",
+        "heading": "Sans formation ni temps enseignant, le changement reste lettre morte",
+        "summary": "Intégrer des outils numériques exige un accompagnement réel, des règles claires et l'écoute de celles et ceux qui font vivre la classe au quotidien.",
+        "doList": [
+          "Prévoir des temps de formation pratique et d'échange entre collègues.",
+          "Évaluer la charge de travail supplémentaire avant de généraliser l'outil."
+        ],
+        "avoidList": [
+          "Imposer des plateformes obligatoires du jour au lendemain sans concertation.",
+          "Supposer que enseignants et familles maîtrisent déjà tous les risques de vie privée et de biais."
+        ],
+        "metaphor": "Comme distribuer des vélos à toute une école sans enseigner le code de la route ni vérifier s'il existe un abri."
+      },
+      {
+        "label": "Équité et gouvernance",
+        "tone": "verde",
+        "status": "Strate 3 · Ce qu'on dit le moins",
+        "heading": "Si cela exclut une partie de la classe ou élude les comptes, ce n'est pas un succès",
+        "summary": "Dans les 78 cas étudiés, l'équité, l'accès réel et la transparence de gouvernance étaient les points les moins documentés par les vendeurs.",
+        "doList": [
+          "Vérifier que l'outil fonctionne pour les élèves ayant moins de connexion ou des besoins d'appui.",
+          "Désigner des responsables clairs en cas d'erreurs, de biais ou d'usage abusif des données."
+        ],
+        "avoidList": [
+          "Se fier uniquement à des études de cas rédigées par l'entreprise fournisseuse.",
+          "Déléguer à des acteurs privés des décisions sur les données des mineurs sans contrôle public."
+        ],
+        "metaphor": "Comme fêter un tournoi sportif où seuls ceux qui habitaient en face du stade ont pu s'inscrire."
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "slug": "clausulas-mordaza-prohiben-evaluar-ia",
+  "source_hash": "680e9e513fd6c2cd",
+  "title": "Clauses bâillons dans l'IA : quand les petits caractères interdisent de vérifier si un outil fonctionne bien",
+  "summary": "Une analyse publiée en décembre 2026 alerte sur la progression de « clauses bâillons » dans les licences et conditions d'utilisation qui interdisent d'évaluer, de comparer ou de publier les défauts des systèmes d'IA et des bases de données.",
+  "image_alt": "Photographie éditoriale sur pellicule 35 mm dans le hall d'un atelier de métrologie : une balance mécanique en laiton avec des poids métalliques étalonnés et un dossier gris scellé à la cire rouge sur un établi en acier inoxydable brossé, près d'une fenêtre industrielle dans la lumière fraîche du matin.",
+  "read_time": "3 min",
+  "tags": [
+    "transparence",
+    "audit",
+    "droits numériques",
+    "consommateurs",
+    "évaluation"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "Achèteriez-vous une voiture si le contrat interdisait à un garagiste indépendant de vérifier si les freins répondent ?",
+      "content": "Lorsque nous choisissons un réfrigérateur, un médicament ou une voiture, nous comptons sur l'existence d'organismes publics, d'associations de consommateurs et de journalistes spécialisés capables de tester le produit hors de l'usine et de dire s'il tient ses promesses. Personne n'accepterait une garantie stipulant : *« Interdiction de mesurer la consommation ou de publier en cas de panne »*.\n\nPourtant, dans le domaine de l'intelligence artificielle, cette pratique progresse en silence. Un rapport publié en décembre 2026 documente la manière dont de plus en plus d'entreprises technologiques et de fournisseurs de données glissent des **« clauses bâillons d'évaluation »** dans leurs contrats et conditions d'utilisation : des lignes en petits caractères qui interdisent légalement d'évaluer, de comparer ou de vérifier l'exactitude de leurs systèmes."
+    },
+    "breakdown": {
+      "heading": "Ce que bloquent ces clauses et pourquoi cela nous laisse dans le flou",
+      "content": "En intelligence artificielle, évaluer et comparer de manière indépendante — ce que le milieu technique appelle le *benchmarking* — est le seul moyen sérieux de savoir si un système commet des erreurs graves, discrimine certains groupes ou invente des faits. Lorsque ces tests sont interdits par contrat, le citoyen se retrouve face à une boîte fermée : seule la publicité du fabricant se fait entendre.\n\nL'état des lieux diffusé en décembre 2026 expose trois situations concrètes illustrant l'ampleur de cet obstacle :\n\n- **Études freinées sur des données publiques :** un fournisseur commercial de bases de données a exigé le retrait d'un article scientifique auditant la qualité de registres fonciers publics, en invoquant une clause interdisant explicitement « d'évaluer, de comparer, de mesurer ou de vérifier l'exactitude » des informations.\n- **Écarts cachés sur les écrans du quotidien :** les conditions d'utilisation d'assistants conversationnels très populaires ont intégré des restrictions contre la capture automatisée de réponses depuis l'interface grand public (tout en l'autorisant sur des canaux techniques payants), ce qui peut empêcher d'étudier d'éventuels biais ou baisses de précision subis par les usagers ordinaires.\n- **Contrats éducatifs et professionnels verrouillés :** lors de négociations de licences d'IA juridique, un grand fournisseur a tenté d'imposer l'interdiction expresse de « tester ou évaluer » son logiciel.\n\nFace à la répétition de ces blocages, des équipes de recherche ont commencé à rassembler près de **100 000 documents** de conditions d'utilisation et de licences pour mesurer l'étendue réelle de ces clauses dans l'industrie. Le risque est clair : sans audits indépendants, ni les écoles, ni les hôpitaux, ni les citoyens ne peuvent savoir ce qui fonctionne et ce qui échoue avant d'adopter un service."
+    },
+    "humanistic": {
+      "heading": "Évaluer librement protège celles et ceux qui font confiance à la technologie",
+      "content": "La transparence n'est pas un frein à l'innovation : c'est son filet de sécurité. Lorsque des enseignants, des universités, des médecins ou des associations de consommateurs ne peuvent ni tester un outil ni signaler ses failles, le coût des erreurs retombe toujours sur le maillon le plus fragile : la personne qui reçoit une réponse erronée ou une décision injuste.\n\nDéfendre le droit d'évaluer et d'enquêter ouvertement, c'est veiller à ce que la technologie serve le bien commun au lieu de s'abriter derrière des contrats rédigés pour éviter les questions qui dérangent."
+    },
+    "transparency": {
+      "heading": "Référence vérifiée et transparence",
+      "content": "- **Article élaboré avec l'assistance de l'Intelligence Artificielle.**\n- **Image d'illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Citation complète :** Lynch, S. (2026, 8 décembre). *Benchmarking Is Central to AI. But You Might Be Sued for It*. Stanford Institute for Human-Centered Artificial Intelligence (HAI). Disponible sur [Stanford HAI](https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it)."
+    }
+  },
+  "widget": {
+    "type": "interactive-matrix",
+    "title": "Trois verrous silencieux dans les petits caractères de l'IA",
+    "subtitle": "Touchez chaque catégorie pour comprendre ce que certains contrats interdisent aujourd'hui et pourquoi l'évaluation indépendante protège toute la société.",
+    "controlsLabel": "Choisissez un angle d'analyse",
+    "sourceNote": "Rapport sur les clauses bâillons d'évaluation dans les contrats d'IA (Stanford HAI, décembre 2026) · Référence ci-dessous",
+    "items": [
+      {
+        "label": "Interdire de vérifier les données",
+        "tone": "azul",
+        "status": "Verrou 1 · Qualité masquée",
+        "heading": "Quand on ne peut pas vérifier si une base de données contient des erreurs",
+        "summary": "Certaines licences de fournisseurs de données interdisent expressément d'évaluer, de comparer ou de vérifier l'exactitude des registres vendus.",
+        "doList": [
+          "Exiger des exceptions claires pour la recherche scientifique et les audits d'intérêt public.",
+          "Afficher les marges d'erreur avant d'utiliser des données dans des décisions touchant des personnes."
+        ],
+        "avoidList": [
+          "Accepter des contrats qui empêchent de vérifier si un registre public ou commercial est obsolète.",
+          "Dissimuler des défauts de qualité derrière des clauses contractuelles."
+        ],
+        "metaphor": "Comme acheter une balance d'épicerie munie d'un scellé interdisant de peser un kilo de sucre pour vérifier si elle est juste."
+      },
+      {
+        "label": "Bloquer les tests d'écran",
+        "tone": "naranja",
+        "status": "Verrou 2 · Usage quotidien",
+        "heading": "Ce que voit le citoyen ordinaire doit aussi pouvoir être audité",
+        "summary": "Restreindre la collecte de preuves sur l'interface web grand public empêche de repérer les écarts de qualité par rapport aux versions techniques.",
+        "doList": [
+          "Permettre aux journalistes, enseignants et observatoires d'évaluer l'outil tel que le public l'utilise.",
+          "Documenter les changements de comportement après chaque mise à jour."
+        ],
+        "avoidList": [
+          "Limiter les audits aux seuls accès techniques payants qui ne reflètent pas l'expérience réelle.",
+          "Menacer de suspendre les comptes de ceux qui documentent des biais visibles."
+        ],
+        "metaphor": "Comme laisser inspecter uniquement le modèle d'exposition en vitrine tout en interdisant de tester celui vendu au comptoir."
+      },
+      {
+        "label": "Bannir les critiques",
+        "tone": "verde",
+        "status": "Verrou 3 · Silence commercial",
+        "heading": "Sans comparaisons honnêtes, pas de choix libre",
+        "summary": "Interdire de « tester ou commenter » des outils dans les écoles ou professions affaiblit la saine concurrence et l'amélioration continue.",
+        "doList": [
+          "Inclure des clauses de liberté d'évaluation dans tout achat public ou scolaire de logiciel.",
+          "Privilégier les outils qui publient des évaluations externes vérifiables."
+        ],
+        "avoidList": [
+          "Signer des licences institutionnelles qui censurent les critiques techniques fondées.",
+          "Se fier uniquement aux démonstrations commerciales préparées par le vendeur."
+        ],
+        "metaphor": "Comme choisir un prestataire de cantine scolaire sous un contrat interdisant de goûter le repas avant de donner son avis."
+      }
+    ]
+  }
+}

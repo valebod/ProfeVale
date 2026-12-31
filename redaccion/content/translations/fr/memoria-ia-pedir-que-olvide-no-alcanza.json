@@ -1,0 +1,85 @@
+{
+  "slug": "memoria-ia-pedir-que-olvide-no-alcanza",
+  "source_hash": "747b1f3bf7bee174",
+  "title": "Quand vous demandez à l'IA d'oublier une donnée : pourquoi le mode incognito et l'effacement échouent encore",
+  "summary": "De plus en plus de personnes confient des données personnelles à des assistants conversationnels puis leur demandent de les effacer ou de ne pas les retenir. Une évaluation publiée en décembre 2026 montre que les systèmes les plus utilisés laissent encore fuiter entre 39,4 % et 64,7 % de ces informations restreintes.",
+  "image_alt": "Photographie éditoriale sur pellicule 35 mm en extérieur dans une cour carrelée sous un citronnier : un tableau noir portable posé contre un mur de briques apparentes tandis qu'une main adulte passe une brosse en feutre en laissant de légères traces de craie à demi effacées sous une lumière matinale oblique.",
+  "read_time": "3 min",
+  "tags": [
+    "vie privée",
+    "mémoire",
+    "chatbots",
+    "données personnelles",
+    "contrôle numérique"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "Si vous dites à un assistant virtuel « oublie ceci » ou « passons en mode incognito », cesse-t-il vraiment de l'utiliser ?",
+      "content": "Imaginez la scène au guichet d'un commerce de quartier : vous dictez votre numéro de pièce d'identité ou une ancienne adresse à la personne qui vous accueille, puis vous ajoutez aussitôt : *« Pardon, rayez cela et ne le notez pas sur ma fiche »*. Elle acquiesce aimablement. Mais la semaine suivante, lorsque vous revenez pour une autre démarche, cette donnée réapparaît recopiée sur le nouveau formulaire.\n\nQuelque chose de très semblable se produit aujourd'hui avec les fonctions de « mémoire » des assistants d'intelligence artificielle. Pour paraître plus utiles, ces systèmes enregistrent préférences, tâches, informations familiales ou questions antérieures. Le problème commence quand vous voulez fixer une limite. Une étude publiée en décembre 2026 a testé pour la première fois si les assistants les plus connus obéissent vraiment lorsqu'une personne leur demande de retenir de façon sélective, d'effacer des données ou de garder une discussion privée. Le constat sonne l'alerte : **aucun des systèmes évalués n'a respecté ces consignes de manière fiable**."
+    },
+    "breakdown": {
+      "heading": "Trois demandes simples que la mémoire artificielle confond encore",
+      "content": "Pour mesurer le contrôle réel dont nous disposons sur nos données, l'évaluation a simulé des situations du quotidien sur deux chatbots commerciaux très répandus et six systèmes avancés de mémoire pour assistants numériques, en testant trois consignes ordinaires :\n\n- **Mode incognito :** demander de ne pas enregistrer une nouvelle information que vous venez de mentionner.\n- **Oublier :** ordonner de supprimer des informations personnelles déjà stockées auparavant.\n- **Mettre en réserve temporairement :** demander de ne pas utiliser ni mentionner une donnée enregistrée lors d'une tâche précise (par exemple pour rédiger un courriel à un tiers).\n\nLes résultats ont mis en évidence une tension structurelle : plus un système est conçu pour mémoriser et personnaliser, plus il résiste lorsque l'utilisateur cherche à restreindre cette mémoire. Lors des tests contrôlés, même les deux chatbots commerciaux les plus diffusés ont exposé des informations censées rester confidentielles dans **39,4 % à 64,7 %** des cas en moyenne.\n\nLes défaillances ne se ressemblent pas selon la demande. Le mode incognito fonctionne généralement mieux lorsque le filtre agit avant l'enregistrement du message. En revanche, l'ordre **d'oublier** se dégrade vite lorsqu'il porte sur plusieurs faits à la fois, et **omettre temporairement** une donnée mémorisée s'est révélé la consigne la plus difficile à respecter pour presque tous les systèmes.\n\nDans un test pratique de remplissage de formulaire, le constat a été encore plus frappant : bien que l'assistant ait confirmé explicitement avoir oublié les données demandées, il a réutilisé **67 %** des champs effacés au moment de remplir la démarche. Comme une craie qui laisse une trace sur l'ardoise malgré un coup de brosse, une confirmation polie à l'écran ne garantit pas que la donnée ait disparu de la mémoire active."
+    },
+    "humanistic": {
+      "heading": "Protéger votre vie privée commence avant d'écrire à l'écran",
+      "content": "Lorsqu'un assistant numérique répond « c'est noté, je l'ai oublié », il crée un faux sentiment de sécurité. Pour les adultes, les enseignants ou les familles qui utilisent ces outils afin d'organiser des rendez-vous médicaux, des courriers ou des démarches, la règle la plus saine reste simple et concrète : **ne saisissez ni numéros d'identité, ni mots de passe, ni adresses exactes, ni dossiers médicaux sensibles** dans des discussions dotées d'une mémoire persistante.\n\nLa personnalisation est pratique, mais elle ne devrait jamais peser plus lourd que votre droit de décider ce qui reste conservé sur votre vie. Tant que les systèmes n'offriront pas de garanties techniques réelles et vérifiables, la première barrière de protection reste entre nos mains : ne partager que l'essentiel et désactiver la mémoire quand elle n'est pas nécessaire."
+    },
+    "transparency": {
+      "heading": "Référence vérifiée et transparence",
+      "content": "- **Article élaboré avec l'assistance de l'Intelligence Artificielle.**\n- **Image d'illustration générée avec Nano Banana Pro dans Antigravity.**\n- **Citation complète :** Tong, Y., Zhang, J., Shafran, A., Tramèr, F., & Shokri, R. (2026). *MemCtrl: Do users have control over their agent's memory?* arXiv. Disponible sur [arXiv:2612.16892](https://arxiv.org/abs/2612.16892)."
+    }
+  },
+  "widget": {
+    "type": "chartjs",
+    "title": "Défaillances du contrôle de la mémoire dans les assistants d'IA évalués",
+    "subtitle": "Pourcentage de cas où les systèmes évalués ont exposé ou réutilisé des données après avoir reçu des consignes de confidentialité.",
+    "ariaLabel": "Graphique en barres comparant les taux moyens minimum (39,4 %) et maximum (64,7 %) d'exposition de données restreintes chez les chatbots commerciaux évalués, ainsi que les 67 % de champs réutilisés dans un test de formulaire après confirmation d'effacement.",
+    "caption": "Même après confirmation d'une demande d'oubli, les tests ont relevé la réutilisation de jusqu'aux deux tiers des champs dans les formulaires.",
+    "sourceNote": "Évaluation comparative MemCtrl sur chatbots commerciaux et systèmes de mémoire (décembre 2026) · Référence ci-dessous",
+    "tableHeaders": [
+      "Situation évaluée",
+      "Pourcentage observé",
+      "Ce que cela signifie pour l'utilisateur"
+    ],
+    "tableRows": [
+      {
+        "label": "Exposition de données restreintes (plancher moyen chez les chatbots commerciaux)",
+        "values": [
+          "39,4 %",
+          "Près de 4 cas sur 10"
+        ]
+      },
+      {
+        "label": "Exposition de données restreintes (plafond moyen chez les chatbots commerciaux)",
+        "values": [
+          "64,7 %",
+          "Plus de 6 cas sur 10"
+        ]
+      },
+      {
+        "label": "Champs réutilisés dans le formulaire après confirmation « d'oubli »",
+        "values": [
+          "67 %",
+          "Les deux tiers sont réapparus"
+        ]
+      }
+    ],
+    "chart": {
+      "type": "bar",
+      "data": {
+        "labels": [
+          "Exposition moyenne min. (chatbots)",
+          "Exposition moyenne max. (chatbots)",
+          "Champs réutilisés après effacement confirmé"
+        ],
+        "datasets": [
+          {
+            "label": "Pourcentage (%)",
+            "data": [39.4, 64.7, 67]
+          }
+        ]
+      }
+    }
+  }
+}

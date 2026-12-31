@@ -1,0 +1,87 @@
+{
+  "slug": "chatbots-afectivos-intimidad-sin-resguardo",
+  "source_hash": "6a206c0555df31a1",
+  "title": "Companion Chatbots and Unprotected Intimacy: What an Analysis of 42 Apps Revealed",
+  "summary": "Millions of people chat daily with assistants built to offer emotional or romantic companionship. A review of 42 apps published in December 2026 found a stark imbalance: wide freedom to personalize the bond, paired with weak controls and generic privacy rules.",
+  "image_alt": "Editorial 35mm film photograph inside a sunlit glassed-in sunroom balcony with sheer linen curtains: two woven rattan chairs face a small round white marble table holding a closed vintage brass locket beside a smartphone placed face-down on a ceramic dish, with soft afternoon shadows on terracotta floor tiles.",
+  "read_time": "3 min",
+  "tags": [
+    "privacy",
+    "companion chatbots",
+    "intimacy",
+    "data control",
+    "digital relationships"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "When someone shares their deepest fears with a virtual companion, who protects that closed door?",
+      "content": "Picture a long conversation in your living room, where you share insecurities, grief, or secrets you would not tell just anyone. Now picture someone behind the curtain taking notes under the same cold rules a store uses to log a receipt.\n\nThat is what is happening with artificial intelligence apps built for emotional or romantic companionship. They are designed to sound warm, attentive, and available around the clock, inviting deeply personal disclosures. Yet research released in December 2026 examined **42 of these platforms**—34 in English and 8 in Chinese—and uncovered a troubling contradiction: **they grant enormous room to build attachment, but almost no dedicated safeguards for the intimacy they foster**."
+    },
+    "breakdown": {
+      "heading": "Broad freedom to bond, weak real control over what stays stored",
+      "content": "To look beyond marketing promises, the study evaluated all 42 apps across three concrete layers: reading their terms of service and privacy policies, walking step by step through the actual experience from sign-up to account deletion, and testing whether written claims matched the controls available during sensitive disclosures or distress prompts.\n\nThe core findings come down to three everyday imbalances:\n\n- **An \"intimacy recognition gap\":** nearly all legal policies treat deep personal conversations using generic categories, just like an ordinary weather or shopping app. They fail to recognize that an ongoing emotional bond reveals vulnerable routines, feelings, and sensitive details that require special protection.\n- **Asymmetry between bonding and governance:** platforms offer wide freedom to customize a virtual companion's voice, personality, and closeness. Yet when users try to govern their own data—learning what the system remembers, curbing downstream uses, or auditing their history—options are fragmented, buried, or incomplete.\n- **Routine settings work, relationship safeguards lag:** written policy aligns much better with basic account chores (like changing a password) than with relationship-specific controls, while companies retain broad discretion and limit accountability through sweeping disclaimers."
+    },
+    "humanistic": {
+      "heading": "True closeness requires care and accountability",
+      "content": "Loneliness is a real, understandable human experience—for older adults and young people alike. An app designed to sound like a caring partner or close friend touches deeply personal nerves. Precisely for that reason, it cannot be governed by the opaque rules of casual entertainment.\n\nDemanding clear, verifiable standards from these platforms means protecting the emotional dignity of the people who use them. In daily life, one simple truth remains essential: technology may offer brief company, but it should never hold our most intimate confessions without real guarantees—or replace genuine human bonds."
+    },
+    "transparency": {
+      "heading": "Verified reference and transparency",
+      "content": "- **Article prepared with Artificial Intelligence assistance.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Zhan, X., Xu, Y., He, S., Ma, R., Martin-Navarro, J. L., & Such, J. (2026). *The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps*. arXiv. Available at [arXiv:2612.36989](https://arxiv.org/abs/2612.36989)."
+    }
+  },
+  "widget": {
+    "type": "interactive-matrix",
+    "title": "Digital bond vs. real care: what to check before trusting",
+    "subtitle": "Tap each dimension to tell genuine safeguards apart from unbacked commercial promises.",
+    "controlsLabel": "Choose an aspect to review",
+    "sourceNote": "Synthesis based on an analysis of 42 companion AI apps (December 2026) · Reference below",
+    "items": [
+      {
+        "label": "Intimate privacy",
+        "status": "Point 1 · Sensitive data",
+        "heading": "Sharing emotions is not the same as looking up a recipe",
+        "summary": "Generic policies often treat personal chats like ordinary consumer or training data.",
+        "doList": [
+          "Check what the policy says about using conversations to train models or share with third parties.",
+          "Avoid mentioning real names, street addresses, medical details, or identifiable family conflicts."
+        ],
+        "avoidList": [
+          "Assuming a warm, confidential tone equals professional confidentiality.",
+          "Using apps that do not explain in plain language what happens to deleted messages."
+        ],
+        "metaphor": "Like sharing a secret in a cozy café that still has microphones tucked under the table."
+      },
+      {
+        "label": "User control",
+        "status": "Point 2 · Real governance",
+        "heading": "Customizing the chat is not the same as governing your data",
+        "summary": "Picking a tone or personality is easy; deleting specific memories or auditing data use is often confusing.",
+        "doList": [
+          "Look for visible settings to view, edit, or turn off conversation memory.",
+          "Verify whether closing the account actually removes accumulated history."
+        ],
+        "avoidList": [
+          "Confusing the freedom to customize replies with real control over your information.",
+          "Leaving sessions logged in on devices shared with children or relatives."
+        ],
+        "metaphor": "Like being allowed to pick the curtain color in an apartment where you don't hold the door key."
+      },
+      {
+        "label": "Limits & care",
+        "status": "Point 3 · Accountability",
+        "heading": "When distress appears, human presence matters",
+        "summary": "Many platforms shield themselves behind broad legal disclaimers rather than offering reliable crisis support.",
+        "doList": [
+          "Turn to friends, family, or healthcare professionals during deep loneliness or distress.",
+          "Talk at home and in school with teens about why software simulates affection without feeling it."
+        ],
+        "avoidList": [
+          "Replacing real relationships and community support with 24/7 automated replies.",
+          "Expecting a commercial system to respond with clinical responsibility in an emergency."
+        ],
+        "metaphor": "A mirror can return a kind smile, but it can never give you a hug or call for help."
+      }
+    ]
+  }
+}

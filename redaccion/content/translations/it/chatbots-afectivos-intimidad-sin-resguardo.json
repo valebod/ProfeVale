@@ -1,0 +1,87 @@
+{
+  "slug": "chatbots-afectivos-intimidad-sin-resguardo",
+  "source_hash": "6a206c0555df31a1",
+  "title": "Chatbot affettivi e intimità senza tutele: cosa ha rivelato l'analisi di 42 app",
+  "summary": "Milioni di persone conversano ogni giorno con assistenti progettati per offrire compagnia affettiva o romantica. Un'analisi di 42 applicazioni pubblicata a dicembre 2026 ha rilevato un forte squilibrio: ampia libertà di personalizzare il legame, ma controlli deboli e informative generiche.",
+  "image_alt": "Fotografia editoriale su pellicola 35 mm in una veranda chiusa luminosa con tende di lino chiare: due poltrone in rattan intrecciato davanti a un tavolino rotondo in marmo bianco dove poggia un medaglione chiuso in ottone accanto a uno smartphone spento a faccia in giù su un piattino in ceramica, con ombre pomeridiane su piastrelle in terracotta.",
+  "read_time": "3 min",
+  "tags": [
+    "privacy",
+    "chatbot affettivi",
+    "intimità",
+    "controllo dei dati",
+    "relazioni digitali"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "Quando qualcuno confida le proprie paure più intime a un compagno virtuale, chi protegge quella porta chiusa?",
+      "content": "Immagina una lunga chiacchierata nel salotto di casa, di quelle in cui confidi insicurezze, lutti o segreti che non diresti a chiunque. Ora immagina che, dietro la tenda, qualcuno prenda appunti con le stesse regole fredde usate da un negozio per registrare uno scontrino.\n\nÈ ciò che accade oggi con le applicazioni di compagnia affettiva o romantica basate sull'intelligenza artificiale. Sono progettate per suonare calorose, attente e disponibili a ogni ora, invitando a confidenze molto personali. Eppure una ricerca diffusa a dicembre 2026 ha esaminato **42 di queste piattaforme** —34 in inglese e 8 in cinese— rilevando una contraddizione preoccupante: **offrono un margine enorme per creare attaccamento, ma quasi nessuna tutela specifica per l'intimità che generano**."
+    },
+    "breakdown": {
+      "heading": "Molta libertà di affezionarsi, scarso controllo reale su ciò che resta salvato",
+      "content": "Per andare oltre gli slogan promozionali, lo studio ha valutato tutte e 42 le app su tre livelli concreti: ha letto termini di servizio e informative sulla privacy, ha percorso passo dopo passo l'esperienza d'uso dalla registrazione alla chiusura dell'account e ha verificato se le promesse scritte corrispondessero ai comandi reali davanti a confidenze delicate o segnali di rischio.\n\nI risultati principali si riassumono in tre squilibri quotidiani:\n\n- **Un «divario di riconoscimento dell'intimità»:** quasi tutte le informative legali trattano queste conversazioni profonde con categorie generiche, come se si trattasse di una comune app meteo o di acquisti. Non riconoscono che il legame affettivo accumulato rivela emozioni, abitudini vulnerabili e dati sensibilissimi che richiedono una protezione dedicata.\n- **Asimmetria tra legame e governance:** le piattaforme concedono ampia libertà nel personalizzare voce, carattere e vicinanza del compagno virtuale. Ma quando la persona prova a governare i propri dati —sapere cosa ricorda il sistema, bloccarne gli usi successivi o verificare la cronologia— trova opzioni frammentate, nascoste o incomplete.\n- **Comandi di base sì, tutele relazionali no:** la coerenza tra testo legale e interfaccia regge di più per operazioni di routine sull'account (come cambiare password), ma vacilla sui controlli legati alla relazione sensibile, mentre le aziende conservano ampi margini discrezionali e limitano le proprie responsabilità tramite lunghi esoneri legali."
+    },
+    "humanistic": {
+      "heading": "La vicinanza autentica richiede cura e responsabilità",
+      "content": "La solitudine è un'esperienza umana reale e comprensibile, tanto negli anziani quanto nei giovani. Un'applicazione pensata per imitare il tono di un partner o di un amico fidato tocca corde profondissime. Proprio per questo non può essere regolata con le stesse norme opache di un passatempo qualsiasi.\n\nChiedere regole chiare e verificabili per queste piattaforme significa proteggere la dignità emotiva di chi le utilizza. Nella vita quotidiana resta fondamentale una verità semplice: la tecnologia può fare compagnia per un momento, ma non dovrebbe mai custodire le nostre confidenze più intime senza garanzie né sostituire i legami umani reali."
+    },
+    "transparency": {
+      "heading": "Riferimento verificato e trasparenza",
+      "content": "- **Articolo elaborato con l'assistenza dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro in Antigravity.**\n- **Citazione completa:** Zhan, X., Xu, Y., He, S., Ma, R., Martin-Navarro, J. L., & Such, J. (2026). *The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps*. arXiv. Disponibile su [arXiv:2612.36989](https://arxiv.org/abs/2612.36989)."
+    }
+  },
+  "widget": {
+    "type": "interactive-matrix",
+    "title": "Legame digitale vs. tutela reale: cosa osservare prima di fidarsi",
+    "subtitle": "Tocca ogni dimensione per distinguere una tutela autentica da una promessa commerciale senza garanzie.",
+    "controlsLabel": "Scegli un aspetto da verificare",
+    "sourceNote": "Sintesi basata sull'analisi di 42 app di compagnia affettiva (dicembre 2026) · Riferimento in calce",
+    "items": [
+      {
+        "label": "Privacy intima",
+        "status": "Punto 1 · Dati sensibili",
+        "heading": "Confidare emozioni non equivale a cercare una ricetta",
+        "summary": "Le informative generiche trattano spesso le chat personali come comuni dati di consumo o addestramento.",
+        "doList": [
+          "Leggere cosa prevede l'informativa sull'uso delle chat per addestrare modelli o condividerle con terzi.",
+          "Evitare di inserire nomi reali, indirizzi, dati clinici o conflitti familiari identificabili."
+        ],
+        "avoidList": [
+          "Dare per scontato che un tono caloroso equivalga al segreto professionale.",
+          "Usare app che non chiariscono in parole semplici che fine fanno i messaggi eliminati."
+        ],
+        "metaphor": "È come confidare un segreto in un caffè accogliente dove però ci sono microfoni sotto il tavolo."
+      },
+      {
+        "label": "Controllo utente",
+        "status": "Punto 2 · Governance reale",
+        "heading": "Personalizzare la chat non significa governare i propri dati",
+        "summary": "Scegliere tono o personalità è immediato; cancellare ricordi specifici o verificarne l'uso resta spesso confuso.",
+        "doList": [
+          "Cercare impostazioni visibili per consultare, modificare o disattivare la memoria delle conversazioni.",
+          "Verificare se chiudere l'account elimini davvero la cronologia accumulata."
+        ],
+        "avoidList": [
+          "Confondere la libertà di personalizzare le risposte con il controllo effettivo sulle informazioni.",
+          "Lasciare l'accesso aperto su dispositivi condivisi con minori o familiari."
+        ],
+        "metaphor": "È come poter scegliere il colore delle tende in un appartamento di cui non possiedi la chiave."
+      },
+      {
+        "label": "Limiti e cura",
+        "status": "Punto 3 · Responsabilità",
+        "heading": "Quando emerge l'angoscia serve una presenza umana",
+        "summary": "Molte piattaforme si tutelano con ampie clausole legali ma non offrono sostegno affidabile nelle crisi.",
+        "doList": [
+          "Rivolgersi ad amici, familiari o professionisti sanitari nei momenti di forte solitudine o disagio.",
+          "Parlare in famiglia e a scuola con i ragazzi del perché un software simula affetto senza provarlo."
+        ],
+        "avoidList": [
+          "Sostituire relazioni autentiche e reti di sostegno con risposte automatiche attive 24 ore su 24.",
+          "Credere che un sistema commerciale risponda con responsabilità clinica in un'emergenza."
+        ],
+        "metaphor": "Uno specchio può restituire un sorriso gentile, ma non potrà mai abbracciarti né chiedere aiuto per te."
+      }
+    ]
+  }
+}

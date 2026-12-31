@@ -7,7 +7,47 @@
     <atom:link href="https://profevale.com.ar/articulos/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Critical and accessible writing on AI ethics, digital rights, and society by Profe Vale.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 17:37:16 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:59:49 GMT</lastBuildDate>
+    <item>
+      <title>AI Parental Controls: Why Rigid Blocks Are Not Enough to Keep Kids Safe</title>
+      <link>https://profevale.com.ar/articulos/en/controles-parentales-ia-chicos-padres-plataformas/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/controles-parentales-ia-chicos-padres-plataformas/</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A study that evaluated 24 AI applications, surveyed 281 parents, and worked with 21 children aged 6 to 11 shows that current parental controls are fragmented and that abrupt, unexplained refusals frustrate kids instead of guiding them. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.36039).</description>
+      <category>infancias-y-educacion</category>
+    </item>
+    <item>
+      <title>Talking About Others With a Chatbot: Why 65% of Prompts Expose Third-Party Data</title>
+      <link>https://profevale.com.ar/articulos/en/hablar-de-otros-chatbot-privacidad-terceros/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/hablar-de-otros-chatbot-privacidad-terceros/</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <description>When asking a chatbot for help, many people paste messages, medical records, or disputes involving relatives, students, or colleagues who never gave consent. An analysis of 308,962 real conversations found references to third parties in 65% of messages. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.37647).</description>
+      <category>vigilancia-y-privacidad</category>
+    </item>
+    <item>
+      <title>Companion Chatbots and Unprotected Intimacy: What an Analysis of 42 Apps Revealed</title>
+      <link>https://profevale.com.ar/articulos/en/chatbots-afectivos-intimidad-sin-resguardo/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/chatbots-afectivos-intimidad-sin-resguardo/</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Millions of people chat daily with assistants built to offer emotional or romantic companionship. A review of 42 apps published in December 2026 found a stark imbalance: wide freedom to personalize the bond, paired with weak controls and generic privacy rules. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.36989).</description>
+      <category>vigilancia-y-privacidad</category>
+    </item>
+    <item>
+      <title>Submitting Unedited AI Texts: What a Survey of 535 University Students Reveals</title>
+      <link>https://profevale.com.ar/articulos/en/entregar-textos-ia-sin-editar-encuesta-estudiantes/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/entregar-textos-ia-sin-editar-encuesta-estudiantes/</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A survey of 535 university students who used AI to learn foreign languages found that 36.3% submitted machine-generated answers without editing a single word. Time pressure, unclear rules, and overconfidence help explain why. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.27893).</description>
+      <category>infancias-y-educacion</category>
+    </item>
+    <item>
+      <title>What Changes for AI in 2027: From Flashy Demos to Real Proof and Accountability</title>
+      <link>https://profevale.com.ar/articulos/en/que-cambiara-en-la-ia-en-2027-de-demos-a-pruebas/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/que-cambiara-en-la-ia-en-2027-de-demos-a-pruebas/</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>After a 2026 filled with dramatic promises, Stanford HAI specialists expect 2027 to shift from flashy demos toward verifiable agents, clear rules in schools and courts, and safeguarding human judgment. — Verified source: Stanford HAI (watchdog:stanford-hai-2027-predictions-2026).</description>
+      <category>filosofia-y-sociedad</category>
+    </item>
     <item>
       <title>The Trap Behind &quot;Accept All&quot;: Why Privacy Pop-Ups Are Designed to Make You Give Up</title>
       <link>https://profevale.com.ar/articulos/en/carteles-privacidad-aceptar-todo-diseno-manipulador/</link>

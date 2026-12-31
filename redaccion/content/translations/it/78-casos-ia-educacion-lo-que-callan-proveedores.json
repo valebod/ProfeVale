@@ -1,0 +1,90 @@
+{
+  "slug": "78-casos-ia-educacion-lo-que-callan-proveedores",
+  "source_hash": "fa1dc9877165c20e",
+  "title": "Cosa mostrano e cosa tacciono 78 casi scolastici di IA raccontati dai grandi colossi tech",
+  "summary": "Uno studio di dicembre 2026 ha esaminato 78 esperienze educative di IA pubblicate da quattro grandi fornitori tecnologici: mentre abbondano le promesse di design e personalizzazione, mancano dati su equità, responsabilità e uso etico.",
+  "image_alt": "Fotografia editoriale su pellicola 35 mm nell'aula magna vuota di una scuola pubblica con pavimento in parquet consumato: una scala pieghevole in legno vicino al palco, un vecchio proiettore su un carrello metallico con ruote e un fascio di luce naturale dalle finestre alte.",
+  "read_time": "3 min",
+  "tags": [
+    "educazione",
+    "scuole",
+    "docenti",
+    "equità",
+    "governance"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "Quando un'azienda mostra un caso di successo scolastico con l'IA, racconta tutta la storia o solo la foto migliore?",
+      "content": "Ogni settimana arrivano a scuole, ministeri e università opuscoli patinati che promettono di trasformare l'aula con l'intelligenza artificiale. Di solito portano storie entusiasmanti in cui tutto fila liscio, gli studenti avanzano da soli e i docenti risparmiano ore di lavoro.\n\nMa chi conosce una scuola dall'interno sa che tra l'opuscolo e il cortile della ricreazione passa un mondo. Una ricerca pubblicata a dicembre 2026 ha analizzato **78 casi educativi reali** diffusi da quattro grandi aziende tecnologiche (OpenAI, Anthropic, Microsoft e Google Cloud) per rispondere a una domanda cruciale: **quali fattori compaiono sempre nei loro racconti e quali aspetti decisivi restano fuori?**"
+    },
+    "breakdown": {
+      "heading": "Le luci della vetrina rispetto alle domande aperte dell'aula",
+      "content": "Incrociando quei **78 casi** con la letteratura educativa precedente, lo studio ha organizzato **21 fattori critici di successo** su tre livelli: il valore pedagogico reale, l'avvio operativo e la governance sostenibile nel tempo.\n\nInoltre, ha individuato **tre condizioni proprie dell'educazione** che non possono essere copiate tali e quali da un'impresa commerciale:\n\n1. **Allineamento pedagogico:** far sì che lo strumento risponda a come imparano davvero bambini e ragazzi, non a una moda tecnologica.\n2. **Gestione del cambiamento e preparazione istituzionale:** accompagnare docenti, dirigenti e famiglie prima di introdurre una nuova piattaforma.\n3. **Diffusione accessibile ed equa:** garantire che nessuno studente resti indietro per mancanza di connessione, dispositivi o sostegni mirati.\n\nIl contrasto più netto è emerso contando cosa compare e cosa manca nei 78 racconti dei fornitori. Le condizioni più documentate sono state la **valutazione d'impatto** (misurare risultati rapidi), la **progettazione centrata sull'utente** e la **personalizzazione**. Al contrario, i fattori legati all'**uso responsabile ed equo** — come il monitoraggio delle disuguaglianze, la rendicontazione e la governance trasparente — sono risultati i **meno documentati in modo coerente**.\n\nIn parole semplici: i casi ufficiali raccontano volentieri quanto è comodo lo schermo e quanto risponde in fretta, ma spiegano raramente chi risponde se il sistema sbaglia, come si tutelano gli alunni più fragili o se i benefici reggono quando finisce il progetto pilota."
+    },
+    "humanistic": {
+      "heading": "La scuola decide con la comunità, non sfogliando un catalogo",
+      "content": "La tecnologia può affiancare docenti e studenti quando viene integrata con senso umano, tempi reali e regole trasparenti. Nessuna istituzione educativa dovrebbe però decidere basandosi soltanto sui casi di successo scritti dalle stesse aziende che vendono il servizio.\n\nEsigere dati su equità, accesso e responsabilità non significa frenare la scuola del futuro: significa assicurarsi che in quella scuola entrino tutti i ragazzi e non soltanto chi partiva già avvantaggiato."
+    },
+    "transparency": {
+      "heading": "Riferimento verificato e trasparenza",
+      "content": "- **Articolo elaborato con l'assistenza dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro in Antigravity.**\n- **Citazione completa:** Gamachchi, A., Nagahawatta, R., Wickramatunga, C., Kaluarachchi, C., & Nallaperuma, K. (2026). *Critical Success Factors in Generative AI Implementation in Education: A Multi-Vendor Case Study Analysis*. arXiv. Disponibile su [arXiv:2612.14118](https://arxiv.org/abs/2612.14118)."
+    }
+  },
+  "widget": {
+    "type": "interactive-matrix",
+    "title": "Oltre l'opuscolo: le 3 verifiche scolastiche per ogni tecnologia educativa",
+    "subtitle": "Tocca ogni dimensione per confrontare ciò che evidenziano i fornitori con ciò che dirigenti, docenti e famiglie devono verificare.",
+    "controlsLabel": "Scegli una dimensione scolastica",
+    "sourceNote": "Analisi di 78 casi educativi di IA generativa multi-fornitore (arXiv:2612.14118, dicembre 2026) · Riferimento in calce",
+    "items": [
+      {
+        "label": "Allineamento pedagogico",
+        "tone": "azul",
+        "status": "Livello 1 · Senso educativo",
+        "heading": "Prima la domanda pedagogica, poi l'applicazione",
+        "summary": "Non basta che una piattaforma sia appariscente o personalizzi gli esercizi se non rafforza comprensione e spirito critico in classe.",
+        "doList": [
+          "Definire quale obiettivo di apprendimento cerca la scuola prima di scegliere uno strumento.",
+          "Sperimentare su scala ridotta con la partecipazione attiva dei docenti di ogni materia."
+        ],
+        "avoidList": [
+          "Adottare piattaforme solo per pressione commerciale o per mostrare «innovazione».",
+          "Misurare il successo unicamente dalla velocità con cui vengono consegnati i compiti."
+        ],
+        "metaphor": "Come comprare una lavagna digitale costosissima senza controllare se entra in aula o se serve davvero a insegnare ciò che serve al gruppo."
+      },
+      {
+        "label": "Preparazione istituzionale",
+        "tone": "naranja",
+        "status": "Livello 2 · Cura dei docenti",
+        "heading": "Senza formazione né tempo docente, il cambiamento resta sulla carta",
+        "summary": "Introdurre strumenti digitali richiede accompagnamento reale, regole chiare e ascolto verso chi sostiene la classe ogni giorno.",
+        "doList": [
+          "Pianificare momenti di formazione pratica e confronto tra colleghi.",
+          "Verificare quale carico di lavoro aggiuntivo genera lo strumento prima di estenderlo."
+        ],
+        "avoidList": [
+          "Imporre piattaforme obbligatorie dall'oggi al domani senza consultazione.",
+          "Dare per scontato che docenti e famiglie conoscano già tutti i rischi di privacy e bias."
+        ],
+        "metaphor": "Come distribuire biciclette a tutta una scuola senza insegnare le regole stradali né controllare se c'è la rastrelliera."
+      },
+      {
+        "label": "Equità e governance",
+        "tone": "verde",
+        "status": "Livello 3 · Ciò che si dice meno",
+        "heading": "Se esclude parte della classe o non rende conto, non è un successo",
+        "summary": "Nei 78 casi esaminati, equità, accesso reale e trasparenza di governance sono stati i punti meno documentati dai venditori.",
+        "doList": [
+          "Verificare se funziona bene anche per studenti con minore connettività o bisogni di supporto.",
+          "Stabilire responsabili chiari in caso di errori, discriminazioni o uso improprio dei dati."
+        ],
+        "avoidList": [
+          "Fidarsi esclusivamente di casi di successo scritti dall'azienda fornitrice.",
+          "Delegare a soggetti privati decisioni sui dati dei minori senza controllo pubblico."
+        ],
+        "metaphor": "Come festeggiare un torneo sportivo a cui hanno potuto iscriversi soltanto quelli che abitavano davanti allo stadio."
+      }
+    ]
+  }
+}

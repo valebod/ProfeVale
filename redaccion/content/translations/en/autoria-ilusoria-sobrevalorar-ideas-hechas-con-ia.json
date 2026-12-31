@@ -1,0 +1,83 @@
+{
+  "image_alt": "Editorial 35mm film photograph on a drying rack inside an artisan ceramic workshop in courtyard daylight: two identical smooth white slip-cast bowls sit beside a single hand-thrown stoneware bowl showing subtle finger ridges in raw clay.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "To measure this in practice, the study ran an experimental design workshop with **23 initial entrants** (**14 completers**), whose proposals were then evaluated blindly by **30 design professionals** (totaling **118 ratings across 24 concepts**).\n\nWhat the numbers revealed describes a scene familiar to many teachers and professionals:\n\n- **Lower sense of ownership, yet inflated self-scores:** comparing their AI-assisted work to a past personal project, participants reported feeling **less ownership** over the outcome (**4.13 vs. 5.35**). Yet they rated their own concepts noticeably **higher than the expert panel did** (**+0.72** points overall, and **+1.62** on originality).\n- **Borrowed vocabulary that makes everything sound alike:** on average, **59%** of a solo concept's vocabulary appeared *only* in the AI system's responses, compared with just **33%** coming from prompts written by the participant. And when different people worked with the same tool, their ideas began converging around shared AI phrasing while missing the specific context of the brief.\n- **Evaluators couldn't tell either:** on the grading side, expert reviewers judged AI-generated concept texts to be human-written—or withheld judgment—in **53.4%** of ratings, and scored the very same concept roughly **one point higher** when they believed a human wrote it.\n\nIn plain terms: artificial intelligence can quietly steer an idea while the writer feels they merely polished it, and at the same time the reader evaluating it has no reliable compass to tell where the words came from.",
+      "heading": "A double mirror: overconfidence on one side and blind spots on the other"
+    },
+    "hook": {
+      "content": "Imagine baking a cake for a family gathering from a pre-made boxed mix: you add eggs, put it in the oven, and it comes out smooth and even. When you bring it to the table, you know you didn't mix everything from scratch—yet you are still pleased with how tidy it looks. Now think of someone tasting a slice without having been in the kitchen: can they tell which part you made by hand and which came out of the box?\n\nA study published in December 2026 examined that exact dynamic—termed **\"counterfeit agency\"** and **\"counterfeit assessment\"**—by watching what happens on both sides of AI-assisted work: the person creating and the person grading.",
+      "heading": "When you ask a chatbot to help shape a project or lesson, does the idea still feel yours?"
+    },
+    "humanistic": {
+      "content": "When everything sounds smooth and similar, we risk confusing speed with independent thought. The study leaves a bright recommendation for teachers, students, and professionals: defend **\"productive struggle\"**—that uncomfortable moment of thinking, crossing out lines, and searching for our own words before asking for assistance—and insist on **provenance transparency** when work is submitted for evaluation.\n\nA human voice, with its hesitations and personal marks, is like finger ridges in handmade clay: it may look less symmetrical than a factory mold, yet it is the only one that tells a true story.",
+      "heading": "Protecting the effort that helps us learn—and honesty when we evaluate"
+    },
+    "transparency": {
+      "content": "- **Article prepared with Artificial Intelligence assistance.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Manhaes, M., Miller, C., & Schroeder, N. (2026). *Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind*. arXiv. Available at [arXiv:2612.04312](https://arxiv.org/abs/2612.04312).",
+      "heading": "Verified reference and transparency"
+    }
+  },
+  "slug": "autoria-ilusoria-sobrevalorar-ideas-hechas-con-ia",
+  "source_hash": "f210bcf2ca39354b",
+  "summary": "An experiment published in December 2026 measured what happens when people create and evaluate ideas with chatbots: creators feel less ownership yet rate their concepts higher than experts do, while reviewers cannot reliably tell who wrote what.",
+  "tags": [
+    "authorship",
+    "education",
+    "creativity",
+    "critical thinking",
+    "assessment"
+  ],
+  "title": "\"Did I Think of This or Did the Machine Write It?\" The Double Illusion Behind Overrating AI Ideas",
+  "widget": {
+    "ariaLabel": "Bar chart comparing 59% vocabulary found only in AI responses versus 33% from participants' own prompts, alongside 53.4% of ratings where expert reviewers judged AI texts as human-written or withheld judgment.",
+    "caption": "Over half of the concept vocabulary came solely from the AI tool, and over half of expert ratings did not identify AI-generated text as such.",
+    "chart": {
+      "data": {
+        "datasets": [
+          {
+            "label": "Percentage (%)"
+          }
+        ],
+        "labels": [
+          "Vocabulary only from AI responses",
+          "Vocabulary from participant prompts",
+          "AI texts judged human or uncertain"
+        ]
+      }
+    },
+    "sourceNote": "Experiment on AI-assisted authorship and evaluation (arXiv:2612.04312, December 2026) · Full reference below",
+    "subtitle": "Percentages observed in the conceptual design and blind professional evaluation experiment (December 2026).",
+    "tableHeaders": [
+      "Indicator observed in the study",
+      "Percentage",
+      "What it shows"
+    ],
+    "tableRows": [
+      {
+        "label": "Vocabulary present only in AI responses",
+        "values": [
+          "59%",
+          "The machine steers the wording"
+        ]
+      },
+      {
+        "label": "Vocabulary originating in user prompts",
+        "values": [
+          "33%",
+          "Smaller personal share in wording"
+        ]
+      },
+      {
+        "label": "AI text ratings judged human or uncertain",
+        "values": [
+          "53.4%",
+          "Expert eyes cannot reliably tell"
+        ]
+      }
+    ],
+    "title": "AI's footprint on ideas and on how reviewers judge them",
+    "type": "chartjs"
+  }
+}

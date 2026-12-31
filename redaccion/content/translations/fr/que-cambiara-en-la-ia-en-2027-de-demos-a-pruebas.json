@@ -1,0 +1,90 @@
+{
+  "image_alt": "Photographie éditoriale sur pellicule 35 mm sur le quai calme d'une gare ferroviaire ancienne sous une verrière de fer et de verre à l'aube : une horloge analogique suspendue indique l'heure devant le ciel rosé du matin et les rails vides couverts de rosée.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Les perspectives pour 2027 laissent de côté les récits de science-fiction et pointent vers des enjeux bien concrets :\n\n- **Des agents vérifiables plutôt que des promesses :** de plus en plus d'applications promettent d'agir de façon autonome. En 2027, l'exigence de preuves techniques vérifiables va grandir : savoir exactement **qui est derrière un agent automatisé** et vérifier qu'il a bien accompli chaque étape, sans se contenter d'un joli résumé à l'écran.\n- **Un débat ouvert sur le premier emploi des jeunes :** des données récentes montrent un ralentissement des embauches chez les **22 à 25 ans** dans les métiers les plus exposés à l'IA. L'année à venir mettra en lumière un choix décisif : utiliser ces outils pour accompagner les personnes, ou réduire les portes d'entrée vers le métier.\n- **Protéger notre capacité à penser par nous-mêmes :** déléguer tout jugement à des assistants automatiques risque d'atrophier nos propres compétences. Le défi sera de concevoir des systèmes qui renforcent l'autonomie humaine à long terme plutôt que la simple captation d'attention.\n- **Sortir de la course aux détecteurs à l'école :** au lieu d'épuiser les enseignants dans une traque avec des détecteurs de texte peu fiables, l'enjeu éducatif consiste à repenser l'évaluation et à explorer un tutorat accessible en petits groupes pour soutenir sans remplacer le professeur.\n- **Des règles claires devant les tribunaux et de la mesure en science :** la justice s'oriente vers des règles formelles pour encadrer les écrits générés par IA sans exclure les personnes à faibles revenus, tandis que la recherche biomédicale rappelle que soigner des maladies complexes exige du temps, des données rigoureuses et de la patience.",
+      "heading": "Cinq évolutions concrètes déjà sensibles au travail, à l'école et dans la justice"
+    },
+    "hook": {
+      "content": "Chaque fin d'année apporte la même tentation : promettre qu'en douze mois une nouvelle technologie va tout résoudre d'un coup, des salles de classe aux hôpitaux. C'est comme admirer un train flambant neuf sur une brochure avant de vérifier s'il a des horaires fiables, des freins contrôlés et du personnel formé dans chaque gare.\n\nEn décembre 2026, un panel interdisciplinaire de spécialistes en médecine, droit, économie, éducation et informatique réuni par Stanford HAI a formulé huit constats sur ce qui changera vraiment en **2027**. Le diagnostic partage une idée centrale : **l'ère de l'enthousiasme aveugle pour les démonstrations spectaculaires s'achève, laissant place à l'exigence de preuves concrètes, d'utilité réelle et de responsabilités claires**.",
+      "heading": "Une fois les feux d'artifice numériques retombés, quelles questions comptent vraiment ?"
+    },
+    "humanistic": {
+      "content": "Penser l'année qui commence ne veut pas dire attendre passivement les prochaines annonces des grands laboratoires. Cela veut dire demander, en tant que citoyens, enseignants et familles, quels problèmes réels nous voulons résoudre, quelles tâches doivent rester humaines et qui répond lorsqu'un outil échoue.\n\nEn baissant le volume du vacarme commercial pour regarder les faits avec sérénité, nous retrouvons l'essentiel : notre capacité à choisir quelle technologie nous voulons aux côtés de notre vie quotidienne.",
+      "heading": "L'avenir ne se devine pas : il se décide avec des règles humaines"
+    },
+    "transparency": {
+      "content": "- **Article élaboré avec l'assistance de l'Intelligence Artificielle.**\n- **Image illustrative générée avec Nano Banana Pro dans Antigravity.**\n- **Citation complète :** Stanford Institute for Human-Centered Artificial Intelligence (HAI). (2026, 18 décembre). *What Will Happen in AI in 2027? Eight Predictions from Stanford HAI Experts*. Disponible sur [Stanford HAI](https://hai.stanford.edu/news/what-will-happen-in-ai-in-2027-eight-predictions-from-stanford-hai-experts).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "que-cambiara-en-la-ia-en-2027-de-demos-a-pruebas",
+  "source_hash": "8888e64244a9c5dc",
+  "summary": "Après une année 2026 riche en promesses spectaculaires, les spécialistes de Stanford HAI prévoient qu'en 2027 l'attention passera des démonstrations séduisantes à l'exigence d'agents vérifiables, de règles claires à l'école et au tribunal, et de protection du jugement humain.",
+  "tags": [
+    "tendances 2027",
+    "autonomie humaine",
+    "éducation",
+    "emploi des jeunes",
+    "responsabilité"
+  ],
+  "title": "Ce qui va changer dans l'IA en 2027 : des démonstrations spectaculaires aux preuves et responsabilités",
+  "widget": {
+    "controlsLabel": "Choisissez un domaine du quotidien",
+    "items": [
+      {
+        "avoidList": [
+          "Se fier à des résumés automatiques sans vérifier l'opération d'origine.",
+          "Utiliser des outils autonomes sans savoir quelle entreprise ou personne répond en cas d'erreur."
+        ],
+        "doList": [
+          "Exiger un journal clair des actions avant d'autoriser des démarches ou paiements automatisés.",
+          "Maintenir une relecture humaine pour les décisions touchant aux données sensibles ou à l'argent."
+        ],
+        "heading": "Il ne suffit pas qu'un assistant dise « c'est fait »",
+        "label": "Agents et démarches",
+        "metaphor": "Comme demander à quelqu'un de faire une démarche bancaire : on ne se contente pas d'un « tout est réglé », on veut le reçu tamponné.",
+        "status": "Axe 1 · Vérification réelle",
+        "summary": "Lorsqu'un programme envoie des courriels, prend un rendez-vous ou modifie du code, il faut savoir qui répond et vérifier chaque étape.",
+        "tone": "azul"
+      },
+      {
+        "avoidList": [
+          "Valider des textes ou rapports automatisés sans les lire avec esprit critique.",
+          "Mesurer la productivité uniquement par la vitesse d'exécution."
+        ],
+        "doList": [
+          "Préserver des espaces d'apprentissage guidé pour celles et ceux qui débutent dans un métier.",
+          "Formuler d'abord son propre raisonnement avant de consulter la machine."
+        ],
+        "heading": "Utiliser l'outil sans céder le volant",
+        "label": "Travail et jugement",
+        "metaphor": "Comme suivre le GPS au point d'oublier comment s'orienter dans les rues de son propre quartier.",
+        "status": "Axe 2 · Autonomie humaine",
+        "summary": "Si l'on délègue toute rédaction et analyse dès le premier emploi, les plus jeunes perdent la pratique où se forge le métier.",
+        "tone": "naranja"
+      },
+      {
+        "avoidList": [
+          "Accuser des élèves sur la seule foi de détecteurs automatiques peu fiables.",
+          "Fermer l'accès aux outils utiles pour les personnes disposant de moins de ressources."
+        ],
+        "doList": [
+          "Évaluer les processus d'apprentissage en classe par le dialogue et l'oral.",
+          "Indiquer honnêtement quand et comment une assistance numérique a été utilisée."
+        ],
+        "heading": "Des règles transparentes plutôt que des interdictions aveugles",
+        "label": "Écoles et justice",
+        "metaphor": "Comme à un examen de cuisine : apporter une assiette dressée ne suffit pas, il faut montrer comment on a pétri la pâte.",
+        "status": "Axe 3 · Règles justes",
+        "summary": "En classe comme au tribunal, l'enjeu est de fixer des repères clairs qui protègent l'apprentissage et garantissent un accès équitable.",
+        "tone": "verde"
+      }
+    ],
+    "sourceNote": "Synthèse des huit prévisions pour 2027 de Stanford HAI (décembre 2026) · Référence ci-dessous",
+    "subtitle": "Touchez chaque domaine pour voir ce que demandent les spécialistes au-delà des effets d'annonce.",
+    "title": "Du spectacle à la responsabilité : repères pratiques pour 2027",
+    "type": "interactive-matrix"
+  }
+}

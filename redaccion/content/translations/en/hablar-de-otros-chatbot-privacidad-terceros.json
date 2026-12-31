@@ -1,0 +1,83 @@
+{
+  "slug": "hablar-de-otros-chatbot-privacidad-terceros",
+  "source_hash": "fbeacb39a460abee",
+  "title": "Talking About Others With a Chatbot: Why 65% of Prompts Expose Third-Party Data",
+  "summary": "When asking a chatbot for help, many people paste messages, medical records, or disputes involving relatives, students, or colleagues who never gave consent. An analysis of 308,962 real conversations found references to third parties in 65% of messages.",
+  "image_alt": "Editorial 35mm film photograph in the quiet entrance vestibule of an older apartment building in soft afternoon light: a weathered brushed brass communal mailbox bank with numbered slots and no readable names, and a small brass key resting on a stone ledge with gentle green leaf reflections on the side glass.",
+  "read_time": "3 min",
+  "tags": [
+    "privacy",
+    "personal data",
+    "chatbots",
+    "third parties",
+    "digital care"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "When you tell a chatbot about a student's, relative's, or coworker's problem, who approved that conversation?",
+      "content": "Imagine receiving a sensitive email from a coworker, a medical report about your father, or a note from a student's family—and to craft a better reply, you copy and paste the whole text into a chatbot and ask it to draft your response.\n\nWe do it almost automatically, out of good intentions and rush. Yet in that instant, we upload to an external platform the story, name, or conflict of someone who **is not there, does not know, and never consented**. Research published in December 2026 examined that blind spot and measured how often it happens in everyday use."
+    },
+    "breakdown": {
+      "heading": "Two out of three conversations involve people who are not in the room",
+      "content": "To gauge the scale of the phenomenon, the study examined a curated set of **308,962 real messages** drawn from a public database of conversations with AI assistants. There, researchers looked for references to what they termed **\"conversational third parties\"**: individuals mentioned inside a user's prompt who are absent from the exchange.\n\nThe figures are striking in scale:\n\n- **65% of analyzed messages**—**200,829 out of 308,962**—included mentions of third parties.\n- **Over 370,000 identifiable references:** across the examined material, researchers detected more than three hundred seventy thousand annotations where those third parties could be directly identified.\n- **Not all mentions carry the same risk:** to separate a harmless prompt about a fictional character from a sensitive exposure, the team classified requests along four dimensions: the **domain** (personal, workplace or educational, medical, legal, or public), **who is named** (a specific named person, an unnamed individual, a group, or a fictional character), how **identifiable** they are, and **what the machine is asked to do** (help act, answer questions about that person, edit someone else's text, or simulate how they would reply).\n\nReal risk is not spread evenly: it clusters precisely where **specific, identifiable people** intersect with **sensitive domains** such as health, school, work, or legal matters."
+    },
+    "humanistic": {
+      "heading": "Protecting privacy also means protecting someone else's name",
+      "content": "We tend to think of privacy as strictly individual: \"I decide what I share about myself.\" In real life, however, our data is intertwined with that of our family, our students, our patients, and our colleagues.\n\nBefore pasting an email, a medical report, or a school dispute into an AI chat, a simple act of mutual care is enough: **remove names, ID numbers, institutions, and details that identify the person**. Asking technology for help does not require telling someone else's life story to an unknown server."
+    },
+    "transparency": {
+      "heading": "Verified reference and transparency",
+      "content": "- **Article prepared with Artificial Intelligence assistance.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Staufer, D., Gilbert, M., Lisker, M., Asghari, H., Berendt, B., & Morehouse, K. (2026). *About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents*. arXiv. Available at [arXiv:2612.37647](https://arxiv.org/abs/2612.37647)."
+    }
+  },
+  "widget": {
+    "type": "chartjs",
+    "title": "Presence of third parties in real AI conversations",
+    "subtitle": "Share found across 308,962 single-turn messages examined from the public WildChat-4.8M dataset (Dec 2026).",
+    "ariaLabel": "Bar chart comparing the 65% of messages involving third parties (200,829 messages) versus the remaining 35% (108,133 messages) out of 308,962 analyzed messages.",
+    "caption": "65% of reviewed messages (200,829 of 308,962) mentioned absent third parties, totaling over 370,000 directly identifiable references.",
+    "sourceNote": "Analysis of 308,962 examined messages from WildChat-4.8M (December 2026) · Reference below",
+    "tableHeaders": [
+      "Category in analyzed messages",
+      "Count",
+      "Percentage"
+    ],
+    "tableRows": [
+      {
+        "label": "Messages involving third parties",
+        "values": [
+          "200,829 messages",
+          "65.0%"
+        ]
+      },
+      {
+        "label": "Messages with no third parties detected",
+        "values": [
+          "108,133 messages",
+          "35.0%"
+        ]
+      },
+      {
+        "label": "Total messages examined",
+        "values": [
+          "308,962 messages",
+          "100%"
+        ]
+      }
+    ],
+    "chart": {
+      "type": "bar",
+      "data": {
+        "labels": [
+          "With third parties (200,829)",
+          "Without third parties (108,133)"
+        ],
+        "datasets": [
+          {
+            "label": "Share (%)"
+          }
+        ]
+      }
+    }
+  }
+}

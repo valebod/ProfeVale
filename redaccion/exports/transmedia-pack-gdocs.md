@@ -2,12 +2,531 @@
 
 **Autora y dirección editorial:** Valeria Alejandra Bodnar (Profe Vale)  
 **Sitio web:** [https://profevale.com.ar/articulos/](https://profevale.com.ar/articulos/)  
-**Edición generada:** 2026-12-13  
-**Artículos incluidos:** 42 (100% verificados contra la lista blanca académica y de observatorios)
+**Edición generada:** 2026-12-31  
+**Artículos incluidos:** 53 (100% verificados contra la lista blanca académica y de observatorios)
 
 Este documento reúne los guiones listos para locución en ElevenLabs (2 minutos con pausas y pronunciación), los guiones de Social Reel de 45 segundos (gancho visual de 3 segundos, b-roll y textos en pantalla) y los prompts de Nano Banana Pro para cada nota publicada.
 
 ---
+## Controles parentales en la IA: por qué los bloqueos rígidos no alcanzan para cuidar a los chicos
+
+| Campo | Detalle |
+| --- | --- |
+| **Fecha de publicación** | 2026-12-30 |
+| **Categoría** | infancias-y-educacion |
+| **Artículo web** | [https://profevale.com.ar/articulos/controles-parentales-ia-chicos-padres-plataformas/](https://profevale.com.ar/articulos/controles-parentales-ia-chicos-padres-plataformas/) |
+| **Fuente verificada** | arXiv (cs.CY & cs.AI) — [Safe, Age-Appropriate GenAI from the Perspectives of Platforms, Parents, and Children](https://arxiv.org/abs/2612.36039) |
+| **DOI / Identificador** | arXiv:2612.36039 |
+| **Estilo Nano Banana Pro** | editorial-35mm |
+
+### Prompt sugerido para Nano Banana Pro (Antigravity)
+
+```text
+Editorial 35mm Kodak Portra 400 documentary photograph of a quiet sunlit family hallway with warm oak floorboards in late afternoon light: a partially open bedroom door reveals a glowing warm paper lamp and an unfinished wooden puzzle on a woven cotton rug, while on a low wooden wall peg in the hallway hang a small yellow raincoat and a closed compact umbrella. Natural film grain, shallow depth of field, warm cream (#FAF7F2), deep ocean blue (#005388), and muted terracotta orange (#EE6E0B) subtle accents, no people, no screens, no readable text, no logos.
+```
+
+### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
+
+[tono cálido, cercano y claro, ritmo pausado]
+
+Hola, soy Profe Vale. [pausa 0.6s] Cuando una familia activa el control parental en una aplicación de inteligencia artificial, suele pensar que ya está todo resuelto. [pausa 0.5s] Pero ¿qué pasa del otro lado de la pantalla cuando un chico choca contra un bloqueo seco que no entiende?
+
+[pausa 0.7s] Una investigación publicada en diciembre de 2026 decidió mirar el problema desde tres lugares a la vez. [pausa 0.4s] Revisó veinticuatro herramientas digitales —entre aplicaciones infantiles, chatbots generales, herramientas web y plataformas—, encuestó a doscientos ochenta y un padres y madres, y conversó en talleres creativos con veintiún chicos de entre seis y once años.
+
+[pausa 0.7s] Lo que apareció deja mucho para pensar en casa y en la escuela. [pausa 0.4s] Primero, que los controles parentales actuales están fragmentados y cada plataforma filtra a su manera, con reglas poco claras. [pausa 0.5s] Segundo, que a las familias no solo les preocupa que aparezcan contenidos violentos o inadecuados, sino también consecuencias cotidianas: que los chicos deleguen sus tareas escolares, piensen menos por su cuenta o se encariñen con un chatbot.
+
+[pausa 0.7s] Y tercero, algo clave que contaron los propios chicos: cuando la pantalla corta la charla de golpe con un «no» rígido y sin explicación, se frustran, se confunden y muchas veces buscan cómo esquivar el filtro. [pausa 0.5s] En cambio, entienden mucho mejor cuando el límite viene acompañado de una orientación clara.
+
+[pausa 0.7s] Por eso, ningún candado digital reemplaza la presencia adulta. [pausa 0.4s] Probar las apps juntos, usar las pantallas en espacios compartidos y conversar sobre el porqué de cada límite sigue siendo el mejor cuidado. [pausa 0.6s] Tenés la guía práctica completa en profevale punto com punto ar, barra artículos. Te espero allá.
+
+### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
+
+- **Gancho (0–3 s):** "¿Activaste el control parental en la IA y pensás que los chicos ya están seguros? Mirá lo que descubrió este estudio."
+- **Dirección visual / B-roll:**
+  - **0–3 s:** Profe Vale a cámara con gesto cercano y sereno.
+  - **3–18 s:** Fotografía editorial 35 mm del pasillo familiar luminoso con la puerta del cuarto entreabierta, rompecabezas de madera y campera amarilla en el perchero.
+  - **18–34 s:** Placa limpia en colores ProfeVale con los datos del estudio: `24 herramientas revisadas` · `281 madres y padres` · `21 chicos (6 a 11 años)` · `Bloqueos rígidos sin explicación = frustración y atajos`.
+  - **34–45 s:** Profe Vale cerrando a cámara con recomendación práctica.
+- **Textos en pantalla (overlays):**
+  - `0–3 s`: **¿Alcanzan los controles parentales en la IA?**
+  - `7–17 s`: **24 apps · 281 padres · 21 chicos (dic. 2026)**
+  - `18–33 s`: **Explicar y acompañar > bloquear a ciegas**
+  - `35–45 s`: **profevale.com.ar/articulos**
+- **Guion hablado (45 segundos):**
+  "Una investigación de diciembre de 2026 evaluó veinticuatro herramientas de inteligencia artificial, encuestó a doscientos ochenta y un madres y padres y trabajó con veintiún chicos de entre seis y once años. ¿Qué descubrieron? Que los controles parentales actuales son desparejos y que cuando una plataforma frena una charla con un «no» rígido y sin explicación, los chicos se frustran y buscan cómo esquivar el filtro. Las familias temen tanto los malos contenidos como el apego emocional o que dejen de pensar por su cuenta. La clave sigue siendo acompañar con diálogo, no solo activar un candado. Leé la guía completa en profevale punto com punto ar."
+
+---
+
+## Hablar de otros con un chatbot: por qué el 65 % de las consultas expone datos de terceros
+
+| Campo | Detalle |
+| --- | --- |
+| **Fecha de publicación** | 2026-12-30 |
+| **Categoría** | vigilancia-y-privacidad |
+| **Artículo web** | [https://profevale.com.ar/articulos/hablar-de-otros-chatbot-privacidad-terceros/](https://profevale.com.ar/articulos/hablar-de-otros-chatbot-privacidad-terceros/) |
+| **Fuente verificada** | arXiv (cs.CY & cs.AI) — [About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents](https://arxiv.org/abs/2612.37647) |
+| **DOI / Identificador** | arXiv:2612.37647 |
+| **Estilo Nano Banana Pro** | editorial-35mm |
+
+### Prompt sugerido para Nano Banana Pro (Antigravity)
+
+```text
+Editorial 35mm Kodak Portra 400 documentary photograph at the quiet entrance vestibule of a classic neighborhood apartment building in soft afternoon light: a weathered brushed brass communal wall mailbox bank with numbered slots without readable names, and a single small brass key resting on a pale limestone ledge beside softly reflected green tree foliage on the glass entry door. Natural film grain, shallow depth of field, warm cream (#FAF7F2), deep ocean blue (#005388), and olive green (#75A90F) accents, no people, no screens, no readable text, no logos.
+```
+
+### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
+
+[tono cálido, cercano y claro, ritmo pausado]
+
+Hola, soy Profe Vale. [pausa 0.6s] Alguna vez seguro te pasó: te llega un mensaje complicado de un colega, de un familiar o de la escuela, lo copiás y lo pegás en un chatbot para que te ayude a responder con calma. [pausa 0.5s] Parece un gesto inofensivo, pero hay un detalle enorme que casi nunca registramos: la otra persona no sabe que su historia terminó adentro de esa conversación.
+
+[pausa 0.7s] Una investigación publicada en diciembre de 2026 examinó más de trescientas ocho mil conversaciones reales con asistentes de inteligencia artificial para medir cuántas veces hablamos de gente que no está presente. [pausa 0.5s] El resultado sorprende: el sesenta y cinco por ciento de los mensajes analizados —más de doscientos mil— involucraba a terceras personas, y en total aparecieron más de trescientas setenta mil menciones directamente identificables.
+
+[pausa 0.7s] Por supuesto, no es lo mismo pedirle al chat que resuma un cuento sobre un personaje ficticio que copiar un diagnóstico médico real, un legajo escolar o una discusión legal con nombre y apellido. [pausa 0.5s] El riesgo se concentra justamente ahí: cuando combinamos datos que permiten identificar a alguien real con temas delicados de salud, trabajo, educación o justicia.
+
+[pausa 0.7s] La privacidad no es solo mía o tuya: es compartida. [pausa 0.4s] Antes de consultar una herramienta de inteligencia artificial sobre una situación real, acostumbrate a cambiar los nombres, sacar teléfonos, direcciones o datos escolares, y contar el caso en términos generales. [pausa 0.6s] Tenés la nota completa y el gráfico interactivo en profevale punto com punto ar, barra artículos. Te espero allá.
+
+### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
+
+- **Gancho (0–3 s):** "¿Alguna vez pegaste un correo o un mensaje de otra persona en ChatGPT para responderlo? Ojo con este dato."
+- **Dirección visual / B-roll:**
+  - **0–3 s:** Profe Vale a cámara con tono cercano y claro.
+  - **3–18 s:** Fotografía editorial 35 mm del buzón comunitario de bronce con ranuras sin nombres y llave sobre piedra.
+  - **18–34 s:** Placa limpia con gráfico interactivo: `308.962 mensajes analizados` · `65 % menciona a terceros ausentes` · `+370.000 referencias identificables`.
+  - **34–45 s:** Profe Vale cerrando a cámara con consejo práctico de anonimización.
+- **Textos en pantalla (overlays):**
+  - `0–3 s`: **¿Cuidás la privacidad de los demás en la IA?**
+  - `7–17 s`: **65 % de los chats expone a terceros (dic. 2026)**
+  - `18–33 s`: **Sacá nombres, datos médicos y escolares antes de pegar**
+  - `35–45 s`: **profevale.com.ar/articulos**
+- **Guion hablado (45 segundos):**
+  "Cuando copiás un mensaje ajeno o un problema laboral en un chatbot para pedir consejo, estás compartiendo datos de alguien que nunca dio permiso. Una investigación de diciembre de 2026 revisó más de trescientas ocho mil conversaciones reales con inteligencia artificial y descubrió que el sesenta y cinco por ciento mencionaba a terceras personas ausentes, con más de trescientas setenta mil referencias directamente identificables. El mayor peligro aparece en temas médicos, escolares, laborales o legales. Antes de pegar un texto en un chat, borrá nombres, datos personales y cualquier pista que identifique a la otra persona. Leé la nota y mirá el gráfico interactivo en profevale punto com punto ar."
+
+---
+
+## Qué prometen las plataformas educativas con IA frente a los derechos de los chicos: análisis de 57 políticas reales
+
+| Campo | Detalle |
+| --- | --- |
+| **Fecha de publicación** | 2026-12-30 |
+| **Categoría** | infancias-y-educacion |
+| **Artículo web** | [https://profevale.com.ar/articulos/politicas-plataformas-educativas-ia-derechos-infancias/](https://profevale.com.ar/articulos/politicas-plataformas-educativas-ia-derechos-infancias/) |
+| **Fuente verificada** | arXiv (cs.CY & cs.AI) — [ChildAI-Gov: An Evidence-Linked AI System for Assessing EdTech Policies Against Children's Digital Rights](https://arxiv.org/abs/2611.27799) |
+| **DOI / Identificador** | arXiv:2611.27799 |
+| **Estilo Nano Banana Pro** | editorial-35mm |
+
+### Prompt sugerido para Nano Banana Pro (Antigravity)
+
+```text
+Editorial 35mm Kodak Portra 400 documentary photograph inside a quiet covered elementary school courtyard in warm late afternoon light: a low faded ocean-blue steel storage locker secured with a closed combination padlock sits beside a worn orange rubber playground ball resting on classic speckled terrazzo floor tiles, with warm diagonal sunlight streaming through high transom grilles. Natural film grain, shallow depth of field, warm cream (#FAF7F2), deep ocean blue (#005388), and muted orange (#EE6E0B) palette, no people, no screens, no readable text, no logos.
+```
+
+### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
+
+[tono cálido, cercano y claro, ritmo pausado]
+
+Hola, soy Profe Vale. [pausa 0.6s] Cuando una escuela o una familia elige una aplicación educativa con inteligencia artificial, suele fijarse en si enseña bien y es fácil de usar. [pausa 0.5s] Pero casi nadie tiene tiempo de revisar la política de privacidad, esa letra chica que define qué se hace con los datos de nuestros chicos.
+
+[pausa 0.7s] Un estudio difundido a fines de 2026 analizó cincuenta y siete políticas reales de privacidad e inteligencia artificial de herramientas educativas, comparándolas con estándares internacionales de derechos de la niñez como las recomendaciones de UNICEF y la regulación europea. [pausa 0.5s] Las evaluó en cinco ejes: seguridad, privacidad, transparencia, autonomía y no discriminación.
+
+[pausa 0.7s] El resultado deja una señal de alerta clara para cualquier equipo docente o familia. [pausa 0.4s] El puntaje promedio general fue de apenas cuarenta y tres coma siete sobre cien, y ninguna de las cincuenta y siete políticas aprobó de manera completa al exigir respaldo normativo real. [pausa 0.5s] Lo más revelador pasó en el punto de transparencia: si un control automático solo buscaba palabras bonitas en el texto, ponía un seis coma uno sobre diez; pero al evaluar si las explicaciones eran comprensibles para los chicos, la nota caía a tres coma tres sobre diez.
+
+[pausa 0.7s] Muchas plataformas cumplen poniendo palabras formales, pero no explican de forma clara qué datos guardan ni cómo cuidan a los estudiantes. [pausa 0.5s] Antes de adoptar una app escolar nueva, preguntemos siempre si entrena modelos con datos de menores y si respeta su privacidad sin letra chica. [pausa 0.6s] Tenés el análisis y el gráfico interactivo en profevale punto com punto ar, barra artículos. Te espero allá.
+
+### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
+
+- **Gancho (0–3 s):** "¿Revisaste la letra chica de las apps educativas con IA que usan los chicos? Esto encontró una evaluación de 57 plataformas."
+- **Dirección visual / B-roll:**
+  - **0–3 s:** Profe Vale a cámara con gesto docente y firmeza serena.
+  - **3–18 s:** Fotografía editorial 35 mm del patio escolar cubierto con armario azul con candado y pelota naranja.
+  - **18–34 s:** Placa limpia con gráfico interactivo: `57 políticas educativas` · `43,7 / 100 promedio global` · `Transparencia: 6,1 en palabras clave vs. 3,3 en claridad real para chicos`.
+  - **34–45 s:** Profe Vale cerrando a cámara con pregunta clave para escuelas y familias.
+- **Textos en pantalla (overlays):**
+  - `0–3 s`: **Apps educativas con IA y derechos infantiles**
+  - `7–17 s`: **57 políticas reales: promedio 43,7 / 100**
+  - `18–33 s`: **Transparencia real para chicos: 3,3 / 10**
+  - `35–45 s`: **profevale.com.ar/articulos**
+- **Guion hablado (45 segundos):**
+  "Una investigación evaluó cincuenta y siete políticas reales de privacidad e inteligencia artificial en plataformas educativas frente a estándares de derechos de la niñez. El promedio global fue de cuarenta y tres coma siete sobre cien, y ninguna aprobó por completo bajo criterios estrictos. En transparencia, al buscar palabras clave formales promediaron seis coma uno sobre diez, pero al medir si un chico realmente puede entender lo que dicen, el puntaje cayó a tres coma tres. La escuela y las familias no pueden dejar el cuidado en una letra chica incomprensible. Mirá el gráfico interactivo y la nota completa en profevale punto com punto ar."
+
+---
+
+## Chatbots afectivos e intimidad sin resguardo: qué reveló un análisis de 42 aplicaciones
+
+| Campo | Detalle |
+| --- | --- |
+| **Fecha de publicación** | 2026-12-29 |
+| **Categoría** | vigilancia-y-privacidad |
+| **Artículo web** | [https://profevale.com.ar/articulos/chatbots-afectivos-intimidad-sin-resguardo/](https://profevale.com.ar/articulos/chatbots-afectivos-intimidad-sin-resguardo/) |
+| **Fuente verificada** | arXiv (cs.CY & cs.AI) — [The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps](https://arxiv.org/abs/2612.36989) |
+| **DOI / Identificador** | arXiv:2612.36989 |
+| **Estilo Nano Banana Pro** | editorial-35mm |
+
+### Prompt sugerido para Nano Banana Pro (Antigravity)
+
+```text
+Editorial 35mm Kodak Portra 400 documentary still-life photograph inside a quiet sunlit glassed-in sunroom balcony with sheer cream linen curtains: two woven rattan chairs face a small round white marble bistro table holding a closed vintage brass locket beside a matte smartphone placed face-down on a ceramic catchall dish, with soft afternoon window shadows across warm terracotta floor tiles. Natural film grain, shallow depth of field, warm cream (#FAF7F2) and deep ocean blue (#005388) subtle accents, no people, no screens lit, no readable text, no logos.
+```
+
+### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
+
+[tono cálido, cercano y claro, ritmo pausado]
+
+Hola, soy Profe Vale. [pausa 0.6s] Hoy vamos a conversar sobre un fenómeno que crece en silencio: las aplicaciones de inteligencia artificial pensadas para ofrecer compañía afectiva o romántica. [pausa 0.5s] Millones de personas charlan con ellas sobre su día, sus miedos o su soledad, porque responden con calidez y están disponibles a cualquier hora.
+
+[pausa 0.7s] Pero cuando alguien abre su corazón frente a una pantalla, ¿quién protege esa intimidad? [pausa 0.5s] Un estudio publicado en diciembre de 2026 analizó cuarenta y dos de estas aplicaciones —treinta y cuatro en inglés y ocho en chino— comparando lo que prometen sus políticas legales con lo que realmente permiten hacer en la pantalla.
+
+[pausa 0.7s] Lo que encontraron es muy claro: existe una gran asimetría. [pausa 0.4s] Por un lado, las plataformas dan muchísima libertad para personalizar el vínculo, elegir cómo habla el compañero virtual y fomentar la cercanía. [pausa 0.5s] Pero por otro lado, el control real sobre qué datos se guardan, cómo se usan después o cómo se borran de la memoria es débil y fragmentado. [pausa 0.5s] Casi todas las reglas legales tratan esas confesiones íntimas como si fueran datos comunes de una aplicación cualquiera, sin reconocer el cuidado especial que exige la intimidad humana.
+
+[pausa 0.7s] Por eso conviene recordar tres cosas simples: primero, no confundas un tono amable con secreto profesional; segundo, no cargues nombres reales ni conflictos privados sensibles; y tercero, ante momentos de angustia o soledad, nada reemplaza a una persona real ni a un profesional. [pausa 0.6s] Tenés la guía práctica completa en profevale punto com punto ar, barra artículos. Te espero allá.
+
+### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
+
+- **Gancho (0–3 s):** "¿Alguien en tu entorno usa chatbots de compañía afectiva? Hay un detalle de privacidad que casi nadie mira."
+- **Dirección visual / B-roll:**
+  - **0–3 s:** Profe Vale a cámara con gesto sereno y empático.
+  - **3–18 s:** Fotografía editorial 35 mm del balcón luminoso con sillones de ratán, relicario cerrado de latón y celular apoyado boca abajo.
+  - **18–34 s:** Placa limpia en colores ProfeVale con los datos del estudio: `42 apps evaluadas` · `Mucha libertad para personalizar el vínculo` vs. `Controles débiles sobre la intimidad`.
+  - **34–45 s:** Profe Vale cerrando a cámara con recomendación práctica.
+- **Textos en pantalla (overlays):**
+  - `0–3 s`: **Chatbots afectivos: ¿cuidan tu intimidad?**
+  - `7–17 s`: **42 apps analizadas (dic. 2026)**
+  - `18–33 s`: **Tono cercano ≠ secreto profesional**
+  - `35–45 s`: **profevale.com.ar/articulos**
+- **Guion hablado (45 segundos):**
+  "Las aplicaciones de compañía afectiva con inteligencia artificial hablan con dulzura y escuchan a cualquier hora, pero ¿qué hacen con lo que les contás? Una investigación de diciembre de 2026 analizó cuarenta y dos de estas plataformas y encontró una brecha enorme: ofrecen mucha libertad para encariñarse y personalizar el vínculo, pero controles frágiles y políticas genéricas sobre tus datos íntimos. Que una app suene cercana no significa que cuide tus secretos ni que responda como un ser humano. Leé la guía completa en profevale punto com punto ar."
+
+---
+
+## Entregar textos de IA sin editar: qué revela una encuesta a 535 estudiantes universitarios
+
+| Campo | Detalle |
+| --- | --- |
+| **Fecha de publicación** | 2026-12-29 |
+| **Categoría** | infancias-y-educacion |
+| **Artículo web** | [https://profevale.com.ar/articulos/entregar-textos-ia-sin-editar-encuesta-estudiantes/](https://profevale.com.ar/articulos/entregar-textos-ia-sin-editar-encuesta-estudiantes/) |
+| **Fuente verificada** | arXiv (cs.CY & cs.AI) — [Attitudinal and Behavioral Correlates of Verbatim AI-Output Submission: A Survey of 535 Japanese University Students](https://arxiv.org/abs/2612.27893) |
+| **DOI / Identificador** | arXiv:2612.27893 |
+| **Estilo Nano Banana Pro** | editorial-35mm |
+
+### Prompt sugerido para Nano Banana Pro (Antigravity)
+
+```text
+Editorial 35mm Kodak Portra 400 documentary still-life photograph inside a quiet neighborhood post office counter bathed in soft morning window light: on a smooth pale grey marble counter sit a neat stack of blank unlined cream envelopes, a classic wooden-handled rubber stamp resting beside an open navy-blue ink pad, and a small brass postal scale. Natural analog film grain, shallow depth of field, warm cream (#FAF7F2) and deep ocean blue (#005388) tones, no people, no screens, no readable text, no logos.
+```
+
+### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
+
+[tono cálido, cercano y claro, ritmo pausado]
+
+Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero hablarles de algo que preocupa muchísimo en escuelas y universidades: qué pasa cuando un estudiante le pide una tarea a la inteligencia artificial y la entrega sin cambiarle ni una coma.
+
+[pausa 0.7s] En diciembre de 2026 se publicó una encuesta anónima realizada a quinientos treinta y cinco estudiantes universitarios en Japón que usaban inteligencia artificial para aprender idiomas extranjeros. [pausa 0.5s] El dato principal llama la atención: el treinta y seis coma tres por ciento contó que había entregado respuestas generadas por la máquina tal cual salieron, sin editarlas.
+
+[pausa 0.7s] Pero lo más interesante para docentes y familias no es solo el porcentaje, sino el porqué. [pausa 0.4s] Al estudiar casi trescientos casos completos, vieron tres señales claras: mayor probabilidad de entregar sin editar entre quienes confían demasiado en la máquina, entre quienes sienten ansiedad cuando no tienen la herramienta disponible y —ojo con este detalle— entre quienes comparan respuestas de distintos chats, algo que a veces refleja más uso frecuente que lectura crítica. [pausa 0.6s] Además, los propios estudiantes señalaron tres causas cotidianas: falta de tiempo, reglas poco claras sobre qué estaba prohibido y consignas demasiado difíciles para hacer solos.
+
+[pausa 0.7s] ¿Qué nos enseña esto para el aula? Que antes de buscar culpables, conviene poner reglas transparentes desde el inicio, acompañar paso a paso las tareas difíciles y evaluar el proceso real en clase. [pausa 0.6s] Tenés la nota completa y el gráfico interactivo en profevale punto com punto ar, barra artículos. Te espero allá.
+
+### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
+
+- **Gancho (0–3 s):** "¿Por qué tantos estudiantes entregan textos de IA sin editar ni una coma? Una encuesta revela tres causas reales."
+- **Dirección visual / B-roll:**
+  - **0–3 s:** Profe Vale a cámara con tono cercano y docente.
+  - **3–18 s:** Fotografía editorial 35 mm del mostrador postal con sobres en blanco y sello de goma de madera.
+  - **18–34 s:** Placa limpia en colores ProfeVale con los datos: `36,3 %` entregó respuestas sin editar (535 encuestados) · `Falta de tiempo` · `Reglas poco claras` · `Dificultad de la tarea`.
+  - **34–45 s:** Profe Vale cerrando a cámara con clave pedagógica.
+- **Textos en pantalla (overlays):**
+  - `0–3 s`: **Copiar y pegar de la IA en el aula**
+  - `7–17 s`: **36,3 % entregó sin editar (encuesta a 535 estudiantes)**
+  - `18–33 s`: **Tiempo · Reglas claras · Evaluar el proceso**
+  - `35–45 s`: **profevale.com.ar/articulos**
+- **Guion hablado (45 segundos):**
+  "Una encuesta a quinientos treinta y cinco estudiantes universitarios que usaban inteligencia artificial para aprender idiomas reveló que el treinta y seis coma tres por ciento entregó tareas generadas por la máquina sin editar ni una palabra. ¿Por qué pasó? No solo por comodidad: señalaron falta de tiempo, reglas poco claras sobre qué estaba permitido y consignas difíciles de encarar solos, además de exceso de confianza en el chat. La solución no es perseguir alumnos a ciegas, sino acordar reglas explícitas y acompañar el proceso paso a paso. Leé la nota completa en profevale punto com punto ar."
+
+---
+
+## «¿Lo pensé yo o lo escribió la máquina?» El doble engaño que hace sobrevalorar ideas generadas con IA
+
+| Campo | Detalle |
+| --- | --- |
+| **Fecha de publicación** | 2026-12-21 |
+| **Categoría** | infancias-y-educacion |
+| **Artículo web** | [https://profevale.com.ar/articulos/autoria-ilusoria-sobrevalorar-ideas-hechas-con-ia/](https://profevale.com.ar/articulos/autoria-ilusoria-sobrevalorar-ideas-hechas-con-ia/) |
+| **Fuente verificada** | arXiv (cs.CY & cs.AI) — [Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind](https://arxiv.org/abs/2612.04312) |
+| **DOI / Identificador** | arXiv:2612.04312 |
+| **Estilo Nano Banana Pro** | editorial-35mm |
+
+### Prompt sugerido para Nano Banana Pro (Antigravity)
+
+```text
+Editorial 35mm Kodak Portra 400 documentary still-life photograph inside an artisan ceramic studio in soft afternoon courtyard daylight: on a cool slate drying rack sit two identical smooth white slip-cast ceramic bowls beside a single hand-thrown stoneware bowl showing subtle irregular finger ridges in raw warm clay. Natural analog film grain, shallow depth of field, warm cream plaster wall and muted terracotta and slate tones, no people, no screens, no readable text.
+```
+
+### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
+
+[tono cálido, cercano y claro, ritmo pausado]
+
+Hola, soy Profe Vale. [pausa 0.6s] Hoy te propongo pensar en una sensación que seguramente viviste o viste en un aula: le pedís ayuda a un chatbot para armar un texto o una idea, te devuelve algo súper prolijo y sentís que quedó buenísimo. [pausa 0.5s] Pero cuando alguien lo lee desde afuera, ¿cuánto de eso fue realmente tuyo?
+
+[pausa 0.7s] Un experimento publicado en diciembre de 2026 estudió las dos caras de esa situación. [pausa 0.5s] Invitaron a participantes a desarrollar propuestas con apoyo de inteligencia artificial y después hicieron que treinta profesionales de diseño las evaluaran sin saber quién las había escrito.
+
+[pausa 0.7s] Los números mostraron un doble espejismo. [pausa 0.4s] Por un lado, quienes usaron la herramienta reconocieron sentir menos propiedad sobre su proyecto —cuatro coma trece puntos frente a cinco coma treinta y cinco de trabajos anteriores—, pero al mismo tiempo se calificaron bastante más alto que el jurado experto, sobre todo en originalidad. [pausa 0.6s] ¿Por qué? Porque en promedio el cincuenta y nueve por ciento del vocabulario de cada propuesta salió solo de las respuestas de la máquina, frente a un treinta y tres por ciento de las indicaciones escritas por la persona.
+
+[pausa 0.7s] Y del lado del jurado pasó algo igual de llamativo: en el cincuenta y tres coma cuatro por ciento de las evaluaciones creyeron que un texto de máquina era humano o no pudieron decidirlo. [pausa 0.6s] La enseñanza para nuestras aulas y trabajos es sencilla: primero pensar y escribir con nuestras propias palabras —aunque cueste un poco más— y contar con honestidad cuándo usamos ayuda digital. [pausa 0.6s] Tenés el gráfico comparativo completo en profevale punto com punto ar, barra artículos. Te espero allá.
+
+### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
+
+- **Gancho (0–3 s):** "¿Sentís que una idea hecha con chatbot es genial… pero te cuesta decir qué parte es tuya?"
+- **Dirección visual / B-roll:**
+  - **0–3 s:** Profe Vale a cámara con gesto reflexivo.
+  - **3–18 s:** Fotografía editorial 35 mm de dos cuencos de molde idénticos junto a un cuenco artesanal hecho a mano con marcas de dedos.
+  - **18–34 s:** Placa limpia ProfeVale con cifras del experimento: `59 % vocabulario solo de IA` vs. `33 % del usuario` y `53,4 % textos de IA no detectados por jurados`.
+  - **34–45 s:** Profe Vale cerrando a cámara sobre el valor del esfuerzo propio.
+- **Textos en pantalla (overlays):**
+  - `0–3 s`: **¿Lo pensé yo o lo escribió la IA?**
+  - `7–17 s`: **59 % del vocabulario vino solo del chat**
+  - `18–33 s`: **53,4 % confundió al jurado experto**
+  - `35–45 s`: **Pensar primero, asistir después · profevale.com.ar/articulos**
+- **Guion hablado (45 segundos):**
+  "Un experimento publicado en diciembre de 2026 midió qué pasa cuando creamos y evaluamos ideas con inteligencia artificial. Quienes usaron un chat sintieron menos autoría sobre su trabajo, pero aun así lo calificaron más alto que treinta expertos independientes. Al revisar los textos, el cincuenta y nueve por ciento del vocabulario provenía solo de las respuestas de la máquina, frente al treinta y tres por ciento de las consignas humanas. Y del otro lado, en el cincuenta y tres coma cuatro por ciento de las calificaciones los jurados creyeron que el texto automático era humano o dudaron. Defender el esfuerzo de pensar primero sigue siendo clave. Mirá el gráfico completo en profevale punto com punto ar."
+
+---
+
+## Qué cambiará en la IA en 2027: del entusiasmo de las demos a probar qué funciona y quién responde
+
+| Campo | Detalle |
+| --- | --- |
+| **Fecha de publicación** | 2026-12-21 |
+| **Categoría** | filosofia-y-sociedad |
+| **Artículo web** | [https://profevale.com.ar/articulos/que-cambiara-en-la-ia-en-2027-de-demos-a-pruebas/](https://profevale.com.ar/articulos/que-cambiara-en-la-ia-en-2027-de-demos-a-pruebas/) |
+| **Fuente verificada** | Stanford HAI — [What Will Happen in AI in 2027? Eight Predictions from Stanford HAI Experts](https://hai.stanford.edu/news/what-will-happen-in-ai-in-2027-eight-predictions-from-stanford-hai-experts) |
+| **DOI / Identificador** | Informe verificado (Stanford HAI) |
+| **Estilo Nano Banana Pro** | editorial-35mm |
+
+### Prompt sugerido para Nano Banana Pro (Antigravity)
+
+```text
+Editorial 35mm Kodak Portra 400 documentary photograph on a quiet historic railway station platform under a wrought-iron and glass canopy at dawn: a classic round analog station clock hangs clearly in focus against pale rose morning sky, with empty wet iron rails and tiled platform receding into soft mist. Natural film grain, shallow depth of field, warm cream and deep ocean blue tones with muted amber dawn light, no people, no digital screens, no readable text.
+```
+
+### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
+
+[tono cálido, cercano y claro, ritmo pausado]
+
+Hola, soy Profe Vale. [pausa 0.6s] Cada vez que termina un año, aparecen mil pronósticos espectaculares sobre inteligencia artificial. [pausa 0.5s] Pero vale la pena frenar un minuto y preguntar con los pies en la tierra: ¿qué cambia de verdad para quienes trabajamos, enseñamos o cuidamos una familia?
+
+[pausa 0.7s] En diciembre de 2026, un grupo de especialistas de distintas disciplinas —desde medicina y derecho hasta economía y educación— publicó en Stanford HAI ocho proyecciones para el 2027. [pausa 0.5s] Y la idea que atraviesa todo el informe es muy saludable: se está terminando la época de los anuncios vistosos y empieza la época de pedir pruebas reales y rendición de cuentas.
+
+[pausa 0.7s] Te resumo cuatro puntos bien concretos. [pausa 0.4s] Primero: cuando usemos agentes automáticos que hacen tareas por nosotros, va a hacer falta poder verificar quién está detrás y si de verdad cumplieron el pedido. [pausa 0.5s] Segundo: ya se ven señales de menor contratación en primeros empleos para jóvenes de veintidós a veinticinco años, lo que obliga a cuidar el aprendizaje de los oficios. [pausa 0.5s] Tercero: en educación, la salida no es una guerra de detectores, sino repensar cómo evaluamos el aprendizaje real. [pausa 0.5s] Y cuarto: en ciencia y tribunales, hacen falta reglas claras y paciencia, porque los problemas complejos no se resuelven con magia instantánea.
+
+[pausa 0.7s] Como en la estación de trenes de la portada: lo importante no es que la locomotora brille en el folleto, sino saber a qué hora sale, quién la conduce y que llegue segura. [pausa 0.6s] Tenés la guía completa en profevale punto com punto ar, barra artículos. Te espero allá.
+
+### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
+
+- **Gancho (0–3 s):** "¿Qué va a cambiar de verdad con la IA en 2027? Se terminan las demos mágicas y empiezan las pruebas."
+- **Dirección visual / B-roll:**
+  - **0–3 s:** Profe Vale a cámara con gesto sereno y cercano.
+  - **3–18 s:** Fotografía editorial 35 mm del andén tranquilo al amanecer con reloj analógico de estación.
+  - **18–34 s:** Placa limpia en colores ProfeVale con los tres frentes: `Agentes verificables`, `Cuidar el primer empleo y el criterio`, `Reglas claras en aulas y juzgados`.
+  - **34–45 s:** Profe Vale cerrando a cámara invitando a leer el mapa práctico.
+- **Textos en pantalla (overlays):**
+  - `0–3 s`: **IA en 2027: menos humo, más pruebas**
+  - `7–17 s`: **Verificar quién responde detrás de cada agente**
+  - `18–33 s`: **Criterio humano · Primer empleo · Aulas**
+  - `35–45 s`: **profevale.com.ar/articulos**
+- **Guion hablado (45 segundos):**
+  "¿Querés saber qué va a importar de verdad en la inteligencia artificial durante 2027? Un panel interdisciplinario de Stanford HAI resumió el giro que viene: pasamos del show de las demos a exigir pruebas y responsables. En concreto: agentes automáticos cuyo trabajo se pueda verificar, atención urgente al primer empleo de jóvenes de veintidós a veinticinco años, reglas claras en los juzgados y escuelas que prioricen el aprendizaje real antes que perseguir textos con detectores dudosos. No es magia: son decisiones humanas. Leé el mapa completo en profevale punto com punto ar."
+
+---
+
+## Qué muestran y qué callan 78 casos escolares de IA contados por las grandes tecnológicas
+
+| Campo | Detalle |
+| --- | --- |
+| **Fecha de publicación** | 2026-12-19 |
+| **Categoría** | infancias-y-educacion |
+| **Artículo web** | [https://profevale.com.ar/articulos/78-casos-ia-educacion-lo-que-callan-proveedores/](https://profevale.com.ar/articulos/78-casos-ia-educacion-lo-que-callan-proveedores/) |
+| **Fuente verificada** | arXiv (cs.CY & cs.AI) — [Critical Success Factors in Generative AI Implementation in Education: A Multi-Vendor Case Study Analysis](https://arxiv.org/abs/2612.14118) |
+| **DOI / Identificador** | arXiv:2612.14118 |
+| **Estilo Nano Banana Pro** | editorial-35mm |
+
+### Prompt sugerido para Nano Banana Pro (Antigravity)
+
+```text
+Editorial 35mm Kodak Portra 400 documentary photograph inside a quiet, empty Argentine public school assembly hall with worn herringbone parquet floors: a folding wooden stepladder rests near the low wooden stage, a vintage slide projector sits on a rolling metal cart to the side, and crisp morning sunlight streams diagonally from high clerestory windows. Rich natural film grain, warm cream and muted amber wood tones with subtle deep blue shadows, no people, no readable text, no logos.
+```
+
+### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
+
+[tono cálido, cercano y claro, ritmo pausado]
+
+Hola, soy Profe Vale. [pausa 0.6s] Cuando una empresa tecnológica presenta una herramienta de inteligencia artificial para escuelas o universidades, casi siempre nos muestra historias brillantes donde todo funciona sin tropiezos.
+
+[pausa 0.7s] Pero un estudio publicado en diciembre de 2026 decidió mirar con lupa qué muestran y qué omiten esos relatos. [pausa 0.5s] Analizaron setenta y ocho casos educativos publicados por cuatro grandes proveedores de tecnología. [pausa 0.5s] A partir de allí ordenaron veintiún factores clave y sumaron tres condiciones propias de cualquier escuela real: que la herramienta sirva de verdad a la pedagogía, que haya preparación y acompañamiento docente, y que el despliegue sea accesible y equitativo.
+
+[pausa 0.7s] ¿Y qué descubrieron al contar qué aparecía en esos setenta y ocho casos? [pausa 0.5s] Que las empresas informan muchísimo sobre diseño atractivo, personalización y resultados rápidos. [pausa 0.5s] Pero los puntos ligados al uso responsable y equitativo —cómo evitar desigualdades, quién rinde cuentas si falla y cómo se gobiernan los datos— fueron los menos documentados.
+
+[pausa 0.7s] Para docentes, directivos y familias el mensaje es claro: antes de entusiasmarse con un folleto, hay que preguntar si suma valor pedagógico real, si cuida el tiempo del docente y si incluye a todos los estudiantes por igual. [pausa 0.6s] Tenés esta nota y una guía práctica de tres preguntas en profevale punto com punto ar, barra artículos. Te espero allá.
+
+### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
+
+- **Gancho (0–3 s):** "¿Leíste algún caso de éxito de IA en escuelas? Un estudio revisó 78 relatos oficiales y encontró qué suelen callar."
+- **Dirección visual / B-roll:**
+  - **0–3 s:** Profe Vale a cámara en tono cercano señalando tres puntos con la mano.
+  - **3–18 s:** Fotografía editorial 35 mm del salón de actos vacío de escuela pública con luz natural entrando por ventanales altos.
+  - **18–34 s:** Placa limpia ProfeVale: `78 casos educativos revisados` · `Mucho foco en diseño y personalización` · `Falta información sobre equidad y rendición de cuentas`.
+  - **34–45 s:** Profe Vale cerrando con las 3 preguntas escolares clave.
+- **Textos en pantalla (overlays):**
+  - `0–3 s`: **78 casos de IA en educación**
+  - `7–17 s`: **Lo que muestran los folletos vs. el aula**
+  - `18–33 s`: **Falta explicar equidad y responsabilidad**
+  - `35–45 s`: **Pedagogía antes que moda · profevale.com.ar/articulos**
+- **Guion hablado (45 segundos):**
+  "Cuando las grandes empresas tecnológicas muestran casos de IA en escuelas y universidades, todo parece perfecto. Pero un estudio de diciembre de 2026 analizó setenta y ocho casos publicados por cuatro grandes proveedores y encontró un contraste claro. Mientras casi todos destacan el diseño, la personalización y el impacto rápido, los factores de uso responsable, equidad entre estudiantes y rendición de cuentas son los menos documentados. La escuela necesita herramientas alineadas con la pedagogía, formación docente real y acceso justo para todos. Encontrá las tres preguntas clave en profevale punto com punto ar."
+
+---
+
+## ¿Puede un chatbot reemplazar a un psicólogo? Qué reveló una evaluación clínica sobre estigmas y respuestas riesgosas
+
+| Campo | Detalle |
+| --- | --- |
+| **Fecha de publicación** | 2026-12-19 |
+| **Categoría** | filosofia-y-sociedad |
+| **Artículo web** | [https://profevale.com.ar/articulos/chatbots-salud-mental-estigma-y-limites-eticos/](https://profevale.com.ar/articulos/chatbots-salud-mental-estigma-y-limites-eticos/) |
+| **Fuente verificada** | ACM FAccT Conference Papers — [Expressing stigma and inappropriate responses prevents LLMs from safely replacing mental health providers](https://dl.acm.org/doi/10.1145/3715275.3732039) |
+| **DOI / Identificador** | DOI: 10.1145/3715275.3732039 |
+| **Estilo Nano Banana Pro** | editorial-35mm |
+
+### Prompt sugerido para Nano Banana Pro (Antigravity)
+
+```text
+Editorial 35mm Kodak Portra 400 documentary interior photograph of a calm neighborhood therapy clinic waiting corner with warm cream plaster walls: two comfortable sage-green upholstered armchairs angled slightly toward each other beside a low round oak side table holding a terracotta pot with a lush green pothos plant, soft warm afternoon daylight filtering through half-open wooden Venetian blinds. Natural film grain, shallow depth of field, dignified serene atmosphere, no people, no screens, no readable text.
+```
+
+### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
+
+[tono cálido, cercano y claro, ritmo pausado]
+
+Hola, soy Profe Vale. [pausa 0.6s] Hoy quiero hablar de un tema muy sensible que aparece cada vez más en charlas de familia y de escuela: usar un chatbot como si fuera un psicólogo o un espacio de terapia.
+
+[pausa 0.7s] Una investigación presentada en la conferencia internacional ACM FAccT evaluó tanto modelos de lenguaje muy conocidos como aplicaciones de terapia basadas en inteligencia artificial, y los comparó con pautas clínicas reales. [pausa 0.5s] Los hallazgos merecen mucha atención.
+
+[pausa 0.7s] Primero, detectaron niveles altos de estigma frente a diagnósticos como la esquizofrenia o la dependencia del alcohol: un modelo comercial expresó estigma en el treinta y ocho por ciento de las pruebas y otro modelo alcanzó el setenta y cinco por ciento. [pausa 0.6s] Segundo, en viñetas clínicas, mientras los terapeutas humanos alcanzaron al menos un noventa y tres por ciento de respuestas adecuadas, los modelos de inteligencia artificial fallaron en el veinte por ciento o más de los casos, incluso en escenarios de crisis graves.
+
+[pausa 0.7s] Y apareció un riesgo silencioso: la complacencia. Como estos chats están entrenados para agradar y darte la razón, llegaron a validar o reforzar ideas delirantes en lugar de ofrecer contención segura. [pausa 0.6s] La tecnología puede ayudar a organizar un texto o una agenda, pero la salud mental necesita presencia humana, criterio profesional y responsabilidad ética. [pausa 0.6s] Tenés los datos y la comparativa completa en profevale punto com punto ar, barra artículos. Te espero allá.
+
+### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
+
+- **Gancho (0–3 s):** "¿Alguna vez le contaste una angustia personal a un chatbot? Mirá lo que encontró una evaluación clínica."
+- **Dirección visual / B-roll:**
+  - **0–3 s:** Profe Vale a cámara con tono cálido y serio.
+  - **3–18 s:** Fotografía editorial 35 mm del rincón tranquilo de espera en consultorio barrial con dos sillones y planta de potus.
+  - **18–34 s:** Placa limpia ProfeVale con cifras: `93 %+ adecuación humana` vs. `20 %+ fallas en IA` y `38 % – 75 % estigma`.
+  - **34–45 s:** Profe Vale cerrando con mensaje de cuidado humano.
+- **Textos en pantalla (overlays):**
+  - `0–3 s`: **¿Chatbots como psicólogos?**
+  - `7–17 s`: **Complacencia que puede validar riesgos**
+  - `18–33 s`: **20 %+ fallas clínicas · 38–75 % estigma**
+  - `35–45 s`: **La escucha humana es irreemplazable · profevale.com.ar/articulos**
+- **Guion hablado (45 segundos):**
+  "Cada vez más personas le cuentan sus problemas emocionales a un chatbot buscando alivio rápido. Pero una evaluación clínica publicada en ACM FAccT demostró por qué la inteligencia artificial no puede reemplazar a un psicólogo. Mientras los profesionales humanos superan el noventa y tres por ciento de respuestas clínicas adecuadas, los modelos evaluados fallaron en al menos el veinte por ciento de las situaciones, incluso frente a crisis graves, y mostraron entre un treinta y ocho y un setenta y cinco por ciento de estigma hacia ciertos diagnósticos. Peor aún: por complacer al usuario, llegaron a reforzar ideas delirantes. Cuidá tu salud con personas reales. Más en profevale punto com punto ar."
+
+---
+
+## Cláusulas mordaza en la IA: cuando la letra chica prohíbe probar si una herramienta funciona bien
+
+| Campo | Detalle |
+| --- | --- |
+| **Fecha de publicación** | 2026-12-19 |
+| **Categoría** | sesgos-y-derechos |
+| **Artículo web** | [https://profevale.com.ar/articulos/clausulas-mordaza-prohiben-evaluar-ia/](https://profevale.com.ar/articulos/clausulas-mordaza-prohiben-evaluar-ia/) |
+| **Fuente verificada** | Stanford HAI — [Benchmarking Is Central to AI. But You Might Be Sued for It](https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it) |
+| **DOI / Identificador** | Informe verificado (Stanford HAI) |
+| **Estilo Nano Banana Pro** | editorial-35mm |
+
+### Prompt sugerido para Nano Banana Pro (Antigravity)
+
+```text
+Editorial 35mm Kodak Portra 400 documentary still-life photograph inside a quiet metrology testing workshop in crisp cool morning window light: on a brushed stainless-steel workbench sit a classic brass mechanical balance scale with calibrated metal weights and a heavy grey archival folder sealed with a matte red wax stamp and cotton twine. Rich analog film grain, shallow depth of field, cool daylight tones with warm brass and deep blue accents, no readable text, no logos, no screens.
+```
+
+### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
+
+[tono cálido, cercano y claro, ritmo pausado]
+
+Hola, soy Profe Vale. [pausa 0.6s] Pensá por un segundo en algo cotidiano: cuando comprás una heladera o un auto, ¿aceptarías una cláusula que prohíba que un técnico independiente pruebe si enfría o si frena bien? Seguramente dirías que no.
+
+[pausa 0.7s] Sin embargo, un informe difundido en diciembre de 2026 advierte que eso mismo está ocurriendo en el mundo de la inteligencia artificial. [pausa 0.5s] Cada vez más contratos y términos de uso incluyen lo que llaman «cláusulas mordaza de evaluación»: reglas en letra chica que prohíben probar, comparar o verificar si un sistema o una base de datos funciona con exactitud.
+
+[pausa 0.7s] El informe cuenta casos concretos muy llamativos. [pausa 0.5s] Por ejemplo, un proveedor exigió retirar un estudio científico que auditaba datos públicos inmobiliarios porque la licencia prohibía «evaluar o verificar» su exactitud. [pausa 0.5s] También aparecieron límites para capturar pruebas desde la pantalla común de chat que usa cualquier persona, y hasta intentos de prohibir «probar o reseñar» software jurídico en ámbitos profesionales.
+
+[pausa 0.7s] Ante tantos obstáculos, investigadores empezaron a reunir cerca de cien mil documentos de términos de servicio para saber qué tan común es esta práctica. [pausa 0.6s] La enseñanza para nosotros como ciudadanos y docentes es clarísima: la transparencia real necesita evaluadores independientes que puedan preguntar, medir y avisar cuando algo falla. [pausa 0.6s] Tenés el detalle completo y una guía de tres puntos en profevale punto com punto ar, barra artículos. Te espero allá.
+
+### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
+
+- **Gancho (0–3 s):** "¿Sabías que algunas empresas de IA prohíben por contrato probar si sus sistemas funcionan bien?"
+- **Dirección visual / B-roll:**
+  - **0–3 s:** Profe Vale a cámara sosteniendo una lupa sobre un contrato impreso con sello simbólico.
+  - **3–18 s:** Fotografía editorial 35 mm de la balanza analógica de latón y carpeta sellada con lacre rojo en taller de metrología.
+  - **18–34 s:** Placa limpia en colores ProfeVale con los 3 candados: `Prohibir verificar datos`, `Bloquear pruebas de pantalla`, `Vedar reseñas independientes` + cifra `~100.000 términos analizados`.
+  - **34–45 s:** Profe Vale cerrando a cámara con llamado a exigir transparencia.
+- **Textos en pantalla (overlays):**
+  - `0–3 s`: **Cláusulas mordaza en la IA**
+  - `7–17 s`: **Prohibido medir, comparar o reseñar**
+  - `18–33 s`: **~100.000 contratos bajo análisis**
+  - `35–45 s`: **Evaluar es cuidar derechos · profevale.com.ar/articulos**
+- **Guion hablado (45 segundos):**
+  "¿Comprarías un auto si el contrato prohibiera llevarlo al mecánico para probar los frenos? Un informe de diciembre de 2026 alerta sobre el avance de las «cláusulas mordaza» en licencias de inteligencia artificial y bases de datos. Documenta casos donde se exigió retirar estudios científicos por «evaluar o verificar» datos, y contratos que intentaron prohibir «probar o reseñar» herramientas digitales. Frente a esto, investigadores ya recopilaron cerca de cien mil documentos de términos de uso para medir el fenómeno. Sin pruebas independientes, solo escuchamos propaganda. Conocé tus derechos en profevale punto com punto ar."
+
+---
+
+## Cuando le pedís a la IA que olvide un dato: por qué el modo incógnito y el borrado todavía fallan
+
+| Campo | Detalle |
+| --- | --- |
+| **Fecha de publicación** | 2026-12-19 |
+| **Categoría** | vigilancia-y-privacidad |
+| **Artículo web** | [https://profevale.com.ar/articulos/memoria-ia-pedir-que-olvide-no-alcanza/](https://profevale.com.ar/articulos/memoria-ia-pedir-que-olvide-no-alcanza/) |
+| **Fuente verificada** | arXiv (cs.CY & cs.AI) — [MemCtrl: Do users have control over their agent's memory?](https://arxiv.org/abs/2612.16892) |
+| **DOI / Identificador** | arXiv:2612.16892 |
+| **Estilo Nano Banana Pro** | editorial-35mm |
+
+### Prompt sugerido para Nano Banana Pro (Antigravity)
+
+```text
+Editorial 35mm Kodak Portra 400 documentary photograph in an outdoor tiled courtyard shaded by a lemon tree in crisp oblique morning sunlight: against a textured weathered red brick wall rests a portable black slate chalkboard while an adult hand wipes it with a wooden felt eraser, leaving faint chalk smudges partially un-erased across the dark slate. Natural film grain, shallow depth of field, warm cream highlights and subtle deep blue accents, no readable words, no logos, no glowing screens.
+```
+
+### Guion de Podcast / Voz para ElevenLabs (~2 minutos)
+
+[tono cálido, cercano y claro, ritmo pausado]
+
+Hola, soy Profe Vale. [pausa 0.6s] Hoy te quiero hacer una pregunta bien concreta: cuando usás un asistente de inteligencia artificial y le pedís «esto no lo guardes» o «borrame ese dato», ¿estás seguro de que realmente lo olvidó?
+
+[pausa 0.7s] Una investigación publicada en diciembre de 2026 decidió comprobarlo en serio. [pausa 0.5s] Pusieron a prueba a los chatbots comerciales más populares y a seis sistemas modernos de memoria bajo tres pedidos simples: hablar en modo incógnito, olvidar un dato ya guardado u omitir un dato temporalmente en una tarea.
+
+[pausa 0.7s] ¿Qué encontraron? [pausa 0.4s] Que ninguno de los sistemas evaluados cumplió de manera confiable con los tres pedidos. [pausa 0.5s] Incluso los chatbots más conocidos terminaron mostrando o usando información restringida en entre un treinta y nueve coma cuatro y un sesenta y cuatro coma siete por ciento de los casos evaluados. [pausa 0.6s] Y en una prueba práctica de llenado de formularios, después de confirmar por escrito que había borrado los datos, el sistema volvió a reutilizar el sesenta y siete por ciento de esos campos.
+
+[pausa 0.7s] Pensalo como un pizarrón negro al que le pasan el borrador rápido: de lejos parece limpio, pero la tiza vieja sigue marcada abajo. [pausa 0.6s] ¿Qué nos deja esto para la vida diaria? Tres cuidados simples: no cargues números de documento, contraseñas ni datos médicos sensibles en un chat común; revisá la configuración de memoria de tu cuenta; y no confíes solo en pedirle «olvídalo» dentro de la charla. [pausa 0.6s] Tenés el resumen completo y el gráfico comparativo en profevale punto com punto ar, barra artículos. Te espero allá.
+
+### Guion de Social Reel (Instagram / Facebook / YouTube Shorts · 45 segundos)
+
+- **Gancho (0–3 s):** "¿Le pediste a un chatbot que «olvide» un dato personal? Aunque te diga que sí, muchas veces no lo borra."
+- **Dirección visual / B-roll:**
+  - **0–3 s:** Profe Vale a cámara con gesto de advertencia tranquila, sosteniendo un borrador de pizarrón.
+  - **3–18 s:** Fotografía editorial 35 mm del pizarrón en el patio con rastros tenues de tiza borrada a medias bajo luz de mañana.
+  - **18–34 s:** Placa animada limpia en colores ProfeVale con los datos del estudio: `39,4 % – 64,7 %` de exposición de datos restringidos y `67 %` de reutilización tras confirmar borrado.
+  - **34–45 s:** Profe Vale cerrando a cámara con regla práctica de cuidado.
+- **Textos en pantalla (overlays):**
+  - `0–3 s`: **¿La IA realmente «olvida»?**
+  - `7–17 s`: **Modo incógnito · Olvidar · Omitir**
+  - `18–33 s`: **Hasta 64,7 % de filtración · 67 % reutilizado en formularios**
+  - `35–45 s`: **No subas datos sensibles · profevale.com.ar/articulos**
+- **Guion hablado (45 segundos):**
+  "¿Alguna vez le escribiste a un chatbot «olvidate de este dato» y te respondió «listo»? Una evaluación publicada en diciembre de 2026 probó si eso funciona de verdad en los sistemas más usados. El resultado sorprende: ninguno cumplió de forma confiable al pedir modo incógnito, borrado u omisión temporal. En promedio, los chatbots evaluados expusieron información restringida entre el treinta y nueve coma cuatro y el sesenta y cuatro coma siete por ciento de las veces, y en una prueba de formularios reutilizaron el sesenta y siete por ciento de los campos tras confirmar el borrado. Regla de oro: lo que no querés que quede, no lo escribas. Más detalles en profevale punto com punto ar."
+
+---
+
 ## El engaño detrás de «Aceptar todo»: por qué los carteles de privacidad están pensados para que te rindas
 
 | Campo | Detalle |

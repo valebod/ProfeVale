@@ -1,0 +1,83 @@
+{
+  "slug": "hablar-de-otros-chatbot-privacidad-terceros",
+  "source_hash": "fbeacb39a460abee",
+  "title": "Parlare degli altri con un chatbot: perché il 65 % delle richieste espone dati di terzi",
+  "summary": "Quando si chiede aiuto a un chatbot, molte persone copiano messaggi, referti o conflitti in cui compaiono familiari, studenti o colleghi che non hanno mai dato il consenso. Un'analisi su 308.962 conversazioni reali ha rilevato riferimenti a terze persone nel 65 % dei messaggi.",
+  "image_alt": "Fotografia editoriale su pellicola 35 mm nell'atrio tranquillo di un vecchio condominio con luce naturale del pomeriggio: una cassetta postale condominiale in ottone spazzolato con fessure numerate senza nomi leggibili e una piccola chiave appoggiata sul bordo in pietra, con riflessi di foglie sul vetro laterale.",
+  "read_time": "3 min",
+  "tags": [
+    "privacy",
+    "dati personali",
+    "chatbot",
+    "terze parti",
+    "cura digitale"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "Quando racconti alla chat un problema di un alunno, di un familiare o di un collega, chi ha autorizzato quel dialogo?",
+      "content": "Immagina di ricevere un'email delicata da un collega, un referto medico di tuo padre o una nota della famiglia di uno studente e, per rispondere al meglio, di copiare e incollare tutto il testo in un chatbot chiedendogli una mano per scrivere la risposta.\n\nLo facciamo quasi senza pensarci, con buone intenzioni e fretta. Ma in quell'istante carichiamo su una piattaforma esterna la storia, il nome o il conflitto di qualcuno che **non è lì, non lo sa e non ha mai dato il permesso**. Una ricerca pubblicata nel dicembre 2026 ha acceso i riflettori su questo punto cieco misurando quanto accade nell'uso quotidiano."
+    },
+    "breakdown": {
+      "heading": "Due conversazioni su tre coinvolgono persone assenti",
+      "content": "Per capire la portata del fenomeno, lo studio ha esaminato un insieme selezionato di **308.962 messaggi reali** tratti da una banca dati pubblica di conversazioni con assistenti di intelligenza artificiale. Lì ha cercato riferimenti a quelle che ha definito **«terze persone conversazionali»**: individui citati nella richiesta dell'utente ma assenti dal dialogo.\n\nI numeri colpiscono per la loro ampiezza:\n\n- **Il 65 % dei messaggi analizzati** —**200.829 su 308.962**— includeva riferimenti a terze persone.\n- **Oltre 370.000 riferimenti identificabili:** lungo il materiale esaminato sono state rilevate più di trecentosettantamila annotazioni in cui queste terze persone potevano essere identificate direttamente.\n- **Non tutte le menzioni comportano lo stesso rischio:** per distinguere una chiacchierata innocua su un personaggio di fantasia da un'esposizione sensibile, il gruppo ha classificato le richieste su quattro dimensioni: l'**ambito** (personale, lavorativo o educativo, medico, legale o pubblico), **chi viene nominato** (una persona concreta con nome, qualcuno non nominato, un gruppo o un personaggio fittizio), quanto sia **identificabile** e **cosa si chiede alla macchina** (aiutare ad agire, informarsi su quella persona, modificare un testo altrui o simulare come risponderebbe).\n\nIl rischio reale non è distribuito a caso: si concentra proprio quando si incrociano **persone concrete e identificabili** con **ambiti sensibili** come salute, scuola, lavoro o questioni legali."
+    },
+    "humanistic": {
+      "heading": "Tutelare la privacy significa anche proteggere il nome dell'altro",
+      "content": "Siamo abituati a pensare alla privacy come a qualcosa di individuale: «decido io cosa racconto di me». Ma nella vita reale i nostri dati sono intrecciati con quelli della nostra famiglia, dei nostri studenti, dei nostri pazienti e dei nostri colleghi.\n\nPrima di incollare un'email, un esame medico o un conflitto scolastico in una chat di intelligenza artificiale, basta un gesto semplice di cura reciproca: **cancellare nomi propri, documenti, istituti e dettagli che identifichino la persona**. Chiedere aiuto alla tecnologia non deve significare raccontare la vita altrui a un server sconosciuto."
+    },
+    "transparency": {
+      "heading": "Riferimento verificato e trasparenza",
+      "content": "- **Articolo elaborato con l'assistenza dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro in Antigravity.**\n- **Citazione completa:** Staufer, D., Gilbert, M., Lisker, M., Asghari, H., Berendt, B., & Morehouse, K. (2026). *About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents*. arXiv. Disponibile su [arXiv:2612.37647](https://arxiv.org/abs/2612.37647)."
+    }
+  },
+  "widget": {
+    "type": "chartjs",
+    "title": "Presenza di terze persone nelle conversazioni reali con l'IA",
+    "subtitle": "Quota rilevata su 308.962 messaggi a turno singolo esaminati nel dataset pubblico WildChat-4.8M (dic. 2026).",
+    "ariaLabel": "Grafico a barre che confronta il 65 % di messaggi che coinvolgono terze persone (200.829 messaggi) rispetto al restante 35 % (108.133 messaggi) su un totale di 308.962 messaggi analizzati.",
+    "caption": "Il 65 % dei messaggi esaminati (200.829 su 308.962) citava terze persone assenti, per un totale di oltre 370.000 riferimenti direttamente identificabili.",
+    "sourceNote": "Analisi su 308.962 messaggi esaminati da WildChat-4.8M (dicembre 2026) · Riferimento in calce",
+    "tableHeaders": [
+      "Categoria nei messaggi analizzati",
+      "Quantità",
+      "Percentuale"
+    ],
+    "tableRows": [
+      {
+        "label": "Messaggi con terze persone coinvolte",
+        "values": [
+          "200.829 messaggi",
+          "65,0 %"
+        ]
+      },
+      {
+        "label": "Messaggi senza terze persone rilevate",
+        "values": [
+          "108.133 messaggi",
+          "35,0 %"
+        ]
+      },
+      {
+        "label": "Totale messaggi esaminati",
+        "values": [
+          "308.962 messaggi",
+          "100 %"
+        ]
+      }
+    ],
+    "chart": {
+      "type": "bar",
+      "data": {
+        "labels": [
+          "Con terze persone (200.829)",
+          "Senza terze persone (108.133)"
+        ],
+        "datasets": [
+          {
+            "label": "Percentuale (%)"
+          }
+        ]
+      }
+    }
+  }
+}

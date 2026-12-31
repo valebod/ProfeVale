@@ -1,0 +1,83 @@
+{
+  "image_alt": "Photographie éditoriale sur pellicule 35 mm sur une étagère de séchage dans un atelier artisanal de céramique éclairé par une cour : deux bols blancs identiques moulés au plâtre reposent à côté d'un seul bol en grès façonné à la main montrant de légères traces de doigts dans l'argile.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Pour mesurer ce phénomène concrètement, l'étude a mené un atelier expérimental de conception avec **23 participants initiaux** (**14 ayant achevé le parcours**), dont les propositions ont ensuite été évaluées à l'aveugle par **30 professionnels du design** (soit **118 évaluations sur 24 concepts**).\n\nLes chiffres révèlent une situation très familière pour les enseignants et professionnels :\n\n- **Moins de sentiment d'auteur, mais une auto-évaluation gonflée :** en comparant leur travail assisté par IA à un projet personnel antérieur, les participants ont reconnu ressentir **moins d'appropriation** du résultat (**4,13 contre 5,35**). Pourtant, ils ont noté leurs propres concepts nettement **au-dessus du jury d'experts** (**+0,72** point au global, et **+1,62** sur l'originalité).\n- **Un vocabulaire emprunté qui uniformise tout :** en moyenne, **59 %** du vocabulaire de chaque proposition individuelle apparaissait *uniquement* dans les réponses du système d'IA, contre seulement **33 %** issu des consignes rédigées par la personne. En travaillant avec le même outil, les idées de différents participants se sont rapprochées autour des mêmes formulations automatiques en perdant le contexte précis du projet.\n- **Un jury incapable de trancher :** du côté des évaluateurs, dans **53,4 %** des notations, les professionnels ont jugé humain un texte généré par IA ou n'ont pas pu se prononcer. Et lorsqu'ils pensaient qu'un travail était humain, ils lui attribuaient environ **un point de plus**.\n\nEn termes simples : l'intelligence artificielle peut orienter une idée en silence tandis que la personne qui écrit pense seulement l'avoir peaufinée, et celui qui corrige n'a aucun repère fiable pour savoir d'où vient le texte.",
+      "heading": "Un double miroir : excès de confiance d'un côté et aveuglement de l'autre"
+    },
+    "hook": {
+      "content": "Imaginez que vous prépariez un gâteau pour un repas de famille avec une préparation industrielle prête à l'emploi : vous ajoutez des œufs, vous mettez au four, et le gâteau sort lisse et régulier. Au moment de le poser sur la table, vous savez que vous n'avez pas tout pétri depuis zéro… mais vous êtes tout de même surpris de son bel aspect. Pensez maintenant à quelqu'un qui goûte une part sans être passé par la cuisine : peut-il savoir quelle partie vient de vos mains et quelle partie vient du sachet ?\n\nUne étude publiée en décembre 2026 a analysé précisément ce phénomène — nommé **« agentivité illusoire »** et **« évaluation illusoire »** — en observant ce qui se passe des deux côtés d'un travail assisté par intelligence artificielle : du côté de qui crée et du côté de qui évalue.",
+      "heading": "Quand vous demandez à un chatbot d'aider à bâtir un projet ou un cours, l'idée reste-t-elle vraiment la vôtre ?"
+    },
+    "humanistic": {
+      "content": "Quand tout paraît fluide et semblable, nous risquons de confondre rapidité et pensée personnelle. L'étude laisse une recommandation précieuse aux enseignants, étudiants et professionnels : défendre **« l'effort productif »** — ce moment exigeant où l'on réfléchit, rature et cherche ses propres mots avant de demander de l'aide — et exiger la **transparence de provenance** lorsqu'un travail est présenté pour évaluation.\n\nLa voix humaine, avec ses hésitations et ses marques personnelles, ressemble aux empreintes de doigts dans l'argile artisanale : elle paraît moins symétrique qu'un moule industriel, mais elle seule raconte une histoire véritable.",
+      "heading": "Préserver l'effort qui fait apprendre et l'honnêteté au moment d'évaluer"
+    },
+    "transparency": {
+      "content": "- **Article élaboré avec l'assistance de l'Intelligence Artificielle.**\n- **Image illustrative générée avec Nano Banana Pro dans Antigravity.**\n- **Citation complète :** Manhaes, M., Miller, C., & Schroeder, N. (2026). *Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind*. arXiv. Disponible sur [arXiv:2612.04312](https://arxiv.org/abs/2612.04312).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "autoria-ilusoria-sobrevalorar-ideas-hechas-con-ia",
+  "source_hash": "f210bcf2ca39354b",
+  "summary": "Une expérience publiée en décembre 2026 a mesuré ce qui se passe lorsque l'on crée et évalue des idées avec des chatbots : les auteurs ressentent moins d'appropriation mais notent leurs idées plus haut que les experts, tandis que les jurys peinent à distinguer qui a écrit quoi.",
+  "tags": [
+    "paternité",
+    "éducation",
+    "créativité",
+    "esprit critique",
+    "évaluation"
+  ],
+  "title": "« Est-ce moi qui l'ai pensé ou la machine qui l'a écrit ? » Le double leurre qui pousse à surestimer les idées issues de l'IA",
+  "widget": {
+    "ariaLabel": "Graphique en barres comparant les 59 % de vocabulaire présents uniquement dans les réponses de l'IA face aux 33 % issus des consignes des participants, ainsi que les 53,4 % d'évaluations où les experts n'ont pas identifié les textes générés par IA comme tels.",
+    "caption": "Plus de la moitié du vocabulaire provenait uniquement de l'outil d'IA et plus de la moitié des évaluations sur des textes d'IA n'en ont pas détecté l'origine.",
+    "chart": {
+      "data": {
+        "datasets": [
+          {
+            "label": "Pourcentage (%)"
+          }
+        ],
+        "labels": [
+          "Vocabulaire issu uniquement des réponses IA",
+          "Vocabulaire issu des consignes du participant",
+          "Textes IA jugés humains ou incertains"
+        ]
+      }
+    },
+    "sourceNote": "Expérience sur la paternité et l'évaluation assistées par IA (arXiv:2612.04312, décembre 2026) · Référence ci-dessous",
+    "subtitle": "Pourcentages observés lors de l'expérience de conception conceptuelle et d'évaluation professionnelle à l'aveugle (décembre 2026).",
+    "tableHeaders": [
+      "Indicateur observé dans l'étude",
+      "Pourcentage",
+      "Ce que cela montre"
+    ],
+    "tableRows": [
+      {
+        "label": "Vocabulaire présent uniquement dans les réponses de l'IA",
+        "values": [
+          "59 %",
+          "La machine oriente la formulation"
+        ]
+      },
+      {
+        "label": "Vocabulaire issu des consignes de l'utilisateur",
+        "values": [
+          "33 %",
+          "Apport personnel moindre dans les mots"
+        ]
+      },
+      {
+        "label": "Évaluations de textes IA jugés humains ou douteux",
+        "values": [
+          "53,4 %",
+          "Même l'œil expert ne distingue pas"
+        ]
+      }
+    ],
+    "title": "L'empreinte de l'IA sur les idées et sur le regard des évaluateurs",
+    "type": "chartjs"
+  }
+}

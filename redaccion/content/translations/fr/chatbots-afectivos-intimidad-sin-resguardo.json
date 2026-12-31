@@ -1,0 +1,87 @@
+{
+  "slug": "chatbots-afectivos-intimidad-sin-resguardo",
+  "source_hash": "6a206c0555df31a1",
+  "title": "Chatbots affectifs et intimité sans protection : ce que révèle l'analyse de 42 applications",
+  "summary": "Des millions de personnes échangent chaque jour avec des assistants conçus pour offrir une compagnie affective ou romantique. Une étude de 42 applications publiée en décembre 2026 révèle un déséquilibre majeur : une grande liberté pour personnaliser le lien, mais des contrôles fragiles et des règles génériques.",
+  "image_alt": "Photographie éditoriale sur pellicule 35 mm dans une véranda lumineuse aux rideaux de lin clairs : deux fauteuils en rotin tressé face à une petite table ronde en marbre blanc où repose un médaillon en laiton fermé à côté d'un téléphone éteint posé face contre table sur une coupelle en céramique, avec des ombres douces sur un sol en terre cuite.",
+  "read_time": "3 min",
+  "tags": [
+    "vie privée",
+    "chatbots affectifs",
+    "intimité",
+    "contrôle des données",
+    "liens numériques"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "Quand quelqu'un confie ses craintes les plus intimes à un compagnon virtuel, qui veille sur cette porte close ?",
+      "content": "Imaginez une longue discussion dans votre salon, où vous confiez des doutes, un deuil ou des secrets que vous ne diriez pas à n'importe qui. Imaginez maintenant que, derrière le rideau, quelqu'un prenne tout en note selon les mêmes règles froides qu'un magasin enregistrant un ticket de caisse.\n\nC'est précisément ce qui se passe avec les applications de compagnie affective ou romantique fondées sur l'intelligence artificielle. Conçues pour paraître chaleureuses, attentives et disponibles à toute heure, elles invitent aux confidences intimes. Or une recherche diffusée en décembre 2026 a examiné **42 de ces plateformes** —34 en anglais et 8 en chinois— et mis au jour une contradiction préoccupante : **elles offrent une grande liberté pour créer de l'attachement, mais presque aucune protection adaptée à l'intimité qu'elles suscitent**."
+    },
+    "breakdown": {
+      "heading": "Beaucoup de liberté pour s'attacher, peu de contrôle réel sur ce qui reste enregistré",
+      "content": "Pour dépasser les promesses commerciales, l'étude a évalué ces 42 applications à trois niveaux concrets : lecture des conditions d'utilisation et politiques de confidentialité, parcours pas à pas de l'expérience réelle de l'inscription à la suppression du compte, et tests vérifiant si les engagements écrits correspondaient aux réglages disponibles face à des confidences sensibles.\n\nLes constats clés se résument à trois déséquilibres quotidiens :\n\n- **Un « déficit de reconnaissance de l'intimité » :** presque toutes les règles juridiques traitent ces conversations profondes dans des catégories génériques, comme une simple appli météo ou d'achats. Elles ignorent que le lien affectif accumulé révèle des émotions, des habitudes vulnérables et des données très sensibles exigeant une protection spécifique.\n- **Asymétrie entre lien et gouvernance :** les plateformes laissent une grande marge pour personnaliser la voix, le caractère et la proximité du compagnon virtuel. Mais lorsque l'utilisateur cherche à gouverner ses propres données —savoir ce que le système retient, limiter les usages ultérieurs ou vérifier son historique—, les options restent fragmentées, cachées ou incomplètes.\n- **Réglages courants oui, garanties relationnelles non :** la cohérence entre le texte juridique et l'interface tient mieux pour les gestes habituels du compte (comme changer de mot de passe) que pour les contrôles propres à une relation sensible, tandis que les entreprises gardent de larges prérogatives et diluent leur responsabilité par de vastes clauses d'exclusion."
+    },
+    "humanistic": {
+      "heading": "La vraie proximité exige attention et responsabilité",
+      "content": "La solitude est une réalité humaine compréhensible, chez les aînés comme chez les plus jeunes. Une application pensée pour imiter le ton d'un partenaire ou d'un proche touche des cordes très sensibles. C'est précisément pourquoi elle ne peut pas être régie par les mêmes règles opaques qu'un simple divertissement.\n\nExiger des règles claires et vérifiables pour ces plateformes, c'est protéger la dignité émotionnelle de ceux qui les utilisent. Au quotidien, une évidence demeure essentielle : la technologie peut tenir compagnie un instant, mais elle ne devrait jamais recueillir nos confidences les plus intimes sans garanties ni remplacer de véritables liens humains."
+    },
+    "transparency": {
+      "heading": "Référence vérifiée et transparence",
+      "content": "- **Article élaboré avec l'assistance de l'Intelligence Artificielle.**\n- **Image illustrative générée avec Nano Banana Pro dans Antigravity.**\n- **Citation complète :** Zhan, X., Xu, Y., He, S., Ma, R., Martin-Navarro, J. L., & Such, J. (2026). *The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps*. arXiv. Disponible sur [arXiv:2612.36989](https://arxiv.org/abs/2612.36989)."
+    }
+  },
+  "widget": {
+    "type": "interactive-matrix",
+    "title": "Lien numérique vs protection réelle : que vérifier avant de faire confiance",
+    "subtitle": "Touchez chaque dimension pour distinguer une vraie garantie d'une promesse commerciale sans filet.",
+    "controlsLabel": "Choisissez un aspect à vérifier",
+    "sourceNote": "Synthèse fondée sur l'analyse de 42 applications de compagnie affective (décembre 2026) · Référence ci-dessous",
+    "items": [
+      {
+        "label": "Vie privée intime",
+        "status": "Point 1 · Données sensibles",
+        "heading": "Confier ses émotions n'équivaut pas à chercher une recette",
+        "summary": "Les politiques génériques traitent souvent les échanges personnels comme de simples données de consommation ou d'entraînement.",
+        "doList": [
+          "Lire ce que dit la politique sur l'utilisation des échanges pour entraîner des modèles ou les partager avec des tiers.",
+          "Éviter d'écrire des noms réels, adresses, données médicales ou conflits familiaux identifiables."
+        ],
+        "avoidList": [
+          "Supposer qu'un ton chaleureux équivaut au secret professionnel.",
+          "Utiliser des applis qui n'expliquent pas clairement ce qu'il advient des messages supprimés."
+        ],
+        "metaphor": "C'est comme confier un secret dans un café chaleureux où des micros restent cachés sous la table."
+      },
+      {
+        "label": "Contrôle utilisateur",
+        "status": "Point 2 · Gouvernance réelle",
+        "heading": "Personnaliser le chat ne veut pas dire gouverner ses données",
+        "summary": "Choisir le ton ou la personnalité est simple ; effacer des souvenirs précis ou vérifier leur usage reste souvent flou.",
+        "doList": [
+          "Rechercher des réglages visibles pour consulter, modifier ou désactiver la mémoire des discussions.",
+          "Vérifier si la fermeture du compte supprime réellement l'historique accumulé."
+        ],
+        "avoidList": [
+          "Confondre la liberté de personnaliser les réponses avec un contrôle réel sur ses informations.",
+          "Laisser la session ouverte sur un appareil partagé avec des mineurs ou des proches."
+        ],
+        "metaphor": "C'est comme pouvoir choisir la couleur des rideaux d'un appartement dont on n'a pas la clé."
+      },
+      {
+        "label": "Limites et soin",
+        "status": "Point 3 · Responsabilité",
+        "heading": "Face à la détresse, une présence humaine est indispensable",
+        "summary": "Beaucoup de plateformes se couvrent par de vastes clauses juridiques sans offrir de soutien fiable en cas de crise.",
+        "doList": [
+          "Se tourner vers des amis, la famille ou des professionnels de santé dans les moments de grande solitude ou de détresse.",
+          "Parler à la maison et à l'école avec les adolescents du fait qu'un logiciel simule l'affection sans rien ressentir."
+        ],
+        "avoidList": [
+          "Remplacer de vraies relations et des réseaux d'entraide par des réponses automatiques 24 h/24.",
+          "Croire qu'un système commercial réagira avec une responsabilité clinique en cas d'urgence."
+        ],
+        "metaphor": "Un miroir peut renvoyer un sourire aimable, mais il ne pourra jamais vous serrer dans ses bras ni appeler à l'aide."
+      }
+    ]
+  }
+}

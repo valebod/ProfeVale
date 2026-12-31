@@ -1,0 +1,85 @@
+{
+  "slug": "entregar-textos-ia-sin-editar-encuesta-estudiantes",
+  "source_hash": "9c27acb508c7c469",
+  "title": "Submitting Unedited AI Texts: What a Survey of 535 University Students Reveals",
+  "summary": "A survey of 535 university students who used AI to learn foreign languages found that 36.3% submitted machine-generated answers without editing a single word. Time pressure, unclear rules, and overconfidence help explain why.",
+  "image_alt": "Editorial 35mm film photograph on a pale grey marble counter in a quiet neighborhood post office in soft morning daylight: a neat stack of blank cream envelopes rests beside a wooden-handled rubber stamp, an open navy ink pad, and a small brass postal scale.",
+  "read_time": "3 min",
+  "tags": [
+    "education",
+    "teachers",
+    "students",
+    "assessment",
+    "critical thinking"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "When a student copies and pastes an AI answer without changing a comma, is it just \"laziness\"—or a signal about how we teach?",
+      "content": "Every teacher recognizes that feeling right away: reading an assignment that looks tidy on the surface, free of spelling errors, yet written in a cold, uniform voice that sounds nothing like the student in class. It is like receiving letters stamped with the same rubber seal instead of written by hand.\n\nIn December 2026, researchers released an anonymous survey conducted in August 2025 among **535 university students in Japan** who used generative AI while studying foreign languages. The headline figure invites classrooms to look without prejudice or naivety: **36.3% reported submitting unedited, verbatim AI output as their answer to an assignment**."
+    },
+    "breakdown": {
+      "heading": "Why \"copy-paste\" happens and what stood out when comparing answers",
+      "content": "That **36.3%** figure exceeded percentages reported in earlier surveys of general coursework in the UK, the US, Italy, and Japan—which ranged from **0.3% to 25.8%**—though differences in sampling and question wording prevent direct comparisons. Beyond the percentage itself, the most useful insight for teachers and families lies in **what drives that behavior**.\n\nAnalyzing 296 complete cases revealed three factors independently linked to higher odds of submitting raw AI output:\n\n- **Greater trust in AI output:** students who assume the assistant is almost always right feel less need to check or rewrite.\n- **Comparing outputs across different tools:** notably, students who compared answers across multiple chatbots also tended to trust AI more and use it more hours each week—showing that comparing tools does not necessarily mean critical evaluation.\n- **Anxiety when AI is unavailable:** greater reliance when the tool is out of reach went hand in hand with submitting its text untouched.\n\nWhen asked directly why they submitted unedited output, respondents pointed to practical everyday reasons: **lack of time**, **no explicit prohibition** in the course, and feeling the task was **too difficult to complete alone**."
+    },
+    "humanistic": {
+      "heading": "From policing copy-paste to supporting the learning process",
+      "content": "When a young person hands in machine-written text because they felt stuck on the prompt, ran short on time, or never heard clear rules on what was allowed, lectures and unreliable automated detectors rarely solve the root problem.\n\nThe more effective, human path is straightforward: **state clearly from day one which uses are allowed and which are not**, break complex assignments into guided steps reviewed in class, and value drafts, questions, and spoken explanations. Learning to think takes practice and stumbles—and no machine can build that muscle for us."
+    },
+    "transparency": {
+      "heading": "Verified reference and transparency",
+      "content": "- **Article prepared with Artificial Intelligence assistance.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Kimura, S., & Ishikawa, S. (2026). *Attitudinal and Behavioral Correlates of Verbatim AI-Output Submission: A Survey of 535 Japanese University Students*. arXiv. Available at [arXiv:2612.27893](https://arxiv.org/abs/2612.27893)."
+    }
+  },
+  "widget": {
+    "type": "chartjs",
+    "title": "Verbatim submission of AI-generated text among students",
+    "subtitle": "Share observed in foreign language learning (n = 535) alongside the range from prior general-coursework surveys (subject to sampling and wording differences).",
+    "ariaLabel": "Bar chart comparing the 36.3% verbatim AI submission rate in the language-learning survey (535 students) against the 0.3% to 25.8% range reported in prior general-coursework surveys.",
+    "caption": "Over a third of surveyed language students submitted unedited AI replies; earlier general-coursework surveys ranged from 0.3% to 25.8%.",
+    "sourceNote": "Survey of 535 university students in Japan (August 2025, published December 2026) · Reference below",
+    "tableHeaders": [
+      "Reference",
+      "Observed share",
+      "Context"
+    ],
+    "tableRows": [
+      {
+        "label": "Language-learning survey (n = 535)",
+        "values": [
+          "36.3%",
+          "Submitted unedited AI text"
+        ]
+      },
+      {
+        "label": "Upper bound in prior studies (general coursework)",
+        "values": [
+          "25.8%",
+          "Highest figure across UK, US, Italy & Japan surveys"
+        ]
+      },
+      {
+        "label": "Lower bound in prior studies (general coursework)",
+        "values": [
+          "0.3%",
+          "Lowest figure in prior range (methods differ)"
+        ]
+      }
+    ],
+    "chart": {
+      "type": "bar",
+      "data": {
+        "labels": [
+          "Languages (Dec 2026 survey)",
+          "Prior upper bound (general)",
+          "Prior lower bound (general)"
+        ],
+        "datasets": [
+          {
+            "label": "Share (%)",
+            "data": [36.3, 25.8, 0.3]
+          }
+        ]
+      }
+    }
+  }
+}
