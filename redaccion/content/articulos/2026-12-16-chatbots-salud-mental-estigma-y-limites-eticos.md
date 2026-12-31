@@ -1,6 +1,6 @@
 ---
 article_id: "ART-046"
-status: "draft"
+status: "published"
 publish_priority: "Atemporal"
 publish_hour: "17:00"
 title: "¿Puede un chatbot reemplazar a un psicólogo? Qué reveló una evaluación clínica sobre estigmas y respuestas riesgosas"

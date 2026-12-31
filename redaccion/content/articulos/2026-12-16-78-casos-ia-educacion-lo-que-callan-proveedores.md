@@ -1,6 +1,6 @@
 ---
 article_id: "ART-045"
-status: "draft"
+status: "published"
 publish_priority: "Atemporal"
 publish_hour: "14:00"
 title: "Qué muestran y qué callan 78 casos escolares de IA contados por las grandes tecnológicas"

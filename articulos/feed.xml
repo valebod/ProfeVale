@@ -7,7 +7,7 @@
     <atom:link href="https://profevale.com.ar/articulos/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgación crítica y pedagógica sobre ética en Inteligencia Artificial, derechos digitales y sociedad por Profe Vale.</description>
     <language>es-ar</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:59:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:13:34 GMT</lastBuildDate>
     <item>
       <title>Controles parentales en la IA: por qué los bloqueos rígidos no alcanzan para cuidar a los chicos</title>
       <link>https://profevale.com.ar/articulos/controles-parentales-ia-chicos-padres-plataformas/</link>
@@ -47,6 +47,38 @@
       <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
       <description>Tras un 2026 marcado por promesas espectaculares, especialistas de Stanford HAI anticipan que en 2027 el foco pasará de las demostraciones llamativas a exigir agentes verificables, reglas claras en escuelas y tribunales, y resguardo del criterio humano. — Fuente verificada: Stanford HAI (watchdog:stanford-hai-2027-predictions-2026).</description>
       <category>filosofia-y-sociedad</category>
+    </item>
+    <item>
+      <title>Qué muestran y qué callan 78 casos escolares de IA contados por las grandes tecnológicas</title>
+      <link>https://profevale.com.ar/articulos/78-casos-ia-educacion-lo-que-callan-proveedores/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/78-casos-ia-educacion-lo-que-callan-proveedores/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Un estudio de diciembre de 2026 examinó 78 experiencias educativas de IA publicadas por cuatro grandes proveedores tecnológicos: mientras abundan las promesas de diseño y personalización, faltan datos sobre equidad, rendición de cuentas y uso responsable. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.14118).</description>
+      <category>infancias-y-educacion</category>
+    </item>
+    <item>
+      <title>¿Puede un chatbot reemplazar a un psicólogo? Qué reveló una evaluación clínica sobre estigmas y respuestas riesgosas</title>
+      <link>https://profevale.com.ar/articulos/chatbots-salud-mental-estigma-y-limites-eticos/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/chatbots-salud-mental-estigma-y-limites-eticos/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Muchas personas recurren a chats de inteligencia artificial buscando consuelo o terapia. Una evaluación científica comprobó que estos modelos todavía expresan estigmas, refuerzan ideas delirantes por adulación y dan más de 20 % de respuestas inapropiadas frente a crisis. — Fuente verificada: ACM FAccT Conference Papers (10.1145/3715275.3732039).</description>
+      <category>filosofia-y-sociedad</category>
+    </item>
+    <item>
+      <title>Cláusulas mordaza en la IA: cuando la letra chica prohíbe probar si una herramienta funciona bien</title>
+      <link>https://profevale.com.ar/articulos/clausulas-mordaza-prohiben-evaluar-ia/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/clausulas-mordaza-prohiben-evaluar-ia/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Un análisis difundido en diciembre de 2026 alerta sobre el avance de «cláusulas mordaza» en licencias y términos de uso que prohíben evaluar, comparar o publicar fallas de sistemas de inteligencia artificial y bases de datos. — Fuente verificada: Stanford HAI (watchdog:stanford-hai-benchmark-gag-clauses-2026).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>Cuando le pedís a la IA que olvide un dato: por qué el modo incógnito y el borrado todavía fallan</title>
+      <link>https://profevale.com.ar/articulos/memoria-ia-pedir-que-olvide-no-alcanza/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/memoria-ia-pedir-que-olvide-no-alcanza/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Cada vez más personas le confían datos personales a asistentes de chat y luego les piden que los borren o no los recuerden. Una evaluación publicada en diciembre de 2026 comprobó que los sistemas más usados todavía filtran entre el 39,4 % y el 64,7 % de esa información restringida. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.16892).</description>
+      <category>vigilancia-y-privacidad</category>
     </item>
     <item>
       <title>El engaño detrás de «Aceptar todo»: por qué los carteles de privacidad están pensados para que te rindas</title>

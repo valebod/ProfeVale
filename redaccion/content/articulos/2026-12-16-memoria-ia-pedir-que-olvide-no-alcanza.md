@@ -1,6 +1,6 @@
 ---
 article_id: "ART-043"
-status: "draft"
+status: "published"
 publish_priority: "Inmediata"
 publish_hour: "08:00"
 title: "Cuando le pedís a la IA que olvide un dato: por qué el modo incógnito y el borrado todavía fallan"

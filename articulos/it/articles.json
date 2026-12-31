@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T06:59:49.653Z",
+  "generated_at": "2026-12-31T15:13:34.323Z",
   "language": "it",
   "site": "https://profevale.com.ar/articulos/it/",
-  "count": 47,
+  "count": 51,
   "articles": [
     {
       "title": "Controlli parentali nell'IA: perché i blocchi rigidi non bastano per proteggere i bambini",
@@ -122,6 +122,102 @@
       "has_widget": true,
       "widget_type": "interactive-matrix",
       "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Cosa mostrano e cosa tacciono 78 casi scolastici di IA raccontati dai grandi colossi tech",
+      "slug": "78-casos-ia-educacion-lo-que-callan-proveedores",
+      "url": "https://profevale.com.ar/articulos/it/78-casos-ia-educacion-lo-que-callan-proveedores/",
+      "date": "2026-12-19",
+      "category": "infancias-y-educacion",
+      "tags": [
+        "educazione",
+        "scuole",
+        "docenti",
+        "equità",
+        "governance"
+      ],
+      "read_time": "3 min",
+      "summary": "Uno studio di dicembre 2026 ha esaminato 78 esperienze educative di IA pubblicate da quattro grandi fornitori tecnologici: mentre abbondano le promesse di design e personalizzazione, mancano dati su equità, responsabilità e uso etico.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2612.14118",
+      "source_doi": "arXiv:2612.14118",
+      "image": "https://profevale.com.ar/articulos/img/78-casos-ia-educacion-lo-que-callan-proveedores.jpg?v=2e7a8dcc",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Un chatbot può sostituire uno psicologo? Cosa ha rivelato una valutazione clinica su stigma e risposte rischiose",
+      "slug": "chatbots-salud-mental-estigma-y-limites-eticos",
+      "url": "https://profevale.com.ar/articulos/it/chatbots-salud-mental-estigma-y-limites-eticos/",
+      "date": "2026-12-19",
+      "category": "filosofia-y-sociedad",
+      "tags": [
+        "salute mentale",
+        "chatbot",
+        "etica",
+        "cura umana",
+        "ascolto"
+      ],
+      "read_time": "3 min",
+      "summary": "Molte persone si rivolgono alle chat di IA cercando conforto o terapia. Una valutazione scientifica ha dimostrato che questi modelli esprimono ancora stigma, rafforzano idee deliranti per compiacenza e forniscono oltre il 20% di risposte inappropriate nelle crisi.",
+      "source_org": "ACM FAccT Conference Papers",
+      "source_url": "https://dl.acm.org/doi/10.1145/3715275.3732039",
+      "source_doi": "10.1145/3715275.3732039",
+      "image": "https://profevale.com.ar/articulos/img/chatbots-salud-mental-estigma-y-limites-eticos.jpg?v=763f657f",
+      "has_widget": true,
+      "widget_type": "chartjs",
+      "has_interactive_chart": true,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Clausole bavaglio nell'IA: quando le righe in piccolo vietano di verificare se uno strumento funziona bene",
+      "slug": "clausulas-mordaza-prohiben-evaluar-ia",
+      "url": "https://profevale.com.ar/articulos/it/clausulas-mordaza-prohiben-evaluar-ia/",
+      "date": "2026-12-19",
+      "category": "sesgos-y-derechos",
+      "tags": [
+        "trasparenza",
+        "audit",
+        "diritti digitali",
+        "consumatori",
+        "valutazione"
+      ],
+      "read_time": "3 min",
+      "summary": "Un'analisi diffusa a dicembre 2026 mette in guardia contro l'avanzata delle «clausole bavaglio» nei contratti e nei termini d'uso che proibiscono di valutare, confrontare o pubblicare errori di sistemi di intelligenza artificiale e banche dati.",
+      "source_org": "Stanford HAI",
+      "source_url": "https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it",
+      "source_doi": "watchdog:stanford-hai-benchmark-gag-clauses-2026",
+      "image": "https://profevale.com.ar/articulos/img/clausulas-mordaza-prohiben-evaluar-ia.jpg?v=c98acbe9",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Quando chiedi all'IA di dimenticare un dato: perché la modalità incognito e la cancellazione falliscono ancora",
+      "slug": "memoria-ia-pedir-que-olvide-no-alcanza",
+      "url": "https://profevale.com.ar/articulos/it/memoria-ia-pedir-que-olvide-no-alcanza/",
+      "date": "2026-12-19",
+      "category": "vigilancia-y-privacidad",
+      "tags": [
+        "privacy",
+        "memoria",
+        "chatbot",
+        "dati personali",
+        "controllo digitale"
+      ],
+      "read_time": "3 min",
+      "summary": "Sempre più persone affidano dati personali agli assistenti di chat e poi chiedono di cancellarli o non ricordarli. Una valutazione pubblicata a dicembre 2026 ha rilevato che i sistemi più usati espongono ancora tra il 39,4% e il 64,7% delle informazioni riservate.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2612.16892",
+      "source_doi": "arXiv:2612.16892",
+      "image": "https://profevale.com.ar/articulos/img/memoria-ia-pedir-que-olvide-no-alcanza.jpg?v=6bd4c394",
+      "has_widget": true,
+      "widget_type": "chartjs",
+      "has_interactive_chart": true,
       "nano_banana_style": "editorial-35mm"
     },
     {

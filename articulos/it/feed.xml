@@ -7,7 +7,7 @@
     <atom:link href="https://profevale.com.ar/articulos/it/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgazione critica e pedagogica su etica dell&#39;Intelligenza Artificiale, diritti digitali e società a cura di Profe Vale.</description>
     <language>it-it</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:59:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:13:34 GMT</lastBuildDate>
     <item>
       <title>Controlli parentali nell&#39;IA: perché i blocchi rigidi non bastano per proteggere i bambini</title>
       <link>https://profevale.com.ar/articulos/it/controles-parentales-ia-chicos-padres-plataformas/</link>
@@ -47,6 +47,38 @@
       <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
       <description>Dopo un 2026 segnato da promesse spettacolari, gli esperti di Stanford HAI prevedono che nel 2027 l&#39;attenzione passerà dalle demo ad effetto alla richiesta di agenti verificabili, regole chiare a scuola e nei tribunali e tutela del giudizio umano. — Fonte verificata: Stanford HAI (watchdog:stanford-hai-2027-predictions-2026).</description>
       <category>filosofia-y-sociedad</category>
+    </item>
+    <item>
+      <title>Cosa mostrano e cosa tacciono 78 casi scolastici di IA raccontati dai grandi colossi tech</title>
+      <link>https://profevale.com.ar/articulos/it/78-casos-ia-educacion-lo-que-callan-proveedores/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/it/78-casos-ia-educacion-lo-que-callan-proveedores/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Uno studio di dicembre 2026 ha esaminato 78 esperienze educative di IA pubblicate da quattro grandi fornitori tecnologici: mentre abbondano le promesse di design e personalizzazione, mancano dati su equità, responsabilità e uso etico. — Fonte verificata: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.14118).</description>
+      <category>infancias-y-educacion</category>
+    </item>
+    <item>
+      <title>Un chatbot può sostituire uno psicologo? Cosa ha rivelato una valutazione clinica su stigma e risposte rischiose</title>
+      <link>https://profevale.com.ar/articulos/it/chatbots-salud-mental-estigma-y-limites-eticos/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/it/chatbots-salud-mental-estigma-y-limites-eticos/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Molte persone si rivolgono alle chat di IA cercando conforto o terapia. Una valutazione scientifica ha dimostrato che questi modelli esprimono ancora stigma, rafforzano idee deliranti per compiacenza e forniscono oltre il 20% di risposte inappropriate nelle crisi. — Fonte verificata: ACM FAccT Conference Papers (10.1145/3715275.3732039).</description>
+      <category>filosofia-y-sociedad</category>
+    </item>
+    <item>
+      <title>Clausole bavaglio nell&#39;IA: quando le righe in piccolo vietano di verificare se uno strumento funziona bene</title>
+      <link>https://profevale.com.ar/articulos/it/clausulas-mordaza-prohiben-evaluar-ia/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/it/clausulas-mordaza-prohiben-evaluar-ia/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Un&#39;analisi diffusa a dicembre 2026 mette in guardia contro l&#39;avanzata delle «clausole bavaglio» nei contratti e nei termini d&#39;uso che proibiscono di valutare, confrontare o pubblicare errori di sistemi di intelligenza artificiale e banche dati. — Fonte verificata: Stanford HAI (watchdog:stanford-hai-benchmark-gag-clauses-2026).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>Quando chiedi all&#39;IA di dimenticare un dato: perché la modalità incognito e la cancellazione falliscono ancora</title>
+      <link>https://profevale.com.ar/articulos/it/memoria-ia-pedir-que-olvide-no-alcanza/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/it/memoria-ia-pedir-que-olvide-no-alcanza/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Sempre più persone affidano dati personali agli assistenti di chat e poi chiedono di cancellarli o non ricordarli. Una valutazione pubblicata a dicembre 2026 ha rilevato che i sistemi più usati espongono ancora tra il 39,4% e il 64,7% delle informazioni riservate. — Fonte verificata: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.16892).</description>
+      <category>vigilancia-y-privacidad</category>
     </item>
     <item>
       <title>L&#39;inganno dietro «Accetta tutto»: perché i banner sulla privacy sono pensati per farti arrendere</title>

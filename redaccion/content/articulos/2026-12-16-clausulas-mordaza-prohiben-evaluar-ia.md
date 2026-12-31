@@ -1,6 +1,6 @@
 ---
 article_id: "ART-044"
-status: "draft"
+status: "published"
 publish_priority: "Inmediata"
 publish_hour: "11:00"
 title: "Cláusulas mordaza en la IA: cuando la letra chica prohíbe probar si una herramienta funciona bien"

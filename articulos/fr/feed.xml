@@ -7,7 +7,7 @@
     <atom:link href="https://profevale.com.ar/articulos/fr/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Vulgarisation critique et pédagogique sur l&#39;éthique de l&#39;Intelligence Artificielle, les droits numériques et la société par Profe Vale.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:59:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:13:34 GMT</lastBuildDate>
     <item>
       <title>Contrôles parentaux dans l&#39;IA : pourquoi les blocages rigides ne suffisent pas pour protéger les enfants</title>
       <link>https://profevale.com.ar/articulos/fr/controles-parentales-ia-chicos-padres-plataformas/</link>
@@ -47,6 +47,38 @@
       <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
       <description>Après une année 2026 riche en promesses spectaculaires, les spécialistes de Stanford HAI prévoient qu&#39;en 2027 l&#39;attention passera des démonstrations séduisantes à l&#39;exigence d&#39;agents vérifiables, de règles claires à l&#39;école et au tribunal, et de protection du jugement humain. — Source vérifiée : Stanford HAI (watchdog:stanford-hai-2027-predictions-2026).</description>
       <category>filosofia-y-sociedad</category>
+    </item>
+    <item>
+      <title>Ce que montrent et ce que taisent 78 cas scolaires d&#39;IA racontés par les géants de la tech</title>
+      <link>https://profevale.com.ar/articulos/fr/78-casos-ia-educacion-lo-que-callan-proveedores/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/fr/78-casos-ia-educacion-lo-que-callan-proveedores/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Une étude de décembre 2026 a analysé 78 expériences éducatives d&#39;IA publiées par quatre grands fournisseurs technologiques : si les promesses de design et de personnalisation abondent, les données sur l&#39;équité, la responsabilité et l&#39;usage éthique restent rares. — Source vérifiée : arXiv (cs.CY &amp; cs.AI) (arXiv:2612.14118).</description>
+      <category>infancias-y-educacion</category>
+    </item>
+    <item>
+      <title>Un chatbot peut-il remplacer un psychologue ? Ce qu&#39;une évaluation clinique a révélé sur les préjugés et les réponses à risque</title>
+      <link>https://profevale.com.ar/articulos/fr/chatbots-salud-mental-estigma-y-limites-eticos/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/fr/chatbots-salud-mental-estigma-y-limites-eticos/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>De nombreuses personnes se tournent vers des chats d&#39;IA pour chercher du réconfort ou une thérapie. Une évaluation scientifique montre que ces modèles expriment encore des stigmates, renforcent des idées délirantes par flatterie et donnent plus de 20 % de réponses inappropriées face aux crises. — Source vérifiée : ACM FAccT Conference Papers (10.1145/3715275.3732039).</description>
+      <category>filosofia-y-sociedad</category>
+    </item>
+    <item>
+      <title>Clauses bâillons dans l&#39;IA : quand les petits caractères interdisent de vérifier si un outil fonctionne bien</title>
+      <link>https://profevale.com.ar/articulos/fr/clausulas-mordaza-prohiben-evaluar-ia/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/fr/clausulas-mordaza-prohiben-evaluar-ia/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Une analyse publiée en décembre 2026 alerte sur la progression de « clauses bâillons » dans les licences et conditions d&#39;utilisation qui interdisent d&#39;évaluer, de comparer ou de publier les défauts des systèmes d&#39;IA et des bases de données. — Source vérifiée : Stanford HAI (watchdog:stanford-hai-benchmark-gag-clauses-2026).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>Quand vous demandez à l&#39;IA d&#39;oublier une donnée : pourquoi le mode incognito et l&#39;effacement échouent encore</title>
+      <link>https://profevale.com.ar/articulos/fr/memoria-ia-pedir-que-olvide-no-alcanza/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/fr/memoria-ia-pedir-que-olvide-no-alcanza/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>De plus en plus de personnes confient des données personnelles à des assistants conversationnels puis leur demandent de les effacer ou de ne pas les retenir. Une évaluation publiée en décembre 2026 montre que les systèmes les plus utilisés laissent encore fuiter entre 39,4 % et 64,7 % de ces informations restreintes. — Source vérifiée : arXiv (cs.CY &amp; cs.AI) (arXiv:2612.16892).</description>
+      <category>vigilancia-y-privacidad</category>
     </item>
     <item>
       <title>Le piège derrière « Tout accepter » : pourquoi les bandeaux de confidentialité sont pensés pour vous faire céder</title>

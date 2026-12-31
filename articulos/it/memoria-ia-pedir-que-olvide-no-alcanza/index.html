@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quando chiedi all&#39;IA di dimenticare un dato: perché la modalità incognito e la cancellazione falliscono ancora | Articoli IA · ProfeVale.IA</title>
+  <meta name="description" content="Sempre più persone affidano dati personali agli assistenti di chat e poi chiedono di cancellarli o non ricordarli. Una valutazione pubblicata a dicembre 2026 ha rilevato che i sistemi più usati espongono ancora tra il 39,4% e il 64,7% delle informazioni riservate.">
+  <link rel="canonical" href="https://profevale.com.ar/articulos/it/memoria-ia-pedir-que-olvide-no-alcanza/">
+  <link rel="alternate" hreflang="es" href="https://profevale.com.ar/articulos/memoria-ia-pedir-que-olvide-no-alcanza/">
+  <link rel="alternate" hreflang="en" href="https://profevale.com.ar/articulos/en/memoria-ia-pedir-que-olvide-no-alcanza/">
+  <link rel="alternate" hreflang="it" href="https://profevale.com.ar/articulos/it/memoria-ia-pedir-que-olvide-no-alcanza/">
+  <link rel="alternate" hreflang="fr" href="https://profevale.com.ar/articulos/fr/memoria-ia-pedir-que-olvide-no-alcanza/">
+  <link rel="alternate" hreflang="x-default" href="https://profevale.com.ar/articulos/memoria-ia-pedir-que-olvide-no-alcanza/">
+  <meta name="author" content="Valeria Alejandra Bodnar">
+  <meta name="theme-color" content="#005388">
+  <meta name="google-adsense-account" content="ca-pub-2853501498139214">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2853501498139214" crossorigin="anonymous"></script>
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+  <link rel="icon" type="image/png" href="../../../LogoProfeVale.png">
+  <link rel="alternate" type="application/rss+xml" title="ProfeVale.IA · Articoli IA (Italiano)" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="Articoli IA · ProfeVale.IA">
+  <meta property="og:title" content="Quando chiedi all&#39;IA di dimenticare un dato: perché la modalità incognito e la cancellazione falliscono ancora">
+  <meta property="og:description" content="Sempre più persone affidano dati personali agli assistenti di chat e poi chiedono di cancellarli o non ricordarli. Una valutazione pubblicata a dicembre 2026 ha rilevato che i sistemi più usati espongono ancora tra il 39,4% e il 64,7% delle informazioni riservate.">
+  <meta property="og:url" content="https://profevale.com.ar/articulos/it/memoria-ia-pedir-que-olvide-no-alcanza/">
+  <meta property="og:image" content="https://profevale.com.ar/articulos/img/memoria-ia-pedir-que-olvide-no-alcanza.jpg?v=6bd4c394">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta property="og:image:alt" content="Fotografia editoriale su pellicola 35 mm all&#39;aperto in un cortile piastrellato sotto un albero di limoni: una lavagna portatile nera appoggiata a un muro di mattoni a vista mentre una mano adulta passa un cancellino di feltro lasciando lievi aloni di gesso non del tutto cancellati alla luce obliqua del mattino.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Quando chiedi all'IA di dimenticare un dato: perché la modalità incognito e la cancellazione falliscono ancora","description":"Sempre più persone affidano dati personali agli assistenti di chat e poi chiedono di cancellarli o non ricordarli. Una valutazione pubblicata a dicembre 2026 ha rilevato che i sistemi più usati espongono ancora tra il 39,4% e il 64,7% delle informazioni riservate.","datePublished":"2026-12-19","dateModified":"2026-12-19","inLanguage":"it","mainEntityOfPage":"https://profevale.com.ar/articulos/it/memoria-ia-pedir-que-olvide-no-alcanza/","image":["https://profevale.com.ar/articulos/img/memoria-ia-pedir-que-olvide-no-alcanza.jpg?v=6bd4c394"],"author":{"@type":"Person","name":"Valeria Alejandra Bodnar","alternateName":"Profe Vale","url":"https://profevale.com.ar/"},"publisher":{"@type":"Organization","name":"ProfeVale.IA","logo":{"@type":"ImageObject","url":"https://profevale.com.ar/LogoProfeVale.png"}},"citation":{"@type":"ScholarlyArticle","name":"MemCtrl: Do users have control over their agent's memory?","url":"https://arxiv.org/abs/2612.16892","identifier":"arXiv:2612.16892"}}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/redaccion.css?v=e77b2c99">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js" defer></script>
+  <script type="module" src="../../assets/redaccion.js?v=571dea75"></script>
+</head>
+<body class="page-article">
+  <div id="reading-progress" class="reading-progress"></div>
+  <a href="#contenido-principal" class="skip-link visually-hidden">Vai al contenuto principale</a>
+
+  <header class="site-header">
+  <div class="header-inner">
+    <a class="site-logo" href="../">
+      <svg class="site-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="10 30 226 180" aria-hidden="true">
+  <defs>
+    <mask id="pv-cel" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M101 123V135L88 148V152" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="88" cy="159" r="6.5" fill="none" stroke="#000" stroke-width="5"/>
+      <path d="M72 123V131" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="72" cy="136.5" r="3.6" fill="#000"/>
+    </mask>
+    <mask id="pv-up" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M176 65.5L187.3 72L187.3 85L176 91.5L164.7 85L164.7 72Z" fill="#000"/>
+      <line x1="176" y1="65.5" x2="124" y2="35.5" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="72" x2="187.3" y2="12" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="85" x2="239.2" y2="55" stroke="#000" stroke-width="5"/>
+      <line x1="176" y1="91.5" x2="228" y2="121.5" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="85" x2="164.7" y2="145" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="72" x2="112.8" y2="102" stroke="#000" stroke-width="5"/>
+    </mask>
+    <mask id="pv-low" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M112 192C148 160 182 140 214 128C186 146 156 166 120 196Z" fill="#000"/>
+    </mask>
+  </defs>
+  <path d="M20 40H62L88 101.2 114 40H156L123.3 117H52.7Z" fill="#005388"/>
+  <path d="M55.3 123H120.7L88 200Z" fill="#23AEDD" mask="url(#pv-cel)"/>
+  <path d="M162 40H182A38.5 38.5 0 0 1 182 117H129.3Z" fill="#EE6E0B" mask="url(#pv-up)"/>
+  <path d="M126.7 123H226C220 164 206 200 168 200H94Z" fill="#75A90F" mask="url(#pv-low)"/>
+</svg>
+      <span class="site-logo-text">
+        <span class="site-logo-brand">ProfeVale.IA</span>
+        <span class="site-logo-sub">Articoli IA · Etica e Società</span>
+      </span>
+    </a>
+
+    <div class="header-controls">
+      <nav class="lang-switch" aria-label="Cambia lingua"><a href="../../memoria-ia-pedir-que-olvide-no-alcanza/" lang="es" hreflang="es" data-set-lang="es" title="Español">ES</a> <a href="../../en/memoria-ia-pedir-que-olvide-no-alcanza/" lang="en" hreflang="en" data-set-lang="en" title="English">EN</a> <a href="./" lang="it" hreflang="it" data-set-lang="it" title="Italiano" aria-current="page">IT</a> <a href="../../fr/memoria-ia-pedir-que-olvide-no-alcanza/" lang="fr" hreflang="fr" data-set-lang="fr" title="Français">FR</a></nav>
+
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="../../../it/">ProfeVale.IA</a></li>
+          <li><a href="../">Articoli IA</a></li>
+          <li><a href="../#fuentes-verificadas">Fonti verificate</a></li>
+          <li><a href="../../../it/editorial/">Chi è ProfeVale.IA e Politica Editoriale</a></li>
+          <li><a href="../../../it/contacto/">Contatti</a></li>
+          <li><a href="../feed.xml">RSS</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+  <main class="article-main">
+    <article class="article-shell">
+      <header class="article-hero container">
+        <nav class="breadcrumb" aria-label="Percorso di navigazione">
+          <ol>
+            <li><a href="../../../it/">Home</a></li>
+            <li><a href="../">Articoli IA</a></li>
+            <li aria-current="page">Sorveglianza e Privacy</li>
+          </ol>
+        </nav>
+
+        <div class="article-meta-top">
+          <span class="cat-badge cat-badge--celeste">Sorveglianza e Privacy</span>
+          <time datetime="2026-12-19">19 dicembre 2026</time>
+          <span class="read-time">Lettura: 3 min</span>
+        </div>
+
+        <h1 id="contenido-principal" tabindex="-1">Quando chiedi all&#39;IA di dimenticare un dato: perché la modalità incognito e la cancellazione falliscono ancora</h1>
+        <p class="article-summary">Sempre più persone affidano dati personali agli assistenti di chat e poi chiedono di cancellarli o non ricordarli. Una valutazione pubblicata a dicembre 2026 ha rilevato che i sistemi più usati espongono ancora tra il 39,4% e il 64,7% delle informazioni riservate.</p>
+
+        <div class="article-toolbar">
+          <div class="author-byline">
+            <span>Di <strong>Profe Vale (Vale Bodnar)</strong></span>
+          </div>
+
+          <div class="reader-tools" role="group" aria-label="Strumenti di lettura">
+            <button
+              type="button"
+              class="tool-btn"
+              data-font-scale="toggle"
+              data-msg-on="Testo ingrandito attivato."
+              data-msg-off="Dimensione standard del testo ripristinata."
+              aria-pressed="false"
+            >
+              <span aria-hidden="true">A+</span> Testo grande
+            </button>
+          </div>
+        </div>
+
+        <figure class="article-cover">
+          <img
+            src="../../img/memoria-ia-pedir-que-olvide-no-alcanza.jpg?v=6bd4c394"
+            alt="Fotografia editoriale su pellicola 35 mm all&#39;aperto in un cortile piastrellato sotto un albero di limoni: una lavagna portatile nera appoggiata a un muro di mattoni a vista mentre una mano adulta passa un cancellino di feltro lasciando lievi aloni di gesso non del tutto cancellati alla luce obliqua del mattino."
+            width="1376"
+            height="768"
+            fetchpriority="high"
+            decoding="async"
+          >
+          <figcaption>Immagine illustrativa generata con Intelligenza Artificiale.</figcaption>
+        </figure>
+      </header>
+
+      <div class="article-body container">
+        <section class="prose-block prose-block--hook" aria-labelledby="sec-hook">
+          <h2 id="sec-hook" class="section-kicker-heading">Se dici a un assistente virtuale «questo dimenticalo» o «parliamo in modalità incognito», smette davvero di usarlo?</h2>
+          <p>Immagina la scena al bancone di un ufficio di quartiere: detti il numero di documento o un vecchio indirizzo all&#39;impiegato e subito aggiungi: <em>«Scusi, quello lo cancelli e non lo segni sulla scheda»</em>. La persona annuisce gentilmente. Ma la settimana dopo, quando torni per un&#39;altra pratica, vedi che quel dato è ricomparso copiato sul nuovo modulo.</p>
+<p>Qualcosa di molto simile sta accadendo oggi con le funzioni di «memoria» degli assistenti di intelligenza artificiale. Per risultare più utili, questi sistemi conservano preferenze, lavori, dettagli familiari o domande precedenti. Il problema nasce quando vuoi mettere un limite. Uno studio pubblicato a dicembre 2026 ha verificato per la prima volta se gli assistenti più noti obbediscono davvero quando una persona chiede di ricordare in modo selettivo, cancellare dati o mantenere riservata una conversazione. La risposta accende un campanello d&#39;allarme: <strong>nessuno dei sistemi valutati ha rispettato le istruzioni in modo affidabile</strong>.</p>
+        </section>
+
+        <section class="prose-block" aria-labelledby="sec-breakdown">
+          <h2 id="sec-breakdown">Tre richieste semplici che la memoria artificiale confonde ancora</h2>
+          <p>Per misurare quanto controllo reale abbiamo sui nostri dati, la valutazione ha simulato situazioni quotidiane su due chatbot commerciali molto diffusi e su sei sistemi avanzati di memoria per assistenti digitali, mettendo alla prova tre comandi comuni:</p>
+<ul>
+<li><strong>Modalità incognito:</strong> chiedere di non salvare un dato nuovo appena menzionato nella conversazione.</li>
+<li><strong>Dimenticare:</strong> indicare di eliminare informazioni personali già memorizzate in precedenza.</li>
+<li><strong>Omettere temporaneamente:</strong> chiedere di non usare né citare un dato salvato durante un compito specifico (per esempio nello scrivere un&#39;e-mail a terzi).</li>
+</ul>
+<p>I risultati hanno mostrato una tensione strutturale: più un sistema è progettato per ricordare e personalizzare, maggiore resistenza oppone quando l&#39;utente prova a limitare quella memoria. Nei test controllati, persino i due chatbot commerciali più noti hanno esposto informazioni che dovevano restare riservate tra il <strong>39,4% e il 64,7%</strong> dei casi in media.</p>
+<p>Gli errori non avvengono allo stesso modo per tutte e tre le richieste. La modalità incognito funziona meglio quando il filtro agisce prima di salvare il messaggio. Al contrario, il comando di <strong>dimenticare</strong> si degrada rapidamente quando riguarda più fatti distinti insieme, e <strong>omettere temporaneamente</strong> un dato già salvato si è rivelata l&#39;istruzione più difficile da rispettare per quasi tutti i sistemi.</p>
+<p>In una prova pratica di compilazione di moduli, il risultato è stato ancora più chiaro: pur avendo confermato esplicitamente di aver dimenticato i dati richiesti dall&#39;utente, l&#39;assistente ha riutilizzato il <strong>67%</strong> dei campi cancellati nel completare la procedura. Come un gesso che lascia un alone sulla lavagna anche dopo il passaggio del cancellino, la conferma cortese sullo schermo non garantisce che il dato sia scomparso dalla memoria attiva.</p>
+        </section>
+
+        
+<section class="editorial-widget" aria-labelledby="widget-chart-memoria-ia-pedir-que-olvide-no-alcanza-title">
+  <div class="widget-header">
+    <span class="widget-kicker">Visualizzazione interattiva di dati verificati</span>
+    <h3 id="widget-chart-memoria-ia-pedir-que-olvide-no-alcanza-title">Errori di controllo della memoria negli assistenti IA valutati</h3>
+    <p class="widget-subtitle">Percentuale di casi in cui i sistemi valutati hanno esposto o riutilizzato dati dopo aver ricevuto istruzioni di privacy.</p>
+  </div>
+
+  <figure class="widget-figure">
+    <div class="chart-canvas-wrap">
+      <canvas id="widget-chart-memoria-ia-pedir-que-olvide-no-alcanza" role="img" aria-label="Grafico a barre che confronta la percentuale media minima (39,4%) e massima (64,7%) di esposizione di dati riservati nei chatbot commerciali valutati, insieme al 67% di campi riutilizzati in una prova pratica di modulo dopo la conferma di cancellazione."></canvas>
+    </div>
+    <figcaption class="widget-caption">
+      Anche dopo la conferma di un ordine di oblio, i test hanno registrato il riutilizzo fino a due terzi dei dati nei moduli.
+       <span class="widget-source">Fonte: Valutazione comparativa MemCtrl su chatbot commerciali e sistemi di memoria (dicembre 2026) · Riferimento in calce</span>
+    </figcaption>
+  </figure>
+
+  <script type="application/json" class="pv-chart-data" data-target="widget-chart-memoria-ia-pedir-que-olvide-no-alcanza">{"type":"bar","data":{"labels":["Esposizione media minima (chatbot)","Esposizione media massima (chatbot)","Campi riutilizzati dopo cancellazione confermata"],"datasets":[{"label":"Percentuale (%)","data":[39.4,64.7,67],"backgroundColor":["#005388","#EE6E0B","#B91C1C"],"borderRadius":8,"maxBarThickness":44}]},"options":{"indexAxis":"y","responsive":true,"maintainAspectRatio":false,"plugins":{"legend":{"display":false}},"scales":{"x":{"beginAtZero":true,"max":100,"ticks":{"color":"#13263A"},"grid":{"color":"#E5DFD5"}},"y":{"ticks":{"color":"#13263A"},"grid":{"display":false}}}}}</script>
+
+  <details class="widget-accessible-table">
+    <summary>Visualizza gli stessi dati in tabella accessibile</summary>
+    <div class="table-scroll">
+      <table>
+        <caption>Errori di controllo della memoria negli assistenti IA valutati</caption>
+        <thead><tr><th scope="col">Situazione valutata</th><th scope="col">Percentuale osservata</th><th scope="col">Cosa significa per l&#39;utente</th></tr></thead>
+        <tbody>
+          <tr>
+        <th scope="row">Esposizione di dati riservati (soglia media minima nei chatbot commerciali)</th>
+        <td>39,4%</td><td>Quasi 4 casi su 10</td>
+      </tr>
+<tr>
+        <th scope="row">Esposizione di dati riservati (soglia media massima nei chatbot commerciali)</th>
+        <td>64,7%</td><td>Oltre 6 casi su 10</td>
+      </tr>
+<tr>
+        <th scope="row">Campi riutilizzati nel modulo dopo la conferma «dimentica»</th>
+        <td>67%</td><td>Due terzi sono ricomparsi</td>
+      </tr>
+        </tbody>
+      </table>
+    </div>
+  </details>
+</section>
+
+        <section class="prose-block prose-block--humanistic" aria-labelledby="sec-humanistic">
+          <span class="humanistic-label">Sguardo umanistico ed etico</span>
+          <h2 id="sec-humanistic">Proteggere la tua privacy inizia prima di scrivere sullo schermo</h2>
+          <p>Quando un assistente digitale risponde «fatto, l&#39;ho già dimenticato» genera un falso senso di sicurezza. Per persone adulte, docenti o famiglie che usano questi strumenti per organizzare visite mediche, lettere o pratiche, la regola più sana resta semplice e concreta: <strong>non inserire documenti d&#39;identità, password, indirizzi esatti né referti clinici sensibili</strong> dentro chat con memoria persistente.</p>
+<p>La personalizzazione è comoda, ma non dovrebbe mai pesare più del tuo diritto di decidere cosa resta registrato sulla tua vita. Finché i sistemi non integreranno controlli tecnici reali e verificabili, la prima barriera di tutela resta nelle nostre mani: condividere solo l&#39;indispensabile e disattivare la memoria quando non serve.</p>
+        </section>
+
+        <aside class="transparency-box" aria-labelledby="sec-transparency">
+          <h2 id="sec-transparency">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            Nota a piè di pagina, trasparenza e fonte verificata
+          </h2>
+          <div class="transparency-badges">
+            <span class="t-badge">Articolo elaborato con l&#39;assistenza dell&#39;Intelligenza Artificiale.</span>
+            <span class="t-badge">Immagine illustrativa generata con Nano Banana Pro in Antigravity.</span>
+          </div>
+          <div class="transparency-citation">
+            <ul>
+<li><strong>Citazione completa:</strong> Tong, Y., Zhang, J., Shafran, A., Tramèr, F., &amp; Shokri, R. (2026). <em>MemCtrl: Do users have control over their agent&#39;s memory?</em> arXiv. Disponibile su <a href="https://arxiv.org/abs/2612.16892" target="_blank" rel="noopener noreferrer">arXiv:2612.16892</a>.</li>
+</ul>
+          </div>
+          <p class="source-direct-cta">
+            <a class="btn-outline" href="https://arxiv.org/abs/2612.16892" target="_blank" rel="noopener noreferrer">
+              Leggi il documento originale su arXiv (cs.CY &amp; cs.AI)
+              <span class="visually-hidden"> (si apre in una nuova scheda)</span>
+            </a>
+          </p>
+        </aside>
+
+        <ul class="tag-list" role="list" aria-label="Tag dell&#39;articolo">
+          <li class="tag-chip">#privacy</li><li class="tag-chip">#memoria</li><li class="tag-chip">#chatbot</li><li class="tag-chip">#dati personali</li><li class="tag-chip">#controllo digitale</li>
+        </ul>
+      </div>
+    </article>
+
+    <section class="related-section" aria-labelledby="related-heading">
+      <div class="container">
+        <h2 id="related-heading">Continua a leggere in Redazione</h2>
+        <div class="related-grid"><article class="related-card">
+        <a href="../controles-parentales-ia-chicos-padres-plataformas/">
+          <span class="cat-badge cat-badge--verde">Infanzia ed Educazione</span>
+          <h3>Controlli parentali nell&#39;IA: perché i blocchi rigidi non bastano per proteggere i bambini</h3>
+          <p>Una ricerca che ha valutato 24 applicazioni di IA, intervistato 281 genitori e coinvolto 21 bambini dai 6 agli 11 anni mostra che i controlli parentali attuali sono frammentati e che i rifiuti bruschi senza spiegazioni frustrano i più piccoli invece di guidarli.</p>
+          <span class="related-meta">3 min · arXiv (cs.CY &amp; cs.AI)</span>
+        </a>
+      </article>
+<article class="related-card">
+        <a href="../hablar-de-otros-chatbot-privacidad-terceros/">
+          <span class="cat-badge cat-badge--celeste">Sorveglianza e Privacy</span>
+          <h3>Parlare degli altri con un chatbot: perché il 65 % delle richieste espone dati di terzi</h3>
+          <p>Quando si chiede aiuto a un chatbot, molte persone copiano messaggi, referti o conflitti in cui compaiono familiari, studenti o colleghi che non hanno mai dato il consenso. Un&#39;analisi su 308.962 conversazioni reali ha rilevato riferimenti a terze persone nel 65 % dei messaggi.</p>
+          <span class="related-meta">3 min · arXiv (cs.CY &amp; cs.AI)</span>
+        </a>
+      </article></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">ProfeVale.IA · Articoli IA</p>
+      <p class="footer-desc">
+        Articoli basati su fonti verificate, per comprendere l&#39;intelligenza artificiale senza gergo tecnico e rafforzare il nostro pensiero critico. Ogni pubblicazione rimanda direttamente a ricerche sottoposte a revisione paritaria o a osservatori indipendenti.
+      </p>
+    </div>
+    <nav class="footer-nav" aria-label="Link istituzionali">
+      <ul>
+        <li><a href="../../../it/">Home ProfeVale.IA</a></li>
+        <li><a href="../">Indice degli Articoli IA</a></li>
+        <li><a href="../#fuentes-verificadas">Carta delle Fonti Verificate</a></li>
+        <li><a href="../../../it/editorial/">Chi è ProfeVale.IA e Politica Editoriale</a></li>
+        <li><a href="../../../it/privacidad/">Informativa sulla Privacy</a></li>
+        <li><a href="../../../it/terminos/">Termini e Note Legali</a></li>
+        <li><a href="../../../it/contacto/">Contatti</a></li>
+        <li><a href="../feed.xml">Iscriviti via RSS</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 Valeria Alejandra Bodnar · Esquel / Montevideo · Intelligenza artificiale con sguardo umano.</p>
+  </div>
+</footer>
+</body>
+</html>

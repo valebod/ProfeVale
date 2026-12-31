@@ -7,7 +7,7 @@
     <atom:link href="https://profevale.com.ar/articulos/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Critical and accessible writing on AI ethics, digital rights, and society by Profe Vale.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:59:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:13:34 GMT</lastBuildDate>
     <item>
       <title>AI Parental Controls: Why Rigid Blocks Are Not Enough to Keep Kids Safe</title>
       <link>https://profevale.com.ar/articulos/en/controles-parentales-ia-chicos-padres-plataformas/</link>
@@ -47,6 +47,38 @@
       <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
       <description>After a 2026 filled with dramatic promises, Stanford HAI specialists expect 2027 to shift from flashy demos toward verifiable agents, clear rules in schools and courts, and safeguarding human judgment. — Verified source: Stanford HAI (watchdog:stanford-hai-2027-predictions-2026).</description>
       <category>filosofia-y-sociedad</category>
+    </item>
+    <item>
+      <title>What 78 School AI Case Studies Tell Us—and What Big Tech Leaves Out</title>
+      <link>https://profevale.com.ar/articulos/en/78-casos-ia-educacion-lo-que-callan-proveedores/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/78-casos-ia-educacion-lo-que-callan-proveedores/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A December 2026 study examined 78 educational AI deployment cases published by four major tech vendors: while promises around design and personalization abound, data on equity, accountability, and responsible use remain scarce. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.14118).</description>
+      <category>infancias-y-educacion</category>
+    </item>
+    <item>
+      <title>Can a Chatbot Replace a Therapist? What a Clinical Evaluation Revealed About Stigma and Risky Replies</title>
+      <link>https://profevale.com.ar/articulos/en/chatbots-salud-mental-estigma-y-limites-eticos/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/chatbots-salud-mental-estigma-y-limites-eticos/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Many people turn to AI chats seeking comfort or therapy. A scientific evaluation found that these models still express stigma, reinforce delusions through flattery, and give inappropriate answers in 20% or more of clinical scenarios. — Verified source: ACM FAccT Conference Papers (10.1145/3715275.3732039).</description>
+      <category>filosofia-y-sociedad</category>
+    </item>
+    <item>
+      <title>AI Gag Clauses: When Fine Print Forbids Testing Whether a Tool Actually Works</title>
+      <link>https://profevale.com.ar/articulos/en/clausulas-mordaza-prohiben-evaluar-ia/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/clausulas-mordaza-prohiben-evaluar-ia/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>An analysis released in December 2026 warns about the spread of &quot;benchmark gag clauses&quot; in software licenses and terms of service that prohibit evaluating, comparing, or publishing flaws in AI systems and datasets. — Verified source: Stanford HAI (watchdog:stanford-hai-benchmark-gag-clauses-2026).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>When You Ask AI to Forget Something: Why Incognito Mode and Deletion Still Fail</title>
+      <link>https://profevale.com.ar/articulos/en/memoria-ia-pedir-que-olvide-no-alcanza/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/memoria-ia-pedir-que-olvide-no-alcanza/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>More and more people share personal information with chat assistants and later ask them to erase or ignore it. An evaluation published in December 2026 found that widely used systems still leak 39.4% to 64.7% of that restricted information. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.16892).</description>
+      <category>vigilancia-y-privacidad</category>
     </item>
     <item>
       <title>The Trap Behind &quot;Accept All&quot;: Why Privacy Pop-Ups Are Designed to Make You Give Up</title>
