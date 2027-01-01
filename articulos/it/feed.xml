@@ -7,7 +7,7 @@
     <atom:link href="https://profevale.com.ar/articulos/it/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgazione critica e pedagogica su etica dell&#39;Intelligenza Artificiale, diritti digitali e società a cura di Profe Vale.</description>
     <language>it-it</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:50:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:51:02 GMT</lastBuildDate>
     <item>
       <title>Controlli parentali nell&#39;IA: perché i blocchi rigidi non bastano per proteggere i bambini</title>
       <link>https://profevale.com.ar/articulos/it/controles-parentales-ia-chicos-padres-plataformas/</link>
@@ -46,6 +46,14 @@
       <guid isPermaLink="true">https://profevale.com.ar/articulos/it/entregar-textos-ia-sin-editar-encuesta-estudiantes/</guid>
       <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
       <description>Un&#39;indagine condotta su 535 studenti universitari che usavano l&#39;IA per studiare le lingue ha rilevato che il 36,3 % ha consegnato risposte generate dalla macchina senza modificare una parola. Mancanza di tempo, regole poco chiare e troppa fiducia spiegano il fenomeno. — Fonte verificata: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.27893).</description>
+      <category>infancias-y-educacion</category>
+    </item>
+    <item>
+      <title>«L&#39;ho pensato io o l&#39;ha scritto la macchina?» Il doppio inganno che porta a sopravvalutare le idee generate con l&#39;IA</title>
+      <link>https://profevale.com.ar/articulos/it/autoria-ilusoria-sobrevalorar-ideas-hechas-con-ia/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/it/autoria-ilusoria-sobrevalorar-ideas-hechas-con-ia/</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Un esperimento pubblicato nel dicembre 2026 ha misurato cosa accade quando creiamo e valutiamo idee con i chatbot: chi le genera avverte meno paternità ma le valuta più in alto degli esperti, mentre i valutatori non distinguono chi ha scritto cosa. — Fonte verificata: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.04312).</description>
       <category>infancias-y-educacion</category>
     </item>
     <item>

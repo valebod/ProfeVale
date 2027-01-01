@@ -7,7 +7,7 @@
     <atom:link href="https://profevale.com.ar/articulos/fr/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Vulgarisation critique et pédagogique sur l&#39;éthique de l&#39;Intelligence Artificielle, les droits numériques et la société par Profe Vale.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:50:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:51:02 GMT</lastBuildDate>
     <item>
       <title>Contrôles parentaux dans l&#39;IA : pourquoi les blocages rigides ne suffisent pas pour protéger les enfants</title>
       <link>https://profevale.com.ar/articulos/fr/controles-parentales-ia-chicos-padres-plataformas/</link>
@@ -46,6 +46,14 @@
       <guid isPermaLink="true">https://profevale.com.ar/articulos/fr/entregar-textos-ia-sin-editar-encuesta-estudiantes/</guid>
       <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
       <description>Une enquête menée auprès de 535 étudiants utilisant l&#39;IA pour apprendre des langues montre que 36,3 % ont remis des réponses générées par la machine sans changer un seul mot. Manque de temps, consignes floues et excès de confiance expliquent ce phénomène. — Source vérifiée : arXiv (cs.CY &amp; cs.AI) (arXiv:2612.27893).</description>
+      <category>infancias-y-educacion</category>
+    </item>
+    <item>
+      <title>« Est-ce moi qui l&#39;ai pensé ou la machine qui l&#39;a écrit ? » Le double leurre qui pousse à surestimer les idées issues de l&#39;IA</title>
+      <link>https://profevale.com.ar/articulos/fr/autoria-ilusoria-sobrevalorar-ideas-hechas-con-ia/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/fr/autoria-ilusoria-sobrevalorar-ideas-hechas-con-ia/</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Une expérience publiée en décembre 2026 a mesuré ce qui se passe lorsque l&#39;on crée et évalue des idées avec des chatbots : les auteurs ressentent moins d&#39;appropriation mais notent leurs idées plus haut que les experts, tandis que les jurys peinent à distinguer qui a écrit quoi. — Source vérifiée : arXiv (cs.CY &amp; cs.AI) (arXiv:2612.04312).</description>
       <category>infancias-y-educacion</category>
     </item>
     <item>

@@ -7,7 +7,7 @@
     <atom:link href="https://profevale.com.ar/articulos/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Critical and accessible writing on AI ethics, digital rights, and society by Profe Vale.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:50:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:51:02 GMT</lastBuildDate>
     <item>
       <title>AI Parental Controls: Why Rigid Blocks Are Not Enough to Keep Kids Safe</title>
       <link>https://profevale.com.ar/articulos/en/controles-parentales-ia-chicos-padres-plataformas/</link>
@@ -46,6 +46,14 @@
       <guid isPermaLink="true">https://profevale.com.ar/articulos/en/entregar-textos-ia-sin-editar-encuesta-estudiantes/</guid>
       <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
       <description>A survey of 535 university students who used AI to learn foreign languages found that 36.3% submitted machine-generated answers without editing a single word. Time pressure, unclear rules, and overconfidence help explain why. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.27893).</description>
+      <category>infancias-y-educacion</category>
+    </item>
+    <item>
+      <title>&quot;Did I Think of This or Did the Machine Write It?&quot; The Double Illusion Behind Overrating AI Ideas</title>
+      <link>https://profevale.com.ar/articulos/en/autoria-ilusoria-sobrevalorar-ideas-hechas-con-ia/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/autoria-ilusoria-sobrevalorar-ideas-hechas-con-ia/</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>An experiment published in December 2026 measured what happens when people create and evaluate ideas with chatbots: creators feel less ownership yet rate their concepts higher than experts do, while reviewers cannot reliably tell who wrote what. — Verified source: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.04312).</description>
       <category>infancias-y-educacion</category>
     </item>
     <item>

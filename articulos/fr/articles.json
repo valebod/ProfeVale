@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T03:50:41.944Z",
+  "generated_at": "2027-01-01T11:51:02.321Z",
   "language": "fr",
   "site": "https://profevale.com.ar/articulos/fr/",
-  "count": 52,
+  "count": 53,
   "articles": [
     {
       "title": "Contrôles parentaux dans l'IA : pourquoi les blocages rigides ne suffisent pas pour protéger les enfants",
@@ -119,6 +119,30 @@
       "source_url": "https://arxiv.org/abs/2612.27893",
       "source_doi": "arXiv:2612.27893",
       "image": "https://profevale.com.ar/articulos/img/entregar-textos-ia-sin-editar-encuesta-estudiantes.jpg?v=a4fbdaec",
+      "has_widget": true,
+      "widget_type": "chartjs",
+      "has_interactive_chart": true,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "« Est-ce moi qui l'ai pensé ou la machine qui l'a écrit ? » Le double leurre qui pousse à surestimer les idées issues de l'IA",
+      "slug": "autoria-ilusoria-sobrevalorar-ideas-hechas-con-ia",
+      "url": "https://profevale.com.ar/articulos/fr/autoria-ilusoria-sobrevalorar-ideas-hechas-con-ia/",
+      "date": "2026-12-21",
+      "category": "infancias-y-educacion",
+      "tags": [
+        "paternité",
+        "éducation",
+        "créativité",
+        "esprit critique",
+        "évaluation"
+      ],
+      "read_time": "3 min",
+      "summary": "Une expérience publiée en décembre 2026 a mesuré ce qui se passe lorsque l'on crée et évalue des idées avec des chatbots : les auteurs ressentent moins d'appropriation mais notent leurs idées plus haut que les experts, tandis que les jurys peinent à distinguer qui a écrit quoi.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2612.04312",
+      "source_doi": "arXiv:2612.04312",
+      "image": "https://profevale.com.ar/articulos/img/autoria-ilusoria-sobrevalorar-ideas-hechas-con-ia.jpg?v=bbba1b12",
       "has_widget": true,
       "widget_type": "chartjs",
       "has_interactive_chart": true,

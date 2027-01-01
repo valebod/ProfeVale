@@ -1,6 +1,6 @@
 ---
 article_id: "ART-048"
-status: "draft"
+status: "published"
 publish_priority: "Atemporal"
 publish_hour: "14:00"
 title: "«¿Lo pensé yo o lo escribió la máquina?» El doble engaño que hace sobrevalorar ideas generadas con IA"
