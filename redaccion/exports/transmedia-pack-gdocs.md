@@ -2,7 +2,7 @@
 
 **Autora y dirección editorial:** Valeria Alejandra Bodnar (Profe Vale)  
 **Sitio web:** [https://profevale.com.ar/articulos/](https://profevale.com.ar/articulos/)  
-**Edición generada:** 2026-12-31  
+**Edición generada:** 2027-01-01  
 **Artículos incluidos:** 53 (100% verificados contra la lista blanca académica y de observatorios)
 
 Este documento reúne los guiones listos para locución en ElevenLabs (2 minutos con pausas y pronunciación), los guiones de Social Reel de 45 segundos (gancho visual de 3 segundos, b-roll y textos en pantalla) y los prompts de Nano Banana Pro para cada nota publicada.

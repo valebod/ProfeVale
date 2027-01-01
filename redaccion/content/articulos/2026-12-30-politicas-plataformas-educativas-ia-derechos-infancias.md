@@ -1,6 +1,6 @@
 ---
 article_id: "ART-053"
-status: "draft"
+status: "published"
 publish_priority: "Atemporal"
 publish_hour: "14:00"
 title: "Qué prometen las plataformas educativas con IA frente a los derechos de los chicos: análisis de 57 políticas reales"
@@ -32,7 +32,7 @@ El problema es que esa letra chica define qué datos se recogen de chicos y adol
 El estudio evaluó cada una de las 57 políticas en **cinco dimensiones clave**: seguridad, privacidad, transparencia, autonomía y no discriminación. El resultado general encendió una luz amarilla importante para escuelas y familias:
 
 - **Ninguna aprobó por completo bajo criterios estrictos:** cuando las políticas fueron contrastadas con exigencias normativas concretas de protección infantil, el puntaje promedio fue de **43,7 sobre 100**, y **ninguna de las 57 superó la evaluación integral** de punta a punta.
-- **El espejismo de las palabras de moda:** el trabajo también mostró qué pasa cuando se evalúa de manera superficial. Si una herramienta automática solo buscaba palabras clave positivas, aprobaba casi la mitad de las políticas; al exigir respaldo normativo real, la calificación cayó en **43 de los 57 documentos**.
+- **El espejismo de las evaluaciones superficiales:** el trabajo también mostró qué pasa cuando se evalúa sin rigor normativo. Una evaluación automática general, sin anclaje en cláusulas legales concretas, aprobaba casi la mitad de las políticas; al exigir respaldo normativo real, la calificación cayó en **43 de los 57 documentos**.
 - **La trampa de la falsa transparencia:** en el eje de transparencia, un chequeo automático por palabras clave le otorgaba a las plataformas un promedio de **6,1 sobre 10**. Pero al analizar si esas explicaciones eran realmente comprensibles y significativas para chicos y jóvenes, el puntaje promedio se desplomó a **3,3 sobre 10**.
 
 En otras palabras: muchas plataformas escriben palabras tranquilizadoras para cumplir en los papeles, pero redactan textos tan largos, técnicos o ambiguos que ni las familias ni los estudiantes pueden saber qué ocurre realmente con su información.

@@ -7,7 +7,7 @@
     <atom:link href="https://profevale.com.ar/articulos/fr/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Vulgarisation critique et pédagogique sur l&#39;éthique de l&#39;Intelligence Artificielle, les droits numériques et la société par Profe Vale.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:13:34 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:50:41 GMT</lastBuildDate>
     <item>
       <title>Contrôles parentaux dans l&#39;IA : pourquoi les blocages rigides ne suffisent pas pour protéger les enfants</title>
       <link>https://profevale.com.ar/articulos/fr/controles-parentales-ia-chicos-padres-plataformas/</link>
@@ -23,6 +23,14 @@
       <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
       <description>En demandant de l&#39;aide à un chatbot, beaucoup copient des messages, diagnostics ou conflits où figurent des proches, élèves ou collègues qui n&#39;ont jamais donné leur accord. Une analyse de 308 962 conversations réelles a relevé des mentions de tiers dans 65 % des messages. — Source vérifiée : arXiv (cs.CY &amp; cs.AI) (arXiv:2612.37647).</description>
       <category>vigilancia-y-privacidad</category>
+    </item>
+    <item>
+      <title>Ce que promettent les plateformes éducatives avec IA face aux droits des enfants : analyse de 57 politiques réelles</title>
+      <link>https://profevale.com.ar/articulos/fr/politicas-plataformas-educativas-ia-derechos-infancias/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/fr/politicas-plataformas-educativas-ia-derechos-infancias/</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Une évaluation de 57 politiques réelles de confidentialité et d&#39;usage de l&#39;IA sur des plateformes éducatives a révélé une note moyenne de 43,7 sur 100 face aux droits de l&#39;enfant : aucune n&#39;a pleinement réussi et la clarté réelle pour les jeunes n&#39;a atteint que 3,3 sur 10. — Source vérifiée : arXiv (cs.CY &amp; cs.AI) (arXiv:2611.27799).</description>
+      <category>infancias-y-educacion</category>
     </item>
     <item>
       <title>Chatbots affectifs et intimité sans protection : ce que révèle l&#39;analyse de 42 applications</title>

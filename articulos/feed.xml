@@ -7,7 +7,7 @@
     <atom:link href="https://profevale.com.ar/articulos/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgación crítica y pedagógica sobre ética en Inteligencia Artificial, derechos digitales y sociedad por Profe Vale.</description>
     <language>es-ar</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:13:34 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:50:41 GMT</lastBuildDate>
     <item>
       <title>Controles parentales en la IA: por qué los bloqueos rígidos no alcanzan para cuidar a los chicos</title>
       <link>https://profevale.com.ar/articulos/controles-parentales-ia-chicos-padres-plataformas/</link>
@@ -23,6 +23,14 @@
       <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
       <description>Al pedirle ayuda a un chatbot, muchas personas copian mensajes, diagnósticos o conflictos donde aparecen familiares, alumnos o colegas que jamás dieron su consentimiento. Un análisis de 308.962 conversaciones reales halló menciones a terceras personas en el 65 % de los mensajes. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.37647).</description>
       <category>vigilancia-y-privacidad</category>
+    </item>
+    <item>
+      <title>Qué prometen las plataformas educativas con IA frente a los derechos de los chicos: análisis de 57 políticas reales</title>
+      <link>https://profevale.com.ar/articulos/politicas-plataformas-educativas-ia-derechos-infancias/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/politicas-plataformas-educativas-ia-derechos-infancias/</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Una evaluación de 57 políticas reales de privacidad y uso de IA en plataformas educativas reveló un puntaje promedio de 43,7 sobre 100 al contrastarlas con marcos de derechos de la niñez: ninguna aprobó por completo y la claridad real para los chicos promedió apenas 3,3 sobre 10. — Fuente verificada: arXiv (cs.CY &amp; cs.AI) (arXiv:2611.27799).</description>
+      <category>infancias-y-educacion</category>
     </item>
     <item>
       <title>Chatbots afectivos e intimidad sin resguardo: qué reveló un análisis de 42 aplicaciones</title>

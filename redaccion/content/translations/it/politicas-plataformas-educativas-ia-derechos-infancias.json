@@ -1,0 +1,82 @@
+{
+  "image_alt": "Fotografia editoriale su pellicola 35 mm nel cortile coperto tranquillo di una scuola primaria nel tardo pomeriggio: un armadietto metallico basso blu slavato con lucchetto a combinazione chiuso accanto a un pallone di gomma arancione consumato su piastrelle di terrazzo alla veneziana.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "Lo studio ha valutato ciascuna delle 57 informative su **cinque dimensioni chiave**: sicurezza, privacy, trasparenza, autonomia e non discriminazione. Il risultato complessivo ha acceso un importante campanello d'allarme per scuole e famiglie:\n\n- **Nessuna ha superato la prova completa secondo criteri rigorosi:** confrontando le informative con requisiti normativi concreti di tutela dell'infanzia, il punteggio medio è stato di **43,7 su 100**, e **nessuna delle 57 ha superato la valutazione integrale** dall'inizio alla fine.\n- **Il miraggio delle valutazioni superficiali:** il lavoro ha mostrato anche cosa accade quando si valuta senza rigore normativo. Una valutazione automatica generica, priva di ancoraggio a clausole legali concrete, promuoveva quasi la metà delle informative; esigendo un riscontro normativo reale, il voto è calato in **43 dei 57 documenti**.\n- **La trappola della falsa trasparenza:** sull'asse della trasparenza, un controllo automatico basato sulle parole chiave assegnava alle piattaforme una media di **6,1 su 10**. Ma analizzando se quelle spiegazioni fossero davvero comprensibili e significative per bambini e ragazzi, il punteggio medio è crollato a **3,3 su 10**.\n\nIn altre parole: molte piattaforme inseriscono formule rassicuranti per adempiere sulla carta, ma redigono testi così lunghi, tecnici o ambigui che né le famiglie né gli studenti riescono a sapere che cosa accada davvero ai loro dati.",
+      "heading": "Tante parole rassicuranti sulla «cura», poca chiarezza reale per i ragazzi"
+    },
+    "hook": {
+      "content": "Quando una scuola adotta una nuova piattaforma digitale o un'app di supporto allo studio con intelligenza artificiale, quasi tutti guardiamo prima se è coinvolgente, se aiuta a fare esercizi di matematica o se fa risparmiare tempo nelle correzioni. Raramente resta il tempo di leggere la pagina «informativa sulla privacy» nascosta in fondo.\n\nIl problema è che proprio quelle clausole definiscono quali dati vengono raccolti su bambini e adolescenti, come vengono profilati e quali diritti restano tutelati. Uno studio pubblicato alla fine del 2026 ha raccolto ed esaminato **57 informative reali sulla privacy e sull'intelligenza artificiale di strumenti educativi**, confrontandole punto per punto con riferimenti internazionali sui diritti dei minori come le linee guida UNICEF e il regolamento europeo sull'IA.",
+      "heading": "Hai mai provato a leggere le condizioni di una piattaforma educativa chiedendoti se un ragazzo riuscirebbe a capirle?"
+    },
+    "humanistic": {
+      "content": "Quando un istituto scolastico chiede alle famiglie di scaricare o usare un'applicazione con intelligenza artificiale, si assume una responsabilità di tutela. Non basta che l'azienda dichiari sul proprio sito di «tenere alla privacy»: occorre chiedere se vende o addestra modelli con dati dei minori, se offre spiegazioni comprensibili per gli studenti e se consente di usare la risorsa senza esporre identità reali.\n\nChiedere chiarezza prima di portare uno strumento in classe non significa frenare l'innovazione: significa difendere il diritto dei ragazzi a imparare in ambienti sicuri e trasparenti.",
+      "heading": "La scuola non può delegare la tutela alle clausole scritte in piccolo"
+    },
+    "transparency": {
+      "content": "- **Articolo elaborato con l'assistenza dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro in Antigravity.**\n- **Citazione completa:** Sigalapalli, N., Liang, H., & Crivellaro, C. (2026). *ChildAI-Gov: An Evidence-Linked AI System for Assessing EdTech Policies Against Children's Digital Rights*. arXiv. Disponibile su [arXiv:2611.27799](https://arxiv.org/abs/2611.27799).",
+      "heading": "Fonte verificata e trasparenza"
+    }
+  },
+  "slug": "politicas-plataformas-educativas-ia-derechos-infancias",
+  "source_hash": "e3d0560e1a5e59c4",
+  "summary": "Una valutazione di 57 informative reali su privacy e uso dell'IA nelle piattaforme educative ha rilevato un punteggio medio di 43,7 su 100 rispetto ai diritti dell'infanzia: nessuna è stata promossa appieno e la chiarezza reale per i ragazzi è scesa a 3,3 su 10.",
+  "tags": [
+    "edtech",
+    "infanzia",
+    "diritti digitali",
+    "scuole",
+    "trasparenza"
+  ],
+  "title": "Cosa promettono le piattaforme educative con IA rispetto ai diritti dei ragazzi: analisi di 57 informative reali",
+  "widget": {
+    "ariaLabel": "Grafico a barre che confronta il punteggio medio di trasparenza per parole chiave (6,1 su 10) rispetto alla valutazione di comprensibilità reale per i ragazzi (3,3 su 10) su 57 informative di tecnologia educativa.",
+    "caption": "Le informative educative hanno ottenuto in media 6,1/10 cercando parole chiave, ma sono scese a 3,3/10 valutando la chiarezza per i ragazzi; il punteggio globale sui diritti dell'infanzia è stato 43,7/100.",
+    "chart": {
+      "data": {
+        "datasets": [
+          {
+            "label": "Punteggio medio"
+          }
+        ],
+        "labels": [
+          "Parole chiave formali (su 10)",
+          "Comprensibilità reale per ragazzi (su 10)"
+        ]
+      }
+    },
+    "sourceNote": "Valutazione su 57 informative reali di piattaforme educative (AIPolicy-EdTech, 2026) · Fonte in calce",
+    "subtitle": "Differenza tra individuare parole chiave formali e offrire spiegazioni comprensibili per bambini e adolescenti.",
+    "tableHeaders": [
+      "Indicatore valutato nelle 57 informative",
+      "Punteggio medio",
+      "Lettura pratica"
+    ],
+    "tableRows": [
+      {
+        "label": "Trasparenza per parole chiave",
+        "values": [
+          "6,1 / 10",
+          "Presenza formale di termini nel testo"
+        ]
+      },
+      {
+        "label": "Trasparenza comprensibile per i ragazzi",
+        "values": [
+          "3,3 / 10",
+          "Chiarezza reale e accessibile ai minori"
+        ]
+      },
+      {
+        "label": "Punteggio globale diritti dell'infanzia",
+        "values": [
+          "43,7 / 100",
+          "Nessuna delle 57 ha soddisfatto lo standard completo"
+        ]
+      }
+    ],
+    "title": "Trasparenza sulla carta rispetto alla comprensione reale per i ragazzi",
+    "type": "chartjs"
+  }
+}

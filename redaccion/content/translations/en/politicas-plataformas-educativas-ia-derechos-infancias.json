@@ -1,0 +1,82 @@
+{
+  "image_alt": "Editorial 35mm Kodak Portra 400 documentary photograph inside a quiet covered elementary school courtyard in late afternoon light: a low faded ocean-blue steel storage locker secured with a closed combination padlock sits beside a worn orange rubber playground ball on terrazzo floor tiles.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "The study evaluated each of the 57 policies across **five key dimensions**: safety, privacy, transparency, autonomy, and non-discrimination. The overall finding raised an important yellow flag for schools and families:\n\n- **None passed completely under strict criteria:** when the policies were checked against concrete regulatory child-protection requirements, the average score was **43.7 out of 100**, and **none of the 57 passed the full end-to-end assessment**.\n- **The mirage of superficial evaluations:** the work also showed what happens when assessments lack regulatory rigor. A general automated evaluation, without anchoring to concrete legal clauses, approved nearly half of the policies; once real legal backing was required, scores dropped across **43 of the 57 documents**.\n- **The trap of false transparency:** on the transparency dimension, a keyword-based automated check awarded platforms an average of **6.1 out of 10**. Yet when assessing whether those explanations were genuinely understandable and meaningful for children and teens, the average score plunged to **3.3 out of 10**.\n\nIn other words: many platforms include reassuring words to tick a compliance box, but write texts so long, technical, or vague that neither families nor students can tell what really happens to their information.",
+      "heading": "Lots of loose words about \"care,\" little real clarity for children"
+    },
+    "hook": {
+      "content": "When a school adopts a new digital platform or an AI-powered study app, almost all of us look first at whether it is engaging, helps practice math, or saves grading time. There is rarely time to read the \"privacy policy\" page tucked away in the footer.\n\nThe trouble is that this fine print defines what data is collected from children and adolescents, how they are profiled, and which rights are protected. A study published in late 2026 gathered and examined **57 real privacy and artificial intelligence policies from educational tools**, checking them line by line against international children's rights frameworks such as UNICEF guidelines and the European Union AI Act.",
+      "heading": "Have you ever tried reading an educational platform's terms while wondering whether a child could understand them?"
+    },
+    "humanistic": {
+      "content": "When an educational institution asks families to download or use an app powered by artificial intelligence, it assumes a duty of care. It is not enough for a company to state on its website that it \"values privacy\": we need to ask whether it sells or trains models on minors' data, whether it provides explanations students can understand, and whether the resource can be used without exposing real identities.\n\nDemanding clarity before bringing a tool into the classroom is not holding back innovation—it is defending children's right to learn in safe, transparent environments.",
+      "heading": "Schools cannot outsource care to the fine print"
+    },
+    "transparency": {
+      "content": "- **Article prepared with Artificial Intelligence assistance.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Sigalapalli, N., Liang, H., & Crivellaro, C. (2026). *ChildAI-Gov: An Evidence-Linked AI System for Assessing EdTech Policies Against Children's Digital Rights*. arXiv. Available at [arXiv:2611.27799](https://arxiv.org/abs/2611.27799).",
+      "heading": "Verified reference and transparency"
+    }
+  },
+  "slug": "politicas-plataformas-educativas-ia-derechos-infancias",
+  "source_hash": "e3d0560e1a5e59c4",
+  "summary": "An assessment of 57 real privacy and AI policies in educational platforms found an average score of 43.7 out of 100 against child-rights frameworks: none passed completely, and real clarity for children averaged just 3.3 out of 10.",
+  "tags": [
+    "edtech",
+    "childhood",
+    "digital rights",
+    "schools",
+    "transparency"
+  ],
+  "title": "What AI educational platforms promise versus children's rights: an analysis of 57 real policies",
+  "widget": {
+    "ariaLabel": "Bar chart comparing the average transparency score by keywords (6.1 out of 10) versus the assessment of real comprehension for children (3.3 out of 10) across 57 educational technology policies.",
+    "caption": "Educational policies averaged 6.1/10 when scanning keywords, but dropped to 3.3/10 when assessing clarity for children; the overall child-rights score was 43.7/100.",
+    "chart": {
+      "data": {
+        "datasets": [
+          {
+            "label": "Average score"
+          }
+        ],
+        "labels": [
+          "Formal keywords (out of 10)",
+          "Real comprehension for kids (out of 10)"
+        ]
+      }
+    },
+    "sourceNote": "Evaluation of 57 real educational platform policies (AIPolicy-EdTech, 2026) · Full reference below",
+    "subtitle": "Gap between detecting formal keywords and offering explanations understandable to children and teens.",
+    "tableHeaders": [
+      "Indicator evaluated across the 57 policies",
+      "Average score",
+      "Practical reading"
+    ],
+    "tableRows": [
+      {
+        "label": "Keyword-based transparency",
+        "values": [
+          "6.1 / 10",
+          "Formal presence of terms in the text"
+        ]
+      },
+      {
+        "label": "Child-accessible transparency",
+        "values": [
+          "3.3 / 10",
+          "Real, accessible clarity for minors"
+        ]
+      },
+      {
+        "label": "Overall child-rights score",
+        "values": [
+          "43.7 / 100",
+          "None of the 57 met the full standard"
+        ]
+      }
+    ],
+    "title": "Transparency on paper versus real comprehension for children",
+    "type": "chartjs"
+  }
+}

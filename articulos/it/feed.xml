@@ -7,7 +7,7 @@
     <atom:link href="https://profevale.com.ar/articulos/it/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgazione critica e pedagogica su etica dell&#39;Intelligenza Artificiale, diritti digitali e società a cura di Profe Vale.</description>
     <language>it-it</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:13:34 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:50:41 GMT</lastBuildDate>
     <item>
       <title>Controlli parentali nell&#39;IA: perché i blocchi rigidi non bastano per proteggere i bambini</title>
       <link>https://profevale.com.ar/articulos/it/controles-parentales-ia-chicos-padres-plataformas/</link>
@@ -23,6 +23,14 @@
       <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
       <description>Quando si chiede aiuto a un chatbot, molte persone copiano messaggi, referti o conflitti in cui compaiono familiari, studenti o colleghi che non hanno mai dato il consenso. Un&#39;analisi su 308.962 conversazioni reali ha rilevato riferimenti a terze persone nel 65 % dei messaggi. — Fonte verificata: arXiv (cs.CY &amp; cs.AI) (arXiv:2612.37647).</description>
       <category>vigilancia-y-privacidad</category>
+    </item>
+    <item>
+      <title>Cosa promettono le piattaforme educative con IA rispetto ai diritti dei ragazzi: analisi di 57 informative reali</title>
+      <link>https://profevale.com.ar/articulos/it/politicas-plataformas-educativas-ia-derechos-infancias/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/it/politicas-plataformas-educativas-ia-derechos-infancias/</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Una valutazione di 57 informative reali su privacy e uso dell&#39;IA nelle piattaforme educative ha rilevato un punteggio medio di 43,7 su 100 rispetto ai diritti dell&#39;infanzia: nessuna è stata promossa appieno e la chiarezza reale per i ragazzi è scesa a 3,3 su 10. — Fonte verificata: arXiv (cs.CY &amp; cs.AI) (arXiv:2611.27799).</description>
+      <category>infancias-y-educacion</category>
     </item>
     <item>
       <title>Chatbot affettivi e intimità senza tutele: cosa ha rivelato l&#39;analisi di 42 app</title>

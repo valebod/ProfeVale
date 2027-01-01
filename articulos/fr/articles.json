@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T15:13:34.349Z",
+  "generated_at": "2027-01-01T03:50:41.944Z",
   "language": "fr",
   "site": "https://profevale.com.ar/articulos/fr/",
-  "count": 51,
+  "count": 52,
   "articles": [
     {
       "title": "Contrôles parentaux dans l'IA : pourquoi les blocages rigides ne suffisent pas pour protéger les enfants",
@@ -47,6 +47,30 @@
       "source_url": "https://arxiv.org/abs/2612.37647",
       "source_doi": "arXiv:2612.37647",
       "image": "https://profevale.com.ar/articulos/img/hablar-de-otros-chatbot-privacidad-terceros.jpg?v=2fea683c",
+      "has_widget": true,
+      "widget_type": "chartjs",
+      "has_interactive_chart": true,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Ce que promettent les plateformes éducatives avec IA face aux droits des enfants : analyse de 57 politiques réelles",
+      "slug": "politicas-plataformas-educativas-ia-derechos-infancias",
+      "url": "https://profevale.com.ar/articulos/fr/politicas-plataformas-educativas-ia-derechos-infancias/",
+      "date": "2026-12-30",
+      "category": "infancias-y-educacion",
+      "tags": [
+        "edtech",
+        "enfance",
+        "droits numériques",
+        "écoles",
+        "transparence"
+      ],
+      "read_time": "3 min",
+      "summary": "Une évaluation de 57 politiques réelles de confidentialité et d'usage de l'IA sur des plateformes éducatives a révélé une note moyenne de 43,7 sur 100 face aux droits de l'enfant : aucune n'a pleinement réussi et la clarté réelle pour les jeunes n'a atteint que 3,3 sur 10.",
+      "source_org": "arXiv (cs.CY & cs.AI)",
+      "source_url": "https://arxiv.org/abs/2611.27799",
+      "source_doi": "arXiv:2611.27799",
+      "image": "https://profevale.com.ar/articulos/img/politicas-plataformas-educativas-ia-derechos-infancias.jpg?v=dfbf60e1",
       "has_widget": true,
       "widget_type": "chartjs",
       "has_interactive_chart": true,

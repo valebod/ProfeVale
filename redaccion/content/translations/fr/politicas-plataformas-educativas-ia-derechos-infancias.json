@@ -1,0 +1,82 @@
+{
+  "image_alt": "Photographie éditoriale sur pellicule 35 mm dans la cour couverte calme d'une école primaire en fin d'après-midi : un casier métallique bas bleu délavé fermé par un cadenas à combinaison repose à côté d'un ballon de jeu en caoutchouc orange usé sur du granito.",
+  "read_time": "3 min",
+  "sections": {
+    "breakdown": {
+      "content": "L'étude a évalué chacune des 57 politiques selon **cinq dimensions clés** : sécurité, confidentialité, transparence, autonomie et non-discrimination. Le résultat d'ensemble a allumé un signal d'alerte important pour les écoles et les familles :\n\n- **Aucune n'a pleinement réussi selon des critères stricts :** lorsque ces politiques ont été confrontées à des exigences réglementaires concrètes de protection de l'enfance, la note moyenne s'est établie à **43,7 sur 100**, et **aucune des 57 n'a validé l'évaluation intégrale** de bout en bout.\n- **Le mirage des évaluations superficielles :** le travail a également montré ce qui se produit lorsque l'évaluation manque de rigueur réglementaire. Une évaluation automatique générale, sans ancrage dans des clauses juridiques précises, validait près de la moitié des politiques ; en exigeant un appui normatif réel, la note a chuté dans **43 des 57 documents**.\n- **Le piège de la fausse transparence :** sur l'axe de la transparence, un contrôle automatique par mots-clés accordait aux plateformes une moyenne de **6,1 sur 10**. Mais en vérifiant si ces explications étaient réellement compréhensibles et parlantes pour des enfants et des jeunes, la note moyenne s'est effondrée à **3,3 sur 10**.\n\nAutrement dit : de nombreuses plateformes alignent des termes rassurants pour se conformer sur le papier, mais rédigent des textes si longs, techniques ou ambigus que ni les familles ni les élèves ne peuvent savoir ce qu'il advient réellement de leurs données.",
+      "heading": "Beaucoup de belles paroles sur la « protection », peu de clarté réelle pour les enfants"
+    },
+    "hook": {
+      "content": "Lorsqu'une école adopte une nouvelle plateforme numérique ou une application de soutien scolaire dotée d'intelligence artificielle, presque tout le monde regarde d'abord si elle est ludique, si elle aide à s'exercer en mathématiques ou si elle fait gagner du temps pour corriger. On a rarement le temps de lire la page de « politique de confidentialité » cachée tout en bas.\n\nLe problème, c'est que ces petits caractères définissent quelles données sont collectées auprès des enfants et adolescents, comment ils sont profilés et quels droits restent protégés. Une étude publiée fin 2026 a rassemblé et examiné **57 politiques réelles de confidentialité et d'intelligence artificielle d'outils éducatifs**, en les comparant point par point à des références internationales des droits de l'enfant telles que les recommandations de l'UNICEF et la réglementation européenne sur l'IA.",
+      "heading": "Avez-vous déjà essayé de lire les conditions d'une plateforme éducative en vous demandant si un enfant les comprendrait ?"
+    },
+    "humanistic": {
+      "content": "Lorsqu'un établissement scolaire demande aux familles de télécharger ou d'utiliser une application d'intelligence artificielle, il assume une responsabilité de protection. Il ne suffit pas que l'entreprise déclare sur son site qu'elle « accorde de l'importance à la vie privée » : il faut demander si elle vend ou entraîne des modèles avec les données des mineurs, si elle fournit des explications compréhensibles pour les élèves et si elle permet d'utiliser l'outil sans exposer d'identités réelles.\n\nExiger de la clarté avant d'introduire un outil en classe ne freine pas l'innovation : c'est défendre le droit des enfants à apprendre dans des environnements sûrs et transparents.",
+      "heading": "L'école ne peut pas sous-traiter la protection aux petits caractères"
+    },
+    "transparency": {
+      "content": "- **Article élaboré avec l'assistance de l'Intelligence Artificielle.**\n- **Image illustrative générée avec Nano Banana Pro dans Antigravity.**\n- **Citation complète :** Sigalapalli, N., Liang, H., & Crivellaro, C. (2026). *ChildAI-Gov: An Evidence-Linked AI System for Assessing EdTech Policies Against Children's Digital Rights*. arXiv. Disponible sur [arXiv:2611.27799](https://arxiv.org/abs/2611.27799).",
+      "heading": "Référence vérifiée et transparence"
+    }
+  },
+  "slug": "politicas-plataformas-educativas-ia-derechos-infancias",
+  "source_hash": "e3d0560e1a5e59c4",
+  "summary": "Une évaluation de 57 politiques réelles de confidentialité et d'usage de l'IA sur des plateformes éducatives a révélé une note moyenne de 43,7 sur 100 face aux droits de l'enfant : aucune n'a pleinement réussi et la clarté réelle pour les jeunes n'a atteint que 3,3 sur 10.",
+  "tags": [
+    "edtech",
+    "enfance",
+    "droits numériques",
+    "écoles",
+    "transparence"
+  ],
+  "title": "Ce que promettent les plateformes éducatives avec IA face aux droits des enfants : analyse de 57 politiques réelles",
+  "widget": {
+    "ariaLabel": "Graphique en barres comparant la note moyenne de transparence par mots-clés (6,1 sur 10) face à l'évaluation de compréhension réelle pour les enfants (3,3 sur 10) sur 57 politiques de technologie éducative.",
+    "caption": "Les politiques éducatives ont obtenu en moyenne 6,1/10 lors d'une recherche de mots-clés, mais sont tombées à 3,3/10 en mesurant la clarté pour les enfants ; la note globale sur les droits de l'enfant était de 43,7/100.",
+    "chart": {
+      "data": {
+        "datasets": [
+          {
+            "label": "Note moyenne"
+          }
+        ],
+        "labels": [
+          "Mots-clés formels (sur 10)",
+          "Compréhension réelle pour les jeunes (sur 10)"
+        ]
+      }
+    },
+    "sourceNote": "Évaluation sur 57 politiques réelles de plateformes éducatives (AIPolicy-EdTech, 2026) · Référence ci-dessous",
+    "subtitle": "Écart entre le repérage de mots-clés formels et des explications réellement compréhensibles pour les enfants et adolescents.",
+    "tableHeaders": [
+      "Indicateur évalué dans les 57 politiques",
+      "Note moyenne",
+      "Lecture pratique"
+    ],
+    "tableRows": [
+      {
+        "label": "Transparence par mots-clés",
+        "values": [
+          "6,1 / 10",
+          "Présence formelle de termes dans le texte"
+        ]
+      },
+      {
+        "label": "Transparence compréhensible pour les jeunes",
+        "values": [
+          "3,3 / 10",
+          "Clarté réelle et accessible aux mineurs"
+        ]
+      },
+      {
+        "label": "Note globale droits de l'enfant",
+        "values": [
+          "43,7 / 100",
+          "Aucune des 57 n'a satisfait à la norme complète"
+        ]
+      }
+    ],
+    "title": "La transparence sur le papier face à la compréhension réelle pour les enfants",
+    "type": "chartjs"
+  }
+}
