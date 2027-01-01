@@ -1,0 +1,91 @@
+{
+  "slug": "censura-entrenamiento-chatbots-idioma-respuesta",
+  "source_hash": "6d5c3e6105837bf9",
+  "title": "When Censorship Enters Training Data: Why a Chatbot Answers Differently Depending on the Language You Ask In",
+  "summary": "Research published in Nature in 2026 showed that language models shift their stance on governments depending on the query language: when states tightly control the press, coordinated texts flood training data.",
+  "image_alt": "Editorial 35mm film still-life photograph on a concrete workshop windowsill overlooking an urban courtyard at dusk: a classic analog portable shortwave radio with a softly glowing amber dial and extended antenna sits beside a fluted glass of water.",
+  "read_time": "3 min",
+  "tags": [
+    "bias",
+    "languages",
+    "training data",
+    "press freedom",
+    "chatbots"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "If you ask a chatbot the same question in Spanish, English, or another language, do you get the same answer?",
+      "content": "We often picture a chatbot as a neutral encyclopedia: we ask it something in one language or another and expect it simply to translate the same knowledge. Yet artificial intelligence models do not \"know\" things on their own; they learn by imitating millions of public web pages gathered in each language.\n\nTo grasp what happens when those pages are not produced freely, imagine stepping into a library where, in one specific language, nearly every recent history book was edited by the same official office. Research published in **Nature in 2026** confirmed that something remarkably similar occurs inside today's large language models."
+    },
+    "breakdown": {
+      "heading": "How press control leaks into the data that trains AI",
+      "content": "The study ran cross-national audits and examined a massive open multilingual text corpus called **CulturaX** (spanning **167 languages** drawn from open web crawls). Comparing how different models responded revealed three telling facts:\n\n- **A different tone by language:** when models were asked about governments and institutions in the local languages of countries with low press freedom, their answers adopted a noticeably more favorable tone toward political power than when the very same question was asked in English or in languages of countries with free media.\n- **Massive presence in training data:** examining the Chinese-language portion of CulturaX in detail, the study found more than **3.1 million documents** matching state-coordinated media (**1.64%** of that Chinese subset). That volume appeared at a rate **41 times higher** than Chinese-language Wikipedia articles in the same archive.\n- **Concentration on sensitive topics and memorization:** when queries touched political leaders or sensitive institutional topics, the share of texts traceable to state rhetoric jumped from **3.28% up to 23.98%**—nearly one in four documents. In tests of major commercial models, systems reproduced distinctive phrases from those state outlets roughly **3% to 10%** of the time.\n\nTo rule out other explanations, the team further pretrained open-weight models on state-media text and confirmed the direct causal link: the more coordinated material enters a machine's reading diet, the more regime-favorable its answers become."
+    },
+    "humanistic": {
+      "heading": "Technology does not erase the world around it—it amplifies it",
+      "content": "We often hear that artificial intelligence will hand us an \"objective\" view of reality. This finding invites us to look with greater humility: no algorithm floats in a vacuum. When abundant official propaganda and scarce independent journalism circulate in a language, the machine absorbs that imbalance and serves it back packaged as if it were a neutral answer.\n\nFor those of us who teach, research, or simply want to stay informed with critical judgment, the lesson is clear: **cross-checking sources, looking across more than one language when needed, and defending a free press** remains irreplaceable in the age of chatbots."
+    },
+    "transparency": {
+      "heading": "Verified reference and transparency",
+      "content": "- **Article prepared with the assistance of Artificial Intelligence.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** Waight, H., Yang, E., Yuan, Y., Messing, S., Roberts, M. E., Stewart, B. M., & Tucker, J. A. (2026). *State media control influences large language models*. Nature, 655, 685–693. Available at [Nature (DOI: 10.1038/s41586-026-10506-7)](https://www.nature.com/articles/s41586-026-10506-7)."
+    }
+  },
+  "widget": {
+    "type": "chartjs",
+    "title": "Weight of state media in open training data",
+    "subtitle": "Percentages observed in the analysis of the multilingual CulturaX corpus and memorization tests (Nature, 2026).",
+    "ariaLabel": "Bar chart comparing the 1.64% of Chinese documents matching state media in CulturaX, the 3.28% floor and 23.98% peak on politically sensitive topics, and the 10% upper bound of verbatim phrase reproduction in commercial models.",
+    "caption": "On politically sensitive topics, nearly one in four documents in the analyzed subset matched coordinated state rhetoric.",
+    "sourceNote": "Study published in Nature (2026), DOI: 10.1038/s41586-026-10506-7 · Full reference below",
+    "tableHeaders": [
+      "Indicator measured in the study",
+      "Observed value",
+      "What it shows"
+    ],
+    "tableRows": [
+      {
+        "label": "Overall match with state media (Chinese CulturaX)",
+        "values": [
+          "1.64%",
+          "Over 3.1 million documents (41x more than Chinese Wikipedia)"
+        ]
+      },
+      {
+        "label": "Lower range on sensitive political topics",
+        "values": [
+          "3.28%",
+          "Sharp rise compared with the overall baseline"
+        ]
+      },
+      {
+        "label": "Peak on sensitive political topics",
+        "values": [
+          "23.98%",
+          "Nearly 1 in 4 texts reflects coordinated state messaging"
+        ]
+      },
+      {
+        "label": "Phrase reproduction in commercial models",
+        "values": [
+          "3% to 10%",
+          "Distinctive expressions remain memorized in responses"
+        ]
+      }
+    ],
+    "chart": {
+      "data": {
+        "labels": [
+          "Chinese subset average (CulturaX)",
+          "Sensitive topics lower range",
+          "Sensitive topics peak",
+          "Max phrase repetition in chatbots"
+        ],
+        "datasets": [
+          {
+            "label": "Percentage (%)"
+          }
+        ]
+      }
+    }
+  }
+}

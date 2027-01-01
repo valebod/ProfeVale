@@ -1,0 +1,87 @@
+{
+  "slug": "etiqueta-obligatoria-chatbots-deepfakes-reglas-europeas",
+  "source_hash": "cccf607ab5bcf056",
+  "title": "Etichetta obbligatoria per chatbot e deepfake: cosa impongono da dicembre le regole europee sulla trasparenza",
+  "summary": "Con la fine della proroga transitoria il 2 dicembre 2026, l'Articolo 50 del Regolamento europeo sull'IA si applica pienamente: impone di avvisare quando si parla con un chatbot, contrassegnare i contenuti sintetici in formato leggibile dalle macchine ed etichettare i deepfake.",
+  "image_alt": "Fotografia editoriale su pellicola 35 mm all'alba davanti a una classica edicola stradale in metallo verniciato verde scuro: pile ordinate di giornali stampati legati con spago di canapa poggiano sulla mensola metallica alla luce morbida del mattino, accanto a una piccola targa smaltata blu e bianca fissata alla cornice.",
+  "read_time": "3 min",
+  "tags": [
+    "trasparenza",
+    "deepfake",
+    "regolamentazione",
+    "chatbot",
+    "diritti digitali"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "Come l'etichetta nutrizionale sugli alimenti: sapere cosa stai guardando prima di crederci",
+      "content": "Quando compri una confezione al supermercato, la legge obbliga a indicare quali ingredienti contiene. Su internet, invece, conviviamo ogni giorno con voci clonate, video fabbricati, testi scritti da macchine e chat che sembrano umane senza alcun avviso su ciò che c'è dietro.\n\nNell'Unione Europea quella fase senza cartelli ha iniziato a chiudersi con regole precise. Gli obblighi generali di trasparenza dell'**Articolo 50 del Regolamento europeo sull'Intelligenza Artificiale** sono entrati in vigore il **2 agosto 2026** e il **2 dicembre 2026** è scaduta la proroga transitoria di quattro mesi concessa agli strumenti già sul mercato per adeguare le proprie marcature tecniche. Da quella data le norme si applicano pienamente — insieme ai divieti vincolanti contro i sistemi pensati per generare immagini intime senza consenso o materiale di abuso su minori — con sanzioni fino a **15 milioni di euro o il 3 % del fatturato annuo mondiale**."
+    },
+    "breakdown": {
+      "heading": "Quattro regole pratiche che cambiano ciò che vedi sullo schermo",
+      "content": "Anche se questa normativa vale sul territorio europeo, stabilisce lo standard che le grandi piattaforme tecnologiche globali stanno integrando nei loro prodotti e offre un riferimento concreto per chiedere la stessa chiarezza in Argentina e America Latina.\n\nL'Articolo 50 organizza la trasparenza su quattro piani quotidiani:\n\n- **Avviso chiaro quando parli con una macchina:** chi offre un assistente conversazionale, un bot di assistenza clienti o una voce automatizzata deve progettare il sistema in modo da informare con chiarezza fin dal primo contatto che si sta interagendo con un'IA, salvo quando sia già evidente dal contesto.\n- **Marcatura tecnica su audio, immagini, video e testi sintetici:** i fornitori di modelli generativi devono inserire segnali in un **formato leggibile dalle macchine** affinché i contenuti siano rilevabili come generati o manipolati artificialmente. Restano esclusi i semplici strumenti di correzione o montaggio che non alterano in modo sostanziale il senso originale.\n- **Etichetta visibile su deepfake e testi informativi:** chi pubblica video, foto o audio manipolati che imitano persone, luoghi o fatti reali con apparenza autentica deve dichiararne in modo esplicito l'origine artificiale. Lo stesso vale per i testi generati con l'IA su temi di interesse pubblico, a meno che non abbiano superato una revisione editoriale umana con un responsabile identificabile.\n- **Avviso in caso di riconoscimento delle emozioni o biometria:** chi utilizza questi sistemi deve informare prima le persone esposte."
+    },
+    "humanistic": {
+      "heading": "L'etichetta non sostituisce il senso critico, ma ristabilisce le regole del gioco",
+      "content": "Un'etichetta non trasforma il falso in vero né ferma da sola chi vuole truffare. Tuttavia impone che la regola generale sia la chiarezza e non il travestimento: se un'azienda o chi diffonde un contenuto nasconde che è stato fabbricato da una macchina, non può più ripararsi dietro un vuoto normativo.\n\nNelle nostre case, a scuola e nelle comunità, la trasparenza comincia dal chiedere le stesse condizioni: sapere sempre quando ci risponde un sistema automatico e quando c'è una persona responsabile dietro ciò che viene pubblicato."
+    },
+    "transparency": {
+      "heading": "Riferimento verificato e trasparenza",
+      "content": "- **Articolo elaborato con l'assistenza dell'Intelligenza Artificiale.**\n- **Immagine illustrativa generata con Nano Banana Pro in Antigravity.**\n- **Citazione completa:** Commissione Europea / EU AI Office (2024–2026). *Regulatory framework for AI — Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 50 Transparency Obligations & Digital Omnibus transitional rules*. Disponibile su [digital-strategy.ec.europa.eu](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)."
+    }
+  },
+  "widget": {
+    "type": "interactive-matrix",
+    "title": "Cosa impone la norma europea e cosa osservare come utenti",
+    "subtitle": "Tocca ogni ambito per capire dove deve apparire l'avviso e come difendersi dagli inganni quotidiani.",
+    "controlsLabel": "Scegli un ambito",
+    "sourceNote": "Sintesi basata sull'Articolo 50 del Regolamento (UE) 2024/1689 e regole vigenti da dic. 2026 · Riferimento in calce",
+    "items": [
+      {
+        "label": "Chatbot e assistenza",
+        "status": "Articolo 50.1 · Interazione diretta",
+        "heading": "Hai il diritto di sapere se dall'altra parte c'è una persona o un software",
+        "summary": "Le chat di assistenza, supporto o compagnia devono chiarire fin dall'inizio che stai parlando con un'IA.",
+        "doList": [
+          "Cercare all'inizio della chat o della chiamata l'avviso che chiarisce se si tratta di un assistente automatico.",
+          "Chiedere di parlare con un operatore umano quando la pratica riguarda salute, reclami formali o denaro."
+        ],
+        "avoidList": [
+          "Dare per scontato che un tono cordiale, un nome proprio e una foto profilo indichino un operatore umano.",
+          "Condividere dati bancari o medici sensibili prima di verificare chi riceve la richiesta."
+        ],
+        "metaphor": "È come entrare in un negozio ed essere avvisati subito se ti accoglie un commesso o una segreteria automatica."
+      },
+      {
+        "label": "Marcatura invisibile",
+        "status": "Articolo 50.2 · Proroga chiusa il 2 dic. 2026",
+        "heading": "Ogni file sintetico deve portare una traccia rilevabile dalle macchine",
+        "summary": "Dal 2 dicembre 2026 è scaduta la proroga affinché sia i modelli nuovi sia quelli precedenti contrassegnino i loro output.",
+        "doList": [
+          "Diffidare di immagini o audio virali che circolano ritagliati o inoltrati senza contesto né fonte.",
+          "Verificare se la piattaforma o la testata originale offre metadati di provenienza o verifica."
+        ],
+        "avoidList": [
+          "Credere che uno screenshot inoltrato nelle chat conservi intatti i segnali tecnici di origine.",
+          "Usare le eccezioni per piccoli ritocchi come pretesto per nascondere alterazioni profonde."
+        ],
+        "metaphor": "Funziona come la filigrana sulle banconote: non sempre salta subito all'occhio, ma permette di verificarne l'origine."
+      },
+      {
+        "label": "Deepfake e notizie",
+        "status": "Articolo 50.4 · Dichiarazione visibile",
+        "heading": "I montaggi realistici e gli articoli automatici senza redattore devono dirlo",
+        "summary": "I video che imitano persone reali o i testi di interesse pubblico fatti dall'IA richiedono un'etichetta chiara, salvo revisione umana responsabile.",
+        "doList": [
+          "Controllare su testate affidabili se una dichiarazione clamorosa di una figura pubblica sia davvero avvenuta.",
+          "Chiedere a scuole, comuni e aziende locali di segnalare quando diffondono materiale sintetico."
+        ],
+        "avoidList": [
+          "Inoltrare audio o video d'impatto senza controllare prima se riportano avvisi o conferme giornalistiche.",
+          "Confondere la satira evidente con informazioni verificate su salute o politica."
+        ],
+        "metaphor": "Non vieta la finzione né il montaggio creativo, ma impone di mettere il cartello «opera simulata» sulla porta."
+      }
+    ]
+  }
+}

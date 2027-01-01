@@ -1,0 +1,87 @@
+{
+  "slug": "etiqueta-obligatoria-chatbots-deepfakes-reglas-europeas",
+  "source_hash": "cccf607ab5bcf056",
+  "title": "Mandatory Labels for Chatbots and Deepfakes: What European Transparency Rules Require Since December",
+  "summary": "With the transitional grace period ending on December 2, 2026, Article 50 of the European AI Act now applies in full: it requires disclosing when you are talking to a chatbot, marking synthetic content in a machine-readable format, and labeling deepfakes.",
+  "image_alt": "Editorial 35mm film photograph at dawn in front of a classic dark-green painted metal street newsstand kiosk: neat bundles of printed newspapers tied with hemp twine rest on the metal ledge in soft morning light, beside a small blue-and-white enameled plaque mounted on the frame.",
+  "read_time": "3 min",
+  "tags": [
+    "transparency",
+    "deepfakes",
+    "regulation",
+    "chatbots",
+    "digital rights"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "Like a nutrition label on food: knowing what you are looking at before believing it",
+      "content": "When you buy a packaged item at the supermarket, the law requires a clear list of ingredients. Online, however, we encounter cloned voices, fabricated videos, machine-written texts, and human-sounding chats every day with no warning about what sits behind them.\n\nIn the European Union, that unlabeled era began closing under concrete rules. The general transparency obligations of **Article 50 of the European Artificial Intelligence Act** took effect on **August 2, 2026**, and on **December 2, 2026**, the four-month transitional grace period for previously released tools expired. From that date forward, the requirements apply in full—alongside binding prohibitions on AI systems designed to generate non-consensual intimate imagery or child sexual abuse material—backed by administrative fines of up to **15 million euros or 3% of total worldwide annual turnover**."
+    },
+    "breakdown": {
+      "heading": "Four practical rules that change what appears on screen",
+      "content": "Even though this regulation applies across European territory, it sets the benchmark that major global tech platforms are building into their products—and gives citizens in Argentina and Latin America a concrete standard to demand at home.\n\nArticle 50 organizes transparency across four everyday areas:\n\n- **Clear notice when talking to a machine:** anyone offering a conversational assistant, customer-support bot, or automated voice system must design it to inform people clearly and from the first interaction that they are dealing with AI, unless that is already obvious from the context.\n- **Machine-readable marking on synthetic audio, images, video, and text:** providers of generative models must embed signals in a **machine-readable format** so synthetic outputs can be detected as artificially generated or manipulated. Standard editing or assistive tools that do not substantially alter the original meaning are exempt.\n- **Visible labels on deepfakes and public-interest texts:** anyone publishing manipulated video, audio, or imagery that convincingly mimics real people, places, or events must disclose its artificial origin. The same applies to AI-generated text published on matters of public interest, unless it has undergone human editorial review with an identifiable person or organization taking responsibility.\n- **Notice for emotion recognition or biometric categorization:** deployers running such systems must inform the individuals exposed to them."
+    },
+    "humanistic": {
+      "heading": "Labels do not replace judgment, but they restore fair rules",
+      "content": "A label does not turn falsehoods into truth, nor does it stop determined scammers on its own. Still, it makes clarity—rather than disguise—the default rule: if a company or publisher hides that content was fabricated by a machine, it can no longer hide behind a legal vacuum.\n\nIn our homes, classrooms, and communities, transparency starts with asking for the same baseline: always knowing when an automated system is answering us and when a real person stands behind what is published."
+    },
+    "transparency": {
+      "heading": "Verified reference and transparency",
+      "content": "- **Article prepared with Artificial Intelligence assistance.**\n- **Illustrative image generated with Nano Banana Pro in Antigravity.**\n- **Full citation:** European Commission / EU AI Office (2024–2026). *Regulatory framework for AI — Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 50 Transparency Obligations & Digital Omnibus transitional rules*. Available at [digital-strategy.ec.europa.eu](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)."
+    }
+  },
+  "widget": {
+    "type": "interactive-matrix",
+    "title": "What the European rule requires and what users should look for",
+    "subtitle": "Select each area to see where disclosure must appear and how to protect yourself from everyday deception.",
+    "controlsLabel": "Choose an area",
+    "sourceNote": "Synthesis based on Article 50 of Regulation (EU) 2024/1689 and rules in force since Dec 2026 · Reference below",
+    "items": [
+      {
+        "label": "Chatbots & support",
+        "status": "Article 50(1) · Direct interaction",
+        "heading": "You have the right to know whether a person or software is on the other side",
+        "summary": "Customer-service, support, and companion chats must make clear from the start that you are speaking with AI.",
+        "doList": [
+          "Check the start of any chat or voice call for a notice stating whether it is an automated assistant.",
+          "Ask to be transferred to a human representative when dealing with health, formal complaints, or money."
+        ],
+        "avoidList": [
+          "Assuming a warm tone, a first name, and a profile photo mean a human operator is replying.",
+          "Sharing banking or medical details before confirming who is receiving your message."
+        ],
+        "metaphor": "It is like walking into a shop and being told right away whether you are speaking to a clerk or an automated answering machine."
+      },
+      {
+        "label": "Invisible marking",
+        "status": "Article 50(2) · Grace period ended Dec 2, 2026",
+        "heading": "Every synthetic file must carry a machine-detectable trace",
+        "summary": "Since December 2, 2026, the grace period ended so both new and legacy generative systems must mark their outputs.",
+        "doList": [
+          "Be skeptical of viral images or audio clips circulating cropped or forwarded without context or source.",
+          "Check whether the original platform or outlet provides provenance or verification metadata."
+        ],
+        "avoidList": [
+          "Assuming a screenshot forwarded in messaging apps preserves intact technical origin signals.",
+          "Treating minor editing exceptions as an excuse to conceal major synthetic alterations."
+        ],
+        "metaphor": "It works like a watermark on banknotes: not always obvious at first glance, yet essential for checking authenticity."
+      },
+      {
+        "label": "Deepfakes & news",
+        "status": "Article 50(4) · Visible disclosure",
+        "heading": "Realistic montages and unedited AI news articles must say so openly",
+        "summary": "Videos mimicking real people or AI-written public-interest articles require clear labels unless reviewed by a responsible editor.",
+        "doList": [
+          "Verify through trusted outlets whether a shocking quote from a public figure actually happened.",
+          "Expect schools, municipalities, and local businesses to disclose whenever they share synthetic media."
+        ],
+        "avoidList": [
+          "Forwarding dramatic audio or video clips before checking for disclosures or journalistic corroboration.",
+          "Confusing obvious satire with verified reporting on health or public policy."
+        ],
+        "metaphor": "It does not ban fiction or creative montage, but it requires putting a 'simulated work' sign on the door."
+      }
+    ]
+  }
+}

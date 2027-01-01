@@ -1,0 +1,87 @@
+{
+  "slug": "etiqueta-obligatoria-chatbots-deepfakes-reglas-europeas",
+  "source_hash": "cccf607ab5bcf056",
+  "title": "Étiquette obligatoire pour les chatbots et les deepfakes : ce qu'exigent depuis décembre les règles européennes de transparence",
+  "summary": "Avec la fin du délai transitoire le 2 décembre 2026, l'Article 50 du règlement européen sur l'IA s'applique pleinement : il impose de prévenir lorsque vous parlez à un chatbot, de marquer les contenus synthétiques sous forme lisible par machine et d'étiqueter les deepfakes.",
+  "image_alt": "Photographie éditoriale sur pellicule 35 mm à l'aube devant un kiosque à journaux classique en métal peint vert foncé : des piles soignées de journaux imprimés liés avec de la ficelle de chanvre reposent sur le rebord métallique dans la lumière douce du matin, à côté d'une petite plaque émaillée bleue et blanche fixée au cadre.",
+  "read_time": "3 min",
+  "tags": [
+    "transparence",
+    "deepfakes",
+    "réglementation",
+    "chatbots",
+    "droits numériques"
+  ],
+  "sections": {
+    "hook": {
+      "heading": "Comme l'étiquette nutritionnelle sur les aliments : savoir ce que l'on regarde avant d'y croire",
+      "content": "Lorsque vous achetez un produit emballé au supermarché, la loi oblige à indiquer les ingrédients qu'il contient. En ligne, en revanche, nous côtoyons chaque jour des voix clonées, des vidéos fabriquées, des textes rédigés par des machines et des discussions qui semblent humaines sans aucun avertissement sur ce qui se trouve derrière.\n\nDans l'Union européenne, cette période sans repères a commencé à se fermer avec des règles précises. Les obligations générales de transparence de l'**Article 50 du règlement européen sur l'intelligence artificielle** sont entrées en vigueur le **2 août 2026**, et le **2 décembre 2026**, le délai transitoire de quatre mois accordé aux outils déjà commercialisés pour adapter leur marquage technique a expiré. Depuis cette date, les exigences s'appliquent pleinement — en parallèle d'interdictions contraignantes visant les systèmes conçus pour produire des images intimes sans consentement ou du matériel d'abus sur mineurs — sous peine d'amendes pouvant atteindre **15 millions d'euros ou 3 % du chiffre d'affaires annuel mondial**."
+    },
+    "breakdown": {
+      "heading": "Quatre règles pratiques qui changent ce que vous voyez à l'écran",
+      "content": "Même si cette norme s'applique sur le territoire européen, elle fixe le standard que les grandes plateformes technologiques mondiales intègrent dans leurs produits et offre un repère concret pour exiger la même clarté en Argentine et en Amérique latine.\n\nL'Article 50 structure la transparence sur quatre plans du quotidien :\n\n- **Avertissement clair lorsque vous parlez à une machine :** quiconque propose un assistant conversationnel, un robot de service client ou une voix automatisée doit concevoir le système de manière à informer clairement dès le premier échange que la personne interagit avec une IA, sauf si cela est déjà évident d'après le contexte.\n- **Marquage technique des sons, images, vidéos et textes synthétiques :** les fournisseurs de modèles génératifs doivent intégrer des signaux dans un **format lisible par machine** afin que ces contenus puissent être détectés comme générés ou manipulés artificiellement. Les outils simples d'édition ou d'assistance qui ne modifient pas substantiellement le sens d'origine restent exemptés.\n- **Étiquette visible sur les deepfakes et textes d'intérêt public :** quiconque publie une vidéo, une photo ou un audio manipulé imitant de manière réaliste des personnes, des lieux ou des faits réels doit déclarer explicitement son origine artificielle. Il en va de même pour les textes générés par IA sur des sujets d'intérêt général, sauf s'ils ont fait l'objet d'une révision éditoriale humaine sous la responsabilité d'une personne identifiable.\n- **Information en cas de reconnaissance des émotions ou de biométrie :** les déployeurs utilisant ces systèmes doivent en informer au préalable les personnes exposées."
+    },
+    "humanistic": {
+      "heading": "L'étiquette ne remplace pas le discernement, mais elle rétablit des règles justes",
+      "content": "Une étiquette ne transforme pas le faux en vrai et n'arrête pas à elle seule les fraudeurs. Pourtant, elle fait de la clarté — et non du déguisement — la règle par défaut : si une entreprise ou un diffuseur dissimule qu'un contenu a été fabriqué par une machine, il ne peut plus se retrancher derrière un vide juridique.\n\nDans nos foyers, nos classes et nos quartiers, la transparence commence par demander les mêmes garanties : toujours savoir quand un système automatique nous répond et quand une personne responsable assume ce qui est publié."
+    },
+    "transparency": {
+      "heading": "Référence vérifiée et transparence",
+      "content": "- **Article élaboré avec l'assistance de l'Intelligence Artificielle.**\n- **Image illustrative générée avec Nano Banana Pro dans Antigravity.**\n- **Citation complète :** Commission européenne / EU AI Office (2024–2026). *Regulatory framework for AI — Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 50 Transparency Obligations & Digital Omnibus transitional rules*. Disponible sur [digital-strategy.ec.europa.eu](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)."
+    }
+  },
+  "widget": {
+    "type": "interactive-matrix",
+    "title": "Ce qu'exige la règle européenne et ce qu'il faut observer en tant qu'usager",
+    "subtitle": "Sélectionnez chaque volet pour savoir où doit apparaître la mention et comment se protéger des tromperies du quotidien.",
+    "controlsLabel": "Choisir un volet",
+    "sourceNote": "Synthèse fondée sur l'Article 50 du Règlement (UE) 2024/1689 et les règles en vigueur depuis déc. 2026 · Référence ci-dessous",
+    "items": [
+      {
+        "label": "Chatbots et accueil",
+        "status": "Article 50.1 · Interaction directe",
+        "heading": "Vous avez le droit de savoir si votre interlocuteur est une personne ou un logiciel",
+        "summary": "Les chats d'assistance, de support ou de compagnie doivent préciser dès le départ que vous parlez à une IA.",
+        "doList": [
+          "Repérer au début du chat ou de l'appel la mention précisant s'il s'agit d'un assistant automatique.",
+          "Demander à être mis en relation avec un humain lorsqu'il s'agit de santé, de réclamations officielles ou d'argent."
+        ],
+        "avoidList": [
+          "Supposer qu'un ton chaleureux, un prénom et une photo de profil garantissent la présence d'un conseiller humain.",
+          "Transmettre des données bancaires ou médicales sensibles avant de vérifier qui reçoit le message."
+        ],
+        "metaphor": "C'est comme entrer dans un commerce et savoir d'emblée si l'on s'adresse à un employé ou à un répondeur automatique."
+      },
+      {
+        "label": "Marquage invisible",
+        "status": "Article 50.2 · Délai expiré le 2 déc. 2026",
+        "heading": "Tout fichier synthétique doit porter une trace détectable par les machines",
+        "summary": "Depuis le 2 décembre 2026, le délai transitoire a pris fin pour que les modèles récents comme les plus anciens marquent leurs sorties.",
+        "doList": [
+          "Se méfier des images ou extraits audio viraux qui circulent recadrés ou transférés sans contexte ni source.",
+          "Vérifier si la plateforme ou le média d'origine propose des données de provenance ou de vérification."
+        ],
+        "avoidList": [
+          "Croire qu'une capture d'écran transférée dans une messagerie conserve intacts les signaux techniques d'origine.",
+          "Prendre les exceptions liées aux retouches mineures comme prétexte pour masquer de lourdes manipulations."
+        ],
+        "metaphor": "Cela fonctionne comme le filigrane sur les billets : pas toujours visible au premier coup d'œil, mais indispensable pour vérifier l'origine."
+      },
+      {
+        "label": "Deepfakes et médias",
+        "status": "Article 50.4 · Mention visible",
+        "heading": "Les montages réalistes et articles automatiques sans rédacteur doivent le signaler",
+        "summary": "Les vidéos imitant des personnes réelles ou les textes d'intérêt public produits par IA exigent une étiquette claire, sauf relecture humaine responsable.",
+        "doList": [
+          "Vérifier auprès de médias fiables si une déclaration fracassante d'une personnalité a réellement eu lieu.",
+          "Attendre des écoles, mairies et entreprises locales qu'elles précisent lorsqu'elles diffusent un contenu synthétique."
+        ],
+        "avoidList": [
+          "Transférer un audio ou une vidéo choc sans vérifier d'abord s'il existe une mention ou une confirmation journalistique.",
+          "Confondre une satire manifeste avec une information vérifiée sur la santé ou la politique."
+        ],
+        "metaphor": "La règle n'interdit pas la fiction ni le montage créatif, mais exige d'afficher « œuvre simulée » sur la porte."
+      }
+    ]
+  }
+}

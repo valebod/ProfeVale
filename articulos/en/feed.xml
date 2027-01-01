@@ -7,7 +7,23 @@
     <atom:link href="https://profevale.com.ar/articulos/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Critical and accessible writing on AI ethics, digital rights, and society by Profe Vale.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:51:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:19:18 GMT</lastBuildDate>
+    <item>
+      <title>When Censorship Enters Training Data: Why a Chatbot Answers Differently Depending on the Language You Ask In</title>
+      <link>https://profevale.com.ar/articulos/en/censura-entrenamiento-chatbots-idioma-respuesta/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/censura-entrenamiento-chatbots-idioma-respuesta/</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <description>Research published in Nature in 2026 showed that language models shift their stance on governments depending on the query language: when states tightly control the press, coordinated texts flood training data. — Verified source: Nature / Nature Machine Intelligence (10.1038/s41586-026-10506-7).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>Mandatory Labels for Chatbots and Deepfakes: What European Transparency Rules Require Since December</title>
+      <link>https://profevale.com.ar/articulos/en/etiqueta-obligatoria-chatbots-deepfakes-reglas-europeas/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/en/etiqueta-obligatoria-chatbots-deepfakes-reglas-europeas/</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <description>With the transitional grace period ending on December 2, 2026, Article 50 of the European AI Act now applies in full: it requires disclosing when you are talking to a chatbot, marking synthetic content in a machine-readable format, and labeling deepfakes. — Verified source: EU AI Office / Comisión Europea (watchdog:eu-ai-office-regulation-2024-1689-art50).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
     <item>
       <title>AI Parental Controls: Why Rigid Blocks Are Not Enough to Keep Kids Safe</title>
       <link>https://profevale.com.ar/articulos/en/controles-parentales-ia-chicos-padres-plataformas/</link>

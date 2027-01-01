@@ -7,7 +7,23 @@
     <atom:link href="https://profevale.com.ar/articulos/it/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgazione critica e pedagogica su etica dell&#39;Intelligenza Artificiale, diritti digitali e società a cura di Profe Vale.</description>
     <language>it-it</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:51:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:19:18 GMT</lastBuildDate>
+    <item>
+      <title>Quando la censura entra nell&#39;addestramento: perché un chatbot risponde in modo diverso a seconda della lingua</title>
+      <link>https://profevale.com.ar/articulos/it/censura-entrenamiento-chatbots-idioma-respuesta/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/it/censura-entrenamiento-chatbots-idioma-respuesta/</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <description>Una ricerca pubblicata su Nature nel 2026 ha dimostrato che i modelli linguistici cambiano tono sui governi in base alla lingua della richiesta: dove c&#39;è forte controllo statale sulla stampa, quei testi inondano i dati di addestramento. — Fonte verificata: Nature / Nature Machine Intelligence (10.1038/s41586-026-10506-7).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>Etichetta obbligatoria per chatbot e deepfake: cosa impongono da dicembre le regole europee sulla trasparenza</title>
+      <link>https://profevale.com.ar/articulos/it/etiqueta-obligatoria-chatbots-deepfakes-reglas-europeas/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/it/etiqueta-obligatoria-chatbots-deepfakes-reglas-europeas/</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <description>Con la fine della proroga transitoria il 2 dicembre 2026, l&#39;Articolo 50 del Regolamento europeo sull&#39;IA si applica pienamente: impone di avvisare quando si parla con un chatbot, contrassegnare i contenuti sintetici in formato leggibile dalle macchine ed etichettare i deepfake. — Fonte verificata: EU AI Office / Comisión Europea (watchdog:eu-ai-office-regulation-2024-1689-art50).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
     <item>
       <title>Controlli parentali nell&#39;IA: perché i blocchi rigidi non bastano per proteggere i bambini</title>
       <link>https://profevale.com.ar/articulos/it/controles-parentales-ia-chicos-padres-plataformas/</link>

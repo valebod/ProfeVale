@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>When Censorship Enters Training Data: Why a Chatbot Answers Differently Depending on the Language You Ask In | AI Articles · ProfeVale.IA</title>
+  <meta name="description" content="Research published in Nature in 2026 showed that language models shift their stance on governments depending on the query language: when states tightly control the press, coordinated texts flood training data.">
+  <link rel="canonical" href="https://profevale.com.ar/articulos/en/censura-entrenamiento-chatbots-idioma-respuesta/">
+  <link rel="alternate" hreflang="es" href="https://profevale.com.ar/articulos/censura-entrenamiento-chatbots-idioma-respuesta/">
+  <link rel="alternate" hreflang="en" href="https://profevale.com.ar/articulos/en/censura-entrenamiento-chatbots-idioma-respuesta/">
+  <link rel="alternate" hreflang="it" href="https://profevale.com.ar/articulos/it/censura-entrenamiento-chatbots-idioma-respuesta/">
+  <link rel="alternate" hreflang="fr" href="https://profevale.com.ar/articulos/fr/censura-entrenamiento-chatbots-idioma-respuesta/">
+  <link rel="alternate" hreflang="x-default" href="https://profevale.com.ar/articulos/censura-entrenamiento-chatbots-idioma-respuesta/">
+  <meta name="author" content="Valeria Alejandra Bodnar">
+  <meta name="theme-color" content="#005388">
+  <meta name="google-adsense-account" content="ca-pub-2853501498139214">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2853501498139214" crossorigin="anonymous"></script>
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+  <link rel="icon" type="image/png" href="../../../LogoProfeVale.png">
+  <link rel="alternate" type="application/rss+xml" title="ProfeVale.IA · AI Articles (English)" href="../feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="AI Articles · ProfeVale.IA">
+  <meta property="og:title" content="When Censorship Enters Training Data: Why a Chatbot Answers Differently Depending on the Language You Ask In">
+  <meta property="og:description" content="Research published in Nature in 2026 showed that language models shift their stance on governments depending on the query language: when states tightly control the press, coordinated texts flood training data.">
+  <meta property="og:url" content="https://profevale.com.ar/articulos/en/censura-entrenamiento-chatbots-idioma-respuesta/">
+  <meta property="og:image" content="https://profevale.com.ar/articulos/img/censura-entrenamiento-chatbots-idioma-respuesta.jpg?v=49678114">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta property="og:image:alt" content="Editorial 35mm film still-life photograph on a concrete workshop windowsill overlooking an urban courtyard at dusk: a classic analog portable shortwave radio with a softly glowing amber dial and extended antenna sits beside a fluted glass of water.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"When Censorship Enters Training Data: Why a Chatbot Answers Differently Depending on the Language You Ask In","description":"Research published in Nature in 2026 showed that language models shift their stance on governments depending on the query language: when states tightly control the press, coordinated texts flood training data.","datePublished":"2027-01-01","dateModified":"2027-01-01","inLanguage":"en","mainEntityOfPage":"https://profevale.com.ar/articulos/en/censura-entrenamiento-chatbots-idioma-respuesta/","image":["https://profevale.com.ar/articulos/img/censura-entrenamiento-chatbots-idioma-respuesta.jpg?v=49678114"],"author":{"@type":"Person","name":"Valeria Alejandra Bodnar","alternateName":"Profe Vale","url":"https://profevale.com.ar/"},"publisher":{"@type":"Organization","name":"ProfeVale.IA","logo":{"@type":"ImageObject","url":"https://profevale.com.ar/LogoProfeVale.png"}},"citation":{"@type":"ScholarlyArticle","name":"State media control influences large language models","url":"https://www.nature.com/articles/s41586-026-10506-7","identifier":"10.1038/s41586-026-10506-7"}}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/redaccion.css?v=e77b2c99">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js" defer></script>
+  <script type="module" src="../../assets/redaccion.js?v=571dea75"></script>
+</head>
+<body class="page-article">
+  <div id="reading-progress" class="reading-progress"></div>
+  <a href="#contenido-principal" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+  <div class="header-inner">
+    <a class="site-logo" href="../">
+      <svg class="site-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="10 30 226 180" aria-hidden="true">
+  <defs>
+    <mask id="pv-cel" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M101 123V135L88 148V152" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="88" cy="159" r="6.5" fill="none" stroke="#000" stroke-width="5"/>
+      <path d="M72 123V131" fill="none" stroke="#000" stroke-width="5"/>
+      <circle cx="72" cy="136.5" r="3.6" fill="#000"/>
+    </mask>
+    <mask id="pv-up" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M176 65.5L187.3 72L187.3 85L176 91.5L164.7 85L164.7 72Z" fill="#000"/>
+      <line x1="176" y1="65.5" x2="124" y2="35.5" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="72" x2="187.3" y2="12" stroke="#000" stroke-width="5"/>
+      <line x1="187.3" y1="85" x2="239.2" y2="55" stroke="#000" stroke-width="5"/>
+      <line x1="176" y1="91.5" x2="228" y2="121.5" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="85" x2="164.7" y2="145" stroke="#000" stroke-width="5"/>
+      <line x1="164.7" y1="72" x2="112.8" y2="102" stroke="#000" stroke-width="5"/>
+    </mask>
+    <mask id="pv-low" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+      <rect width="260" height="260" fill="#fff"/>
+      <path d="M112 192C148 160 182 140 214 128C186 146 156 166 120 196Z" fill="#000"/>
+    </mask>
+  </defs>
+  <path d="M20 40H62L88 101.2 114 40H156L123.3 117H52.7Z" fill="#005388"/>
+  <path d="M55.3 123H120.7L88 200Z" fill="#23AEDD" mask="url(#pv-cel)"/>
+  <path d="M162 40H182A38.5 38.5 0 0 1 182 117H129.3Z" fill="#EE6E0B" mask="url(#pv-up)"/>
+  <path d="M126.7 123H226C220 164 206 200 168 200H94Z" fill="#75A90F" mask="url(#pv-low)"/>
+</svg>
+      <span class="site-logo-text">
+        <span class="site-logo-brand">ProfeVale.IA</span>
+        <span class="site-logo-sub">AI Articles · Ethics &amp; Society</span>
+      </span>
+    </a>
+
+    <div class="header-controls">
+      <nav class="lang-switch" aria-label="Switch language"><a href="../../censura-entrenamiento-chatbots-idioma-respuesta/" lang="es" hreflang="es" data-set-lang="es" title="Español">ES</a> <a href="./" lang="en" hreflang="en" data-set-lang="en" title="English" aria-current="page">EN</a> <a href="../../it/censura-entrenamiento-chatbots-idioma-respuesta/" lang="it" hreflang="it" data-set-lang="it" title="Italiano">IT</a> <a href="../../fr/censura-entrenamiento-chatbots-idioma-respuesta/" lang="fr" hreflang="fr" data-set-lang="fr" title="Français">FR</a></nav>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="../../../en/">ProfeVale.IA</a></li>
+          <li><a href="../">AI Articles</a></li>
+          <li><a href="../#fuentes-verificadas">Verified sources</a></li>
+          <li><a href="../../../en/editorial/">About ProfeVale.IA &amp; Editorial Policy</a></li>
+          <li><a href="../../../en/contacto/">Contact</a></li>
+          <li><a href="../feed.xml">RSS</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+  <main class="article-main">
+    <article class="article-shell">
+      <header class="article-hero container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="../../../en/">Home</a></li>
+            <li><a href="../">AI Articles</a></li>
+            <li aria-current="page">Bias &amp; Digital Rights</li>
+          </ol>
+        </nav>
+
+        <div class="article-meta-top">
+          <span class="cat-badge cat-badge--azul">Bias &amp; Digital Rights</span>
+          <time datetime="2027-01-01">January 1, 2027</time>
+          <span class="read-time">Read time: 3 min</span>
+        </div>
+
+        <h1 id="contenido-principal" tabindex="-1">When Censorship Enters Training Data: Why a Chatbot Answers Differently Depending on the Language You Ask In</h1>
+        <p class="article-summary">Research published in Nature in 2026 showed that language models shift their stance on governments depending on the query language: when states tightly control the press, coordinated texts flood training data.</p>
+
+        <div class="article-toolbar">
+          <div class="author-byline">
+            <span>By <strong>Profe Vale (Vale Bodnar)</strong></span>
+          </div>
+
+          <div class="reader-tools" role="group" aria-label="Reading tools">
+            <button
+              type="button"
+              class="tool-btn"
+              data-font-scale="toggle"
+              data-msg-on="Larger comfortable text enabled."
+              data-msg-off="Standard text size restored."
+              aria-pressed="false"
+            >
+              <span aria-hidden="true">A+</span> Larger text
+            </button>
+          </div>
+        </div>
+
+        <figure class="article-cover">
+          <img
+            src="../../img/censura-entrenamiento-chatbots-idioma-respuesta.jpg?v=49678114"
+            alt="Editorial 35mm film still-life photograph on a concrete workshop windowsill overlooking an urban courtyard at dusk: a classic analog portable shortwave radio with a softly glowing amber dial and extended antenna sits beside a fluted glass of water."
+            width="1376"
+            height="768"
+            fetchpriority="high"
+            decoding="async"
+          >
+          <figcaption>Illustrative image generated with Artificial Intelligence.</figcaption>
+        </figure>
+      </header>
+
+      <div class="article-body container">
+        <section class="prose-block prose-block--hook" aria-labelledby="sec-hook">
+          <h2 id="sec-hook" class="section-kicker-heading">If you ask a chatbot the same question in Spanish, English, or another language, do you get the same answer?</h2>
+          <p>We often picture a chatbot as a neutral encyclopedia: we ask it something in one language or another and expect it simply to translate the same knowledge. Yet artificial intelligence models do not &quot;know&quot; things on their own; they learn by imitating millions of public web pages gathered in each language.</p>
+<p>To grasp what happens when those pages are not produced freely, imagine stepping into a library where, in one specific language, nearly every recent history book was edited by the same official office. Research published in <strong>Nature in 2026</strong> confirmed that something remarkably similar occurs inside today&#39;s large language models.</p>
+        </section>
+
+        <section class="prose-block" aria-labelledby="sec-breakdown">
+          <h2 id="sec-breakdown">How press control leaks into the data that trains AI</h2>
+          <p>The study ran cross-national audits and examined a massive open multilingual text corpus called <strong>CulturaX</strong> (spanning <strong>167 languages</strong> drawn from open web crawls). Comparing how different models responded revealed three telling facts:</p>
+<ul>
+<li><strong>A different tone by language:</strong> when models were asked about governments and institutions in the local languages of countries with low press freedom, their answers adopted a noticeably more favorable tone toward political power than when the very same question was asked in English or in languages of countries with free media.</li>
+<li><strong>Massive presence in training data:</strong> examining the Chinese-language portion of CulturaX in detail, the study found more than <strong>3.1 million documents</strong> matching state-coordinated media (<strong>1.64%</strong> of that Chinese subset). That volume appeared at a rate <strong>41 times higher</strong> than Chinese-language Wikipedia articles in the same archive.</li>
+<li><strong>Concentration on sensitive topics and memorization:</strong> when queries touched political leaders or sensitive institutional topics, the share of texts traceable to state rhetoric jumped from <strong>3.28% up to 23.98%</strong>—nearly one in four documents. In tests of major commercial models, systems reproduced distinctive phrases from those state outlets roughly <strong>3% to 10%</strong> of the time.</li>
+</ul>
+<p>To rule out other explanations, the team further pretrained open-weight models on state-media text and confirmed the direct causal link: the more coordinated material enters a machine&#39;s reading diet, the more regime-favorable its answers become.</p>
+        </section>
+
+        
+<section class="editorial-widget" aria-labelledby="widget-chart-censura-entrenamiento-chatbots-idioma-respuesta-title">
+  <div class="widget-header">
+    <span class="widget-kicker">Interactive visualization of verified data</span>
+    <h3 id="widget-chart-censura-entrenamiento-chatbots-idioma-respuesta-title">Weight of state media in open training data</h3>
+    <p class="widget-subtitle">Percentages observed in the analysis of the multilingual CulturaX corpus and memorization tests (Nature, 2026).</p>
+  </div>
+
+  <figure class="widget-figure">
+    <div class="chart-canvas-wrap">
+      <canvas id="widget-chart-censura-entrenamiento-chatbots-idioma-respuesta" role="img" aria-label="Bar chart comparing the 1.64% of Chinese documents matching state media in CulturaX, the 3.28% floor and 23.98% peak on politically sensitive topics, and the 10% upper bound of verbatim phrase reproduction in commercial models."></canvas>
+    </div>
+    <figcaption class="widget-caption">
+      On politically sensitive topics, nearly one in four documents in the analyzed subset matched coordinated state rhetoric.
+       <span class="widget-source">Source: Study published in Nature (2026), DOI: 10.1038/s41586-026-10506-7 · Full reference below</span>
+    </figcaption>
+  </figure>
+
+  <script type="application/json" class="pv-chart-data" data-target="widget-chart-censura-entrenamiento-chatbots-idioma-respuesta">{"type":"bar","data":{"labels":["Chinese subset average (CulturaX)","Sensitive topics lower range","Sensitive topics peak","Max phrase repetition in chatbots"],"datasets":[{"label":"Percentage (%)","data":[1.64,3.28,23.98,10],"backgroundColor":["#005388","#75A90F","#EE6E0B","#13263A"],"borderRadius":8,"maxBarThickness":44}]},"options":{"indexAxis":"y","responsive":true,"maintainAspectRatio":false,"plugins":{"legend":{"display":false}},"scales":{"x":{"beginAtZero":true,"max":30,"ticks":{"color":"#13263A"},"grid":{"color":"#E5DFD5"}},"y":{"ticks":{"color":"#13263A"},"grid":{"display":false}}}}}</script>
+
+  <details class="widget-accessible-table">
+    <summary>View the same data in an accessible table</summary>
+    <div class="table-scroll">
+      <table>
+        <caption>Weight of state media in open training data</caption>
+        <thead><tr><th scope="col">Indicator measured in the study</th><th scope="col">Observed value</th><th scope="col">What it shows</th></tr></thead>
+        <tbody>
+          <tr>
+        <th scope="row">Overall match with state media (Chinese CulturaX)</th>
+        <td>1.64%</td><td>Over 3.1 million documents (41x more than Chinese Wikipedia)</td>
+      </tr>
+<tr>
+        <th scope="row">Lower range on sensitive political topics</th>
+        <td>3.28%</td><td>Sharp rise compared with the overall baseline</td>
+      </tr>
+<tr>
+        <th scope="row">Peak on sensitive political topics</th>
+        <td>23.98%</td><td>Nearly 1 in 4 texts reflects coordinated state messaging</td>
+      </tr>
+<tr>
+        <th scope="row">Phrase reproduction in commercial models</th>
+        <td>3% to 10%</td><td>Distinctive expressions remain memorized in responses</td>
+      </tr>
+        </tbody>
+      </table>
+    </div>
+  </details>
+</section>
+
+        <section class="prose-block prose-block--humanistic" aria-labelledby="sec-humanistic">
+          <span class="humanistic-label">Humanistic &amp; ethical perspective</span>
+          <h2 id="sec-humanistic">Technology does not erase the world around it—it amplifies it</h2>
+          <p>We often hear that artificial intelligence will hand us an &quot;objective&quot; view of reality. This finding invites us to look with greater humility: no algorithm floats in a vacuum. When abundant official propaganda and scarce independent journalism circulate in a language, the machine absorbs that imbalance and serves it back packaged as if it were a neutral answer.</p>
+<p>For those of us who teach, research, or simply want to stay informed with critical judgment, the lesson is clear: <strong>cross-checking sources, looking across more than one language when needed, and defending a free press</strong> remains irreplaceable in the age of chatbots.</p>
+        </section>
+
+        <aside class="transparency-box" aria-labelledby="sec-transparency">
+          <h2 id="sec-transparency">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            Footnote, transparency, and verified source
+          </h2>
+          <div class="transparency-badges">
+            <span class="t-badge">Article prepared with Artificial Intelligence assistance.</span>
+            <span class="t-badge">Illustrative image generated with Nano Banana Pro in Antigravity.</span>
+          </div>
+          <div class="transparency-citation">
+            <ul>
+<li><strong>Full citation:</strong> Waight, H., Yang, E., Yuan, Y., Messing, S., Roberts, M. E., Stewart, B. M., &amp; Tucker, J. A. (2026). <em>State media control influences large language models</em>. Nature, 655, 685–693. Available at <a href="https://www.nature.com/articles/s41586-026-10506-7" target="_blank" rel="noopener noreferrer">Nature (DOI: 10.1038/s41586-026-10506-7)</a>.</li>
+</ul>
+          </div>
+          <p class="source-direct-cta">
+            <a class="btn-outline" href="https://www.nature.com/articles/s41586-026-10506-7" target="_blank" rel="noopener noreferrer">
+              Read original document at Nature / Nature Machine Intelligence
+              <span class="visually-hidden"> (opens in a new tab)</span>
+            </a>
+          </p>
+        </aside>
+
+        <ul class="tag-list" role="list" aria-label="Article tags">
+          <li class="tag-chip">#bias</li><li class="tag-chip">#languages</li><li class="tag-chip">#training data</li><li class="tag-chip">#press freedom</li><li class="tag-chip">#chatbots</li>
+        </ul>
+      </div>
+    </article>
+
+    <section class="related-section" aria-labelledby="related-heading">
+      <div class="container">
+        <h2 id="related-heading">Keep reading in the Newsroom</h2>
+        <div class="related-grid"><article class="related-card">
+        <a href="../etiqueta-obligatoria-chatbots-deepfakes-reglas-europeas/">
+          <span class="cat-badge cat-badge--azul">Bias &amp; Digital Rights</span>
+          <h3>Mandatory Labels for Chatbots and Deepfakes: What European Transparency Rules Require Since December</h3>
+          <p>With the transitional grace period ending on December 2, 2026, Article 50 of the European AI Act now applies in full: it requires disclosing when you are talking to a chatbot, marking synthetic content in a machine-readable format, and labeling deepfakes.</p>
+          <span class="related-meta">3 min · EU AI Office / Comisión Europea</span>
+        </a>
+      </article>
+<article class="related-card">
+        <a href="../controles-parentales-ia-chicos-padres-plataformas/">
+          <span class="cat-badge cat-badge--verde">Childhood &amp; Education</span>
+          <h3>AI Parental Controls: Why Rigid Blocks Are Not Enough to Keep Kids Safe</h3>
+          <p>A study that evaluated 24 AI applications, surveyed 281 parents, and worked with 21 children aged 6 to 11 shows that current parental controls are fragmented and that abrupt, unexplained refusals frustrate kids instead of guiding them.</p>
+          <span class="related-meta">3 min · arXiv (cs.CY &amp; cs.AI)</span>
+        </a>
+      </article></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">ProfeVale.IA · AI Articles</p>
+      <p class="footer-desc">
+        Articles backed by verified sources to understand artificial intelligence without jargon and strengthen critical thinking. Every piece links directly to peer-reviewed research or independent watchdogs.
+      </p>
+    </div>
+    <nav class="footer-nav" aria-label="Site links">
+      <ul>
+        <li><a href="../../../en/">ProfeVale.IA Home</a></li>
+        <li><a href="../">AI Articles Index</a></li>
+        <li><a href="../#fuentes-verificadas">Verified Sources Charter</a></li>
+        <li><a href="../../../en/editorial/">About ProfeVale.IA &amp; Editorial Policy</a></li>
+        <li><a href="../../../en/privacidad/">Privacy Policy</a></li>
+        <li><a href="../../../en/terminos/">Terms &amp; Legal Notice</a></li>
+        <li><a href="../../../en/contacto/">Contact</a></li>
+        <li><a href="../feed.xml">Subscribe via RSS</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2027 Valeria Alejandra Bodnar · Esquel / Montevideo · Artificial intelligence with a human perspective.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -7,7 +7,23 @@
     <atom:link href="https://profevale.com.ar/articulos/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Divulgación crítica y pedagógica sobre ética en Inteligencia Artificial, derechos digitales y sociedad por Profe Vale.</description>
     <language>es-ar</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:51:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:19:18 GMT</lastBuildDate>
+    <item>
+      <title>Cuando la censura entra al entrenamiento: por qué un chatbot responde distinto según el idioma en que le preguntás</title>
+      <link>https://profevale.com.ar/articulos/censura-entrenamiento-chatbots-idioma-respuesta/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/censura-entrenamiento-chatbots-idioma-respuesta/</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <description>Una investigación publicada en Nature en 2026 comprobó que los modelos de lenguaje cambian su postura sobre gobiernos según el idioma de la consulta: cuando hay fuerte control estatal de la prensa, esos textos inundan los datos de entrenamiento. — Fuente verificada: Nature / Nature Machine Intelligence (10.1038/s41586-026-10506-7).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
+    <item>
+      <title>Etiqueta obligatoria para chatbots y deepfakes: qué exigen desde diciembre las reglas europeas de transparencia</title>
+      <link>https://profevale.com.ar/articulos/etiqueta-obligatoria-chatbots-deepfakes-reglas-europeas/</link>
+      <guid isPermaLink="true">https://profevale.com.ar/articulos/etiqueta-obligatoria-chatbots-deepfakes-reglas-europeas/</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <description>Con el fin de la prórroga transitoria el 2 de diciembre de 2026, el Artículo 50 del Reglamento europeo de IA ya rige en forma plena: exige avisar cuando hablás con un chatbot, marcar contenidos sintéticos en formato legible por máquinas y etiquetar los deepfakes. — Fuente verificada: EU AI Office / Comisión Europea (watchdog:eu-ai-office-regulation-2024-1689-art50).</description>
+      <category>sesgos-y-derechos</category>
+    </item>
     <item>
       <title>Controles parentales en la IA: por qué los bloqueos rígidos no alcanzan para cuidar a los chicos</title>
       <link>https://profevale.com.ar/articulos/controles-parentales-ia-chicos-padres-plataformas/</link>

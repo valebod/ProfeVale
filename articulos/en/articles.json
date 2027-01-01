@@ -1,9 +1,57 @@
 {
-  "generated_at": "2027-01-01T11:51:02.277Z",
+  "generated_at": "2027-01-01T18:19:18.227Z",
   "language": "en",
   "site": "https://profevale.com.ar/articulos/en/",
-  "count": 53,
+  "count": 55,
   "articles": [
+    {
+      "title": "When Censorship Enters Training Data: Why a Chatbot Answers Differently Depending on the Language You Ask In",
+      "slug": "censura-entrenamiento-chatbots-idioma-respuesta",
+      "url": "https://profevale.com.ar/articulos/en/censura-entrenamiento-chatbots-idioma-respuesta/",
+      "date": "2027-01-01",
+      "category": "sesgos-y-derechos",
+      "tags": [
+        "bias",
+        "languages",
+        "training data",
+        "press freedom",
+        "chatbots"
+      ],
+      "read_time": "3 min",
+      "summary": "Research published in Nature in 2026 showed that language models shift their stance on governments depending on the query language: when states tightly control the press, coordinated texts flood training data.",
+      "source_org": "Nature / Nature Machine Intelligence",
+      "source_url": "https://www.nature.com/articles/s41586-026-10506-7",
+      "source_doi": "10.1038/s41586-026-10506-7",
+      "image": "https://profevale.com.ar/articulos/img/censura-entrenamiento-chatbots-idioma-respuesta.jpg?v=49678114",
+      "has_widget": true,
+      "widget_type": "chartjs",
+      "has_interactive_chart": true,
+      "nano_banana_style": "editorial-35mm"
+    },
+    {
+      "title": "Mandatory Labels for Chatbots and Deepfakes: What European Transparency Rules Require Since December",
+      "slug": "etiqueta-obligatoria-chatbots-deepfakes-reglas-europeas",
+      "url": "https://profevale.com.ar/articulos/en/etiqueta-obligatoria-chatbots-deepfakes-reglas-europeas/",
+      "date": "2027-01-01",
+      "category": "sesgos-y-derechos",
+      "tags": [
+        "transparency",
+        "deepfakes",
+        "regulation",
+        "chatbots",
+        "digital rights"
+      ],
+      "read_time": "3 min",
+      "summary": "With the transitional grace period ending on December 2, 2026, Article 50 of the European AI Act now applies in full: it requires disclosing when you are talking to a chatbot, marking synthetic content in a machine-readable format, and labeling deepfakes.",
+      "source_org": "EU AI Office / Comisión Europea",
+      "source_url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "source_doi": "watchdog:eu-ai-office-regulation-2024-1689-art50",
+      "image": "https://profevale.com.ar/articulos/img/etiqueta-obligatoria-chatbots-deepfakes-reglas-europeas.jpg?v=7fa51dd7",
+      "has_widget": true,
+      "widget_type": "interactive-matrix",
+      "has_interactive_chart": false,
+      "nano_banana_style": "editorial-35mm"
+    },
     {
       "title": "AI Parental Controls: Why Rigid Blocks Are Not Enough to Keep Kids Safe",
       "slug": "controles-parentales-ia-chicos-padres-plataformas",
